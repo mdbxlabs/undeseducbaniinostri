@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.output/
+.vinxi/
+.tanstack/
+.nitro/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+coverage/
+playwright-report/
+test-results/
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+etl/data/raw/
+etl/data/cache/
+apps/web/src/paraglide/
+apps/web/project.inlang/cache/

@@ -1,0 +1,32 @@
+name: Publicare site (server România)
+
+# Construiește imaginea pe serverul din România și repornește site-ul.
+# Doar pornire manuală. Necesită: runner cu eticheta „ro”, Docker instalat,
+# utilizatorul runner-ului în grupul docker și variabila de repository SITE_DOMAIN.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-ro
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: [self-hosted, ro]
+    environment: productie
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Construiește și repornește
+        env:
+          DOMAIN: ${{ vars.SITE_DOMAIN }}
+        run: |
+          test -n "$DOMAIN" || { echo "::error::Setează variabila SITE_DOMAIN"; exit 1; }
+          docker compose -f infra/site/compose.yaml -p udbn up -d --build --remove-orphans
+          for i in $(seq 1 30); do
+            docker compose -p udbn exec -T web node -e "fetch('http://127.0.0.1:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))" && break
+            sleep 2
+          done
+          docker image prune -f

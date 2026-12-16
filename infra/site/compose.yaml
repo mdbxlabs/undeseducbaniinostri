@@ -1,0 +1,35 @@
+# Site-ul pe un VPS: aplicația (imaginea din Dockerfile) + Caddy (HTTPS automat).
+# Folosire pe server: DOMAIN=exemplu.ro docker compose -f infra/site/compose.yaml up -d --build
+services:
+  web:
+    build:
+      context: ../..
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+    expose:
+      - "3000"
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      DOMAIN: ${DOMAIN:?setează DOMAIN}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - web
+
+volumes:
+  caddy_data:
+  caddy_config:

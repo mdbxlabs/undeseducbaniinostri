@@ -1,0 +1,1 @@
+ALTER TABLE "source_fetches" ADD COLUMN "request_body" text;

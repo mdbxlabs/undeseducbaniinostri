@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Vulnerabilitate de securitate
+    url: https://github.com/mariusdanielbuzatu/undeseducbaniinostri/security/advisories/new
+    about: Nu deschide o problemă publică pentru vulnerabilități. Folosește canalul privat.
+  - name: Principiile proiectului
+    url: https://github.com/mariusdanielbuzatu/undeseducbaniinostri/blob/main/docs/PRINCIPII.md
+    about: Ce înseamnă „corect” aici - sursă, perioadă, limite, fără verdicte.

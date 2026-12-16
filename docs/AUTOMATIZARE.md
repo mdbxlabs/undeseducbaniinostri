@@ -1,0 +1,58 @@
+# Automatizarea: unde rulează fiecare lucru
+
+Principiul, același ca la DoveVannoINostriSoldi: **datele se descarcă și se verifică prin cod
+determinist (ETL), nu printr-un model AI.** Instantaneele stau în Git (istoric, diferențe,
+revizie), fiecare descărcare are chitanța ei, publicarea trece prin clasificarea de risc
+(`docs/VERIFICARE.md`). AI-ul (Claude, Ban) vine după: explică, verifică, deschide probleme.
+
+## Piese
+
+| Piesă                 | Ce face                                                                  | Unde                             |
+| --------------------- | ------------------------------------------------------------------------ | -------------------------------- |
+| ETL (`etl/`, Python)  | descarcă, verifică, scrie instantaneul și chitanța                       | un runner GitHub Actions         |
+| Fluxurile `etl-*.yml` | programul, jurnalul, publicarea cu risc                                  | GitHub Actions                   |
+| `paznic-date.yml`     | o problemă deschisă cât timp un ETL nu mai reușește                      | GitHub Actions                   |
+| CI (`ci.yml`)         | lint, tipuri, teste, build, browser, Docker                              | GitHub Actions                   |
+| Site                  | build din `main` și găzduire                                             | Dokploy (pornit la fiecare push) |
+| Ban (asistentul)      | răspunsuri din date, cu Mastra                                           | în site, pe Dokploy              |
+| Agenți de verificare  | citesc problemele, compară cu PDF-urile oficiale, propun corecturi în PR | Claude pe serverul RO sau pe Mac |
+
+## Unde rulează joburile: o singură variabilă
+
+Fluxurile citesc runner-ul din variabilele depozitului (Settings → Secrets and variables →
+Actions → Variables), fără să schimbăm codul:
+
+| Variabilă     | Implicit          | Exemple                                                                |
+| ------------- | ----------------- | ---------------------------------------------------------------------- |
+| `ETL_RUNS_ON` | `"ubuntu-latest"` | `["self-hosted","ro"]` (serverul din România), `["self-hosted","mac"]` |
+| `CI_RUNS_ON`  | `"ubuntu-latest"` | `["self-hosted","linux"]`                                              |
+
+Valoarea e JSON: un șir între ghilimele sau o listă de etichete.
+
+## Variantele, de la cea mai simplă
+
+1. **Depozit public** (ca DoveVannoINostriSoldi): GitHub Actions e gratuit și fără limită de
+   minute pe runner-ele GitHub. Cere decizia despre licență (#138).
+2. **Runner propriu pe serverul din România** (`infra/runner-ro/setup.sh`): minutele pe
+   runner-ele proprii nu se plătesc, iar sursele românești (legislatie.just.ro, data.gov.ro,
+   cdep.ro, CNAIR) răspund doar de acolo. Se setează `ETL_RUNS_ON = ["self-hosted","ro"]`.
+3. **Mac M1 de acasă ca runner suplimentar** (eticheta `mac`): bun pentru joburi grele
+   (arhivele TED) și pentru agenții Claude. Are IP italian, deci nu înlocuiește serverul RO
+   pentru sursele românești, și depinde de curent și internet acasă.
+4. **Fără GitHub Actions** (doar dacă nu se poate altfel): job programat în Dokploy
+   („Schedules”) care rulează ETL-ul într-un container și împinge instantaneul pe GitHub cu un
+   token cu drepturi minime. Pierdem jurnalul și chitanțele din Actions și ținem un token pe
+   server; de aceea nu e varianta preferată.
+
+## Ce nu folosim pentru date
+
+- **Mastra sau alt agent AI pentru descărcarea și transformarea datelor**: ar face fiecare cifră
+  dependentă de un model și ar costa tokeni la fiecare rulare.
+- **Cron pe un singur server fără jurnal public**: nimeni nu ar vedea când o sursă cade.
+
+## Facturarea GitHub Actions
+
+Pe un depozit privat, minutele gratuite ale runner-elor GitHub sunt limitate pe lună. Dacă
+plata contului eșuează sau limita de cheltuieli e atinsă, joburile nu mai pornesc (așa s-a
+întâmplat pe 13.12.2026). Cu runner propriu sau depozit public, problema dispare; contul
+trebuie oricum să nu aibă plăți restante.

@@ -1,0 +1,38 @@
+name: Sondă surse (runner România)
+
+# Explorare din România (runner propriu, eticheta „ro”). Doar pornire manuală.
+# Explorare: descarcă paginile și API-urile din etl/probes/*.toml și publică
+# răspunsurile pe ramura `date` (folder probe/), pentru analiză.
+on:
+  workflow_dispatch:
+    inputs:
+      files:
+        description: "Fișiere sondă (glob, relativ la etl/)"
+        default: "probes/ro/*.toml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: date-branch
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: [self-hosted, ro]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - name: Rulează sonda
+        working-directory: etl
+        env:
+          FILES: ${{ inputs.files || 'probes/ro/*.toml' }}
+        run: |
+          uv sync --locked
+          # shellcheck disable=SC2086
+          uv run python -m udbn_etl.probe $FILES --out "$RUNNER_TEMP/probe-out"
+      - name: Publică pe ramura date
+        env:
+          RUN_ID: ${{ github.run_id }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash .github/scripts/publish-date.sh "$RUNNER_TEMP/probe-out" "probe/ro-latest" "sondă $RUN_ID"

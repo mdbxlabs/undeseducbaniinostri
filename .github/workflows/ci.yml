@@ -1,0 +1,115 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  web:
+    name: Web (lint, tipuri, teste, build)
+    runs-on: ${{ fromJSON(vars.CI_RUNS_ON || '"ubuntu-latest"') }}
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: udbn
+          POSTGRES_PASSWORD: udbn
+          POSTGRES_DB: postgres
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U udbn" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      TEST_DATABASE_URL: postgres://udbn:udbn@localhost:5432/postgres
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm typecheck
+      - run: pnpm test
+      - run: pnpm build
+      - name: Note despre datele terțe la zi cu registrul
+        run: node tools/note-terte/genereaza.mjs --check
+      - name: Prerevizie date (reguli automate; oprește doar la valori imposibile)
+        run: node tools/revizie/revizie-date.mjs | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Schema bazei de date e sincronizată cu migrațiile
+        working-directory: packages/db
+        run: |
+          pnpm exec drizzle-kit generate --name verificare
+          if [ -n "$(git status --porcelain drizzle)" ]; then
+            echo "::error::Schema s-a schimbat fără migrație. Rulează: pnpm --filter @udbn/db generate"
+            git status --porcelain drizzle
+            exit 1
+          fi
+
+  e2e:
+    name: Browser (pagini, accesibilitate)
+    runs-on: ${{ fromJSON(vars.CI_RUNS_ON || '"ubuntu-latest"') }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      # Build de previzualizare: arată și datele încă neverificate, ca să le testăm.
+      - run: VITE_PREVIEW=1 pnpm --filter @udbn/web build
+      - run: pnpm --filter @udbn/web exec playwright install --with-deps chromium
+      - run: pnpm --filter @udbn/web e2e
+
+  etl:
+    name: ETL (ruff, pytest)
+    runs-on: ${{ fromJSON(vars.CI_RUNS_ON || '"ubuntu-latest"') }}
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: udbn
+          POSTGRES_PASSWORD: udbn
+          POSTGRES_DB: postgres
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U udbn" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      TEST_DATABASE_URL: postgres://udbn:udbn@localhost:5432/postgres
+    defaults:
+      run:
+        working-directory: etl
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run pytest -q
+
+  docker:
+    name: Imagine Docker (build + pornire)
+    runs-on: ${{ fromJSON(vars.CI_RUNS_ON || '"ubuntu-latest"') }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Construiește imaginea
+        run: docker build -t udbn-web:ci .
+      - name: Pornește containerul și verifică paginile
+        run: |
+          docker run -d --name web -p 3000:3000 udbn-web:ci
+          for i in $(seq 1 30); do curl -fs localhost:3000/api/health && break; sleep 1; done
+          curl -fs localhost:3000/ | grep -q "Unde se duc banii"
+          curl -fs localhost:3000/api/surse | grep -q eurostat-cofog
+          curl -fs -H 'content-type: application/json' -H 'accept: application/json, text/event-stream' \
+            localhost:3000/api/mcp \
+            -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | grep -q query_dataset
+          docker logs web

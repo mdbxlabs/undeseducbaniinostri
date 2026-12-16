@@ -1,0 +1,881 @@
+"""Linia de comandă: `udbn-etl cofog [--fixture FIȘIER] [--database-url URL]`."""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import os
+import sys
+import time
+from datetime import UTC, date, datetime
+from pathlib import Path
+
+from .eurostat import cofog
+from .ledger import DEFAULT_DATA_DIR, USER_AGENT, FetchReceipt, Ledger
+from .mf import bgc, entitati
+from .registry import load_registry
+
+
+def _cmd_registry(_: argparse.Namespace) -> int:
+    reg = load_registry()
+    for s in reg.sources:
+        print(f"{s.phase}  {s.status:<10} {s.id}")
+    return 0
+
+
+def _geos(raw: str) -> tuple[str, ...]:
+    geos = tuple(g.strip() for g in raw.split(",") if g.strip())
+    if not geos:
+        raise SystemExit("--geo nu poate fi gol")
+    return geos
+
+
+def _cmd_cofog(args: argparse.Namespace) -> int:
+    ledger = Ledger(Path(args.data_dir))
+    if args.fixture:
+        content = Path(args.fixture).read_bytes()
+        receipt = None
+    else:
+        receipt, content = ledger.fetch(
+            cofog.SOURCE_ID, cofog.build_url(geo=_geos(args.geo)), suffix=".json"
+        )
+        print(json.dumps(receipt.__dict__, ensure_ascii=False))
+        if content is None:
+            return 2  # eroarea e vizibilă în chitanță; nu continuăm cu date vechi tăcut
+
+    rows = cofog.parse(content)
+    if not any(r.value is not None for r in rows):
+        # Un răspuns fără nicio valoare e o eroare a sursei sau a cererii, nu „zero”.
+        print("EROARE: răspunsul nu conține nicio valoare", file=sys.stderr)
+        return 3
+    problems = cofog.check_consistency(rows)
+    print(f"{len(rows)} rânduri, {sum(r.value is None for r in rows)} valori lipsă")
+    for p in problems:
+        print(f"SEMNAL: {p}", file=sys.stderr)
+
+    if args.export:
+        out = Path(args.export)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        snapshot = {
+            "source_id": cofog.SOURCE_ID,
+            "receipt": receipt.__dict__ if receipt else None,
+            "signals": problems,
+            "rows": [
+                {**r.__dict__, "value": None if r.value is None else str(r.value)} for r in rows
+            ],
+        }
+        out.write_text(json.dumps(snapshot, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"instantaneu scris în {out}")
+
+    if args.database_url:
+        import psycopg
+
+        from .db import insert_fetch, upsert_cofog
+
+        if receipt is None:
+            print("Fixture-urile nu se încarcă în baza de date.", file=sys.stderr)
+            return 1
+        with psycopg.connect(args.database_url) as conn:
+            fetch_id = insert_fetch(conn, receipt)
+            n = upsert_cofog(conn, rows, fetch_id)
+        print(f"{n} rânduri încărcate")
+    return 0
+
+
+def _cmd_bgc(args: argparse.Namespace) -> int:
+    ledger = Ledger(Path(args.data_dir))
+    listing_receipt, html = ledger.fetch(bgc.SOURCE_ID, bgc.LISTING_URL, suffix=".html")
+    print(json.dumps(listing_receipt.__dict__, ensure_ascii=False))
+    if html is None:
+        return 2
+    files = [(d, u) for d, u in bgc.list_files(html.decode("utf-8", "replace")) if d >= args.since]
+    print(f"{len(files)} fișiere lunare de la {args.since}")
+    tables = []
+    errors = 0
+    for period_end, url in files:
+        receipt, content = ledger.fetch(bgc.SOURCE_ID, url, suffix=".xlsx")
+        if content is None:
+            print(f"EROARE descărcare {period_end}: {receipt.error}", file=sys.stderr)
+            errors += 1
+            continue
+        try:
+            table = bgc.parse(content)
+        except bgc.BgcFormatError as exc:
+            print(f"EROARE format {period_end}: {exc}", file=sys.stderr)
+            errors += 1
+            continue
+        if table.period_end != period_end:
+            print(f"SEMNAL: {url} conține perioada {table.period_end}", file=sys.stderr)
+        for problem in bgc.check(table):
+            print(f"SEMNAL {period_end}: {problem}", file=sys.stderr)
+        tables.append((table, receipt.__dict__))
+    print(f"{len(tables)} luni citite, {errors} erori")
+    if args.web:
+        out = Path(args.web)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        snap = bgc.web_snapshot(tables)
+        out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+        print(f"instantaneu scris în {out}")
+    return 0 if tables and errors == 0 else (1 if not tables else 0)
+
+
+def _cmd_entitati(args: argparse.Namespace) -> int:
+    ledger = Ledger(Path(args.data_dir))
+    page_receipt, page = ledger.fetch(entitati.SOURCE_ID, entitati.PAGE_URL, suffix=".html")
+    if page is None:
+        print(f"EROARE pagina: {page_receipt.error}", file=sys.stderr)
+        return 2
+    url, updated = entitati.find_file(page.decode("utf-8", "replace"))
+    receipt, content = ledger.fetch(entitati.SOURCE_ID, url, suffix=".xlsx")
+    print(json.dumps(receipt.__dict__, ensure_ascii=False))
+    if content is None:
+        return 2
+    items = entitati.parse(content)
+    print(f"{len(items)} entități publice, lista actualizată la {updated}")
+    for p in entitati.check(items):
+        print(f"SEMNAL: {p}", file=sys.stderr)
+    if args.web:
+        out = Path(args.web)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        meta = {
+            "updated": updated,
+            "url": url,
+            "sha256": receipt.sha256,
+            "fetchedAt": receipt.fetched_at,
+            "license": receipt.license,
+        }
+        snap = entitati.web_snapshot(items, meta)
+        out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+        print(f"instantaneu scris în {out}")
+    return 0
+
+
+def _cmd_bugete_locale(args: argparse.Namespace) -> int:
+    from .mdlpa import pipeline
+
+    ledger = Ledger(Path(args.data_dir))
+    years = None
+    if args.years:
+        a, _, b = args.years.partition("-")
+        years = set(range(int(a), int(b or a) + 1))
+    tempo = None
+    if args.populatie_tempo:
+        path = Path(args.populatie_tempo)
+        if path.exists():
+            raw = path.read_bytes()
+            tempo = json.loads(raw)
+            tempo["sha256"] = hashlib.sha256(raw).hexdigest()
+        else:
+            print(f"SEMNAL: lipsește {path}; populația doar din fișierul MDLPA", file=sys.stderr)
+    snap, signals, errors = pipeline.run(ledger, years, tempo=tempo)
+    for s in signals:
+        print(f"SEMNAL: {s}", file=sys.stderr)
+    if not snap["years"]:
+        return 2
+    if args.web:
+        out = Path(args.web)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+        print(f"instantaneu scris în {out} ({out.stat().st_size // 1024} KB)")
+    return 0 if errors == 0 else 1
+
+
+def _cmd_ted(args: argparse.Namespace) -> int:
+    from .ted import atribuiri as ted
+
+    ledger = Ledger(Path(args.data_dir))
+    today = date.today()
+    start_y, start_m = (int(x) for x in (args.start or f"{ted.FIRST_YEAR}-01").split("-"))
+    end_y, end_m = (int(x) for x in (args.end or f"{today.year}-{today.month}").split("-"))
+    months = []
+    y, m = start_y, start_m
+    while (y, m) <= (end_y, end_m):
+        months.append((y, m))
+        y, m = (y + 1, 1) if m == 12 else (y, m + 1)
+
+    signals: list[str] = []
+    notices: list = []
+    covered: dict[str, dict] = {}
+    missing: list[str] = []
+    for y, m in months:
+        hashes: list[str] = []
+
+        def fetch(body: dict, hashes: list[str] = hashes) -> dict:
+            # Respectăm limita API-ului: o cerere pe secundă; la 429 sau 5xx, așteptăm
+            # din ce în ce mai mult și reîncercăm (fiecare eșec rămâne în registru).
+            for wait in (*ted.RETRY_WAITS, None):
+                time.sleep(ted.MIN_INTERVAL)
+                receipt, content = ledger.fetch(
+                    ted.SOURCE_ID, ted.URL, json_body=body, suffix=".json"
+                )
+                if content is not None:
+                    hashes.append(receipt.sha256 or "")
+                    return ted.parse_json(content)
+                retryable = receipt.http_status in (429, 500, 502, 503, 504)
+                if wait is None or not retryable:
+                    break
+                print(f"  {receipt.http_status}, reîncerc peste {wait} s", file=sys.stderr)
+                time.sleep(wait)
+            raise ted.TedError(f"pagina {body['page']}: {receipt.error}")
+
+        key = f"{y}-{m:02d}"
+        try:
+            raw = ted.fetch_month(fetch, y, m)
+        except ted.TedError as exc:
+            print(f"EROARE {key}: {exc}")
+            missing.append(key)
+            continue
+        parsed = [ted.parse_notice(n, signals) for n in raw]
+        notices += parsed
+        covered[key] = {"notices": len(parsed), "sha256": hashes}
+        print(f"{key}: {len(parsed)} anunțuri")
+    for s_ in signals[:200]:
+        print(f"SEMNAL: {s_}", file=sys.stderr)
+    if len(signals) > 200:
+        print(f"SEMNAL: încă {len(signals) - 200} semnale", file=sys.stderr)
+    print(f"total: {len(notices)} anunțuri, {len(missing)} luni lipsă, {len(signals)} semnale")
+    if not notices:
+        return 2
+    if args.web:
+        snap, stats = ted.web_snapshot(
+            notices,
+            {
+                "url": ted.URL,
+                "query": ted.month_query(2000, 1).split(" AND publication-date")[0],
+                "fetchedAt": datetime.now(UTC).isoformat(timespec="seconds"),
+                "months": covered,
+                "missingMonths": missing,
+            },
+        )
+        print("legarea părților: " + ", ".join(f"{k}={v}" for k, v in sorted(stats.items())))
+        out = Path(args.web)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+        print(f"instantaneu scris în {out} ({out.stat().st_size // 1024} KB)")
+    return 0 if not missing else 1
+
+
+def _cmd_senat(args: argparse.Namespace) -> int:
+    import httpx
+
+    from .senat import fise
+
+    ledger = Ledger(Path(args.data_dir))
+    a, _, b = args.years.partition("-")
+    years = list(range(int(a), int(b or a) + 1))
+    previous: dict[str, dict] = {}
+    if args.previous and Path(args.previous).exists():
+        for row in json.loads(Path(args.previous).read_text("utf-8")).get("bills", []):
+            previous[row["id"]] = row
+    rows: list[dict] = []
+    errors = 0
+    reused = 0
+    # IPv4: sondele au arătat că senat.ro răspunde sigur doar pe IPv4 din GitHub Actions.
+    with httpx.Client(
+        headers={"user-agent": USER_AGENT},
+        timeout=60,
+        follow_redirects=True,
+        transport=httpx.HTTPTransport(local_address="0.0.0.0"),
+    ) as http:
+        for year in years:
+            missing = 0
+            n = 0
+            found = 0
+            while missing < fise.STOP_AFTER_MISSING:
+                n += 1
+                key = f"L{n}/{year}"
+                old = previous.get(key)
+                if old and old.get("v") == fise.ROW_VERSION and fise.is_final(old["stage"]):
+                    rows.append(old)
+                    reused += 1
+                    missing = 0
+                    continue
+                time.sleep(fise.MIN_INTERVAL)
+                receipt, content = ledger.fetch(
+                    fise.SOURCE_ID, fise.URL.format(n=n, year=year), suffix=".html", client=http
+                )
+                if content is None:
+                    print(f"EROARE {key}: {receipt.error}")
+                    errors += 1
+                    if old:
+                        rows.append(old)  # păstrăm ultima fișă citită, nu o ștergem
+                    missing += 1
+                    continue
+                bill = fise.parse_sheet(content.decode("utf-8", "replace"), n, year)
+                if bill is None:
+                    missing += 1
+                    continue
+                missing = 0
+                found += 1
+                rows.append({**fise.web_row(bill), "sha256": receipt.sha256})
+            print(f"{year}: {found} fișe citite, ultimul număr încercat L{n}")
+    print(f"total: {len(rows)} inițiative, {reused} refolosite (stadiu final), {errors} erori")
+    if not rows:
+        return 2
+    if args.web:
+        out = Path(args.web)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        snap = {
+            "sourceId": fise.SOURCE_ID,
+            "url": fise.URL,
+            "fetchedAt": datetime.now(UTC).isoformat(timespec="seconds"),
+            "years": years,
+            "bills": sorted(
+                rows, key=lambda r: (-int(r["id"].split("/")[1]), -int(r["id"][1:].split("/")[0]))
+            ),
+        }
+        out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+        print(f"instantaneu scris în {out} ({out.stat().st_size // 1024} KB)")
+    return 0 if errors == 0 else 1
+
+
+def _cmd_alegeri(args: argparse.Namespace) -> int:
+    import httpx
+
+    from .alegeri import rezultatevot as rv
+
+    snap = json.loads(Path(args.bugete).read_text("utf-8"))
+    county_of = {
+        e["siruta"]: e["county"]
+        for e in snap["entities"]
+        if e.get("siruta") and e["kind"] != "judet"
+    }
+    ledger = Ledger(Path(args.data_dir))
+    errors = 0
+    with httpx.Client(headers={"user-agent": USER_AGENT}, timeout=60) as http:
+
+        def get(path: str) -> object:
+            for wait in (10, 30, 90, None):
+                time.sleep(rv.MIN_INTERVAL)
+                receipt, content = ledger.fetch(
+                    rv.SOURCE_ID, rv.BASE + path, suffix=".json", client=http
+                )
+                if content is not None:
+                    return json.loads(content)
+                if wait is None or receipt.http_status not in (429, 500, 502, 503, 504):
+                    raise rv.ElectionError(f"{path}: {receipt.error}")
+                time.sleep(wait)
+            raise AssertionError("neatins")
+
+        meta = {e["id"]: e for e in get("/nomenclatures/elections")}  # type: ignore[union-attr]
+        elections = []
+        for eid in (int(x) for x in args.ids.split(",")):
+            if eid not in meta:
+                print(f"EROARE: alegerea {eid} nu e în nomenclator")
+                errors += 1
+                continue
+            try:
+                data, signals = rv.collect(get, eid, county_of)
+            except rv.ElectionError as exc:
+                print(f"EROARE {eid}: {exc}")
+                errors += 1
+                continue
+            for s_ in signals[:100]:
+                print(f"SEMNAL {eid}: {s_}", file=sys.stderr)
+            m = meta[eid]
+            elections.append(
+                {"id": eid, "slug": m["slug"], "title": m["title"], "type": m["type"], **data}
+            )
+            print(f"{m['slug']}: {len(data['counties'])} județe, {len(data['uats'])} UAT-uri")
+    if not elections:
+        return 2
+    out = Path(args.web)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    doc = {
+        "sourceId": rv.SOURCE_ID,
+        "url": rv.BASE,
+        "fetchedAt": datetime.now(UTC).isoformat(timespec="seconds"),
+        "elections": elections,
+    }
+    out.write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(f"instantaneu scris în {out} ({out.stat().st_size // 1024} KB)")
+    return 0 if errors == 0 else 1
+
+
+def _cmd_harta_judete(args: argparse.Namespace) -> int:
+    from .geo import judete
+
+    ledger = Ledger(Path(args.data_dir))
+    if args.input:
+        content = Path(args.input).read_bytes()
+        meta = {"url": judete.URL, "sha256": hashlib.sha256(content).hexdigest()}
+    else:
+        receipt, content = ledger.fetch(judete.SOURCE_ID, judete.URL, suffix=".geojson")
+        if content is None:
+            print(f"EROARE: {receipt.error}", file=sys.stderr)
+            return 2
+        meta = {"url": receipt.url, "sha256": receipt.sha256, "fetchedAt": receipt.fetched_at}
+    geo = judete.build(content)
+    geo["source"] = meta
+    out = Path(args.output)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(geo, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(f"{len(geo['features'])} județe în {out} ({out.stat().st_size // 1024} KB)")
+    return 0
+
+
+def _cmd_datorie(args: argparse.Namespace) -> int:
+    from .eurostat import datorie
+
+    ledger = Ledger(Path(args.data_dir))
+    receipt, content = ledger.fetch(datorie.SOURCE_ID, datorie.build_url(), suffix=".json")
+    if content is None:
+        print(f"EROARE: {receipt.error}", file=sys.stderr)
+        return 2
+    snap = datorie.web_snapshot(
+        content,
+        {"url": receipt.url, "sha256": receipt.sha256, "fetchedAt": receipt.fetched_at},
+    )
+    out = Path(args.web)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(f"ani {snap['years'][0]}-{snap['years'][-1]}; {out} ({out.stat().st_size // 1024} KB)")
+    return 0
+
+
+def _cmd_indicatori(args: argparse.Namespace) -> int:
+    from .eurostat import indicatori
+
+    ledger = Ledger(Path(args.data_dir))
+    entries: list[dict] = []
+    failed = 0
+    for ind in indicatori.INDICATORS:
+        receipt, content = ledger.fetch(
+            indicatori.SOURCE_ID, indicatori.build_url(ind), suffix=".json"
+        )
+        if content is None:
+            print(f"EROARE {ind.id}: {receipt.error}", file=sys.stderr)
+            failed += 1
+            continue
+        meta = {"url": receipt.url, "sha256": receipt.sha256, "fetchedAt": receipt.fetched_at}
+        try:
+            entries.append(indicatori.entry(ind, content, meta))
+        except ValueError as exc:
+            print(f"EROARE {ind.id}: {exc}", file=sys.stderr)
+            failed += 1
+            continue
+        e = entries[-1]
+        print(f"{ind.id}: ani {e['years'][0]}-{e['years'][-1]}, țări {len(e['series'])}")
+    if not entries:
+        return 2
+    snap = {"sourceId": indicatori.SOURCE_ID, "indicators": entries}
+    out = Path(args.web)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(f"{out} ({out.stat().st_size // 1024} KB); {failed} indicatori eșuați")
+    return 2 if failed else 0
+
+
+def _cmd_fonduri(args: argparse.Namespace) -> int:
+    from .coeziune import fonduri
+
+    ledger = Ledger(Path(args.data_dir))
+    receipt, content = ledger.fetch(fonduri.SOURCE_ID, fonduri.build_url(), suffix=".json")
+    if content is None:
+        print(f"EROARE: {receipt.error}", file=sys.stderr)
+        return 2
+    try:
+        snap = fonduri.web_snapshot(
+            content,
+            {"url": receipt.url, "sha256": receipt.sha256, "fetchedAt": receipt.fetched_at},
+        )
+    except ValueError as exc:
+        print(f"EROARE: {exc}", file=sys.stderr)
+        return 2
+    out = Path(args.web)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(f"{len(snap['rows'])} rânduri țară și fond; {out} ({out.stat().st_size // 1024} KB)")
+    return 0
+
+
+def _cmd_drumuri_ted(args: argparse.Namespace) -> int:
+    from .ted import drumuri
+
+    ledger = Ledger(Path(args.data_dir))
+    receipt, content = ledger.fetch(drumuri.SOURCE_ID, drumuri.DATASET_URL, suffix=".json")
+    if content is None:
+        print(f"EROARE catalog: {receipt.error}", file=sys.stderr)
+        return 2
+    files = drumuri.year_files(json.loads(content))
+    if not files:
+        print("EROARE: catalogul nu are fișiere anuale de atribuiri", file=sys.stderr)
+        return 2
+    last = max(files)
+    years: dict[int, dict] = {}
+    awards: list = []
+    for year in range(drumuri.FIRST_YEAR, last + 1):
+        url = files.get(year)
+        if url is None:
+            years[year] = {"status": "lipsa"}
+            print(f"{year}: fără fișier în catalog (lipsă, nu zero)")
+            continue
+        r, body = ledger.fetch(drumuri.SOURCE_ID, url, suffix=".zip", timeout=900.0)
+        if body is None:
+            years[year] = {"status": "eroare", "url": url, "error": r.error}
+            print(f"EROARE {year}: {r.error}", file=sys.stderr)
+            continue
+        try:
+            found, header, stats = drumuri.read_awards(body, year)
+        except drumuri.DrumuriError as exc:
+            years[year] = {"status": "eroare", "url": url, "sha256": r.sha256, "error": str(exc)}
+            print(f"EROARE {year}: {exc}", file=sys.stderr)
+            continue
+        awards += found
+        years[year] = {
+            "status": "ok",
+            "url": url,
+            "sha256": r.sha256,
+            "fetchedAt": r.fetched_at,
+            **stats,
+        }
+        print(f"{year}: {stats} | antet: {', '.join(header)}")
+    if not any(v["status"] == "ok" for v in years.values()):
+        print("EROARE: niciun an citit", file=sys.stderr)
+        return 2
+    snap = drumuri.web_snapshot(
+        awards,
+        years,
+        {"url": drumuri.DATASET_URL, "sha256": receipt.sha256, "fetchedAt": receipt.fetched_at},
+    )
+    out = Path(args.web)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(f"{len(snap['rows'])} atribuiri de drumuri; {out} ({out.stat().st_size // 1024} KB)")
+    return 0
+
+
+def _cmd_carburanti(args: argparse.Namespace) -> int:
+    from .energie import carburanti
+
+    ledger = Ledger(Path(args.data_dir))
+    receipt, page = ledger.fetch(carburanti.SOURCE_ID, carburanti.PAGE_URL, suffix=".html")
+    if page is None:
+        print(f"EROARE pagina: {receipt.error}", file=sys.stderr)
+        return 2
+    try:
+        url = carburanti.history_url(page.decode("utf-8", "replace"))
+    except carburanti.CarburantiError as exc:
+        print(f"EROARE: {exc}", file=sys.stderr)
+        return 2
+    r, content = ledger.fetch(carburanti.SOURCE_ID, url, suffix=".xlsx", timeout=300.0)
+    if content is None:
+        print(f"EROARE fișier: {r.error}", file=sys.stderr)
+        return 2
+    try:
+        rows = carburanti.parse(content)
+    except carburanti.CarburantiError as exc:
+        print(f"EROARE: {exc}", file=sys.stderr)
+        return 2
+    snap = carburanti.web_snapshot(
+        rows, {"url": r.url, "sha256": r.sha256, "fetchedAt": r.fetched_at}
+    )
+    out = Path(args.web)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(f"{len(rows)} săptămâni, ultima {rows[-1][0]}; {out}")
+    return 0
+
+
+def _cmd_drumuri_regiuni(args: argparse.Namespace) -> int:
+    from .eurostat import drumuri_regiuni as dr
+
+    ledger = Ledger(Path(args.data_dir))
+    receipt, content = ledger.fetch(dr.SOURCE_ID, dr.build_url(), suffix=".json")
+    if content is None:
+        print(f"EROARE: {receipt.error}", file=sys.stderr)
+        return 2
+    try:
+        snap = dr.web_snapshot(
+            content, {"url": receipt.url, "sha256": receipt.sha256, "fetchedAt": receipt.fetched_at}
+        )
+    except ValueError as exc:
+        print(f"EROARE: {exc}", file=sys.stderr)
+        return 2
+    out = Path(args.web)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(f"{len(snap['series'])} serii, anii {snap['years'][:1]}-{snap['years'][-1:]}; {out}")
+    return 0
+
+
+def _cmd_stiri(args: argparse.Namespace) -> int:
+    from .stiri import rss
+
+    ledger = Ledger(Path(args.data_dir))
+    out = Path(args.web)
+    previous: list[dict] = []
+    if out.exists():
+        try:
+            previous = json.loads(out.read_text("utf-8")).get("items", [])
+        except (json.JSONDecodeError, AttributeError):
+            previous = []
+    fresh: list[dict] = []
+    feeds: dict[str, dict] = {}
+    for f in rss.FEEDS:
+        r, body = ledger.fetch(rss.SOURCE_ID, f.url, suffix=".xml", timeout=30.0)
+        info = {"name": f.name, "url": f.url, "fetchedAt": r.fetched_at}
+        if body is None:
+            feeds[f.id] = {**info, "status": "eroare", "error": r.error}
+            print(f"EROARE {f.id}: {r.error}", file=sys.stderr)
+            continue
+        try:
+            items = rss.parse_feed(f, body)
+        except Exception as exc:  # XML stricat sau periculos: flux sărit, nu oprit totul
+            feeds[f.id] = {**info, "status": "eroare", "error": f"XML: {exc}"[:200]}
+            print(f"EROARE {f.id}: XML {exc}", file=sys.stderr)
+            continue
+        fresh += items
+        with_topic = sum(1 for i in items if i["topics"])
+        feeds[f.id] = {**info, "status": "ok", "items": len(items), "withTopic": with_topic}
+        print(f"{f.id}: {len(items)} articole, {with_topic} pe temele site-ului")
+    if not any(v["status"] == "ok" for v in feeds.values()):
+        print("EROARE: niciun flux citit", file=sys.stderr)
+        return 2
+    now = datetime.now(UTC)
+    merged = rss.merge(previous, fresh, now)
+    snap = rss.web_snapshot(merged, feeds, now.isoformat(timespec="seconds"))
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(f"{len(merged)} titluri păstrate; {out}")
+    return 0
+
+
+def _cmd_recente(args: argparse.Namespace) -> int:
+    from .eurostat import recente
+
+    ledger = Ledger(Path(args.data_dir))
+    entries: list[dict] = []
+    failed = 0
+    for s in recente.SERIES:
+        receipt, content = ledger.fetch(recente.SOURCE_ID, recente.build_url(s), suffix=".json")
+        if content is None:
+            print(f"EROARE {s.id}: {receipt.error}", file=sys.stderr)
+            failed += 1
+            continue
+        meta = {"url": receipt.url, "sha256": receipt.sha256, "fetchedAt": receipt.fetched_at}
+        try:
+            entries.append(recente.entry(s, content, meta))
+        except ValueError as exc:
+            print(f"EROARE {s.id}: {exc}", file=sys.stderr)
+            failed += 1
+            continue
+        e = entries[-1]
+        print(f"{s.id}: ultima perioadă {e['lastPeriod']} (Eurostat: {e['updated']})")
+    if not entries:
+        return 2
+    snap = {"sourceId": recente.SOURCE_ID, "series": entries}
+    out = Path(args.web)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(f"{out} ({out.stat().st_size // 1024} KB); {failed} serii eșuate")
+    return 2 if failed else 0
+
+
+def _cmd_harta_regiuni(args: argparse.Namespace) -> int:
+    from .geo import regiuni
+
+    judete = json.loads(Path(args.judete).read_text("utf-8"))
+    geo = regiuni.build(judete)
+    geo["source"] = judete.get("source")
+    out = Path(args.output)
+    out.write_text(json.dumps(geo, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(f"{len(geo['features'])} regiuni în {out} ({out.stat().st_size // 1024} KB)")
+    return 0
+
+
+def _cmd_harta_comune(args: argparse.Namespace) -> int:
+    from .geo import comune
+
+    snap = json.loads(Path(args.bugete).read_text("utf-8"))
+    county_of = {
+        e["siruta"]: e["county"]
+        for e in snap["entities"]
+        if e.get("siruta") and e["kind"] != "judet"
+    }
+    ledger = Ledger(Path(args.data_dir))
+    receipt, content = ledger.fetch(comune.SOURCE_ID, comune.URL, suffix=".geojson", timeout=600)
+    if content is None:
+        print(f"EROARE: {receipt.error}", file=sys.stderr)
+        return 2
+    del content  # citim în flux din fișierul salvat, nu din memorie
+    with (Path(args.data_dir) / (receipt.storage_path or "")).open("rb") as fh:
+        geo, signals = comune.build(comune.romanian_features(fh), county_of)
+    for s_ in signals:
+        print(f"SEMNAL: {s_}", file=sys.stderr)
+    geo["source"] = {"url": receipt.url, "sha256": receipt.sha256, "fetchedAt": receipt.fetched_at}
+    out = Path(args.output)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(geo, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(f"{len(geo['features'])} UAT-uri în {out} ({out.stat().st_size // 1024} KB)")
+    return 0
+
+
+def _cmd_populatie_tempo(args: argparse.Namespace) -> int:
+    import httpx
+
+    from .ins import tempo
+    from .ledger import USER_AGENT
+
+    with httpx.Client(headers={"user-agent": USER_AGENT}, timeout=120) as http:
+
+        def get_json(url: str) -> dict:
+            r = http.get(url)
+            r.raise_for_status()
+            return r.json()
+
+        def post(url: str, body: dict) -> bytes:
+            r = http.post(url, json=body)
+            r.raise_for_status()
+            return r.content
+
+        a, _, b = args.years.partition("-")
+        years = list(range(int(a), int(b or a) + 1))
+        data, notes = tempo.population_by_locality(get_json, post, years)
+    for n in notes[:50]:
+        print(f"SEMNAL: {n}", file=sys.stderr)
+    print(f"{len(data)} localități; ani: {sorted({y for v in data.values() for y in v})}")
+    out = Path(args.output)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(
+        json.dumps(
+            {
+                "source": "INS TEMPO POP107D",
+                "matrix": "POP107D",
+                "reference": "populația după domiciliu la 1 ianuarie",
+                "fetchedAt": datetime.now(UTC).isoformat(timespec="seconds"),
+                "population": data,
+            },
+            separators=(",", ":"),
+        ),
+        "utf-8",
+    )
+    return 0 if data else 2
+
+
+def _cmd_web_snapshot(args: argparse.Namespace) -> int:
+    full = json.loads(Path(args.input).read_text(encoding="utf-8"))
+    if full.get("receipt") is None:
+        print("Instantaneele pentru site se fac doar din descărcări reale.", file=sys.stderr)
+        return 1
+    snap = cofog.web_snapshot(full)
+    out = Path(args.output)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(f"{len(snap['rows'])} rânduri în {out}")
+    return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(prog="udbn-etl")
+    parser.add_argument("--data-dir", default=str(DEFAULT_DATA_DIR))
+    sub = parser.add_subparsers(dest="cmd", required=True)
+
+    sub.add_parser("registry", help="afișează registrul surselor").set_defaults(func=_cmd_registry)
+
+    p = sub.add_parser("cofog", help="Eurostat gov_10a_exp (COFOG)")
+    p.add_argument(
+        "--geo", default=",".join(cofog.DEFAULT_GEOS), help="coduri separate prin virgulă"
+    )
+    p.add_argument("--fixture", help="parsează un fișier local în loc să descarce")
+    p.add_argument("--database-url", default=os.environ.get("DATABASE_URL"))
+    p.add_argument("--export", help="scrie un instantaneu JSON normalizat (valori ca text)")
+    p.set_defaults(func=_cmd_cofog)
+
+    b = sub.add_parser("bgc", help="MF: execuția bugetului general consolidat (lunar)")
+    b.add_argument("--since", type=date.fromisoformat, default=date(2024, 1, 1))
+    b.add_argument("--web", help="scrie instantaneul compact pentru site")
+    b.set_defaults(func=_cmd_bgc)
+
+    e = sub.add_parser("entitati", help="MF: lista entităților publice")
+    e.add_argument("--web", help="scrie instantaneul compact pentru site")
+    e.set_defaults(func=_cmd_entitati)
+
+    bl = sub.add_parser("bugete-locale", help="MDLPA: venituri și cheltuieli pe UAT")
+    bl.add_argument("--years", help="ex. 2021-2025")
+    bl.add_argument("--web", help="scrie instantaneul compact pentru site")
+    bl.add_argument("--populatie-tempo", help="ieșirea comenzii populatie-tempo (populația pe ani)")
+    bl.set_defaults(func=_cmd_bugete_locale)
+
+    t = sub.add_parser("ted", help="TED: anunțurile de atribuire din România")
+    t.add_argument("--start", help="AAAA-LL (implicit 2024-01)")
+    t.add_argument("--end", help="AAAA-LL (implicit luna curentă)")
+    t.add_argument("--web", help="scrie instantaneul compact pentru site")
+    t.set_defaults(func=_cmd_ted)
+
+    se = sub.add_parser("senat", help="Senat: fișele inițiativelor legislative")
+    se.add_argument("--years", default="2021-2026")
+    se.add_argument("--previous", help="instantaneul anterior (fișele finale nu se recitesc)")
+    se.add_argument("--web", help="scrie instantaneul compact pentru site")
+    se.set_defaults(func=_cmd_senat)
+
+    al = sub.add_parser("alegeri", help="rezultatele alegerilor pe județ și UAT (Rezultate Vot)")
+    al.add_argument("--ids", required=True, help="id-urile alegerilor, ex. 93,94")
+    al.add_argument("--bugete", required=True, help="instantaneul bugetelor locale (SIRUTA)")
+    al.add_argument("--web", required=True)
+    al.set_defaults(func=_cmd_alegeri)
+
+    h = sub.add_parser("harta-judete", help="contururile județelor (GISCO NUTS 3)")
+    h.add_argument("--input", help="fișier GeoJSON local în loc de descărcare")
+    h.add_argument("--output", required=True)
+    h.set_defaults(func=_cmd_harta_judete)
+
+    dt = sub.add_parser("datorie", help="Eurostat: datoria publică, deficitul, dobânzile")
+    dt.add_argument("--web", required=True)
+    dt.set_defaults(func=_cmd_datorie)
+
+    ind = sub.add_parser("indicatori", help="Eurostat: sărăcie, sănătate, educație, pensii")
+    ind.add_argument("--web", required=True)
+    ind.set_defaults(func=_cmd_indicatori)
+
+    rec = sub.add_parser("recente", help="Eurostat: cele mai recente serii lunare și trimestriale")
+    rec.add_argument("--web", required=True)
+    rec.set_defaults(func=_cmd_recente)
+
+    dr = sub.add_parser("drumuri-ted", help="Contractele de drumuri ale CNAIR din TED CSV")
+    dr.add_argument("--web", required=True)
+    dr.set_defaults(func=_cmd_drumuri_ted)
+    cb = sub.add_parser("carburanti", help="Prețurile carburanților (buletinul petrolier UE)")
+    cb.add_argument("--web", required=True)
+    cb.set_defaults(func=_cmd_carburanti)
+    drg = sub.add_parser("drumuri-regiuni", help="Eurostat: km de autostradă pe regiuni")
+    drg.add_argument("--web", required=True)
+    drg.set_defaults(func=_cmd_drumuri_regiuni)
+    st = sub.add_parser("stiri", help="Titlurile presei din fluxurile RSS, pe teme")
+    st.add_argument("--web", required=True)
+    st.set_defaults(func=_cmd_stiri)
+    fon = sub.add_parser("fonduri", help="Fonduri UE de coeziune 2014-2020 (date deschise CE)")
+    fon.add_argument("--web", required=True)
+    fon.set_defaults(func=_cmd_fonduri)
+
+    hr = sub.add_parser("harta-regiuni", help="regiunile NUTS 2 din contururile județelor")
+    hr.add_argument("--judete", required=True)
+    hr.add_argument("--output", required=True)
+    hr.set_defaults(func=_cmd_harta_regiuni)
+
+    hc = sub.add_parser("harta-comune", help="contururile UAT-urilor (GISCO LAU)")
+    hc.add_argument(
+        "--bugete", required=True, help="instantaneul bugetelor locale (SIRUTA → județ)"
+    )
+    hc.add_argument("--output", required=True)
+    hc.set_defaults(func=_cmd_harta_comune)
+
+    pt = sub.add_parser("populatie-tempo", help="INS TEMPO: populația pe localitate și an")
+    pt.add_argument("--years", default="2021-2026")
+    pt.add_argument("--output", required=True)
+    pt.set_defaults(func=_cmd_populatie_tempo)
+
+    w = sub.add_parser("web-cofog", help="instantaneu COFOG compact pentru site")
+    w.add_argument("--input", required=True)
+    w.add_argument("--output", required=True)
+    w.set_defaults(func=_cmd_web_snapshot)
+
+    args = parser.parse_args(argv)
+    return int(args.func(args))
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
+
+__all__ = ["FetchReceipt", "main"]

@@ -1,0 +1,56 @@
+# Cum contribui
+
+Mulțumim! Citește întâi [docs/PRINCIPII.md](docs/PRINCIPII.md) și [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+Site-ul e **doar în română**: textele, mesajele de commit și discuțiile sunt în română.
+
+## Ce poți face
+
+- **Semnalezi o cifră greșită.** Butonul „Semnalează o problemă” de pe orice pagină deschide
+  formularul cu pagina completată. Atașează sursa oficială.
+- **Propui o sursă nouă.** Folosește formularul „Sursă nouă de date”: instituția, adresa oficială,
+  licența, formatul, frecvența, identificatorii și **ce nu măsoară**. Apoi se adaugă în
+  `packages/registry/sources.json` cu `status: "planificat"`.
+- **Verifici o sursă.** E cea mai valoroasă contribuție: vezi [docs/VERIFICARE.md](docs/VERIFICARE.md).
+- **Corectezi cod sau text.** Începe cu o problemă deschisă sau cu una marcată `bun-prim-contribuție`.
+
+## Cod
+
+Cerințe: Node 22+, pnpm 10, Python 3.12+ cu [uv](https://docs.astral.sh/uv/), Postgres 16 pentru testele cu baza de date.
+
+```bash
+pnpm install
+pnpm dev                       # site-ul pe http://localhost:3000
+pnpm verify                    # lint (Biome) + tipuri + teste + build, ca în CI
+cd etl && uv sync && uv run pytest && uv run ruff check . && uv run ruff format --check .
+```
+
+Testele cu baza de date rulează când `TEST_DATABASE_URL` e setată.
+
+- Schimbi schema? `pnpm --filter @udbn/db generate` și adaugi migrația.
+- Text nou în interfață? Doar prin Paraglide (`m.cheie()`), cheia în `apps/web/messages/ro.json`.
+- Stil: Biome (2 spații, ghilimele simple, fără `;`), TypeScript strict.
+- Identitate vizuală: hârtie de registru, cerneală `ink`; tricolorul doar în marcă; datele într-o singură nuanță `stamp`; fără carduri cu umbre și fără etichete cu litere mari.
+
+## Reguli pentru date
+
+- Bani: `numeric` în SQL, `Decimal` în Python, șir în TypeScript. Niciodată float.
+- `NULL` nu e `0`. Măsuri diferite (coloana `measure`) nu se adună.
+- Orice fapt are `fetch_id`. O sursă căzută produce o chitanță `eroare`, nu zero.
+- Fixture-urile sunt sintetice, construite în teste și marcate ca atare. Nu inventăm date.
+- Nu setezi `verifiedAt`. Doar un om o face, după verificare.
+
+## Cererea de modificare (PR)
+
+1. Pornești de la `main` actual, pe o ramură cu nume scurt (`corectura-buget`, `sursa-ted`).
+2. Un PR = o schimbare. Completezi șablonul: ce verifici, ce nu ai verificat.
+3. Verificările din CI trebuie să fie verzi. Integrarea se face cu „squash”.
+4. Mesajele de commit sunt scurte și în română: `feat(localitati): ...`, `fix: ...`, `docs: ...`.
+
+## Securitate
+
+Pentru vulnerabilități vezi [SECURITY.md](SECURITY.md). Nu le deschide ca problemă publică.
+
+## Licența
+
+Contribuind, accepți ca modificările tale să fie sub licența proiectului (vezi `LICENSE`).
+Datele din surse oficiale își păstrează licențele lor: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

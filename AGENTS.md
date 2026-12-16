@@ -1,0 +1,38 @@
+# Instrucțiuni pentru agenți și contributori
+
+Proiect: site civic despre banii publici și legile României. Citește
+`docs/PRINCIPII.md` înainte de orice schimbare de date sau de interfață.
+
+## Comenzi
+
+- `pnpm verify`: lint (Biome) + tipuri (tsc) + teste (Vitest) + build. Trebuie să treacă.
+- `cd etl && uv run pytest && uv run ruff check . && uv run ruff format --check .`
+- Teste cu baza de date: setează `TEST_DATABASE_URL` (Postgres 16, utilizator care
+  poate crea baze de date).
+- Schema: modifici `packages/db/src/schema.ts`, apoi `pnpm --filter @udbn/db generate`.
+
+## Reguli care nu se negociază
+
+- Nu inventa date. Fixture-urile sunt sintetice, construite în teste, marcate ca atare.
+- Bani: `numeric` în SQL, `Decimal` în Python, string în TypeScript. Niciodată float.
+- `NULL` ≠ 0. Măsuri contabile diferite (coloana `measure`) nu se adună.
+- Orice fapt are `fetch_id`. O sursă căzută produce o chitanță `eroare`, nu zero.
+- O sursă trece în `activ` doar cu `verifiedAt` setat de un om care a verificat-o.
+- Instantaneele noi se publică după clasificarea de risc (verde automat, risc cu `/aproba`,
+  blocat cu problemă): vezi `docs/VERIFICARE.md`. Niciun agent nu scrie `/aproba` și nu setează `verifiedAt`.
+- Texte UI: doar prin Paraglide (`m.cheie()`), în `messages/ro.json`. Site-ul e doar în română (decizie confirmată de Marius).
+
+## TanStack (versiuni recente, API-uri noi)
+
+- Start 1.17x: rute cu `createFileRoute`, citiri prin `createServerFn`, endpoint-uri
+  HTTP cu `server.handlers`. Documentația inclusă: `node_modules/@tanstack/react-start/skills/`.
+- Table **v9**: `useTable` + `tableFeatures({...})`, nu `useReactTable`.
+  Vezi `node_modules/@tanstack/react-table/skills/`.
+- Nu folosi TanStack DB (încă RC).
+
+## Stil
+
+- Biome (2 spații, ghilimele simple, fără `;`), TypeScript strict.
+- Identitate vizuală: hârtie de registru, cerneală `ink`; tricolorul (`ro-blue`, `ro-yellow`,
+  `ro-red`) doar în marcă (ștampilă, banda de sus). Datele (hărți, grafice) într-o singură
+  nuanță neutră, `stamp` (violet), ca nicio culoare de partid să nu se citească în ele. Fără carduri cu umbre, fără etichete ALL CAPS.

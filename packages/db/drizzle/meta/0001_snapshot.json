@@ -1,0 +1,586 @@
+{
+  "id": "2d803b62-1760-454b-a9f6-ede521442626",
+  "prevId": "066dc740-8b8c-415f-bb5d-2e9154b344a1",
+  "version": "7",
+  "dialect": "postgresql",
+  "tables": {
+    "public.budget_execution": {
+      "name": "budget_execution",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "bigserial",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "institution_cui": {
+          "name": "institution_cui",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "period_end": {
+          "name": "period_end",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "functional_code": {
+          "name": "functional_code",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "economic_code": {
+          "name": "economic_code",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "funding_source": {
+          "name": "funding_source",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "measure": {
+          "name": "measure",
+          "type": "budget_measure",
+          "typeSchema": "public",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "amount": {
+          "name": "amount",
+          "type": "numeric(20, 2)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "currency": {
+          "name": "currency",
+          "type": "char(3)",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'RON'"
+        },
+        "fetch_id": {
+          "name": "fetch_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {
+        "budget_execution_period_idx": {
+          "name": "budget_execution_period_idx",
+          "columns": [
+            {
+              "expression": "period_end",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "measure",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "budget_execution_institution_cui_institutions_cui_fk": {
+          "name": "budget_execution_institution_cui_institutions_cui_fk",
+          "tableFrom": "budget_execution",
+          "tableTo": "institutions",
+          "columnsFrom": [
+            "institution_cui"
+          ],
+          "columnsTo": [
+            "cui"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "budget_execution_fetch_id_source_fetches_id_fk": {
+          "name": "budget_execution_fetch_id_source_fetches_id_fk",
+          "tableFrom": "budget_execution",
+          "tableTo": "source_fetches",
+          "columnsFrom": [
+            "fetch_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "budget_execution_fact": {
+          "name": "budget_execution_fact",
+          "nullsNotDistinct": true,
+          "columns": [
+            "institution_cui",
+            "period_end",
+            "functional_code",
+            "economic_code",
+            "funding_source",
+            "measure"
+          ]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.cofog_expenditure": {
+      "name": "cofog_expenditure",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "bigserial",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "geo": {
+          "name": "geo",
+          "type": "char(2)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "year": {
+          "name": "year",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "sector": {
+          "name": "sector",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "cofog": {
+          "name": "cofog",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "na_item": {
+          "name": "na_item",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "unit": {
+          "name": "unit",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "value": {
+          "name": "value",
+          "type": "numeric(20, 3)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "flag": {
+          "name": "flag",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "fetch_id": {
+          "name": "fetch_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "cofog_expenditure_fetch_id_source_fetches_id_fk": {
+          "name": "cofog_expenditure_fetch_id_source_fetches_id_fk",
+          "tableFrom": "cofog_expenditure",
+          "tableTo": "source_fetches",
+          "columnsFrom": [
+            "fetch_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "cofog_fact": {
+          "name": "cofog_fact",
+          "nullsNotDistinct": false,
+          "columns": [
+            "geo",
+            "year",
+            "sector",
+            "cofog",
+            "na_item",
+            "unit"
+          ]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {
+        "year_range": {
+          "name": "year_range",
+          "value": "\"cofog_expenditure\".\"year\" between 1995 and 2100"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.institutions": {
+      "name": "institutions",
+      "schema": "",
+      "columns": {
+        "cui": {
+          "name": "cui",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "name": {
+          "name": "name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "kind": {
+          "name": "kind",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "siruta": {
+          "name": "siruta",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "parent_cui": {
+          "name": "parent_cui",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "first_seen_fetch_id": {
+          "name": "first_seen_fetch_id",
+          "type": "uuid",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "institutions_siruta_uats_siruta_fk": {
+          "name": "institutions_siruta_uats_siruta_fk",
+          "tableFrom": "institutions",
+          "tableTo": "uats",
+          "columnsFrom": [
+            "siruta"
+          ],
+          "columnsTo": [
+            "siruta"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "institutions_first_seen_fetch_id_source_fetches_id_fk": {
+          "name": "institutions_first_seen_fetch_id_source_fetches_id_fk",
+          "tableFrom": "institutions",
+          "tableTo": "source_fetches",
+          "columnsFrom": [
+            "first_seen_fetch_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "cui_digits": {
+          "name": "cui_digits",
+          "value": "\"institutions\".\"cui\" ~ '^[0-9]{2,10}$'"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.source_fetches": {
+      "name": "source_fetches",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true,
+          "default": "gen_random_uuid()"
+        },
+        "source_id": {
+          "name": "source_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "url": {
+          "name": "url",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "fetched_at": {
+          "name": "fetched_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "status": {
+          "name": "status",
+          "type": "fetch_status",
+          "typeSchema": "public",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "http_status": {
+          "name": "http_status",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "sha256": {
+          "name": "sha256",
+          "type": "char(64)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "bytes": {
+          "name": "bytes",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "content_type": {
+          "name": "content_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "license": {
+          "name": "license",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "storage_path": {
+          "name": "storage_path",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "parser_version": {
+          "name": "parser_version",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "error": {
+          "name": "error",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "request_body": {
+          "name": "request_body",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {
+        "source_fetches_source_idx": {
+          "name": "source_fetches_source_idx",
+          "columns": [
+            {
+              "expression": "source_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "fetched_at",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "sha256_hex": {
+          "name": "sha256_hex",
+          "value": "\"source_fetches\".\"sha256\" is null or \"source_fetches\".\"sha256\" ~ '^[0-9a-f]{64}$'"
+        },
+        "ok_has_hash": {
+          "name": "ok_has_hash",
+          "value": "\"source_fetches\".\"status\" <> 'ok' or \"source_fetches\".\"sha256\" is not null"
+        },
+        "error_has_message": {
+          "name": "error_has_message",
+          "value": "\"source_fetches\".\"status\" <> 'eroare' or \"source_fetches\".\"error\" is not null"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.uats": {
+      "name": "uats",
+      "schema": "",
+      "columns": {
+        "siruta": {
+          "name": "siruta",
+          "type": "integer",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "name": {
+          "name": "name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "type": {
+          "name": "type",
+          "type": "uat_type",
+          "typeSchema": "public",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "county_code": {
+          "name": "county_code",
+          "type": "char(2)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "parent_siruta": {
+          "name": "parent_siruta",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "population": {
+          "name": "population",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "population_year": {
+          "name": "population_year",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {
+        "uats_county_idx": {
+          "name": "uats_county_idx",
+          "columns": [
+            {
+              "expression": "county_code",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "population_has_year": {
+          "name": "population_has_year",
+          "value": "(\"uats\".\"population\" is null) = (\"uats\".\"population_year\" is null)"
+        }
+      },
+      "isRLSEnabled": false
+    }
+  },
+  "enums": {
+    "public.budget_measure": {
+      "name": "budget_measure",
+      "schema": "public",
+      "values": [
+        "credite_initiale",
+        "credite_definitive",
+        "angajamente",
+        "plati",
+        "cheltuieli_efective"
+      ]
+    },
+    "public.fetch_status": {
+      "name": "fetch_status",
+      "schema": "public",
+      "values": [
+        "ok",
+        "eroare",
+        "neschimbat"
+      ]
+    },
+    "public.uat_type": {
+      "name": "uat_type",
+      "schema": "public",
+      "values": [
+        "judet",
+        "municipiu",
+        "oras",
+        "comuna",
+        "sector"
+      ]
+    }
+  },
+  "schemas": {},
+  "sequences": {},
+  "roles": {},
+  "policies": {},
+  "views": {},
+  "_meta": {
+    "columns": {},
+    "schemas": {},
+    "tables": {}
+  }
+}
