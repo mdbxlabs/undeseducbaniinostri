@@ -998,5 +998,12 @@
   "hub_deficit_fig": "Deficit: {value} mld. lei, până la {month}",
   "hub_roads_fig": "{value} mld. € pentru autostrăzi, {from}–{to}",
   "toc_label": "Pe această pagină",
-  "roads_bn": "{value} mld. €"
+  "roads_bn": "{value} mld. €",
+  "hub_laws_fig": "{count} inițiative au devenit lege în {year}",
+  "hub_proc_fig": "{count} anunțuri de atribuire în {year}",
+  "loc_tabs_label": "Secțiunile fișei localității",
+  "loc_tab_summary": "Sinteză",
+  "loc_tab_budget": "Buget",
+  "loc_tab_compare": "Comparație",
+  "loc_tab_contracts": "Contracte"
 }

@@ -105,11 +105,12 @@ export const NAV: readonly NavSection[] = [
   },
   {
     id: 'control',
-    href: '/achizitii',
+    href: '/control',
     label: m.navs_control,
     lede: m.navs_control_lede,
     also: ['/firme/', '/institutii/'],
     pages: [
+      { href: '/control', label: m.navp_overview },
       {
         href: '/achizitii',
         label: m.nav_procurement,
