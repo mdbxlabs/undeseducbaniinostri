@@ -6,9 +6,9 @@
 #   export GH_RUNNER_TOKEN=...   # GitHub → Settings → Actions → Runners → New self-hosted runner
 #   bash setup.sh
 #
-# Ce face: utilizator dedicat fără drepturi de administrator, firewall (doar SSH intrare),
+# Ce face: utilizator dedicat fără drepturi de administrator, firewall (SSH, 80, 443),
 # actualizări automate de securitate, runner verificat prin SHA-256, serviciu systemd,
-# test de conectivitate către sursele românești. Nu deschide niciun port pentru web.
+# test de conectivitate către sursele românești. Porturile 80/443 rămân pentru site (Dokploy).
 set -euo pipefail
 
 RUNNER_VERSION="${RUNNER_VERSION:-2.339.0}"
@@ -31,10 +31,13 @@ apt-get install -yq curl git jq tar unzip ca-certificates ufw unattended-upgrade
   build-essential python3 python3-venv libicu-dev
 dpkg-reconfigure -f noninteractive unattended-upgrades
 
-echo "==> Firewall: intrare doar SSH; ieșire liberă (runner-ul se conectează el la GitHub)"
+echo "==> Firewall: intrare SSH, 80 și 443 (site-ul din Dokploy); ieșire liberă"
 ufw default deny incoming
 ufw default allow outgoing
 ufw allow OpenSSH
+# Același server găzduiește site-ul (Traefik din Dokploy): fără aceste reguli site-ul cade.
+ufw allow 80/tcp
+ufw allow 443/tcp
 ufw --force enable
 
 echo "==> SSH doar cu cheie (dacă există deja o cheie autorizată pentru root)"
