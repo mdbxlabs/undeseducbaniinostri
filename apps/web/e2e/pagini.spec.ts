@@ -5,6 +5,7 @@ const PAGES = [
   '/',
   '/bani',
   '/politica',
+  '/control',
   '/harta',
   '/confidentialitate',
   '/termeni',
@@ -24,6 +25,8 @@ const PAGES = [
   '/recente',
   '/localitati',
   '/localitati/1017',
+  '/localitati/1017?fila=buget',
+  '/localitati/1017?fila=comparatie',
   '/localitati?judet=Cluj',
   '/localitati?nivel=regiuni',
   '/localitati?nivel=judete&regiune=RO11',
@@ -233,8 +236,23 @@ test('localitate: radarul față de mediană are listă accesibilă', async ({ p
   await page.waitForLoadState('networkidle')
   const href = await page.locator('a[href^="/localitati/"]').nth(3).getAttribute('href')
   await page.goto(href as string)
+  await page.getByRole('tab', { name: 'Comparație' }).click()
   await expect(
     page.getByRole('img', { name: /față de mediana localităților similare/ }),
   ).toBeVisible()
   await expect(page.getByRole('heading', { name: 'Distanța față de mediană' })).toBeVisible()
+})
+
+test('localitate: filele se pot parcurge cu tastatura și se țin în adresă', async ({ page }) => {
+  await page.goto('/localitati/1017')
+  const sinteza = page.getByRole('tab', { name: 'Sinteză' })
+  await expect(sinteza).toHaveAttribute('aria-selected', 'true')
+  await sinteza.focus()
+  await page.keyboard.press('ArrowRight')
+  await expect(page.getByRole('tab', { name: 'Buget' })).toHaveAttribute('aria-selected', 'true')
+  await expect(page).toHaveURL(/fila=buget/)
+  await page.keyboard.press('End')
+  await expect(page.getByRole('tab').last()).toHaveAttribute('aria-selected', 'true')
+  await page.keyboard.press('Home')
+  await expect(sinteza).toHaveAttribute('aria-selected', 'true')
 })
