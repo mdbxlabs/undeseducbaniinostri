@@ -46,6 +46,18 @@ jobs:
           uv run udbn-etl --data-dir "$RUNNER_TEMP/ledger" verifica "${args[@]}" \
             --out ../docs/verificari --aplica
 
+      # Chitanțele fiecărei celule descărcate (adresă, dată, SHA-256, licență) și răspunsurile brute
+      # merg pe ramura `date`, ca la ETL-uri: hash-ul din raport duce la fișierul exact.
+      - name: Publică chitanțele pe ramura date
+        env:
+          RUN_ID: ${{ github.run_id }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/chitante"
+          cp -R "$RUNNER_TEMP/ledger/." "$RUNNER_TEMP/chitante/"
+          cp docs/verificari/*.json "$RUNNER_TEMP/chitante/"
+          bash .github/scripts/publish-date.sh "$RUNNER_TEMP/chitante" "verificari/latest" "verificare $RUN_ID"
+
       - name: Rezumat
         run: |
           {
