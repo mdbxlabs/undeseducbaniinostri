@@ -50,7 +50,8 @@ MIN_INTERVAL = 1.0  # secunde între cereri
 RETRY_WAITS = (15, 45, 120, 300)  # secunde, la 429 sau erori de server
 FIRST_YEAR = 2024
 
-Fetch = Callable[[dict], dict]  # corpul cererii → răspunsul JSON (sau excepție)
+# Corpul cererii → (răspunsul JSON, fetch_id): fetch_id e hash-ul paginii, cum apare în registru.
+Fetch = Callable[[dict], tuple[dict, str]]
 
 
 class TedError(RuntimeError):
@@ -156,6 +157,8 @@ class Notice:
     framework_value: str | None
     framework_currency: str | None
     cpv: list[str] = field(default_factory=list)
+    # Chitanța paginii din registru (fetch_id); None dacă anunțul nu vine dintr-o descărcare.
+    fetch_id: str | None = None
 
 
 def _parties(names: list[str], ids: list[str], countries: list[str] | None) -> Parties:
@@ -173,7 +176,7 @@ def _parties(names: list[str], ids: list[str], countries: list[str] | None) -> P
     return Parties(names=uniq_names, ids=list(dict.fromkeys(out_ids)), all_ro=all_ro)
 
 
-def parse_notice(n: dict, signals: list[str]) -> Notice:
+def parse_notice(n: dict, signals: list[str], fetch_id: str | None = None) -> Notice:
     pub = str(n["publication-number"])
     date = str(n.get("publication-date", ""))[:10]
     buyers = _parties(_names(n.get("buyer-name")), _list(n.get("buyer-identifier")), None)
@@ -208,6 +211,7 @@ def parse_notice(n: dict, signals: list[str]) -> Notice:
         framework_value=fvalue,
         framework_currency=fcur,
         cpv=sorted(set(_list(n.get("classification-cpv")))),
+        fetch_id=fetch_id,
     )
 
 
@@ -239,18 +243,21 @@ def resolve(p: Parties, known: dict[str, str]) -> tuple[list[tuple[str | None, s
     return [(None, name) for name in p.names], "nume"
 
 
-def fetch_month(fetch: Fetch, year: int, month: int) -> list[dict]:
-    """Toate anunțurile unei luni, pagină cu pagină; numărul trebuie să bată cu totalul."""
+def fetch_month(fetch: Fetch, year: int, month: int) -> list[tuple[dict, str]]:
+    """Toate anunțurile unei luni, pagină cu pagină, fiecare cu fetch_id-ul paginii din care vine.
+
+    Numărul de anunțuri trebuie să bată cu totalul căutării, altfel luna e considerată căzută.
+    """
     query = month_query(year, month)
-    out: list[dict] = []
+    out: list[tuple[dict, str]] = []
     page = 1
     total = None
     while True:
-        data = fetch(request_body(query, page))
+        data, fetch_id = fetch(request_body(query, page))
         if "notices" not in data:
             raise TedError(f"{year}-{month:02d} p{page}: răspuns fără „notices”")
         total = int(data.get("totalNoticeCount", 0))
-        out += data["notices"]
+        out += [(n, fetch_id) for n in data["notices"]]
         if len(out) >= total or not data["notices"]:
             break
         page += 1
@@ -264,8 +271,15 @@ def parse_json(content: bytes) -> dict:
     return json.loads(content, parse_float=Decimal)
 
 
-def web_snapshot(notices: list[Notice], meta: dict) -> tuple[dict, Counter[str]]:
-    """Format compact pentru site: tabele de părți + rânduri cu indici; plus statistici."""
+def web_snapshot(
+    notices: list[Notice], meta: dict, receipts: dict[str, dict] | None = None
+) -> tuple[dict, Counter[str]]:
+    """Format compact pentru site: tabele de părți, descărcările (chitanțe) și rânduri cu indici.
+
+    `receipts` e fetch_id → {url, fetchedAt, status, license}, din registrul descărcărilor.
+    Fiecare rând are indicele descărcării din care vine, ca fiecare cifră să aibă chitanță.
+    """
+    receipts = receipts or {}
     known = {"buyers": names_by_cui(notices, "buyers"), "winners": names_by_cui(notices, "winners")}
     tables: dict[str, dict[tuple[str | None, str], int]] = {"buyers": {}, "winners": {}}
     lists: dict[str, list[list[str | None]]] = {"buyers": [], "winners": []}
@@ -278,6 +292,17 @@ def web_snapshot(notices: list[Notice], meta: dict) -> tuple[dict, Counter[str]]
             table[key] = len(lists[which])
             lists[which].append([cui, known[which].get(cui, name) if cui else name])
         return table[key]
+
+    fetch_idx: dict[str, int] = {}
+    fetches: list[dict] = []
+
+    def fidx(fetch_id: str | None) -> int | None:
+        if not fetch_id:
+            return None
+        if fetch_id not in fetch_idx:
+            fetch_idx[fetch_id] = len(fetches)
+            fetches.append({"id": fetch_id, **receipts.get(fetch_id, {})})
+        return fetch_idx[fetch_id]
 
     rows = []
     seen: set[str] = set()
@@ -303,6 +328,7 @@ def web_snapshot(notices: list[Notice], meta: dict) -> tuple[dict, Counter[str]]
                 n.framework_value,
                 n.framework_currency,
                 sorted({c[:2] for c in n.cpv if len(c) >= 2}),
+                fidx(n.fetch_id),
             ]
         )
     snap = {
@@ -320,9 +346,11 @@ def web_snapshot(notices: list[Notice], meta: dict) -> tuple[dict, Counter[str]]
             "frameworkValue",
             "frameworkCurrency",
             "cpvDivisions",
+            "fetch",
         ],
         "buyers": lists["buyers"],
         "winners": lists["winners"],
+        "fetches": fetches,
         "notices": rows,
     }
     return snap, stats

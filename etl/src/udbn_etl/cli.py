@@ -197,11 +197,12 @@ def _cmd_ted(args: argparse.Namespace) -> int:
     signals: list[str] = []
     notices: list = []
     covered: dict[str, dict] = {}
+    receipts: dict[str, dict] = {}  # fetch_id → detaliile descărcării, pentru chitanțele de pe site
     missing: list[str] = []
     for y, m in months:
         hashes: list[str] = []
 
-        def fetch(body: dict, hashes: list[str] = hashes) -> dict:
+        def fetch(body: dict, hashes: list[str] = hashes) -> tuple[dict, str]:
             # Respectăm limita API-ului: o cerere pe secundă; la 429 sau 5xx, așteptăm
             # din ce în ce mai mult și reîncercăm (fiecare eșec rămâne în registru).
             for wait in (*ted.RETRY_WAITS, None):
@@ -210,8 +211,18 @@ def _cmd_ted(args: argparse.Namespace) -> int:
                     ted.SOURCE_ID, ted.URL, json_body=body, suffix=".json"
                 )
                 if content is not None:
-                    hashes.append(receipt.sha256 or "")
-                    return ted.parse_json(content)
+                    fetch_id = receipt.sha256 or ""
+                    hashes.append(fetch_id)
+                    receipts.setdefault(
+                        fetch_id,
+                        {
+                            "url": receipt.url,
+                            "fetchedAt": receipt.fetched_at,
+                            "status": receipt.status,
+                            "license": receipt.license,
+                        },
+                    )
+                    return ted.parse_json(content), fetch_id
                 retryable = receipt.http_status in (429, 500, 502, 503, 504)
                 if wait is None or not retryable:
                     break
@@ -226,7 +237,7 @@ def _cmd_ted(args: argparse.Namespace) -> int:
             print(f"EROARE {key}: {exc}")
             missing.append(key)
             continue
-        parsed = [ted.parse_notice(n, signals) for n in raw]
+        parsed = [ted.parse_notice(n, signals, fid) for n, fid in raw]
         notices += parsed
         covered[key] = {"notices": len(parsed), "sha256": hashes}
         print(f"{key}: {len(parsed)} anunțuri")
@@ -247,6 +258,7 @@ def _cmd_ted(args: argparse.Namespace) -> int:
                 "months": covered,
                 "missingMonths": missing,
             },
+            receipts,
         )
         print("legarea părților: " + ", ".join(f"{k}={v}" for k, v in sorted(stats.items())))
         out = Path(args.web)
