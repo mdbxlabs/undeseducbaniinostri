@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from '@tanstack/react-router'
+import { MDBX_URL } from '../components/site-footer'
 import { CREDITS } from '../lib/credits'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
@@ -49,6 +50,9 @@ function CreditsPage() {
         <h2 className="text-lg font-bold">{m.credits_rule_title()}</h2>
         <p className="mt-2 text-ink-soft">{m.credits_rule()}</p>
       </aside>
+      <p className="mt-8 max-w-prose text-sm text-ink-soft">
+        {m.credits_by_mdbxlabs()} <a href={MDBX_URL}>{m.credits_mdbx_site()}</a>
+      </p>
     </div>
   )
 }

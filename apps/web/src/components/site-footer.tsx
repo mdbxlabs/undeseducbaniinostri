@@ -4,6 +4,7 @@ import { ReportProblem } from './report-problem'
 import { ShareButton } from './share-button'
 
 export const REPO_URL = 'https://github.com/mdbxlabs/undeseducbaniinostri'
+export const MDBX_URL = 'https://mdbxlabs.com'
 
 export function SiteFooter() {
   return (
@@ -24,6 +25,9 @@ export function SiteFooter() {
           <a href={`${REPO_URL}/blob/main/LICENSE`}>{m.footer_license()}</a>
         </p>
       </div>
+      <p className="mx-auto max-w-6xl px-5 pb-8 text-xs text-ink-soft sm:px-8">
+        <a href={MDBX_URL}>{m.footer_by_mdbxlabs()}</a>
+      </p>
     </footer>
   )
 }
