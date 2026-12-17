@@ -16,6 +16,7 @@ import { Route as AsistentRouteImport } from './routes/asistent'
 import { Route as BaniRouteImport } from './routes/bani'
 import { Route as BugetRouteImport } from './routes/buget'
 import { Route as ConfidentialitateRouteImport } from './routes/confidentialitate'
+import { Route as ControlRouteImport } from './routes/control'
 import { Route as CrediteRouteImport } from './routes/credite'
 import { Route as CumCitestiRouteImport } from './routes/cum-citesti'
 import { Route as DateRouteImport } from './routes/date'
@@ -89,6 +90,11 @@ const BugetRoute = BugetRouteImport.update({
 const ConfidentialitateRoute = ConfidentialitateRouteImport.update({
   id: '/confidentialitate',
   path: '/confidentialitate',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ControlRoute = ControlRouteImport.update({
+  id: '/control',
+  path: '/control',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CrediteRoute = CrediteRouteImport.update({
@@ -295,6 +301,7 @@ export interface FileRoutesByFullPath {
   '/bani': typeof BaniRoute
   '/buget': typeof BugetRoute
   '/confidentialitate': typeof ConfidentialitateRoute
+  '/control': typeof ControlRoute
   '/credite': typeof CrediteRoute
   '/cum-citesti': typeof CumCitestiRoute
   '/date': typeof DateRoute
@@ -343,6 +350,7 @@ export interface FileRoutesByTo {
   '/bani': typeof BaniRoute
   '/buget': typeof BugetRoute
   '/confidentialitate': typeof ConfidentialitateRoute
+  '/control': typeof ControlRoute
   '/credite': typeof CrediteRoute
   '/cum-citesti': typeof CumCitestiRoute
   '/date': typeof DateRoute
@@ -392,6 +400,7 @@ export interface FileRoutesById {
   '/bani': typeof BaniRoute
   '/buget': typeof BugetRoute
   '/confidentialitate': typeof ConfidentialitateRoute
+  '/control': typeof ControlRoute
   '/credite': typeof CrediteRoute
   '/cum-citesti': typeof CumCitestiRoute
   '/date': typeof DateRoute
@@ -442,6 +451,7 @@ export interface FileRouteTypes {
     | '/bani'
     | '/buget'
     | '/confidentialitate'
+    | '/control'
     | '/credite'
     | '/cum-citesti'
     | '/date'
@@ -490,6 +500,7 @@ export interface FileRouteTypes {
     | '/bani'
     | '/buget'
     | '/confidentialitate'
+    | '/control'
     | '/credite'
     | '/cum-citesti'
     | '/date'
@@ -538,6 +549,7 @@ export interface FileRouteTypes {
     | '/bani'
     | '/buget'
     | '/confidentialitate'
+    | '/control'
     | '/credite'
     | '/cum-citesti'
     | '/date'
@@ -587,6 +599,7 @@ export interface RootRouteChildren {
   BaniRoute: typeof BaniRoute
   BugetRoute: typeof BugetRoute
   ConfidentialitateRoute: typeof ConfidentialitateRoute
+  ControlRoute: typeof ControlRoute
   CrediteRoute: typeof CrediteRoute
   CumCitestiRoute: typeof CumCitestiRoute
   DateRoute: typeof DateRoute
@@ -677,6 +690,13 @@ declare module '@tanstack/react-router' {
       path: '/confidentialitate'
       fullPath: '/confidentialitate'
       preLoaderRoute: typeof ConfidentialitateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/control': {
+      id: '/control'
+      path: '/control'
+      fullPath: '/control'
+      preLoaderRoute: typeof ControlRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/credite': {
@@ -963,6 +983,7 @@ const rootRouteChildren: RootRouteChildren = {
   BaniRoute: BaniRoute,
   BugetRoute: BugetRoute,
   ConfidentialitateRoute: ConfidentialitateRoute,
+  ControlRoute: ControlRoute,
   CrediteRoute: CrediteRoute,
   CumCitestiRoute: CumCitestiRoute,
   DateRoute: DateRoute,

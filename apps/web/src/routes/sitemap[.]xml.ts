@@ -23,6 +23,7 @@ const STATIC = [
   '/fonduri',
   '/recente',
   '/localitati',
+  '/control',
   '/achizitii',
   '/legislativ',
   '/alegeri',
