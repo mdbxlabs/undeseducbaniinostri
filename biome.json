@@ -12,7 +12,8 @@
       "!**/drizzle/meta",
       "!etl",
       "!**/*.gen.*",
-      "!**/src/data"
+      "!**/src/data",
+      "!docs/verificari"
     ]
   },
   "formatter": {

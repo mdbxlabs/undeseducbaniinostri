@@ -183,3 +183,16 @@ def test_registru_nu_inlocuieste_verificarea_umana():
     assert aplica(REG, "c", "verde", date(2026, 12, 18)) == (REG, None)
     text, _ = aplica(REG, "c", "rosu", date(2026, 12, 18))
     assert json.loads(text)["sources"][2]["status"] == "in-lucru"
+
+
+def test_cofog_foloseste_dimensiunea_cofog99_din_api():
+    snap = {
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&geo=RO&geo=AT&unit=PC_GDP&sector=S13&na_item=TE",
+        "columns": ["geo", "year", "cofog", "unit", "value", "flag"],
+        "rows": [["RO", 2024, "GF07", "PC_GDP", "5.2", None]],
+    }
+    (c,) = ve.celule("eurostat-cofog", snap)
+    url, motiv = ve.url_celula(c)
+    q = parse_qs(urlsplit(url or "").query)
+    assert motiv is None and q["cofog99"] == ["GF07"] and "cofog" not in q
+    assert q["geo"] == ["RO"] and q["time"] == ["2024"] and q["sector"] == ["S13"]
