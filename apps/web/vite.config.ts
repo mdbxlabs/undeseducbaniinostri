@@ -28,6 +28,21 @@ export default defineConfig({
             'referrer-policy': 'strict-origin-when-cross-origin',
             'x-frame-options': 'DENY',
             'permissions-policy': 'camera=(), microphone=(), geolocation=()',
+            'strict-transport-security': 'max-age=31536000; includeSubDomains',
+            // Scripturile inline sunt cele de streaming ale TanStack Start (fără nonce încă),
+            // deci 'unsafe-inline' rămâne doar pentru script-src și style-src (atributele style din SSR).
+            'content-security-policy': [
+              "default-src 'self'",
+              "script-src 'self' 'unsafe-inline'",
+              "style-src 'self' 'unsafe-inline'",
+              "img-src 'self' data:",
+              "font-src 'self'",
+              "connect-src 'self'",
+              "object-src 'none'",
+              "base-uri 'self'",
+              "form-action 'self'",
+              "frame-ancestors 'none'",
+            ].join('; '),
           },
         },
         '/assets/**': {
