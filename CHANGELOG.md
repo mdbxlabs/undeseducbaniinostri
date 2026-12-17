@@ -40,6 +40,11 @@ Cifrele rămân „Previzualizare” până la verificarea surselor de către un
 - Legi și politică: cifra legilor adoptate din ultimul an complet.
 - Fișa localității pe file: Sinteză, Buget, Comparație, Contracte; alegerea e în adresă (`?fila=`).
 - TED: fiecare anunț de atribuire are chitanța descărcării (`fetch_id`) în instantaneu.
+- Verificare automată cu punctaj (verde, gri, roșu): COFOG, datorie, indicatori și date recente
+  sunt active, cu cifre identice cu Eurostat; chitanțele verificării se publică pe ramura `date`.
+- Agentul Claude pe VPS-ul din România (`docs/AGENT.md`): rezolvă problemele de date deschise de
+  sistem prin PR-uri, cu rețete în `.claude/skills/` și o poartă care interzice `verifiedAt`,
+  `/aproba`, workflow-uri și infrastructură. COFOG se actualizează lunar, nu săptămânal.
 
 ## 0.9.0-beta.1 (11.12.2026): prima versiune pre-stabilă
 
