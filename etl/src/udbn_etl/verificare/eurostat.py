@@ -104,7 +104,8 @@ def celule(source_id: str, snap: dict[str, Any]) -> list[Celula]:
         for r in snap["rows"]:
             if r[i["value"]] is None:
                 continue
-            dims = (("cofog", r[i["cofog"]]), ("geo", r[i["geo"]]), ("unit", r[i["unit"]]))
+            # În API dimensiunea se numește `cofog99`; în instantaneu coloana e `cofog`.
+            dims = (("cofog99", r[i["cofog"]]), ("geo", r[i["geo"]]), ("unit", r[i["unit"]]))
             et = f"{r[i['geo']]} {r[i['cofog']]} {r[i['unit']]} {r[i['year']]}"
             out.append(
                 Celula(
