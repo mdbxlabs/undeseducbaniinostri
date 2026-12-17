@@ -2,7 +2,7 @@ import { useSuspenseQuery } from '@tanstack/react-query'
 import { createFileRoute } from '@tanstack/react-router'
 import type { ReactNode } from 'react'
 import { MiniBars, MiniLine, MiniMap } from '../components/minis'
-import { SectionHub } from '../components/section-hub'
+import { Figure, SectionHub } from '../components/section-hub'
 import { formatDecimal, shiftDecimal } from '../lib/decimal'
 import { highlightsQuery } from '../lib/highlights'
 import { homeMinisQuery } from '../lib/home'
@@ -20,15 +20,6 @@ export const Route = createFileRoute('/bani')({
 })
 
 const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
-
-function Figure({ visual, text }: { visual?: ReactNode; text?: string }) {
-  return (
-    <span className="grid w-full max-w-[14rem] gap-2 md:justify-items-end">
-      {visual ? <span className="block w-full">{visual}</span> : null}
-      {text ? <span className="font-bold tabular-nums text-ink">{text}</span> : null}
-    </span>
-  )
-}
 
 function MoneyHub() {
   const { data: mini } = useSuspenseQuery(homeMinisQuery)
