@@ -1,0 +1,34 @@
+[
+  {
+    "sursa": "eurostat-cofog",
+    "nivel": "verde",
+    "motive": [
+      "12 celule identice cu sursa oficială"
+    ],
+    "schimbare": "eurostat-cofog: activ, verificată automat la 2026-12-17"
+  },
+  {
+    "sursa": "eurostat-datorie",
+    "nivel": "verde",
+    "motive": [
+      "12 celule identice cu sursa oficială"
+    ],
+    "schimbare": "eurostat-datorie: activ, verificată automat la 2026-12-17"
+  },
+  {
+    "sursa": "eurostat-indicatori",
+    "nivel": "verde",
+    "motive": [
+      "12 celule identice cu sursa oficială"
+    ],
+    "schimbare": "eurostat-indicatori: activ, verificată automat la 2026-12-17"
+  },
+  {
+    "sursa": "eurostat-recente",
+    "nivel": "verde",
+    "motive": [
+      "12 celule identice cu sursa oficială"
+    ],
+    "schimbare": "eurostat-recente: activ, verificată automat la 2026-12-17"
+  }
+]
