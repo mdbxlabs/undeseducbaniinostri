@@ -21,7 +21,7 @@ const partySchema = z.tuple([
     .nullable(),
   z.string().nullable(),
 ])
-const snapshotSchema = z.object({
+export const snapshotSchema = z.object({
   sourceId: z.literal('ted-ro'),
   url: z.url(),
   query: z.string(),
@@ -33,6 +33,18 @@ const snapshotSchema = z.object({
   missingMonths: z.array(z.string()),
   buyers: z.array(partySchema),
   winners: z.array(partySchema),
+  // Descărcările din registru: fiecare anunț indică una (chitanța paginii din care vine).
+  fetches: z
+    .array(
+      z.object({
+        id: z.string(),
+        url: z.string().optional(),
+        fetchedAt: z.string().optional(),
+        status: z.string().optional(),
+        license: z.string().optional(),
+      }),
+    )
+    .default([]),
   notices: z.array(
     z.tuple([
       z.string(),
@@ -46,6 +58,8 @@ const snapshotSchema = z.object({
       money.nullable(),
       z.string().nullable(),
       z.array(z.string()),
+      // Indicele în `fetches`; lipsește în instantaneele mai vechi.
+      z.number().int().nullable().optional(),
     ]),
   ),
 })
@@ -126,6 +140,7 @@ function noticeOut(l: Loaded, n: Row) {
     frameworkValue: n[8],
     frameworkCurrency: n[9],
     cpv: n[10],
+    chitanta: n[11] == null ? null : (l.snap.fetches[n[11]] ?? null),
   }
 }
 export type NoticeOut = ReturnType<typeof noticeOut>

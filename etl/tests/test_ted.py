@@ -111,13 +111,16 @@ def test_fetch_month_pages_until_total_and_checks_count():
     def fetch(body):
         calls.append(body["page"])
         assert body["limit"] == ted.PAGE_SIZE and "2026" in body["query"]
-        return {"notices": pages[body["page"]], "totalNoticeCount": 260}
+        return {"notices": pages[body["page"]], "totalNoticeCount": 260}, f"sha-p{body['page']}"
 
-    assert len(ted.fetch_month(fetch, 2026, 2)) == 260
+    got = ted.fetch_month(fetch, 2026, 2)
+    assert len(got) == 260
     assert calls == [1, 2]
+    # Fiecare anunț poartă fetch_id-ul paginii din care a venit.
+    assert got[0][1] == "sha-p1" and got[-1][1] == "sha-p2"
 
     def short(body):
-        return {"notices": [] if body["page"] > 1 else [{}], "totalNoticeCount": 5}
+        return {"notices": [] if body["page"] > 1 else [{}], "totalNoticeCount": 5}, "sha"
 
     with pytest.raises(ted.TedError):
         ted.fetch_month(short, 2026, 2)
@@ -141,3 +144,18 @@ def test_web_snapshot_dedupes_parties_by_cui_and_notices_by_number():
     assert snap["notices"][1][5] == [0, 1]
     assert stats["winners:pereche"] == 1 and stats["winners:cui"] == 1
     assert snap["notices"][0][10] == ["33"]
+
+
+def test_every_notice_row_points_to_its_receipt():
+    sig: list[str] = []
+    a = ted.parse_notice(notice(), sig, "sha-a")
+    b = ted.parse_notice(notice(**{"publication-number": "2-2026"}), sig, "sha-b")
+    c = ted.parse_notice(notice(**{"publication-number": "3-2026"}), sig, "sha-a")
+    d = ted.parse_notice(notice(**{"publication-number": "4-2026"}), sig)
+    receipts = {"sha-a": {"url": "https://x", "status": "ok", "fetchedAt": "t", "license": "L"}}
+    snap, _ = ted.web_snapshot([a, b, c, d], {"months": {}}, receipts)
+    assert snap["columns"][-1] == "fetch"
+    # Descărcările sunt în ordinea primei apariții; un anunț fără descărcare are None.
+    assert [f["id"] for f in snap["fetches"]] == ["sha-a", "sha-b"]
+    assert snap["fetches"][0]["status"] == "ok" and snap["fetches"][1] == {"id": "sha-b"}
+    assert [row[-1] for row in snap["notices"]] == [0, 1, 0, None]
