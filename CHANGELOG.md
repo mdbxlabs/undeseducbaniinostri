@@ -31,6 +31,16 @@ Cifrele rămân „Previzualizare” până la verificarea surselor de către un
 
 - AGPL-3.0-or-later în loc de GPL-3.0, plus `COMMERCIAL.md`.
 
+### După depozitul public (17.12.2026)
+
+- Securitate: Content-Security-Policy și Strict-Transport-Security pe toate răspunsurile;
+  restul header-elor (nosniff, referrer-policy, x-frame-options, permissions-policy) rămân.
+- Semnătură: „un proiect mdbxlabs” în subsol și pe pagina de credite.
+- Control: secțiunea are pagină de prezentare (`/control`), cu cifra anunțurilor de atribuire.
+- Legi și politică: cifra legilor adoptate din ultimul an complet.
+- Fișa localității pe file: Sinteză, Buget, Comparație, Contracte; alegerea e în adresă (`?fila=`).
+- TED: fiecare anunț de atribuire are chitanța descărcării (`fetch_id`) în instantaneu.
+
 ## 0.9.0-beta.1 (11.12.2026): prima versiune pre-stabilă
 
 Tot ce e în site e construit din surse oficiale, dar **nicio sursă nu e încă verificată de un
