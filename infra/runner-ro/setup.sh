@@ -11,7 +11,7 @@
 # test de conectivitate către sursele românești. Porturile 80/443 rămân pentru site (Dokploy).
 set -euo pipefail
 
-RUNNER_VERSION="${RUNNER_VERSION:-2.339.0}"
+RUNNER_VERSION="${RUNNER_VERSION:-2.338.2}"
 RUNNER_USER="runner"
 RUNNER_DIR="/opt/actions-runner"
 LABELS="ro,linux,x64"
@@ -68,12 +68,15 @@ chown -R "$RUNNER_USER:$RUNNER_USER" "$RUNNER_DIR"
 "$RUNNER_DIR/bin/installdependencies.sh"
 
 echo "==> Înregistrez runner-ul în $GH_REPO cu etichetele: $LABELS"
-sudo -u "$RUNNER_USER" "$RUNNER_DIR/config.sh" --unattended \
+# config.sh își verifică bibliotecile cu căi relative (./bin/...): trebuie pornit din dosarul lui.
+cd "$RUNNER_DIR"
+# Tokenul copiat din pagină vine uneori cu spații sau un rând nou: le scoatem.
+GH_RUNNER_TOKEN=$(printf %s "$GH_RUNNER_TOKEN" | tr -d '[:space:]')
+sudo -u "$RUNNER_USER" ./config.sh --unattended \
   --url "https://github.com/${GH_REPO}" --token "$GH_RUNNER_TOKEN" \
   --name "ro-$(hostname -s)" --labels "$LABELS" --work _work --replace
 
 echo "==> Serviciu systemd"
-cd "$RUNNER_DIR"
 ./svc.sh install "$RUNNER_USER"
 ./svc.sh start
 
