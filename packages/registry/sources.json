@@ -130,7 +130,7 @@
       "id": "eurostat-cofog",
       "domain": "buget",
       "phase": 0,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Eurostat",
       "name": {
         "ro": "Cheltuieli publice pe funcții (COFOG)",
@@ -149,7 +149,8 @@
       "format": ["json-stat", "sdmx"],
       "license": "CC BY 4.0",
       "frequency": "anual",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-17",
+      "verifiedBy": "automat"
     },
     {
       "id": "eurostat-datorie",

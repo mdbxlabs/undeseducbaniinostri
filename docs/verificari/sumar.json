@@ -1,12 +1,11 @@
 [
   {
     "sursa": "eurostat-cofog",
-    "nivel": "gri",
+    "nivel": "verde",
     "motive": [
-      "12 celule nu au putut fi descărcate",
-      "doar 0 celule identice (minim 10)"
+      "12 celule identice cu sursa oficială"
     ],
-    "schimbare": null
+    "schimbare": "eurostat-cofog: activ, verificată automat la 2026-12-17"
   },
   {
     "sursa": "eurostat-datorie",
