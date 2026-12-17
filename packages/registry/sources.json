@@ -155,7 +155,7 @@
       "id": "eurostat-datorie",
       "domain": "buget",
       "phase": 0,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Eurostat",
       "name": {
         "ro": "Datoria publică, deficitul și dobânzile (notificarea EDP)",
@@ -174,7 +174,8 @@
       "format": ["json"],
       "license": "CC BY 4.0 (Eurostat)",
       "frequency": "anual",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-17",
+      "verifiedBy": "automat"
     },
     {
       "id": "anap-sicap",
@@ -555,7 +556,7 @@
       "id": "eurostat-indicatori",
       "domain": "buget",
       "phase": 0,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Eurostat",
       "name": {
         "ro": "Indicatori sociali: sărăcie, sănătate, educație, pensii",
@@ -574,7 +575,8 @@
       "format": ["json"],
       "license": "CC BY 4.0 (Eurostat)",
       "frequency": "anual",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-17",
+      "verifiedBy": "automat"
     },
     {
       "id": "ue-coeziune",
@@ -605,7 +607,7 @@
       "id": "eurostat-recente",
       "domain": "statistici",
       "phase": 0,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Eurostat",
       "name": {
         "ro": "Cele mai recente cifre: inflație, șomaj, PIB, salarii",
@@ -624,7 +626,8 @@
       "format": ["json"],
       "license": "CC BY 4.0 (Eurostat)",
       "frequency": "lunar",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-17",
+      "verifiedBy": "automat"
     },
     {
       "id": "presa-rss",

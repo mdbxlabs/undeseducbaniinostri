@@ -1,0 +1,122 @@
+{
+  "source_id": "eurostat-indicatori",
+  "licenta": "CC BY 4.0 (Eurostat)",
+  "url_sursa": "https://ec.europa.eu/eurostat/databrowser/view/ilc_peps01n/default/table",
+  "samanta": 20261217,
+  "instantaneu_sha256": null,
+  "instantaneu_fetched_at": null,
+  "probe": [
+    {
+      "eticheta": "arope SK 2015",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_peps01n?format=JSON&lang=EN&unit=PC&age=TOTAL&sex=T&geo=SK&time=2015",
+      "pe_site": "17.3",
+      "oficial": "17.3",
+      "stare": "identic",
+      "fetch_sha256": "729c7bdd8b73e156401b5166a28f023e9ee2afa1114ca009c68b7569eb11c8cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "autoturisme FI 2009",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_eqs_carhab?format=JSON&lang=EN&unit=NR&geo=FI&time=2009",
+      "pe_site": "519",
+      "oficial": "519",
+      "stare": "identic",
+      "fetch_sha256": "9189d92f3ebe2f82897ab246e72e16b2fe0234d7f12d3f0de268630a4c9740f6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "inflatie RO 2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?format=JSON&lang=EN&unit=RCH_A_AVG&coicop=CP00&geo=RO&time=2024",
+      "pe_site": "5.8",
+      "oficial": "5.8",
+      "stare": "identic",
+      "fetch_sha256": "6d0842cba9eb2e13f2391c1f1ad9058366e87698381ab9286b0d9a79897db724",
+      "detaliu": null
+    },
+    {
+      "eticheta": "parasire_scoala BE 2014",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/edat_lfse_14?format=JSON&lang=EN&unit=PC&sex=T&wstatus=POP&age=Y18-24&geo=BE&time=2014",
+      "pe_site": "9.8",
+      "oficial": "9.8",
+      "stare": "identic",
+      "fetch_sha256": "b836e6856ac8ff89c463c030389175804d84ad662d58c42afac72396168ae66b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "pensii_batranete PT 2016",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&unit=PC_GDP&sector=S13&na_item=TE&cofog99=GF1002&geo=PT&time=2016",
+      "pe_site": "12.2",
+      "oficial": "12.2",
+      "stare": "identic",
+      "fetch_sha256": "a860073a61fb5f8c505714c03c296f94b1e9be08197ef4b41124daf2e11c1213",
+      "detaliu": null
+    },
+    {
+      "eticheta": "pensii_batranete RO 2004",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&unit=PC_GDP&sector=S13&na_item=TE&cofog99=GF1002&geo=RO&time=2004",
+      "pe_site": "7.6",
+      "oficial": "7.6",
+      "stare": "identic",
+      "fetch_sha256": "bf0b3c49b40bcb377b6f95a9dc759bb41b78522e478f5f60ea1bec700ee184e2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "pensii_batranete RO 2015",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&unit=PC_GDP&sector=S13&na_item=TE&cofog99=GF1002&geo=RO&time=2015",
+      "pe_site": "8.5",
+      "oficial": "8.5",
+      "stare": "identic",
+      "fetch_sha256": "54f1d4000cd3146f096510287cf96b3f13dfdb5e5d3e1de2788688cece7675ba",
+      "detaliu": null
+    },
+    {
+      "eticheta": "pil_locuitor CY 2009",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?format=JSON&lang=EN&unit=CP_PPS_EU27_2020_HAB&na_item=B1GQ&geo=CY&time=2009",
+      "pe_site": "25593.1",
+      "oficial": "25593.1",
+      "stare": "identic",
+      "fetch_sha256": "3ea801a97ec8f8a5b9d6711eb7c6914a84dd444d9aca2bcc4df851d17d208ec3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "pil_locuitor RO 2006",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?format=JSON&lang=EN&unit=CP_PPS_EU27_2020_HAB&na_item=B1GQ&geo=RO&time=2006",
+      "pe_site": "9188.2",
+      "oficial": "9188.2",
+      "stare": "identic",
+      "fetch_sha256": "2b8915afcc63150f3ed8a56c5a948e260b47164b0c19814661f424d6e8ae455e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "risc_saracie BE 2011",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_li02?format=JSON&lang=EN&statinfo=MED_EI&unit=PC&rskpovth=B_60&age=TOTAL&sex=T&geo=BE&time=2011",
+      "pe_site": "15.3",
+      "oficial": "15.3",
+      "stare": "identic",
+      "fetch_sha256": "3da6a67890ab973942b4176eb8c6a4b6dad584d762514e46b765170fd47bc5a7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "risc_saracie RO 2009",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_li02?format=JSON&lang=EN&statinfo=MED_EI&unit=PC&rskpovth=B_60&age=TOTAL&sex=T&geo=RO&time=2009",
+      "pe_site": "22.1",
+      "oficial": "22.1",
+      "stare": "identic",
+      "fetch_sha256": "3a36351f0305ab57d335d99338a753d088cf6a98733d35417c438d5a2d4b4ff7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "risc_saracie RO 2017",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_li02?format=JSON&lang=EN&statinfo=MED_EI&unit=PC&rskpovth=B_60&age=TOTAL&sex=T&geo=RO&time=2017",
+      "pe_site": "23.6",
+      "oficial": "23.6",
+      "stare": "identic",
+      "fetch_sha256": "5c188823ab7035219c2cec6c6532f7cf10a2c5d058142b24da0886c3dc02d892",
+      "detaliu": null
+    }
+  ],
+  "nivel": "verde",
+  "motive": [
+    "12 celule identice cu sursa oficială"
+  ]
+}

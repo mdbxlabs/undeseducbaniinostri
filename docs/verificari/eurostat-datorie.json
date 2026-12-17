@@ -1,0 +1,122 @@
+{
+  "source_id": "eurostat-datorie",
+  "licenta": "CC BY 4.0 (Eurostat)",
+  "url_sursa": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table",
+  "samanta": 20261217,
+  "instantaneu_sha256": "7d0b431db2cc9bbd443f151014ca67653a72fc054a0950e0f2745c4276b2bd94",
+  "instantaneu_fetched_at": "2026-12-12T20:49:10.630628+00:00",
+  "probe": [
+    {
+      "eticheta": "BE D41PAY PC_GDP 2004",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=EN&sector=S13&geo=BE&na_item=D41PAY&unit=PC_GDP&time=2004",
+      "pe_site": "4.9",
+      "oficial": "4.9",
+      "stare": "identic",
+      "fetch_sha256": "dfcf89464478f9bbfb65ca576f1a8ce5a7a4609bd9bbd914a70e115c2bbecfaa",
+      "detaliu": null
+    },
+    {
+      "eticheta": "BE GD PC_GDP 1998",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=EN&sector=S13&geo=BE&na_item=GD&unit=PC_GDP&time=1998",
+      "pe_site": "119.3",
+      "oficial": "119.3",
+      "stare": "identic",
+      "fetch_sha256": "fce2e485c922d901525124b9357082fe578dadc2c3945c5f9a9e8b192cc59c96",
+      "detaliu": null
+    },
+    {
+      "eticheta": "CZ B9 PC_GDP 1997",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=EN&sector=S13&geo=CZ&na_item=B9&unit=PC_GDP&time=1997",
+      "pe_site": "-3.1",
+      "oficial": "-3.1",
+      "stare": "identic",
+      "fetch_sha256": "ae5bf3ebbda1cd107e52ea84e4129c07e83ea1c211923b6b93b394b62970ef4b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "IE GD PC_GDP 2016",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=EN&sector=S13&geo=IE&na_item=GD&unit=PC_GDP&time=2016",
+      "pe_site": "72.7",
+      "oficial": "72.7",
+      "stare": "identic",
+      "fetch_sha256": "45eb4b063dd9b6d210f25e087fb2889ce864adf513d91739483322b393ac871d",
+      "detaliu": null
+    },
+    {
+      "eticheta": "LU GD MIO_NAC 2017",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=EN&sector=S13&geo=LU&na_item=GD&unit=MIO_NAC&time=2017",
+      "pe_site": "12686.7",
+      "oficial": "12686.7",
+      "stare": "identic",
+      "fetch_sha256": "c27f065dcf9ab3224e4060a55541699a45c23dd8ec72fd7f0cb6cc4eb76a035a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "LV D41PAY MIO_NAC 2007",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=EN&sector=S13&geo=LV&na_item=D41PAY&unit=MIO_NAC&time=2007",
+      "pe_site": "85.4",
+      "oficial": "85.4",
+      "stare": "identic",
+      "fetch_sha256": "3d97ae24c39ed91d6cb47b57ac45c0527ceaf2566beb1150e36d1998a6098239",
+      "detaliu": null
+    },
+    {
+      "eticheta": "RO B9 MIO_NAC 2008",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=EN&sector=S13&geo=RO&na_item=B9&unit=MIO_NAC&time=2008",
+      "pe_site": "-29217.1",
+      "oficial": "-29217.1",
+      "stare": "identic",
+      "fetch_sha256": "542666a3da780000bc7a34a40b0e1b2175573db64134bfb43c8fd8e45756c28a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "RO B9 MIO_NAC 2016",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=EN&sector=S13&geo=RO&na_item=B9&unit=MIO_NAC&time=2016",
+      "pe_site": "-18899.0",
+      "oficial": "-18899.0",
+      "stare": "identic",
+      "fetch_sha256": "7e49cd0b9dfa552629e5866da52a768102f9761313c31b9928ee7737ec5535fc",
+      "detaliu": null
+    },
+    {
+      "eticheta": "RO D41PAY MIO_NAC 2006",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=EN&sector=S13&geo=RO&na_item=D41PAY&unit=MIO_NAC&time=2006",
+      "pe_site": "2876.7",
+      "oficial": "2876.7",
+      "stare": "identic",
+      "fetch_sha256": "9aee06a3776c2170c55b939b43f8a207f2eefec9d07fb707832214f58ab5c9b8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "RO D41PAY MIO_NAC 2017",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=EN&sector=S13&geo=RO&na_item=D41PAY&unit=MIO_NAC&time=2017",
+      "pe_site": "9182.6",
+      "oficial": "9182.6",
+      "stare": "identic",
+      "fetch_sha256": "6b68377b1e258bc48a33d44334d82b2e2eea87c3714357511cee2434fccc1beb",
+      "detaliu": null
+    },
+    {
+      "eticheta": "RO D41PAY PC_GDP 2002",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=EN&sector=S13&geo=RO&na_item=D41PAY&unit=PC_GDP&time=2002",
+      "pe_site": "2.5",
+      "oficial": "2.5",
+      "stare": "identic",
+      "fetch_sha256": "d923ad0b312fc5bd7a871e532b26c57a979536b375dcfc064c7c284fac97d744",
+      "detaliu": null
+    },
+    {
+      "eticheta": "RO GD MIO_NAC 2015",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=EN&sector=S13&geo=RO&na_item=GD&unit=MIO_NAC&time=2015",
+      "pe_site": "268711.3",
+      "oficial": "268711.3",
+      "stare": "identic",
+      "fetch_sha256": "7357dee576ea4bcef403005b664c122e6f73cbd510dc306a7b57965862862382",
+      "detaliu": null
+    }
+  ],
+  "nivel": "verde",
+  "motive": [
+    "12 celule identice cu sursa oficială"
+  ]
+}

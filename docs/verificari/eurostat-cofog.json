@@ -1,0 +1,123 @@
+{
+  "source_id": "eurostat-cofog",
+  "licenta": "CC BY 4.0",
+  "url_sursa": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table",
+  "samanta": 20261217,
+  "instantaneu_sha256": "80d575106cbab8022c6d3f87bc42e8b14a586c87d6a7e0a0d4fb9c1c82830799",
+  "instantaneu_fetched_at": "2026-12-12T20:19:10.772751+00:00",
+  "probe": [
+    {
+      "eticheta": "BE GF02 MIO_NAC 1998",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog=GF02&geo=BE&unit=MIO_NAC&time=1998",
+      "pe_site": "3038.8",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "descărcare eșuată"
+    },
+    {
+      "eticheta": "DK GF01 PC_GDP 1995",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog=GF01&geo=DK&unit=PC_GDP&time=1995",
+      "pe_site": "11.0",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "descărcare eșuată"
+    },
+    {
+      "eticheta": "ES GF09 PC_GDP 2019",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog=GF09&geo=ES&unit=PC_GDP&time=2019",
+      "pe_site": "4.0",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "descărcare eșuată"
+    },
+    {
+      "eticheta": "FI GF02 MIO_NAC 2005",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog=GF02&geo=FI&unit=MIO_NAC&time=2005",
+      "pe_site": "2509.0",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "descărcare eșuată"
+    },
+    {
+      "eticheta": "HR GF07 PC_GDP 2000",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog=GF07&geo=HR&unit=PC_GDP&time=2000",
+      "pe_site": "7.2",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "descărcare eșuată"
+    },
+    {
+      "eticheta": "RO GF01 PC_GDP 2013",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog=GF01&geo=RO&unit=PC_GDP&time=2013",
+      "pe_site": "5.2",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "descărcare eșuată"
+    },
+    {
+      "eticheta": "RO GF06 PC_TOT 2005",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog=GF06&geo=RO&unit=PC_TOT&time=2005",
+      "pe_site": "3.7",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "descărcare eșuată"
+    },
+    {
+      "eticheta": "RO GF06 PC_TOT 2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog=GF06&geo=RO&unit=PC_TOT&time=2024",
+      "pe_site": "3.5",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "descărcare eșuată"
+    },
+    {
+      "eticheta": "RO GF07 MIO_NAC 2007",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog=GF07&geo=RO&unit=MIO_NAC&time=2007",
+      "pe_site": "15513.7",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "descărcare eșuată"
+    },
+    {
+      "eticheta": "RO GF08 MIO_NAC 1997",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog=GF08&geo=RO&unit=MIO_NAC&time=1997",
+      "pe_site": "281.1",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "descărcare eșuată"
+    },
+    {
+      "eticheta": "RO GF08 PC_GDP 1996",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog=GF08&geo=RO&unit=PC_GDP&time=1996",
+      "pe_site": "0.8",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "descărcare eșuată"
+    },
+    {
+      "eticheta": "SI GF05 PC_TOT 2019",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog=GF05&geo=SI&unit=PC_TOT&time=2019",
+      "pe_site": "1.3",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "descărcare eșuată"
+    }
+  ],
+  "nivel": "gri",
+  "motive": [
+    "12 celule nu au putut fi descărcate",
+    "doar 0 celule identice (minim 10)"
+  ]
+}
