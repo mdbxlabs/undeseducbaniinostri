@@ -779,6 +779,68 @@ def _cmd_web_snapshot(args: argparse.Namespace) -> int:
     return 0
 
 
+_VERIFICABILE = {
+    "eurostat-cofog": "cofog.json",
+    "eurostat-datorie": "datorie.json",
+    "eurostat-indicatori": "indicatori.json",
+    "eurostat-recente": "recente.json",
+}
+_WEB_DATA = Path(__file__).resolve().parents[3] / "apps" / "web" / "src" / "data"
+_REGISTRY = Path(__file__).resolve().parents[3] / "packages" / "registry" / "sources.json"
+
+
+def _cmd_verifica(args: argparse.Namespace) -> int:
+    """Verificarea automată cu punctaj: verde / gri / roșu (docs/VERIFICARE.md)."""
+    from .verificare import eurostat as ver_eurostat
+    from .verificare.registru import aplica
+
+    ledger = Ledger(Path(args.data_dir))
+    reg = load_registry()
+    azi = date.today()
+    samanta = args.samanta if args.samanta is not None else int(azi.strftime("%Y%m%d"))
+    out = Path(args.out)
+    out.mkdir(parents=True, exist_ok=True)
+    surse = args.sursa or sorted(_VERIFICABILE)
+    registru = _REGISTRY.read_text("utf-8")
+    sumar: list[dict] = []
+
+    for sid in surse:
+        if sid not in _VERIFICABILE:
+            print(f"{sid}: nu are încă un verificator automat", file=sys.stderr)
+            return 2
+        sursa = reg.get(sid)
+        snap = json.loads((_WEB_DATA / _VERIFICABILE[sid]).read_text("utf-8"))
+
+        def fetch(url: str, sid: str = sid) -> tuple[bytes | None, str | None]:
+            receipt, content = ledger.fetch(sid, url, suffix=".json")
+            return (content if receipt.status != "eroare" else None), receipt.sha256
+
+        raport = ver_eurostat.verifica(
+            sid,
+            snap,
+            fetch,
+            licenta=sursa.license,
+            url_sursa=str(sursa.url),
+            n=args.n,
+            samanta=samanta,
+        )
+        (out / f"{sid}.json").write_text(
+            json.dumps(raport.to_dict(), ensure_ascii=False, indent=2) + "\n", "utf-8"
+        )
+        schimbare = None
+        if args.aplica:
+            registru, schimbare = aplica(registru, sid, raport.nivel, azi)
+        sumar.append(
+            {"sursa": sid, "nivel": raport.nivel, "motive": raport.motive, "schimbare": schimbare}
+        )
+        print(f"{raport.nivel:6} {sid}: {'; '.join(raport.motive)}")
+
+    if args.aplica:
+        _REGISTRY.write_text(registru, "utf-8")
+    (out / "sumar.json").write_text(json.dumps(sumar, ensure_ascii=False, indent=2) + "\n", "utf-8")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="udbn-etl")
     parser.add_argument("--data-dir", default=str(DEFAULT_DATA_DIR))
@@ -882,6 +944,14 @@ def main(argv: list[str] | None = None) -> int:
     w.add_argument("--input", required=True)
     w.add_argument("--output", required=True)
     w.set_defaults(func=_cmd_web_snapshot)
+
+    v = sub.add_parser("verifica", help="verificarea automată a surselor, cu punctaj")
+    v.add_argument("--sursa", action="append", help="id-ul sursei (implicit: toate verificabile)")
+    v.add_argument("--n", type=int, default=12, help="câte celule se compară pe sursă")
+    v.add_argument("--samanta", type=int, help="sămânța eșantionului (implicit: data de azi)")
+    v.add_argument("--out", required=True, help="dosarul rapoartelor")
+    v.add_argument("--aplica", action="store_true", help="scrie verde/roșu în registru")
+    v.set_defaults(func=_cmd_verifica)
 
     args = parser.parse_args(argv)
     return int(args.func(args))

@@ -1,5 +1,5 @@
 {
-  "$comment": "Registrul surselor. Fiecare sursă trebuie verificată manual (verifiedAt) înainte de a trece în status 'activ'. Vezi docs/SURSE.md.",
+  "$comment": "Registrul surselor. Fiecare sursă trebuie verificată (verifiedAt) înainte de a trece în status 'activ': de un om (verifiedBy: om) sau de verificatorul automat, doar pe nivelul verde (verifiedBy: automat). Vezi docs/SURSE.md.",
   "sources": [
     {
       "id": "mf-transparenta-bugetara",

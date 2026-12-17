@@ -17,9 +17,11 @@ Proiect: site civic despre banii publici și legile României. Citește
 - Bani: `numeric` în SQL, `Decimal` în Python, string în TypeScript. Niciodată float.
 - `NULL` ≠ 0. Măsuri contabile diferite (coloana `measure`) nu se adună.
 - Orice fapt are `fetch_id`. O sursă căzută produce o chitanță `eroare`, nu zero.
-- O sursă trece în `activ` doar cu `verifiedAt` setat de un om care a verificat-o.
+- O sursă trece în `activ` doar cu `verifiedAt`: de la un om (`verifiedBy: "om"`) sau de la
+  verificatorul automat cu punctaj, numai pe nivelul verde (`verifiedBy: "automat"`). Vezi `docs/VERIFICARE.md`.
 - Instantaneele noi se publică după clasificarea de risc (verde automat, risc cu `/aproba`,
-  blocat cu problemă): vezi `docs/VERIFICARE.md`. Niciun agent nu scrie `/aproba` și nu setează `verifiedAt`.
+  blocat cu problemă). Niciun agent nu scrie `/aproba` și nu setează `verifiedAt` de mână:
+  doar workflow-ul „Verificarea surselor” îl scrie, din rezultatul măsurat.
 - Texte UI: doar prin Paraglide (`m.cheie()`), în `messages/ro.json`. Site-ul e doar în română (decizie confirmată de Marius).
 
 ## TanStack (versiuni recente, API-uri noi)

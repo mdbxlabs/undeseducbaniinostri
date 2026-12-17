@@ -28,6 +28,7 @@ on:
       - ETL titlurile presei (RSS)
       - ETL TED anunțuri de atribuire
       - Aprobă date
+      - Verificarea surselor
     types: [completed]
   workflow_dispatch:
 

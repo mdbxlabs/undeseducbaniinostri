@@ -32,6 +32,8 @@ export const sourceSchema = z
     license: z.string().min(1),
     frequency: z.enum(['zilnic', 'săptămânal', 'lunar', 'trimestrial', 'anual']),
     verifiedAt: z.iso.date().nullable(),
+    // Cine a verificat: un om sau verificatorul automat (docs/VERIFICARE.md, „verde”).
+    verifiedBy: z.enum(['om', 'automat']).nullable().optional(),
   })
   .refine((s) => s.status !== 'activ' || s.verifiedAt !== null, {
     message: 'O sursă activă trebuie să aibă verifiedAt',

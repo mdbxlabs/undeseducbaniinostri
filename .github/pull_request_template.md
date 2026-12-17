@@ -15,7 +15,7 @@ Rezultatul vizibil și limitele schimbării. Legătura cu problema (`Închide #.
 - [ ] Măsuri diferite (angajamente, credite, plăți, estimări) nu se adună.
 - [ ] Orice fapt are `fetch_id`; o sursă căzută produce o chitanță `eroare`, nu zero.
 - [ ] Textul nu spune nimic despre risipă, fraudă sau vină pe care datele nu o dovedesc.
-- [ ] Nu am setat `verifiedAt`: o sursă devine `activ` doar prin verificarea unui om (`docs/VERIFICARE.md`).
+- [ ] Nu am setat `verifiedAt` de mână: o sursă devine `activ` prin verificarea unui om sau prin verificarea automată verde (`docs/VERIFICARE.md`).
 
 ### Interfață (dacă PR-ul schimbă ce vede cititorul)
 
