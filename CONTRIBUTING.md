@@ -37,7 +37,8 @@ Testele cu baza de date rulează când `TEST_DATABASE_URL` e setată.
 - `NULL` nu e `0`. Măsuri diferite (coloana `measure`) nu se adună.
 - Orice fapt are `fetch_id`. O sursă căzută produce o chitanță `eroare`, nu zero.
 - Fixture-urile sunt sintetice, construite în teste și marcate ca atare. Nu inventăm date.
-- Nu setezi `verifiedAt`. Doar un om o face, după verificare.
+- Nu setezi `verifiedAt` de mână. Îl scrie un om după verificare (`verifiedBy: "om"`) sau
+  workflow-ul „Verificarea surselor” pe nivelul verde (`verifiedBy: "automat"`).
 
 ## Cererea de modificare (PR)
 

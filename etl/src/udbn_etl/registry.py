@@ -46,6 +46,8 @@ class Source(BaseModel):
     license: str
     frequency: Literal["zilnic", "săptămânal", "lunar", "trimestrial", "anual"]
     verifiedAt: date | None
+    # Cine a verificat: un om sau verificatorul automat (docs/VERIFICARE.md, „verde”).
+    verifiedBy: Literal["om", "automat"] | None = None
 
     @field_validator("id")
     @classmethod

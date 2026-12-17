@@ -90,7 +90,11 @@ function SourcesPage() {
               <>
                 <span className="font-bold">{statusLabel(s.status)}</span>
                 <span className="block text-sm text-ink-soft">
-                  {s.verifiedAt ? m.verified_on({ date: s.verifiedAt }) : m.not_verified()}
+                  {s.verifiedAt
+                    ? s.verifiedBy === 'automat'
+                      ? m.verified_on_auto({ date: s.verifiedAt })
+                      : m.verified_on({ date: s.verifiedAt })
+                    : m.not_verified()}
                 </span>
               </>
             )

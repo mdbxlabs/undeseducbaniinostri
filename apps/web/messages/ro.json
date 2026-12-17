@@ -1005,5 +1005,7 @@
   "loc_tab_summary": "Sinteză",
   "loc_tab_budget": "Buget",
   "loc_tab_compare": "Comparație",
-  "loc_tab_contracts": "Contracte"
+  "loc_tab_contracts": "Contracte",
+  "verified_on_auto": "Verificată automat pe {date} (eșantion comparat cu sursa oficială)",
+  "fresh_verified_auto": "verificată automat la {date}"
 }

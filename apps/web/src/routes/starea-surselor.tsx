@@ -140,7 +140,9 @@ function FreshnessPage() {
                     {statusLabel(s.status)}
                     <span className="block text-sm text-ink-soft">
                       {s.verifiedAt
-                        ? m.fresh_verified({ date: fmt.format(new Date(s.verifiedAt)) })
+                        ? (s.verifiedBy === 'automat' ? m.fresh_verified_auto : m.fresh_verified)({
+                            date: fmt.format(new Date(s.verifiedAt)),
+                          })
                         : m.fresh_unverified()}
                     </span>
                   </td>

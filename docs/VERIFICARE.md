@@ -1,14 +1,42 @@
 # Verificarea surselor
 
-O sursă devine `activ` (și cifrele ei apar public pe site) doar după ce **un om**
-a comparat câteva cifre de pe site cu sursa oficială. Durează 5–10 minute pe sursă.
+O sursă devine `activ` (și cifrele ei apar public pe site) doar după ce cifrele de pe site au
+fost comparate cu sursa oficială. Comparația o face fie verificatorul automat, fie un om.
+
+## Verificarea automată cu punctaj (din 18.12.2026, decizia 1)
+
+Workflow-ul „Verificarea surselor” (`.github/workflows/verificare-surse.yml`, săptămânal și
+manual) rulează `udbn-etl verifica` pentru sursele care au un verificator
+(`etl/src/udbn_etl/verificare/`). Pentru fiecare sursă:
+
+1. alege la întâmplare, cu o sămânță notată în raport, celule din instantaneul de pe site
+   (cel puțin jumătate pentru România);
+2. cere sursei oficiale **doar acea celulă** și o citește cu un parser separat de cel din ETL;
+3. compară valorile ca `Decimal`, exact; fiecare descărcare lasă o chitanță (`fetch_id`).
+
+| Nivel | Când                                                                                                      | Ce se întâmplă                                                                    |
+| ----- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| verde | cel puțin 10 celule identice, nicio diferență, licență cunoscută (CC BY 4.0, CC0), domeniu oficial        | sursa devine `activ`, `verifiedBy: "automat"`; pe site scrie „verificată automat” |
+| gri   | licență „de verificat”, celule nedescărcate, prea puține celule, date revizuite de sursă după instantaneu | nimic nu se schimbă; problemă `de-verificat-om` cu motivele                       |
+| roșu  | o valoare diferă de sursa oficială fără o revizie care s-o explice, sau lipsește la sursă                 | o sursă activă revine `in-lucru` (cifrele dispar); problemă `date-gresite`        |
+
+O verificare umană (`verifiedBy: "om"`) nu e înlocuită de una automată, dar un roșu o
+dezactivează. Rapoartele, cu fiecare celulă comparată, sunt în `docs/verificari/`.
+
+Surse cu verificator automat: `eurostat-cofog`, `eurostat-datorie`, `eurostat-indicatori`,
+`eurostat-recente`. Restul se verifică de un om, după tabelele de mai jos, până primesc
+verificatorul lor.
+
+## Verificarea de către un om
+
+Pentru sursele fără verificator sau în zona gri: durează 5–10 minute pe sursă.
 
 Pentru fiecare sursă de mai jos:
 
 1. Deschide pagina oficială și caută cifrele din tabel.
 2. Dacă se potrivesc, verifică și licența / condițiile de reutilizare.
 3. În `packages/registry/sources.json`, la sursa respectivă, pune
-   `"status": "activ"` și `"verifiedAt": "AAAA-LL-ZZ"` (data verificării).
+   `"status": "activ"`, `"verifiedAt": "AAAA-LL-ZZ"` (data verificării) și `"verifiedBy": "om"`.
    Sau scrie-i lui Claude „sursa X e verificată”.
 
 Dacă o cifră nu se potrivește, **nu** activa sursa: deschide o problemă pe GitHub.
