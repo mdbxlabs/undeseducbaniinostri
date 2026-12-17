@@ -27,3 +27,17 @@ sursele neverificate sunt ascunse (comportamentul versiunii stabile).
 1. Actualizezi `CHANGELOG.md` și `version` din `package.json`.
 2. PR cu ele, merge cu CI verde.
 3. Etichetă și release (marcat „pre-release” pentru beta/rc).
+
+## Stare la 17.12.2026
+
+| Criteriu                                  | Stare                                                      | Ce mai trebuie                                                      |
+| ----------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------------- |
+| 1. Surse verificate de un om              | nicio sursă încă `activ`                                   | verificarea cu [VERIFICARE.md](VERIFICARE.md), de Marius            |
+| 2. Confidențialitate și termeni revizuite | redactate, nerevizuite                                     | revizia unui jurist; operatorul și contactul                        |
+| 3. Domeniu, server, DNS                   | domeniu ales, server existent (Dokploy)                    | DNS spre server; secretul `DOKPLOY_DEPLOY_URL` în GitHub, de Marius |
+| 4. Chei și plafon pentru Ban              | nepornit în producție                                      | `ANTHROPIC_API_KEY` în `web-ro`, de Marius                          |
+| 5. `pnpm verify` și e2e verzi pe `main`   | verzi pe ramurile de lucru, cu `VITE_PREVIEW=1` pentru e2e | merge-ul PR-urilor din această etapă                                |
+
+PR-urile de pe această etapă: securitate (header-e), semnătură mdbxlabs, hub-uri Control și
+Legi și politică cu fișa pe file, chitanțe TED. Fiecare trece `pnpm verify`; e2e-ul complet
+cere build cu `VITE_PREVIEW=1`, cum spune `playwright.config.ts`.
