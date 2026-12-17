@@ -13,7 +13,8 @@ revizie), fiecare descărcare are chitanța ei, publicarea trece prin clasificar
 | Fluxurile `etl-*.yml` | programul, jurnalul, publicarea cu risc                                  | GitHub Actions                   |
 | `paznic-date.yml`     | o problemă deschisă cât timp un ETL nu mai reușește                      | GitHub Actions                   |
 | CI (`ci.yml`)         | lint, tipuri, teste, build, browser, Docker                              | GitHub Actions                   |
-| Site                  | build din `main` și găzduire                                             | Dokploy (pornit la fiecare push) |
+| Imaginea site-ului    | build Docker din `main`, publicată în GitHub Container Registry          | GitHub Actions (`imagine.yml`)   |
+| Site                  | descarcă imaginea și o pornește                                          | Dokploy pe serverul RO           |
 | Ban (asistentul)      | răspunsuri din date, cu Mastra                                           | în site, pe Dokploy              |
 | Agenți de verificare  | citesc problemele, compară cu PDF-urile oficiale, propun corecturi în PR | Claude pe serverul RO sau pe Mac |
 
@@ -25,14 +26,19 @@ Actions → Variables), fără să schimbăm codul:
 | Variabilă     | Implicit          | Exemple                                                                |
 | ------------- | ----------------- | ---------------------------------------------------------------------- |
 | `ETL_RUNS_ON` | `"ubuntu-latest"` | `["self-hosted","ro"]` (serverul din România), `["self-hosted","mac"]` |
-| `CI_RUNS_ON`  | `"ubuntu-latest"` | `["self-hosted","linux"]`                                              |
 
 Valoarea e JSON: un șir între ghilimele sau o listă de etichete.
 
+**Depozitul fiind public, CI (`ci.yml`, `aproba-date.yml`) rulează mereu pe runner-ele GitHub (`ubuntu-latest` scris în fișier, fără variabilă).** Un
+runner propriu nu are voie să ruleze codul unei cereri de modificare: oricine ar putea deschide
+una și ar executa cod pe serverul nostru. `ETL_RUNS_ON` se schimbă doar pentru ETL-urile
+programate ale surselor care răspund numai din România.
+
 ## Variantele, de la cea mai simplă
 
-1. **Depozit public** (ca DoveVannoINostriSoldi): GitHub Actions e gratuit și fără limită de
-   minute pe runner-ele GitHub. Cere decizia despre licență (#138).
+1. **Depozit public** (ca DoveVannoINostriSoldi), varianta aleasă pe 17.12.2026: GitHub Actions
+   e gratuit și fără limită de minute pe runner-ele GitHub. CI, build-ul imaginii și ETL-urile
+   surselor accesibile din străinătate rulează acolo.
 2. **Runner propriu pe serverul din România** (`infra/runner-ro/setup.sh`): minutele pe
    runner-ele proprii nu se plătesc, iar sursele românești (legislatie.just.ro, data.gov.ro,
    cdep.ro, CNAIR) răspund doar de acolo. Se setează `ETL_RUNS_ON = ["self-hosted","ro"]`.

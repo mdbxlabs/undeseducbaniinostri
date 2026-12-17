@@ -52,5 +52,5 @@ Pentru vulnerabilități vezi [SECURITY.md](SECURITY.md). Nu le deschide ca prob
 
 ## Licența
 
-Contribuind, accepți ca modificările tale să fie sub licența proiectului (vezi `LICENSE`).
+Contribuind, accepți ca modificările tale să fie sub licența proiectului, AGPL-3.0-or-later (vezi `LICENSE` și `COMMERCIAL.md`).
 Datele din surse oficiale își păstrează licențele lor: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

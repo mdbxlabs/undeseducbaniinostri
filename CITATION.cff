@@ -5,9 +5,10 @@ type: software
 authors:
   - family-names: Buzatu
     given-names: Marius Daniel
-repository-code: "https://github.com/mariusdanielbuzatu/undeseducbaniinostri"
-version: 0.9.0-beta.1
-date-released: 2026-12-11
+license: AGPL-3.0-or-later
+repository-code: "https://github.com/mdbxlabs/undeseducbaniinostri"
+version: 1.0.0-pre
+date-released: 2026-12-17
 keywords:
   - transparență
   - buget public

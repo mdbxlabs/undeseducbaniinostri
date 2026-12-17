@@ -16,7 +16,7 @@ jobs:
       contains(github.event.issue.labels.*.name, 'date-de-verificat') &&
       contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association) &&
       (startsWith(github.event.comment.body, '/aproba') || startsWith(github.event.comment.body, '/respinge'))
-    runs-on: ${{ fromJSON(vars.CI_RUNS_ON || '"ubuntu-latest"') }}
+    runs-on: ubuntu-latest # public: niciodată runner propriu pentru codul din PR-uri
     steps:
       - name: Aplică decizia
         env:

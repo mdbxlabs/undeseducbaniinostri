@@ -3,7 +3,7 @@
 ## Cum raportezi o vulnerabilitate
 
 Nu deschide o problemă publică pentru o vulnerabilitate încă necorectată. Folosește canalul privat
-GitHub: [raportează o vulnerabilitate](https://github.com/mariusdanielbuzatu/undeseducbaniinostri/security/advisories/new).
+GitHub: [raportează o vulnerabilitate](https://github.com/mdbxlabs/undeseducbaniinostri/security/advisories/new).
 
 Scrie ce parte a proiectului e afectată, ce trebuie să existe ca să se poată exploata, impactul,
 pașii minimi de reproducere și, dacă ai, o idee de remediere. Nu include date personale, parole

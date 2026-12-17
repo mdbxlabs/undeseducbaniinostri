@@ -2,7 +2,7 @@
 # Instalează un runner GitHub Actions pe un VPS din România (Ubuntu 24.04 LTS).
 #
 # Folosire (ca root, pe serverul nou):
-#   export GH_REPO=mariusdanielbuzatu/undeseducbaniinostri
+#   export GH_REPO=mdbxlabs/undeseducbaniinostri
 #   export GH_RUNNER_TOKEN=...   # GitHub → Settings → Actions → Runners → New self-hosted runner
 #   bash setup.sh
 #
@@ -15,7 +15,7 @@ RUNNER_VERSION="${RUNNER_VERSION:-2.339.0}"
 RUNNER_USER="runner"
 RUNNER_DIR="/opt/actions-runner"
 LABELS="ro,linux,x64"
-: "${GH_REPO:?Setează GH_REPO (ex. mariusdanielbuzatu/undeseducbaniinostri)}"
+: "${GH_REPO:?Setează GH_REPO (ex. mdbxlabs/undeseducbaniinostri)}"
 : "${GH_RUNNER_TOKEN:?Setează GH_RUNNER_TOKEN (token de înregistrare, valabil o oră)}"
 
 if [ "$(id -u)" -ne 0 ]; then

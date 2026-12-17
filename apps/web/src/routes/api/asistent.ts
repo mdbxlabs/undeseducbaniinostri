@@ -1,7 +1,7 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { z } from 'zod'
 import { assistant, assistantEnabled, RUN_OPTIONS } from '../../lib/assistant/agent'
-import { RateLimiter } from '../../lib/assistant/limits'
+import { clientKey, RateLimiter } from '../../lib/assistant/limits'
 
 const limiter = new RateLimiter()
 
@@ -23,8 +23,7 @@ async function handle(request: Request): Promise<Response> {
   if (!assistantEnabled()) {
     return Response.json({ eroare: 'Asistentul nu este activ.' }, { status: 503 })
   }
-  const ip = request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ?? 'necunoscut'
-  if (!limiter.allow(ip)) {
+  if (!limiter.allow(clientKey(request.headers))) {
     return Response.json({ eroare: 'Prea multe întrebări. Încearcă mai târziu.' }, { status: 429 })
   }
   const parsed = bodySchema.safeParse(await request.json().catch(() => null))

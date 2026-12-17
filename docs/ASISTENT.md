@@ -35,8 +35,21 @@ Asistentul este **oprit** până când setezi cheia, ca site-ul să nu coste nim
 | ----------------------- | ----------------------------------------------------------------------------------------------------- |
 | `ANTHROPIC_API_KEY`     | Cheia de la Anthropic Console. Fără ea, pagina spune că asistentul nu e activ și API-ul răspunde 503. |
 | `ASSISTANT_MODEL`       | Modelul, implicit `anthropic/claude-haiku-5-5` (cel mai ieftin).                                      |
-| `ASSISTANT_PER_IP_HOUR` | Întrebări pe oră pentru un IP (implicit 20).                                                          |
-| `ASSISTANT_PER_DAY`     | Plafon zilnic global (implicit 300).                                                                  |
+| `ASSISTANT_PER_IP_HOUR` | Întrebări pe oră pentru o rețea (implicit 20).                                                        |
+| `ASSISTANT_PER_IP_DAY`  | Întrebări pe zi pentru o rețea (implicit 60).                                                         |
+| `ASSISTANT_PER_DAY`     | Plafon zilnic global (implicit 300), resetat la miezul nopții, ora României.                          |
+| `ASSISTANT_QUOTA_FILE`  | Fișierul în care se salvează contoarele zilei, pe un volum: `/data/asistent-cota.json`.               |
+| `ASSISTANT_IP_HEADER`   | Doar în spatele Cloudflare cu proxy activ: `cf-connecting-ip`. Altfel nu se setează.                  |
+
+Cheia se pune **doar** în Dokploy (serviciul `web` → Environment), niciodată în cod sau într-un
+fișier din repository. Repository-ul e public: în cod apare doar numele variabilei. Pentru Ban
+folosește o cheie separată, numită de exemplu `udbn-site`, ca să o poți revoca fără să atingi
+altceva. Variabila nu are prefixul `VITE_`, deci nu ajunge niciodată în JavaScript-ul trimis
+browserului.
+
+O „rețea” e o adresă IPv4 sau un bloc IPv6 /64 (un abonat primește de obicei un /64 întreg).
+Adresa se ia din ultimul element din `X-Forwarded-For`, cel pus de Traefik; primul îl poate
+scrie oricine.
 
 ## Cost
 
@@ -49,8 +62,9 @@ Protecții, în ordinea în care contează:
 
 1. **Plafon de cheltuială în Anthropic Console** (setează-l tu, de pildă 5 € pe lună): e limita
    reală, dincolo de orice cod.
-2. Plafonul zilnic și limita pe IP din cod (variabilele de mai sus). Sunt în memorie, deci se
-   resetează la repornire; sunt o plasă, nu o garanție.
+2. Plafoanele din cod (variabilele de mai sus). Contoarele zilei se păstrează după un deploy
+   dacă `ASSISTANT_QUOTA_FILE` e pe un volum; fereastra pe oră e doar în memorie. Sunt o plasă,
+   nu o garanție.
 3. Modelul mic implicit și limita de 5 pași pe întrebare.
 
 ## Ce nu face

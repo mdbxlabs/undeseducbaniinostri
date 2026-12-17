@@ -2,7 +2,7 @@
 name = "udbn-etl"
 version = "0.1.0"
 description = "Descărcarea și verificarea surselor oficiale pentru Unde se duc banii noștri"
-license = "GPL-3.0-or-later"
+license = "AGPL-3.0-or-later"
 requires-python = ">=3.12"
 dependencies = [
   "httpx>=0.28",
