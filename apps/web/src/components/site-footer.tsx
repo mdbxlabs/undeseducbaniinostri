@@ -26,7 +26,15 @@ export function SiteFooter() {
         </p>
       </div>
       <p className="mx-auto max-w-6xl px-5 pb-8 text-xs text-ink-soft sm:px-8">
-        <a href={MDBX_URL}>{m.footer_by_mdbxlabs()}</a>
+        <a href={MDBX_URL} className="inline-block">
+          <img
+            src="/brand/mdbxlabs-semnatura.svg"
+            alt={m.footer_by_mdbxlabs()}
+            width={188}
+            height={28}
+            className="h-5 w-auto"
+          />
+        </a>
       </p>
     </footer>
   )
