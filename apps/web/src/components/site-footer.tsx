@@ -3,7 +3,7 @@ import { m } from '../paraglide/messages.js'
 import { ReportProblem } from './report-problem'
 import { ShareButton } from './share-button'
 
-export const REPO_URL = 'https://github.com/mariusdanielbuzatu/undeseducbaniinostri'
+export const REPO_URL = 'https://github.com/mdbxlabs/undeseducbaniinostri'
 
 export function SiteFooter() {
   return (

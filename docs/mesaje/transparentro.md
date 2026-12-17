@@ -21,4 +21,4 @@ V-am trecut la „Proiecte prietene” pe pagina noastră de credite. Vă intere
 
 Mulțumesc,
 Marius Buzatu
-https://undeseducbaniinostri.ro · https://github.com/mariusdanielbuzatu/undeseducbaniinostri
+https://undeseducbaniinostri.ro · https://github.com/mdbxlabs/undeseducbaniinostri

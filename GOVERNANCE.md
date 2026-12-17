@@ -5,7 +5,7 @@ datelor și continuitatea, fără birocrație inutilă.
 
 ## Mentenant
 
-- [@mariusdanielbuzatu](https://github.com/mariusdanielbuzatu): decide perimetrul produsului,
+- Marius Daniel Buzatu ([@mdbxlabs](https://github.com/mdbxlabs)): decide perimetrul produsului,
   verifică și integrează contribuțiile, ține registrul surselor și răspunde de lansări și de
   incidente.
 

@@ -3,7 +3,7 @@
 # Nu ocolește nimic: o singură cerere GET, cu agentul de utilizator al proiectului.
 # Rulare: bash prova-acces.sh   (nu cere root, nu instalează nimic)
 set -u
-UA="undeseducbaniinostri-probe/0.1 (+https://github.com/mariusdanielbuzatu/undeseducbaniinostri)"
+UA="undeseducbaniinostri-probe/0.1 (+https://github.com/mdbxlabs/undeseducbaniinostri)"
 echo "IP public: $(curl -s -4 --max-time 10 https://api.ipify.org || echo necunoscut)"
 for url in \
   https://legislatie.just.ro/ \

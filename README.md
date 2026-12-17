@@ -1,6 +1,6 @@
 # Unde se duc banii noștri?
 
-[![CI](https://github.com/mariusdanielbuzatu/undeseducbaniinostri/actions/workflows/ci.yml/badge.svg)](https://github.com/mariusdanielbuzatu/undeseducbaniinostri/actions/workflows/ci.yml)
+[![CI](https://github.com/mdbxlabs/undeseducbaniinostri/actions/workflows/ci.yml/badge.svg)](https://github.com/mdbxlabs/undeseducbaniinostri/actions/workflows/ci.yml)
 
 Proiect civic open source care citește bugetele, contractele și legile României din sursele
 oficiale și le face ușor de înțeles. Fiecare cifră vine cu **sursa**, **perioada** și **limitele** ei.

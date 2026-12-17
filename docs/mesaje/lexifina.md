@@ -25,4 +25,4 @@ să fiți citați și dacă vă interesează.
 
 Mulțumesc,
 Marius Buzatu
-https://undeseducbaniinostri.ro · https://github.com/mariusdanielbuzatu/undeseducbaniinostri
+https://undeseducbaniinostri.ro · https://github.com/mdbxlabs/undeseducbaniinostri

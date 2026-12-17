@@ -21,4 +21,4 @@ Ce v-am propune:
 
 Mulțumesc,
 Marius Buzatu
-https://undeseducbaniinostri.ro · https://github.com/mariusdanielbuzatu/undeseducbaniinostri
+https://undeseducbaniinostri.ro · https://github.com/mdbxlabs/undeseducbaniinostri

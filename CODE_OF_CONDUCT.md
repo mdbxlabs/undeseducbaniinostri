@@ -24,7 +24,7 @@ reprezintă proiectul în public.
 
 ## Cum raportezi
 
-Scrie mentenantului [@mariusdanielbuzatu](https://github.com/mariusdanielbuzatu) pe GitHub sau
+Scrie mentenantului [@mdbxlabs](https://github.com/mdbxlabs) pe GitHub sau
 folosește „Report content” pe comentariul în cauză. Raportările se tratează confidențial. Se poate
 răspunde cu un avertisment, cu ștergerea unui comentariu sau, în cazuri repetate sau grave, cu
 excluderea din proiect.

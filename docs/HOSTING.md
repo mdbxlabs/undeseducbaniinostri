@@ -48,7 +48,7 @@ Panoul Dokploy ascultă pe portul 3000. Nu-l deschide în firewall: intri prin t
 
 ## Site-ul în Dokploy
 
-1. Aplicație nouă, sursa **Docker**: imaginea `ghcr.io/mariusdanielbuzatu/undeseducbaniinostri:main`.
+1. Aplicație nouă, sursa **Docker**: imaginea `ghcr.io/mdbxlabs/undeseducbaniinostri:main`.
    Pachetul trebuie să fie public (GitHub → Packages → pachetul → Package settings →
    Change visibility). Atunci nu sunt necesare date de autentificare la registry.
 2. Variabile de mediu: `NODE_ENV=production`. Pentru Ban: `ANTHROPIC_API_KEY` (o scrii tu, doar

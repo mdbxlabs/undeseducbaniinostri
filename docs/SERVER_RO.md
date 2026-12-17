@@ -33,8 +33,8 @@ Dacă memoria sau discul devin strâmte, se trece la planul de 8 GB al aceluiaș
 3. Pe server, ca root:
 
    ```bash
-   git clone https://github.com/mariusdanielbuzatu/undeseducbaniinostri.git /tmp/udbn
-   export GH_REPO=mariusdanielbuzatu/undeseducbaniinostri
+   git clone https://github.com/mdbxlabs/undeseducbaniinostri.git /tmp/udbn
+   export GH_REPO=mdbxlabs/undeseducbaniinostri
    export GH_RUNNER_TOKEN=<tokenul de la pasul 2>
    bash /tmp/udbn/infra/runner-ro/setup.sh
    ```
