@@ -6,6 +6,29 @@ name: Imaginea site-ului
 on:
   push:
     branches: [main]
+  # Publicările automate de date se fac cu GITHUB_TOKEN, iar un push cu GITHUB_TOKEN nu pornește
+  # alte workflow-uri. Fără acest declanșator, datele noi de pe main nu ajung niciodată în imagine.
+  workflow_run:
+    workflows:
+      - ETL rezultatele alegerilor (Rezultate Vot)
+      - ETL MF execuție BGC
+      - ETL MDLPA bugete locale pe UAT
+      - ETL prețurile carburanților
+      - ETL Eurostat COFOG
+      - ETL Eurostat datorie și deficit
+      - ETL autostrăzi pe regiuni
+      - ETL contracte de drumuri (TED CSV)
+      - ETL MF lista entităților publice
+      - ETL fonduri UE de coeziune
+      - ETL hartă UAT-uri (GISCO LAU)
+      - ETL Eurostat indicatori sociali
+      - ETL INS populația pe localitate (TEMPO)
+      - ETL cele mai recente cifre Eurostat
+      - ETL Senat fișe legislative
+      - ETL titlurile presei (RSS)
+      - ETL TED anunțuri de atribuire
+      - Aprobă date
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -17,6 +40,10 @@ concurrency:
 
 jobs:
   build:
+    # La workflow_run: doar după o rulare reușită pe main. Construiește ultimul commit de pe main.
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
