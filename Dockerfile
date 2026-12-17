@@ -23,9 +23,12 @@ RUN pnpm --filter @udbn/web build
 FROM node:22-slim AS runtime
 ENV NODE_ENV=production \
     PORT=3000 \
-    HOST=0.0.0.0
+    HOST=0.0.0.0 \
+    ASSISTANT_QUOTA_FILE=/data/asistent-cota.json
 WORKDIR /app
 COPY --from=build --chown=node:node /app/apps/web/.output ./.output
+# /data: contoarele zilnice ale asistentului. Montează aici un volum ca să treacă de un deploy.
+RUN mkdir -p /data && chown node:node /data
 USER node
 EXPOSE 3000
 HEALTHCHECK --interval=30s --timeout=5s --retries=3 \

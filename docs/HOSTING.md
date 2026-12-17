@@ -1,86 +1,87 @@
 # Unde găzduim site-ul
 
-Site-ul este o aplicație Node (TanStack Start + Nitro) împachetată ca imagine Docker
-(`Dockerfile`), testată în CI la fiecare PR. Poate rula oriunde rulează Docker.
+Totul stă pe **un singur VPS din România** (2 vCPU, 4 GB RAM, 40 GB NVMe, Ubuntu 24.04), cu
+Dokploy. Build-ul nu se face pe server: imaginea Docker se construiește pe runner-ele GitHub
+(gratuite, depozitul fiind public) și se publică în GitHub Container Registry. Serverul doar o
+descarcă și o pornește.
 
-## Recomandare: site-ul pe serverul existent (Dokploy), datele separat
-
-Site-ul nu are nevoie de un server în România: poate rula pe orice VPS din UE.
-România contează doar pentru _descărcarea_ surselor care refuză cererile din GitHub
-Actions (legislatie.just.ro, cdep.ro, data.gov.ro, ccr.ro). Nu știm încă dacă refuză
-IP-urile din afara României sau doar pe cele ale centrelor de date americane, așa că:
-
-1. Pe serverul existent rulează `bash infra/prova-acces.sh` (o cerere GET pe sursă,
-   fără root, fără instalări). Trimite rezultatul.
-2. Dacă sursele răspund de acolo, runner-ul de date poate sta pe același server (eticheta
-   `ro` se schimbă în workflow-uri) și nu e nevoie de nimic în plus.
-3. Dacă răspund doar din România, un VPS rumeno minim (1 vCPU, 1 GB) face doar
-   descărcările, cu `infra/runner-ro/setup.sh`; site-ul rămâne unde este.
-
-### Site-ul cu Dokploy
-
-Dokploy are deja proxy (Traefik) și HTTPS, deci `infra/site/compose.yaml` (cu Caddy)
-nu e necesar acolo. Pași în interfața Dokploy:
-
-1. Conectează GitHub (repository-ul e privat): din setările Dokploy, sursa Git GitHub,
-   apoi instalează aplicația GitHub doar pe repository-ul `undeseducbaniinostri`.
-2. Creează o aplicație nouă: sursa GitHub, ramura `main`, tipul de build **Dockerfile**,
-   calea `Dockerfile` (rădăcina repository-ului).
-3. Variabile de mediu: `NODE_ENV=production`. „Build Args” (opționale): `VITE_PREVIEW=1`
-   pentru o instalare de test care arată și datele încă neverificate (cu banda
-   „Previzualizare”); pentru publicul larg se lasă gol, iar cifrele apar după verificarea
-   surselor (`docs/VERIFICARE.md`). `VITE_NEWSLETTER_ACTION` și `VITE_DONATE_URL`: vezi
-   `docs/SUSTINERE.md`.
-4. Domeniu: portul containerului **3000**, HTTPS cu Let's Encrypt.
-5. Pornește publicarea automată la push pe `main`. Datele sunt incluse în imagine, deci
-   fiecare instantaneu nou (PR-urile `date-site/*`) ajunge pe site la următorul build.
-6. Verificare: `https://domeniu/api/health` răspunde `ok`.
-
-Imaginea rulează ca utilizator neprivilegiat; dacă Dokploy permite, setează și sistem de
-fișiere doar-citire și limită de memorie (512 MB ajung).
-
-## Varianta „totul pe un server din România”
-
-Un singur VPS în România (vezi [SERVER_RO.md](SERVER_RO.md)) poate face ambele lucruri:
-descărcările de date (runner GitHub) și site-ul (Docker + Caddy, HTTPS automat).
-
-- **Publicare**: workflow-ul „Publicare site (server România)”, pornit manual,
-  construiește imaginea pe server și repornește site-ul. Nu există chei SSH în GitHub.
-
-Compromis de siguranță: ca runner-ul să poată porni containere, utilizatorul lui trebuie
-pus în grupul `docker`, ceea ce îi dă practic drepturi de administrator pe server.
-Repository-ul fiind privat, riscul e mic; dacă devine public, separăm site-ul pe alt
-server sau folosim un registry de imagini.
-
-### Pași (după instalarea runner-ului)
-
-```bash
-# pe server, ca root
-curl -fsSL https://get.docker.com | sh
-usermod -aG docker runner && systemctl restart 'actions.runner.*'
-ufw allow 80/tcp && ufw allow 443/tcp
+```
+push pe main ──▶ GitHub Actions: CI + „Imaginea site-ului” ──▶ ghcr.io/…/undeseducbaniinostri:main
+                                                                          │
+                                       webhook Dokploy (opțional) ◀───────┘
+                                                  │
+VPS România: Dokploy (Traefik, HTTPS) ──▶ containerul web (port 3000, volum /data)
+             runner GitHub „ro” (utilizator fără Docker) ──▶ doar ETL-urile surselor românești
+             Claude Code (utilizator separat)
 ```
 
-Apoi: înregistrarea DNS A/AAAA a domeniului către server, variabila de repository
-`SITE_DOMAIN` (Settings → Secrets and variables → Actions → Variables) și mediul
-`productie` (Settings → Environments; poți cere aprobare la fiecare publicare).
-Pornește workflow-ul „Publicare site (server România)”.
+## Ce rulează pe server
 
-## Alternative
+| Piesă           | Memorie aproximativă  | Note                                      |
+| --------------- | --------------------- | ----------------------------------------- |
+| Dokploy+Traefik | ~600 MB               | proxy, HTTPS Let's Encrypt, publicare     |
+| Site (`web`)    | 200–400 MB            | limită setată în Dokploy: 768 MB          |
+| Runner `ro`     | ~150 MB, vârfuri 1 GB | doar când rulează un ETL programat        |
+| Claude Code     | ~300 MB               | doar cât lucrezi cu el                    |
+| Swap            | 2 GB                  | plasă pentru vârfuri, nu memorie de lucru |
 
-| Variantă                            | Pentru                                 | Contra                                                        |
-| ----------------------------------- | -------------------------------------- | ------------------------------------------------------------- |
-| VPS existent + Dokploy (recomandat) | fără cost nou, HTTPS și deploy automat | sursele blocate pot cere un runner separat în România         |
-| VPS România                         | un singur server, simplu, ieftin       | tu administrezi serverul                                      |
-| Cloudflare / Vercel / Netlify       | fără server de administrat, CDN global | alt furnizor, limite de dimensiune pentru date, eventual cost |
+## Pregătirea serverului (o singură dată, ca root)
 
-TanStack Start se poate publica pe oricare fără rescriere (Nitro schimbă doar ținta).
+```bash
+# actualizări automate, firewall, swap
+apt-get update && apt-get -y upgrade && apt-get -y install unattended-upgrades ufw
+ufw default deny incoming && ufw default allow outgoing
+ufw allow OpenSSH && ufw allow 80/tcp && ufw allow 443/tcp && ufw --force enable
+fallocate -l 2G /swapfile && chmod 600 /swapfile && mkswap /swapfile && swapon /swapfile
+echo '/swapfile none swap sw 0 0' >> /etc/fstab
+sysctl -w vm.swappiness=10 && echo 'vm.swappiness=10' > /etc/sysctl.d/99-swap.conf
 
-## Domeniul
+# Dokploy
+curl -sSL https://dokploy.com/install.sh | sh
 
-Un domeniu `.ro` se cumpără de la orice registrar acreditat ROTLD. Verifică întâi dacă
-numele dorit e liber (de exemplu `undeseducbaniinostri.ro`).
+# curățenia imaginilor Docker vechi, săptămânal (discul are 40 GB)
+echo '0 4 * * 0 root docker system prune -af --filter "until=168h" >/dev/null' > /etc/cron.d/docker-prune
+```
 
-## Asistentul (opțional)
+Panoul Dokploy ascultă pe portul 3000. Nu-l deschide în firewall: intri prin tunel SSH
+(`ssh -L 3000:localhost:3000 root@server`) sau îi pui un domeniu cu HTTPS din Dokploy.
 
-Pentru pagina `/asistent` vezi `docs/ASISTENT.md`: se activează doar dacă setezi `ANTHROPIC_API_KEY` în Dokploy.
+## Site-ul în Dokploy
+
+1. Aplicație nouă, sursa **Docker**: imaginea `ghcr.io/mariusdanielbuzatu/undeseducbaniinostri:main`.
+   Pachetul trebuie să fie public (GitHub → Packages → pachetul → Package settings →
+   Change visibility). Atunci nu sunt necesare date de autentificare la registry.
+2. Variabile de mediu: `NODE_ENV=production`. Pentru Ban: `ANTHROPIC_API_KEY` (o scrii tu, doar
+   aici) și restul din [ASISTENT.md](ASISTENT.md).
+3. Volum: un volum numit montat pe `/data` (contoarele zilnice ale asistentului).
+4. Resurse: limită de memorie 768 MB.
+5. Domeniu: `undeseducbaniinostri.ro`, portul containerului **3000**, HTTPS cu Let's Encrypt.
+   Încă un domeniu `www.undeseducbaniinostri.ro` cu redirecționare spre cel fără `www`.
+6. Publicare automată: copiază adresa webhook-ului din Dokploy (Deployments) în GitHub →
+   Settings → Secrets → Actions, cu numele `DOKPLOY_DEPLOY_URL`. Workflow-ul „Imaginea
+   site-ului” o apelează după fiecare imagine nouă.
+7. Verificare: `https://undeseducbaniinostri.ro/api/health` răspunde `ok`.
+
+Opțiunile de build (`VITE_PREVIEW`, `VITE_NEWSLETTER_ACTION`, `VITE_DONATE_URL`) nu mai sunt în
+Dokploy, ci în GitHub → Settings → Variables → Actions, pentru că imaginea se construiește acolo.
+Nu sunt secrete: ajung în JavaScript-ul public.
+
+## Runner-ul `ro`
+
+Pentru sursele care răspund doar din România: [SERVER_RO.md](SERVER_RO.md). Runner-ul rulează
+sub un utilizator propriu, **fără** acces la Docker, și pornește doar workflow-uri programate
+sau manuale, niciodată codul unei cereri de modificare.
+
+## Domeniul și Cloudflare
+
+- `undeseducbaniinostri.ro`: înregistrare A (și AAAA) către server.
+- Vechiul `undesaducbaniinostri.ro` rămâne o redirecționare 301 către domeniul nou.
+- Cu proxy-ul Cloudflare activ: SSL „Full (strict)”, „Always Use HTTPS”, iar pentru Ban
+  `ASSISTANT_IP_HEADER=cf-connecting-ip` (doar dacă serverul primește trafic numai prin
+  Cloudflare).
+
+## Copii de siguranță
+
+Site-ul nu ține date care nu se pot reface: codul și instantaneele de date sunt în Git, imaginea
+în registry. Pe server se pierd doar setările Dokploy și contoarele asistentului; exportă
+setările Dokploy după fiecare schimbare.

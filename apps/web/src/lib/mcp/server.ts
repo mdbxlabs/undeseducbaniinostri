@@ -19,7 +19,7 @@ const json = (value: unknown) => ({
 })
 
 export function createMcpServer() {
-  const server = new McpServer({ name: 'undeseducbaniinostri', version: '0.1.0' })
+  const server = new McpServer({ name: 'undeseducbaniinostri', version: '1.0.0-pre' })
 
   server.registerTool(
     'list_datasets',

@@ -1,5 +1,36 @@
 # Istoricul versiunilor
 
+## 1.0.0-pre (17.12.2026): pre-lansare, cod public
+
+Depozit nou, `undeseducbaniinostri`, cu numele corect, și domeniul `undeseducbaniinostri.ro`.
+Cifrele rămân „Previzualizare” până la verificarea surselor de către un om.
+
+### Pagini și date noi
+
+- Drumuri: contractele CNAIR pentru autostrăzi și drumuri expres din TED (2008–2023), pe ani,
+  câștigători și oferte unice.
+- Mobilitate: kilometri de autostradă pe regiuni, decese rutiere, autoturisme; prețul
+  carburanților din Buletinul petrolier al UE, cu un calculator anual exact.
+- Știri: titlurile din nouă redacții, pe teme, puse lângă paginile cu date.
+- Comparații cu oricare dintre cele 27 de țări ale UE (până la trei alese de tine) și profil
+  radar al localității față de localitățile similare.
+- Pagina principală și paginile de secțiune refăcute: hărți și atlase, întrebări cu răspuns
+  în date, cuprins pe fiecare pagină.
+- „Semnalează…” pe fiecare grafic și tabel.
+
+### Cum e făcut
+
+- Componente Base UI peste tot (butoane, câmpuri, meniu mobil).
+- Publicarea datelor după risc: verde direct, risc cu PR și `/aproba`, blocat cu problemă;
+  paznicul deschide o problemă când o sursă nu se mai actualizează.
+- Imaginea Docker se construiește pe GitHub și se publică în GitHub Container Registry;
+  serverul doar o descarcă.
+- Ban: limite pe zi păstrate după repornire, adresa clientului luată de la proxy, IPv6 pe /64.
+
+### Licență
+
+- AGPL-3.0-or-later în loc de GPL-3.0, plus `COMMERCIAL.md`.
+
 ## 0.9.0-beta.1 (11.12.2026): prima versiune pre-stabilă
 
 Tot ce e în site e construit din surse oficiale, dar **nicio sursă nu e încă verificată de un
