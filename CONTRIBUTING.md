@@ -45,6 +45,9 @@ Testele cu baza de date rulează când `TEST_DATABASE_URL` e setată.
 2. Un PR = o schimbare. Completezi șablonul: ce verifici, ce nu ai verificat.
 3. Verificările din CI trebuie să fie verzi. Integrarea se face cu „squash”.
 4. Mesajele de commit sunt scurte și în română: `feat(localitati): ...`, `fix: ...`, `docs: ...`.
+5. Titlul PR-ului devine commit-ul de pe `main` (squash), deci urmează același format.
+6. Ramura se șterge după integrare. Nu se lucrează direct pe `main`: doar publicarea automată
+   a datelor (GitHub Actions) scrie acolo.
 
 ## Securitate
 

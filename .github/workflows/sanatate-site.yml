@@ -1,0 +1,61 @@
+name: Sănătatea site-ului
+
+# Verifică din afară, la fiecare 30 de minute, că producția răspunde: /api/health, câteva pagini,
+# header-ele de securitate și redirecționarea domeniului vechi. Un eșec oprește jobul, iar GitHub
+# trimite notificarea. Nu folosește secrete și nu rulează niciodată pe serverul nostru.
+on:
+  schedule:
+    - cron: "11,41 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sanatate-site
+  cancel-in-progress: true
+
+jobs:
+  verifica:
+    name: Verifică producția
+    if: github.repository == 'mdbxlabs/undeseducbaniinostri'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      SITE: https://undeseducbaniinostri.ro
+      DOMENIU_VECHI: https://undesaducbaniinostri.ro
+    steps:
+      - name: Verifică paginile, header-ele și redirecționarea
+        shell: bash
+        run: |
+          set -uo pipefail
+          esec=0
+          raport="$GITHUB_STEP_SUMMARY"
+          {
+            echo "## Sănătatea site-ului"
+            echo
+            echo "| Verificare | Rezultat |"
+            echo "| --- | --- |"
+          } >> "$raport"
+          rand() { echo "| $1 | $2 |" >> "$raport"; }
+
+          corp=$(curl -fsS --max-time 20 "$SITE/api/health" || true)
+          if echo "$corp" | grep -q '"ok":true'; then rand "/api/health" "ok"; else rand "/api/health" "**eșec**"; esec=1; fi
+
+          for p in / /bani /politica /alegeri /localitati /credite /sitemap.xml; do
+            cod=$(curl -sS -o /dev/null -w '%{http_code}' --max-time 30 "$SITE$p" || echo 000)
+            if [ "$cod" = 200 ]; then rand "$p" "200"; else rand "$p" "**$cod**"; esec=1; fi
+          done
+
+          antet=$(curl -sS -D - -o /dev/null --max-time 20 "$SITE/" | tr -d '\r' | tr '[:upper:]' '[:lower:]')
+          for h in x-content-type-options referrer-policy permissions-policy content-security-policy strict-transport-security; do
+            if echo "$antet" | grep -q "^$h:"; then rand "header $h" "prezent"; else rand "header $h" "**lipsește**"; esec=1; fi
+          done
+
+          r=$(curl -sS -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 20 "$DOMENIU_VECHI/" || echo "000")
+          case "$r" in
+            "301 https://undeseducbaniinostri.ro"*) rand "domeniul vechi" "301" ;;
+            *) rand "domeniul vechi" "**$r**"; esec=1 ;;
+          esac
+
+          exit "$esec"
