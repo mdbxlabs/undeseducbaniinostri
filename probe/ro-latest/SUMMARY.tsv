@@ -1,7 +1,8 @@
-cdep-radacina	200	71347	text/html; charset=UTF-8	
-cdep-deputati-2024	404	196	text/html; charset=iso-8859-1	
-cdep-grupuri-2024	404	196	text/html; charset=iso-8859-1	
-cdep-structura-2024	404	196	text/html; charset=iso-8859-1	
-cdep-voturi-lista	404	196	text/html; charset=iso-8859-1	
-cdep-date-deschise	404	196	text/html; charset=iso-8859-1	
-datagov-camera	200	82190	application/json;charset=utf-8	
+cdep-deputati	200	153004	text/html; charset=UTF-8	
+cdep-deputati-litera	200	40059	text/html; charset=UTF-8	
+cdep-grupuri	200	39470	text/html; charset=UTF-8	
+cdep-grup-0	200	41166	text/html; charset=UTF-8	
+cdep-grup-1	200	60842	text/html; charset=UTF-8	
+cdep-deputat-fisa	200	45222	text/html; charset=UTF-8	
+cdep-voturi-data	200	46407	text/html; charset=UTF-8	
+cdep-robots	200	37	text/plain	

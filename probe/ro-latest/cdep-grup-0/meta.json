@@ -1,0 +1,24 @@
+{
+  "id": "cdep-grup-0",
+  "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.gp?cam=2&leg=2024&idl=1&idg=0",
+  "method": "GET",
+  "status": 200,
+  "final_url": "https://www.cdep.ro/ords/pls/parlam/structura2015.gp?cam=2&leg=2024&idl=1&idg=0",
+  "headers": {
+    "date": "Fri, 18 Dec 2026 14:29:46 GMT",
+    "referrer-policy": "origin",
+    "x-content-type-options": "nosniff",
+    "strict-transport-security": "max-age=63072000; preload; includeSubDomains",
+    "x-oracle-dms-ecid": "006Oi_MyslLBx0GqywYfMG00BnNi00BCgR",
+    "x-oracle-dms-rid": "0:1",
+    "x-ords_debug": "false",
+    "x-xss-protection": "1; mode=block",
+    "x-frame-options": "SAMEORIGIN",
+    "keep-alive": "timeout=5, max=97",
+    "connection": "Keep-Alive",
+    "content-type": "text/html; charset=UTF-8",
+    "content-length": "41166"
+  },
+  "bytes": 41166,
+  "sha256": "2cb1913cfc541b49aac239575fcdb39f4b8161efabc3d8df83a239c89aed24fe"
+}
