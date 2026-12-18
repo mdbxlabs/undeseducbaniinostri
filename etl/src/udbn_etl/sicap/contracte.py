@@ -51,7 +51,11 @@ COLOANE = {
     "castigator": "ofertant castigator",
     "cui_castigator": "cui ofertant castigator",
 }
-RESURSA_RE = re.compile(r"^\s*contracte\s+t\s*(iv|i{1,3}|[1-4])\b", re.I)
+# „Contracte TIII 2026”, „Contracte T IV 2025”, „Contracte publicate T I 2024”,
+# „Raport Contracte publicate T II 2024”, „Contracte T IV”.
+RESURSA_RE = re.compile(
+    r"^\s*(?:raport\s+)?contracte\s+(?:publicate\s+)?t\s*(iv|i{1,3}|[1-4])\b", re.I
+)
 TRIMESTRE = {"i": 1, "ii": 2, "iii": 3, "iv": 4, "1": 1, "2": 2, "3": 3, "4": 4}
 MASURI = {
     "fara acord cadru": "contract",
@@ -71,9 +75,18 @@ def norm(text: object) -> str:
     return re.sub(r"\s+", " ", t).strip()
 
 
+def text(raw: object) -> str:
+    """Celula ca text. Un număr întreg citit ca float (4453144.0) devine „4453144”."""
+    if raw is None:
+        return ""
+    if isinstance(raw, float) and raw.is_integer():
+        return str(int(raw))
+    return str(raw).strip()
+
+
 def cui(raw: object) -> str | None:
     """„RO 13588469” → „13588469”; altceva decât cifre → None."""
-    t = re.sub(r"^\s*ro\s*", "", str(raw or ""), flags=re.I).strip()
+    t = re.sub(r"^\s*ro\s*", "", text(raw), flags=re.I).strip()
     return t if re.fullmatch(r"\d{2,10}", t) else None
 
 
@@ -144,13 +157,7 @@ class Agregat:
         if ca is None or m is None or d is None:
             self.respinse += 1
             return
-        cheie = (
-            str(r["anunt"] or "").strip(),
-            str(r["lot"] or "").strip(),
-            str(r["numar_contract"] or "").strip(),
-            m,
-            ca,
-        )
+        cheie = (text(r["anunt"]), text(r["lot"]), text(r["numar_contract"]), m, ca)
         c = self.contracte.get(cheie)
         if c is None:
             c = Contract(
@@ -173,12 +180,18 @@ class Agregat:
 
 
 def citeste(content: bytes, agregat: Agregat) -> int:
-    """Adaugă rândurile unui fișier „Contracte” la agregat; întoarce numărul de rânduri."""
-    import openpyxl
+    """Adaugă rândurile unui fișier „Contracte” la agregat; întoarce numărul de rânduri.
 
-    wb = openpyxl.load_workbook(io.BytesIO(content), read_only=True, data_only=True)
-    ws = wb.worksheets[0]
-    rows = ws.iter_rows(values_only=True)
+    Fișierele vin în trei formate (xlsx, xls în 2024, ods în T2 2026); calamine le citește pe
+    toate, după conținut, nu după extensia din nume.
+    """
+    import python_calamine
+
+    try:
+        wb = python_calamine.CalamineWorkbook.from_filelike(io.BytesIO(content))
+        rows = iter(wb.get_sheet_by_index(0).to_python())
+    except Exception as exc:  # format necunoscut sau fișier stricat
+        raise SicapFormatError(f"fișierul nu se poate citi: {exc}") from exc
     antet = [norm(c) for c in next(rows, ())]
     idx: dict[str, int] = {}
     for cheie, nume in COLOANE.items():
@@ -189,10 +202,14 @@ def citeste(content: bytes, agregat: Agregat) -> int:
     for row in rows:
         if not row or all(c is None for c in row):
             continue
-        agregat.rand({k: row[i] if i < len(row) else None for k, i in idx.items()})
+        agregat.rand({k: _gol(row[i]) if i < len(row) else None for k, i in idx.items()})
         n += 1
-    wb.close()
     return n
+
+
+def _gol(v: object) -> object:
+    """Calamine întoarce „” pentru celulele goale; aici înseamnă lipsă, nu text."""
+    return None if v == "" else v
 
 
 def _suma(cs: list[Contract]) -> dict:
@@ -204,7 +221,13 @@ def _suma(cs: list[Contract]) -> dict:
     }
 
 
-def instantaneu(agregat: Agregat, fisiere: list[dict], fetched_at: str, de_la: str) -> dict:
+def instantaneu(
+    agregat: Agregat,
+    fisiere: list[dict],
+    fetched_at: str,
+    de_la: str,
+    lipsa: list[dict] | None = None,
+) -> dict:
     """Agregatele pentru site. Doar contractele cu data de la `de_la` (AAAA-LL-ZZ) încolo."""
     cs = [c for c in agregat.contracte.values() if c.data >= de_la]
     vechi = len(agregat.contracte) - len(cs)
@@ -265,6 +288,7 @@ def instantaneu(agregat: Agregat, fisiere: list[dict], fetched_at: str, de_la: s
         "measure": "valoarea atribuită (RON) declarată în SEAP; TVA nespecificat în machetă",
         "since": de_la,
         "files": fisiere,
+        "missingFiles": lipsa or [],
         "rows": agregat.randuri,
         "repeatedRows": agregat.repetate,
         "rejectedRows": agregat.respinse,
