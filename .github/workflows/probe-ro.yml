@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: date-branch
+  group: ${{ github.workflow }}
   cancel-in-progress: false
 
 jobs:
