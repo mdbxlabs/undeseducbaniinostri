@@ -65,6 +65,12 @@ MASURI = {
     "cu acord cadru": "acord-cadru",
 }
 TOP = 500
+# Un singur lot peste acest prag e aproape sigur o greșeală de introducere în SEAP (cel mai mare
+# contract real din date are 6,6 miliarde de lei; ROMATSA a declarat un lot de 125,9 miliarde).
+# Valoarea nu se corectează și nu se șterge: rămâne în lista `improbable`, în afara totalurilor.
+PRAG_IMPROBABIL = Decimal(20_000_000_000)
+# Exporturile vechi se opresc la limita formatului xls; fișierul e atunci incomplet.
+RANDURI_TRUNCHIERE = (64999, 65535)
 
 
 class SicapFormatError(ValueError):
@@ -232,8 +238,14 @@ def instantaneu(
     lipsa: list[dict] | None = None,
 ) -> dict:
     """Agregatele pentru site. Doar contractele cu data de la `de_la` (AAAA-LL-ZZ) încolo."""
-    cs = [c for c in agregat.contracte.values() if c.data >= de_la]
-    vechi = len(agregat.contracte) - len(cs)
+    toate = [c for c in agregat.contracte.values() if c.data >= de_la]
+    vechi = len(agregat.contracte) - len(toate)
+    improbabile = sorted(
+        (c for c in toate if c.valoare is not None and c.valoare > PRAG_IMPROBABIL),
+        key=lambda c: c.valoare,  # type: ignore[arg-type, return-value]
+        reverse=True,
+    )
+    cs = [c for c in toate if not (c.valoare is not None and c.valoare > PRAG_IMPROBABIL)]
 
     pe_trimestru: dict[str, dict[str, dict[str, list[Contract]]]] = defaultdict(
         lambda: defaultdict(lambda: defaultdict(list))
@@ -292,6 +304,7 @@ def instantaneu(
         "since": de_la,
         "files": fisiere,
         "missingFiles": lipsa or [],
+        "truncatedFiles": [f for f in fisiere if f.get("rows") in RANDURI_TRUNCHIERE],
         "rows": agregat.randuri,
         "repeatedRows": agregat.repetate,
         "rejectedRows": agregat.respinse,
@@ -308,6 +321,19 @@ def instantaneu(
         "authorityCount": len(autoritati),
         "winners": lista(castigatori, nume_cast, asociere),
         "winnerCount": len(castigatori),
+        "implausibleThreshold": str(PRAG_IMPROBABIL),
+        "implausible": [
+            {
+                "autoritate": c.autoritate,
+                "numeAutoritate": c.nume_autoritate,
+                "masura": c.masura,
+                "data": c.data,
+                "anunt": c.anunt,
+                "cpv": c.cpv,
+                "valoare": str(c.valoare),
+            }
+            for c in improbabile
+        ],
         "largest": [
             {
                 "autoritate": c.autoritate,
