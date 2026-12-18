@@ -52,6 +52,7 @@ import { Route as ApiAsistentRouteImport } from './routes/api/asistent'
 import { Route as ApiHealthRouteImport } from './routes/api/health'
 import { Route as ApiMcpRouteImport } from './routes/api/mcp'
 import { Route as ApiSurseRouteImport } from './routes/api/surse'
+import { Route as DataDrumuriDotjsonRouteImport } from './routes/data.drumuri[.]json'
 import { Route as FirmeCuiRouteImport } from './routes/firme/$cui'
 import { Route as InstitutiiIndexRouteImport } from './routes/institutii/index'
 import { Route as InstitutiiCuiRouteImport } from './routes/institutii/$cui'
@@ -274,6 +275,11 @@ const ApiSurseRoute = ApiSurseRouteImport.update({
   path: '/api/surse',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DataDrumuriDotjsonRoute = DataDrumuriDotjsonRouteImport.update({
+  id: '/data/drumuri.json',
+  path: '/data/drumuri.json',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FirmeCuiRoute = FirmeCuiRouteImport.update({
   id: '/firme/$cui',
   path: '/firme/$cui',
@@ -349,6 +355,7 @@ export interface FileRoutesByFullPath {
   '/api/health': typeof ApiHealthRoute
   '/api/mcp': typeof ApiMcpRoute
   '/api/surse': typeof ApiSurseRoute
+  '/data/drumuri.json': typeof DataDrumuriDotjsonRoute
   '/firme/$cui': typeof FirmeCuiRoute
   '/institutii/$cui': typeof InstitutiiCuiRoute
   '/localitati/$id': typeof LocalitatiIdRoute
@@ -400,6 +407,7 @@ export interface FileRoutesByTo {
   '/api/health': typeof ApiHealthRoute
   '/api/mcp': typeof ApiMcpRoute
   '/api/surse': typeof ApiSurseRoute
+  '/data/drumuri.json': typeof DataDrumuriDotjsonRoute
   '/firme/$cui': typeof FirmeCuiRoute
   '/institutii/$cui': typeof InstitutiiCuiRoute
   '/localitati/$id': typeof LocalitatiIdRoute
@@ -452,6 +460,7 @@ export interface FileRoutesById {
   '/api/health': typeof ApiHealthRoute
   '/api/mcp': typeof ApiMcpRoute
   '/api/surse': typeof ApiSurseRoute
+  '/data/drumuri.json': typeof DataDrumuriDotjsonRoute
   '/firme/$cui': typeof FirmeCuiRoute
   '/institutii/$cui': typeof InstitutiiCuiRoute
   '/localitati/$id': typeof LocalitatiIdRoute
@@ -505,6 +514,7 @@ export interface FileRouteTypes {
     | '/api/health'
     | '/api/mcp'
     | '/api/surse'
+    | '/data/drumuri.json'
     | '/firme/$cui'
     | '/institutii/$cui'
     | '/localitati/$id'
@@ -556,6 +566,7 @@ export interface FileRouteTypes {
     | '/api/health'
     | '/api/mcp'
     | '/api/surse'
+    | '/data/drumuri.json'
     | '/firme/$cui'
     | '/institutii/$cui'
     | '/localitati/$id'
@@ -607,6 +618,7 @@ export interface FileRouteTypes {
     | '/api/health'
     | '/api/mcp'
     | '/api/surse'
+    | '/data/drumuri.json'
     | '/firme/$cui'
     | '/institutii/$cui'
     | '/localitati/$id'
@@ -659,6 +671,7 @@ export interface RootRouteChildren {
   ApiHealthRoute: typeof ApiHealthRoute
   ApiMcpRoute: typeof ApiMcpRoute
   ApiSurseRoute: typeof ApiSurseRoute
+  DataDrumuriDotjsonRoute: typeof DataDrumuriDotjsonRoute
   FirmeCuiRoute: typeof FirmeCuiRoute
   InstitutiiCuiRoute: typeof InstitutiiCuiRoute
   LocalitatiIdRoute: typeof LocalitatiIdRoute
@@ -970,6 +983,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiSurseRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/data/drumuri.json': {
+      id: '/data/drumuri.json'
+      path: '/data/drumuri.json'
+      fullPath: '/data/drumuri.json'
+      preLoaderRoute: typeof DataDrumuriDotjsonRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/firme/$cui': {
       id: '/firme/$cui'
       path: '/firme/$cui'
@@ -1059,6 +1079,7 @@ const rootRouteChildren: RootRouteChildren = {
   ApiHealthRoute: ApiHealthRoute,
   ApiMcpRoute: ApiMcpRoute,
   ApiSurseRoute: ApiSurseRoute,
+  DataDrumuriDotjsonRoute: DataDrumuriDotjsonRoute,
   FirmeCuiRoute: FirmeCuiRoute,
   InstitutiiCuiRoute: InstitutiiCuiRoute,
   LocalitatiIdRoute: LocalitatiIdRoute,
