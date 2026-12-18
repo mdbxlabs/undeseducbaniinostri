@@ -1,0 +1,285 @@
+{
+  "source_id": "ue-coeziune",
+  "licenta": "CC0 1.0 (domeniu public, Comisia Europeană)",
+  "url_sursa": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+  "samanta": 20261218,
+  "instantaneu_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+  "instantaneu_fetched_at": "2026-12-18T08:42:03.389010+00:00",
+  "probe": [
+    {
+      "eticheta": "$.rows[#25].total_eligible_expenditure",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "4688532000.49",
+      "oficial": "4688532000.49",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#101].total_amount",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "279500586.00",
+      "oficial": "279500586.00",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#97].total_eligible_expenditure",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "240515347.23",
+      "oficial": "240515347.23",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#55].total_amount",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "8170042766.20",
+      "oficial": "8170042766.20",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#140].total_eligible_expenditure",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "187440496.97",
+      "oficial": "187440496.97",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#142].total_amount",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "547797232.00",
+      "oficial": "547797232.00",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#104].total_eligible_expenditure",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "2467608046.65",
+      "oficial": "2467608046.65",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#88].eu_amount",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "134202007.00",
+      "oficial": "134202007.00",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#144].eu_amount",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "243139437.00",
+      "oficial": "243139437.00",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#35].eu_amount",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "1061534677.00",
+      "oficial": "1061534677.00",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#68].total_amount",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "50890484.00",
+      "oficial": "50890484.00",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#38].total_eligible_expenditure",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "2658603692.63",
+      "oficial": "2658603692.63",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#72].total_amount",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "5289510493.00",
+      "oficial": "5289510493.00",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#122].total_eligible_expenditure",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "6129589479.15",
+      "oficial": "6129589479.15",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#139].total_amount",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "3467673490.00",
+      "oficial": "3467673490.00",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#26].eu_amount",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "27199968",
+      "oficial": "27199968",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#40].total_eligible_expenditure",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "12595599474.65",
+      "oficial": "12595599474.65",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#2].total_amount",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "2574672437.00",
+      "oficial": "2574672437.00",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#84].eu_amount",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "63432222",
+      "oficial": "63432222",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#130].eu_amount",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "1155859177.00",
+      "oficial": "1155859177.00",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#92].total_amount",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "2024973552.60",
+      "oficial": "2024973552.60",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#49].eu_amount",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "17221622830.16",
+      "oficial": "17221622830.16",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#101].total_eligible_expenditure",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "411543541.00",
+      "oficial": "411543541.00",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#119].total_eligible_expenditure",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "10567416764.01",
+      "oficial": "10567416764.01",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#143].total_eligible_expenditure",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "6861912662.37",
+      "oficial": "6861912662.37",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#145].total_eligible_expenditure",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "10628648899.10",
+      "oficial": "10628648899.10",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#126].total_eligible_expenditure",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "1902531453.01",
+      "oficial": "1902531453.01",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#146].eu_amount",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "4706209003.00",
+      "oficial": "4706209003.00",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#29].eu_amount",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "12288205012.00",
+      "oficial": "12288205012.00",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[#13].total_eligible_expenditure",
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "pe_site": "2084021282.74",
+      "oficial": "2084021282.74",
+      "stare": "identic",
+      "fetch_sha256": "0c9df628f0619ee94c57853c266c32fe2bf3b354d4e3c5dfa67b3287eb6333b7",
+      "detaliu": null
+    }
+  ],
+  "temei": "CC0 1.0 (domeniu public, Comisia Europeană)",
+  "nivel": "verde",
+  "motive": [
+    "30 celule identice cu sursa oficială"
+  ]
+}
