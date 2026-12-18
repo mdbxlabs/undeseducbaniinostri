@@ -1,0 +1,21 @@
+# data.gov.ro: achizițiile directe SICAP și firmele ONRC (seturi, resurse, formate).
+
+[[probe]]
+id = "dg-achizitii-directe-cautare"
+url = "https://data.gov.ro/api/3/action/package_search?q=achizitii+directe&rows=20"
+
+[[probe]]
+id = "dg-achizitii-publice-2026"
+url = "https://data.gov.ro/api/3/action/package_show?id=achizitii-publice-2026"
+
+[[probe]]
+id = "dg-onrc-cautare"
+url = "https://data.gov.ro/api/3/action/package_search?q=onrc&rows=20"
+
+[[probe]]
+id = "dg-firme-cautare"
+url = "https://data.gov.ro/api/3/action/package_search?q=firme+registrul+comertului&rows=20"
+
+[[probe]]
+id = "dg-organizatii"
+url = "https://data.gov.ro/api/3/action/organization_list"
