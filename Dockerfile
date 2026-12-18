@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # Imaginea site-ului: Node 22, server Nitro autonom (.output), utilizator fără privilegii.
 
-FROM node:22-slim AS build
+FROM node:25-slim AS build
 WORKDIR /app
 RUN corepack enable
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
@@ -19,7 +19,7 @@ ENV VITE_PREVIEW=$VITE_PREVIEW \
     VITE_DONATE_URL=$VITE_DONATE_URL
 RUN pnpm --filter @udbn/web build
 
-FROM node:22-slim AS runtime
+FROM node:25-slim AS runtime
 ENV NODE_ENV=production \
     PORT=3000 \
     HOST=0.0.0.0 \
