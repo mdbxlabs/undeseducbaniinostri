@@ -492,7 +492,7 @@
       "id": "cdep-voturi",
       "domain": "parlament",
       "phase": 3,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Camera Deputaților",
       "name": {
         "ro": "Voturile electronice ale deputaților",
@@ -511,7 +511,8 @@
       "format": ["html"],
       "license": "de verificat",
       "frequency": "săptămânal",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
     },
     {
       "id": "ani-declaratii",
