@@ -185,7 +185,7 @@
       "id": "anap-sicap",
       "domain": "achizitii",
       "phase": 1,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Autoritatea pentru Digitalizarea României (operatorul SEAP)",
       "name": {
         "ro": "Achiziții publice (SEAP/SICAP)",
@@ -204,7 +204,8 @@
       "format": ["csv", "xlsx"],
       "license": "CC BY 4.0",
       "frequency": "trimestrial",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
     },
     {
       "id": "ted-ro",

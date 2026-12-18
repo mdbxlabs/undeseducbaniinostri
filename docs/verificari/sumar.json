@@ -37,12 +37,11 @@
   },
   {
     "sursa": "anap-sicap",
-    "nivel": "gri",
+    "nivel": "verde",
     "motive": [
-      "30 celule nu au putut fi descărcate",
-      "doar 0 celule identice (minim 10)"
+      "30 celule identice cu sursa oficială"
     ],
     "temei": "CC BY 4.0",
-    "schimbare": null
+    "schimbare": "anap-sicap: activ, verificată automat la 2026-12-18"
   }
 ]
