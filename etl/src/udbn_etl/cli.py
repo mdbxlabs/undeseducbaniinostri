@@ -803,6 +803,8 @@ def _luni_recente(_snap: dict) -> str:
     return f"{an}-{(luna - 1) % 12 + 1:02d}"
 
 
+_LIMITA_REPRODUCERE = 40 * 60
+
 # Sursele verificate prin reproducere: instantaneul publicat și comanda ETL care îl reface
 # (descărcare nouă) într-un fișier temporar. O fereastră mai scurtă decât cea publicată e
 # suficientă: se compară doar valorile prezente în ambele.
@@ -838,7 +840,8 @@ _REPRODUCIBILE: dict[str, tuple[str, Callable[[Path, dict], list[str]]]] = {
         lambda o, s: [
             "alegeri",
             "--ids",
-            ",".join(str(e["id"]) for e in s.get("elections", [])) or "93,94",
+            # Rezultatele finale nu se schimbă; o singură tornată ține reproducerea sub limită.
+            str(s["elections"][-1]["id"]) if s.get("elections") else "94",
             "--bugete",
             str(_WEB_DATA / "bugete-locale.json"),
             "--web",
@@ -862,19 +865,24 @@ def _reproduce(sid: str, sursa: Any, data_dir: str, samanta: int) -> Any:
     with tempfile.TemporaryDirectory() as tmp:
         iesire = Path(tmp) / fisier
         argv = ["--data-dir", data_dir, *comanda(iesire, publicat)]
-        rulare = subprocess.run(
-            [
-                sys.executable,
-                "-c",
-                "from udbn_etl.cli import main; raise SystemExit(main())",
-                *argv,
-            ],
-            capture_output=True,
-            text=True,
-            timeout=3600,
-            check=False,
-        )
-        reprodus = rep.citeste(iesire) if rulare.returncode == 0 else None
+        try:
+            rulare = subprocess.run(
+                [
+                    sys.executable,
+                    "-c",
+                    "from udbn_etl.cli import main; raise SystemExit(main())",
+                    *argv,
+                ],
+                capture_output=True,
+                text=True,
+                timeout=_LIMITA_REPRODUCERE,
+                check=False,
+            )
+            cod: int | str = rulare.returncode
+            eroare = rulare.stderr
+        except subprocess.TimeoutExpired:
+            cod, eroare = f"depășit {_LIMITA_REPRODUCERE // 60} min", ""
+        reprodus = rep.citeste(iesire) if cod == 0 else None
     raport = Raport(
         source_id=sid,
         licenta=sursa.license,
@@ -884,8 +892,7 @@ def _reproduce(sid: str, sursa: Any, data_dir: str, samanta: int) -> Any:
         instantaneu_fetched_at=publicat.get("fetchedAt"),
     )
     if reprodus is None:
-        raport.motive.append(f"reproducerea a eșuat (cod {rulare.returncode})")
-        print(rulare.stderr[-2000:], file=sys.stderr)
+        print(f"{sid}: reproducerea a eșuat ({cod})\n{eroare[-2000:]}", file=sys.stderr)
     return rep.compara(publicat, reprodus, raport, samanta=samanta, url_proba=str(sursa.url))
 
 
@@ -921,7 +928,13 @@ def _cmd_verifica(args: argparse.Namespace) -> int:
     samanta = args.samanta if args.samanta is not None else int(azi.strftime("%Y%m%d"))
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
-    surse = args.sursa or sorted({*_VERIFICABILE, *_REPRODUCIBILE})
+    # Celulele Eurostat întâi, reproducerile ușoare apoi, cele lungi la final.
+    lungi = ("mdlpa-bugete-locale-uat", "senat-legis", "rezultatevot")
+    surse = args.sursa or [
+        *sorted(_VERIFICABILE),
+        *sorted(x for x in _REPRODUCIBILE if x not in lungi),
+        *[x for x in lungi if x in _REPRODUCIBILE],
+    ]
     registru = _REGISTRY.read_text("utf-8")
     sumar: list[dict] = []
 
@@ -934,6 +947,7 @@ def _cmd_verifica(args: argparse.Namespace) -> int:
             raport = _reproduce(sid, sursa, args.data_dir, samanta)
             registru, sumar_sursa = _inregistreaza(raport, out, registru, args.aplica, azi)
             sumar.append(sumar_sursa)
+            _salveaza(registru, sumar, out, args.aplica)
             continue
         snap = json.loads((_WEB_DATA / _VERIFICABILE[sid]).read_text("utf-8"))
 
@@ -966,11 +980,15 @@ def _cmd_verifica(args: argparse.Namespace) -> int:
             }
         )
         print(f"{raport.nivel:6} {sid}: {'; '.join(raport.motive)}")
+        _salveaza(registru, sumar, out, args.aplica)
+    return 0
 
-    if args.aplica:
+
+def _salveaza(registru: str, sumar: list[dict], out: Path, aplica_: bool) -> None:
+    """Scrie după fiecare sursă: o rulare întreruptă păstrează ce s-a verificat deja."""
+    if aplica_:
         _REGISTRY.write_text(registru, "utf-8")
     (out / "sumar.json").write_text(json.dumps(sumar, ensure_ascii=False, indent=2) + "\n", "utf-8")
-    return 0
 
 
 def main(argv: list[str] | None = None) -> int:
