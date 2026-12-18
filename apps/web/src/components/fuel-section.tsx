@@ -4,6 +4,7 @@ import { formatDecimal } from '../lib/decimal'
 import {
   annualCost,
   annualLiters,
+  CHART_FROM,
   eurPerLiter,
   firstWeekOfMonth,
   fuelQuery,
@@ -40,7 +41,7 @@ export function FuelSection() {
   const { data } = useSuspenseQuery(fuelQuery)
   const locale = getLocale()
   const latest = data ? latestRo(data.weeks) : undefined
-  const months = useMemo(() => (data ? firstWeekOfMonth(data.weeks, '2008-01-01') : []), [data])
+  const months = useMemo(() => (data ? firstWeekOfMonth(data.weeks, CHART_FROM) : []), [data])
   const leiPetrol =
     latest?.roPetrol && latest.roRate ? leiPerLiter(latest.roPetrol, latest.roRate) : null
   const leiDiesel =

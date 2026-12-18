@@ -3,14 +3,14 @@ import { FuelSection } from '../components/fuel-section'
 import { RoadRegionsSection } from '../components/road-regions-section'
 import { ThemePage, themeTitle } from '../components/theme-page'
 import { fuelQuery } from '../lib/fuel'
-import { indicatorsQuery } from '../lib/indicators'
+import { themeIndicatorsQuery } from '../lib/indicators'
 import { roadRegionsQuery } from '../lib/road-regions'
 import { m } from '../paraglide/messages.js'
 
 export const Route = createFileRoute('/mobilitate')({
   loader: ({ context }) =>
     Promise.all([
-      context.queryClient.ensureQueryData(indicatorsQuery),
+      context.queryClient.ensureQueryData(themeIndicatorsQuery('mobilitate')),
       context.queryClient.ensureQueryData(fuelQuery),
       context.queryClient.ensureQueryData(roadRegionsQuery),
     ]),
