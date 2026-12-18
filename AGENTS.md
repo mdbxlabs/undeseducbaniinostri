@@ -38,7 +38,10 @@ Proiect: site civic despre banii publici și legile României. Citește
   HTTP cu `server.handlers`. Documentația inclusă: `node_modules/@tanstack/react-start/skills/`.
 - Table **v9**: `useTable` + `tableFeatures({...})`, nu `useReactTable`.
   Vezi `node_modules/@tanstack/react-table/skills/`.
-- Nu folosi TanStack DB (încă RC).
+- TanStack DB (`@tanstack/react-db`, încă release candidate, versiune fixată exact): doar pentru
+  interogări live în browser (căutare, filtre, sortări peste liste lungi), în `apps/web/src/lib/db/`
+  și în insule `ClientOnly`. Nu are SSR: conținutul și cifrele rămân redate pe server prin
+  `createServerFn`; nu se pun date publicate doar în colecții client. Se trece la 1.0 stabil când apare.
 
 ## Stil
 

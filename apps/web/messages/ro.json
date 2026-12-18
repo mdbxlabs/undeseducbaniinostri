@@ -1063,5 +1063,12 @@
   "cdep_ended_note": "Deputații din lista oficială a celor al căror mandat a încetat, cu grupul din care făceau parte și data încetării.",
   "cdep_col_until": "Până la",
   "cdep_source": "Listele oficiale ale Camerei Deputaților de pe cdep.ro: lista alfabetică a deputaților și pagina grupurilor parlamentare, descărcate automat, cu amprenta fiecărei pagini. Numărul de membri al fiecărui grup este cel afișat de Cameră.",
-  "cdep_limits": "Fără voturi nominale și fără activitatea deputaților. Componența se schimbă la înlocuiri și treceri între grupuri; cifrele sunt cele de la data descărcării. Textul „afiliat” de lângă unele grupuri este redat așa cum apare în listă."
+  "cdep_limits": "Fără voturi nominale și fără activitatea deputaților. Componența se schimbă la înlocuiri și treceri între grupuri; cifrele sunt cele de la data descărcării. Textul „afiliat” de lângă unele grupuri este redat așa cum apare în listă.",
+  "cdep_search_title": "Caută un deputat",
+  "cdep_search_label": "Nume sau județ",
+  "cdep_search_placeholder": "ex. Adomnicai, Suceava",
+  "cdep_filter_group": "Grup parlamentar",
+  "cdep_filter_all": "Toate grupurile",
+  "cdep_search_count": "{count} din {total} de deputați",
+  "cdep_search_more": "Încă {count} de rezultate: restrânge căutarea."
 }

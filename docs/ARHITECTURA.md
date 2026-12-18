@@ -33,7 +33,8 @@ packages/registry/sources.json ── citit de ETL (Pydantic) și de site (Zod)
 - **Postgres**: un singur sistem pentru date, hărți (PostGIS) și căutare semantică
   (pgvector) când vom avea legile.
 - **Python pentru ETL**: cele mai bune unelte pentru PDF, Excel și OCR în română.
-- **TanStack DB** nu este folosit încă: e în release candidate.
+- **TanStack DB** (release candidate, versiune fixată) pentru căutare și filtre live în browser,
+  în insule client; nu are SSR, deci conținutul și cifrele rămân redate pe server.
 
 ## Ce urmează
 

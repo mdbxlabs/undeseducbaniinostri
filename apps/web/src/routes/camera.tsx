@@ -1,7 +1,9 @@
 import { useSuspenseQuery } from '@tanstack/react-query'
-import { createFileRoute } from '@tanstack/react-router'
+import { ClientOnly, createFileRoute } from '@tanstack/react-router'
+import { DeputiesExplorer } from '../components/deputies-explorer'
 import { PreviewBanner, Shell, Unverified } from '../components/theme-page'
 import { cdepQuery } from '../lib/cdep'
+import { toRows } from '../lib/db/deputies'
 import { m } from '../paraglide/messages.js'
 
 export const Route = createFileRoute('/camera')({
@@ -79,6 +81,20 @@ function ChamberPage() {
             </tbody>
           </table>
         </div>
+      </section>
+
+      <section aria-labelledby="x-t" className="mt-14">
+        <h2 id="x-t" className="text-xl font-bold">
+          {m.cdep_search_title()}
+        </h2>
+        {/* TanStack DB nu are SSR: căutarea live apare după hidratare, iar lista de mai jos,
+            redată pe server, rămâne disponibilă fără JavaScript. */}
+        <ClientOnly fallback={null}>
+          <DeputiesExplorer
+            rows={toRows(data.groups.flatMap((g) => g.deputies))}
+            groups={data.groups.map((g) => ({ id: g.id, name: g.name }))}
+          />
+        </ClientOnly>
       </section>
 
       <section aria-labelledby="d-t" className="mt-14">
