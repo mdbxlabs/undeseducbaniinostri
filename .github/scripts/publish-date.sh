@@ -23,4 +23,12 @@ if git -C "$work" diff --cached --quiet; then
   exit 0
 fi
 git -C "$work" commit -q -m "$msg"
-git -C "$work" push origin date
+# Mai multe ETL-uri pot publica în același timp; fiecare scrie doar sub calea lui, deci
+# rebase-ul nu are conflicte. Se reîncearcă de câteva ori, cu pauză crescătoare.
+for i in 1 2 3 4 5; do
+  if git -C "$work" push -q origin date; then exit 0; fi
+  sleep $((i * 5))
+  git -C "$work" pull -q --rebase origin date
+done
+echo "::error::Nu am putut publica pe ramura date după 5 încercări." >&2
+exit 1
