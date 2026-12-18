@@ -50,6 +50,8 @@ jobs:
       # Chitanțele fiecărei celule descărcate (adresă, dată, SHA-256, licență) și răspunsurile brute
       # merg pe ramura `date`, ca la ETL-uri: hash-ul din raport duce la fișierul exact.
       - name: Publică chitanțele pe ramura date
+        # Și după o întrerupere: rezultatele scrise până atunci se publică.
+        if: ${{ !cancelled() }}
         env:
           RUN_ID: ${{ github.run_id }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -60,6 +62,7 @@ jobs:
           bash .github/scripts/publish-date.sh "$RUNNER_TEMP/chitante" "verificari/latest" "verificare $RUN_ID"
 
       - name: Rezumat
+        if: ${{ !cancelled() }}
         run: |
           {
             echo "## Verificarea surselor"
@@ -70,6 +73,7 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Publică registrul și rapoartele
+        if: ${{ !cancelled() }}
         env:
           RUN_ID: ${{ github.run_id }}
         run: |
@@ -90,6 +94,7 @@ jobs:
           exit 1
 
       - name: Probleme pentru gri și roșu
+        if: ${{ !cancelled() }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
