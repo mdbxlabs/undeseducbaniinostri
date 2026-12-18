@@ -29,6 +29,7 @@ on:
       - ETL TED anunțuri de atribuire
       - ETL contracte SICAP
       - ETL componența Camerei Deputaților
+      - ETL voturile Camerei Deputaților
       - Aprobă date
       - Verificarea surselor
     types: [completed]

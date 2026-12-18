@@ -29,7 +29,7 @@ jobs:
     name: Verifică sursele cu acces din România
     if: >-
       github.repository == 'mdbxlabs/undeseducbaniinostri' && github.ref == 'refs/heads/main' &&
-      (inputs.sursa == '' || inputs.sursa == 'anap-sicap' || inputs.sursa == 'cdep-componenta')
+      (inputs.sursa == '' || inputs.sursa == 'anap-sicap' || inputs.sursa == 'cdep-componenta' || inputs.sursa == 'cdep-voturi')
     runs-on: [self-hosted, ro]
     timeout-minutes: 120
     permissions:
@@ -43,7 +43,7 @@ jobs:
           uv sync --locked
           mkdir -p "$RUNNER_TEMP/ro"
           uv run udbn-etl --data-dir "$RUNNER_TEMP/ro/ledger" verifica \
-            --sursa anap-sicap --sursa cdep-componenta --out "$RUNNER_TEMP/ro/rapoarte"
+            --sursa anap-sicap --sursa cdep-componenta --sursa cdep-voturi --out "$RUNNER_TEMP/ro/rapoarte"
           # Fișierele mari nu intră pe ramura date; chitanțele păstrează hash-ul lor.
           find "$RUNNER_TEMP/ro" -type f \( -name '*.xlsx' -o -name '*.xls' -o -name '*.ods' \) -delete
       - name: Încarcă rezultatul
@@ -78,7 +78,7 @@ jobs:
           SURSA: ${{ inputs.sursa }}
         run: |
           uv sync --locked
-          args=(--fara anap-sicap --fara cdep-componenta)
+          args=(--fara anap-sicap --fara cdep-componenta --fara cdep-voturi)
           [ -n "$SURSA" ] && args+=(--sursa "$SURSA")
           uv run udbn-etl --data-dir "$RUNNER_TEMP/ledger" verifica "${args[@]}" \
             --out ../docs/verificari --aplica
