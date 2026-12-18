@@ -996,8 +996,12 @@ def _cmd_verifica(args: argparse.Namespace) -> int:
         *[x for x in lungi if x in _REPRODUCIBILE],
         "rezultatevot",
     ]
+    if args.fara:
+        surse = [x for x in surse if x not in args.fara]
     registru = _REGISTRY.read_text("utf-8")
     sumar: list[dict] = []
+    # Un sumar gol încă de la început: fără surse de verificat, rapoartele vechi nu rămân.
+    _salveaza(registru, sumar, out, False)
 
     for sid in surse:
         if sid == "rezultatevot":
@@ -1215,6 +1219,7 @@ def main(argv: list[str] | None = None) -> int:
 
     v = sub.add_parser("verifica", help="verificarea automată a surselor, cu punctaj")
     v.add_argument("--sursa", action="append", help="id-ul sursei (implicit: toate verificabile)")
+    v.add_argument("--fara", action="append", help="id de exclus din verificarea implicită")
     v.add_argument("--n", type=int, default=12, help="câte celule se compară pe sursă")
     v.add_argument("--samanta", type=int, help="sămânța eșantionului (implicit: data de azi)")
     v.add_argument("--out", required=True, help="dosarul rapoartelor")
