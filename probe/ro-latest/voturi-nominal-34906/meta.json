@@ -1,0 +1,24 @@
+{
+  "id": "voturi-nominal-34906",
+  "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34906&idl=1",
+  "method": "GET",
+  "status": 200,
+  "final_url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34906&idl=1",
+  "headers": {
+    "date": "Fri, 18 Dec 2026 17:13:26 GMT",
+    "referrer-policy": "origin",
+    "x-content-type-options": "nosniff",
+    "strict-transport-security": "max-age=63072000; preload; includeSubDomains",
+    "x-oracle-dms-ecid": "006OiiWL6SzBx0GqywV^6G00Dk2B00A_jf",
+    "x-oracle-dms-rid": "0:1",
+    "x-ords_debug": "false",
+    "x-xss-protection": "1; mode=block",
+    "x-frame-options": "SAMEORIGIN",
+    "keep-alive": "timeout=5, max=94",
+    "connection": "Keep-Alive",
+    "content-type": "text/html; charset=UTF-8",
+    "content-length": "150590"
+  },
+  "bytes": 150590,
+  "sha256": "f155070153698b922b833b0f7580da70f678cd1cd082bfe691735c06050e66fb"
+}

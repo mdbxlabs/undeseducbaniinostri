@@ -1,0 +1,24 @@
+{
+  "id": "voturi-xml-nominal-34907",
+  "url": "https://www.cdep.ro/ords/pls/steno/evot2015.xml?par1=2&par2=34907",
+  "method": "GET",
+  "status": 200,
+  "final_url": "https://www.cdep.ro/ords/pls/steno/evot2015.xml?par1=2&par2=34907",
+  "headers": {
+    "date": "Fri, 18 Dec 2026 17:13:27 GMT",
+    "referrer-policy": "origin",
+    "x-content-type-options": "nosniff",
+    "strict-transport-security": "max-age=63072000; preload; includeSubDomains",
+    "x-oracle-dms-ecid": "006OiiWMlL^Bx0GqywV^6G00Dk2B00A_jg",
+    "x-oracle-dms-rid": "0:1",
+    "x-ords_debug": "false",
+    "x-xss-protection": "1; mode=block",
+    "x-frame-options": "SAMEORIGIN",
+    "keep-alive": "timeout=5, max=93",
+    "connection": "Keep-Alive",
+    "content-type": "text/xml; charset=UTF-8",
+    "content-length": "63859"
+  },
+  "bytes": 63859,
+  "sha256": "9b50d2814a363cf399caccdd1fae610601fd3b0ea7b59ab3c0747afcf00ed5d5"
+}
