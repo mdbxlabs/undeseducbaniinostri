@@ -63,7 +63,7 @@
 </div>	 
  <div style="display:none"> 
 <!-- portal logout link -->
-	<a id="anf_logout_link" href="/anaf/extranet/EXECUTIEBUGETARA/Rapoarte_Forexe/!ut/p/a1/04_Sj9CPykssy0xPLMnMz0vMAfGjzOLdLTwMDC2DDbwMzPwtDBwDDJw8zPy8jQwsDIAKIoEKDHAARwPi9ONS4G5ESH-4fhReJSATwArwOLEgNzTCINNREQBLQVnx/dl5/d5/L3dDb1ZJQSEhL3dPb0JKTnNBLzRQeWhDQlVZV0JFIS8wLzQyNjgzL2xv/">Logout</a> 
+	<a id="anf_logout_link" href="/anaf/extranet/EXECUTIEBUGETARA/Rapoarte_Forexe/!ut/p/a1/04_Sj9CPykssy0xPLMnMz0vMAfGjzOLdLTwMDC2DDbwMzPwtDBwDDJw8zPy8jQwsDIAKIoEKDHAARwPi9ONS4G5ESH-4fhReJSATwArwOLEgNzTCINNREQBLQVnx/dl5/d5/L3dDb1ZJQSEhL3dPb0JKTnNBLzRQeWhDQlVZV0JFIS8wLzQyNzEwL2xv/">Logout</a> 
 </div>
  
 
@@ -143,7 +143,7 @@
 </div>	 
  <div style="display:none"> 
 <!-- portal logout link -->
-	<a id="anf_logout_link" href="/anaf/extranet/EXECUTIEBUGETARA/Rapoarte_Forexe/!ut/p/a1/04_Sj9CPykssy0xPLMnMz0vMAfGjzOLdLTwMDC2DDbwMzPwtDBwDDJw8zPy8jQwsDIAKIoEKDHAARwPi9ONS4G5ESH-4fhReJSATwArwOLEgNzTCINNREQBLQVnx/dl5/d5/L3dDb1ZJQSEhL3dPb0JKTnNBLzRQeWhDQlVZV0JFIS8wLzQyNjg0L2xv/">Logout</a> 
+	<a id="anf_logout_link" href="/anaf/extranet/EXECUTIEBUGETARA/Rapoarte_Forexe/!ut/p/a1/04_Sj9CPykssy0xPLMnMz0vMAfGjzOLdLTwMDC2DDbwMzPwtDBwDDJw8zPy8jQwsDIAKIoEKDHAARwPi9ONS4G5ESH-4fhReJSATwArwOLEgNzTCINNREQBLQVnx/dl5/d5/L3dDb1ZJQSEhL3dPb0JKTnNBLzRQeWhDQlVZV0JFIS8wLzQyNzExL2xv/">Logout</a> 
 </div>
  
 
@@ -411,7 +411,7 @@ function loadCIF(idSector,idJudet,den){
   
 
 
-<form method="POST" action='/anaf/extranet/EXECUTIEBUGETARA/Rapoarte_Forexe/!ut/p/a1/04_Sj9CPykssy0xPLMnMz0vMAfGjzOLdLTwMDC2DDbwMzPwtDBwDDJw8zPy8jQwsDIAKIoEKDHAARwPi9ONS4G5ESH-4fhReJSATwArwOLEgNzTCINNREQBLQVnx/dl5/d5/L2dBISEvZ0FBIS9nQSEh/pw/Z7_G8H019S0JO6PD0APPU139A00G3/act/id=0/658859260635/=/'>
+<form method="POST" action='/anaf/extranet/EXECUTIEBUGETARA/Rapoarte_Forexe/!ut/p/a1/04_Sj9CPykssy0xPLMnMz0vMAfGjzOLdLTwMDC2DDbwMzPwtDBwDDJw8zPy8jQwsDIAKIoEKDHAARwPi9ONS4G5ESH-4fhReJSATwArwOLEgNzTCINNREQBLQVnx/dl5/d5/L2dBISEvZ0FBIS9nQSEh/pw/Z7_G8H019S0JO6PD0APPU139A00G3/act/id=0/658859405496/=/'>
 
 	<table class="formular" width="100%" >
 		<tr>
