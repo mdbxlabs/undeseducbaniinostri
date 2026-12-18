@@ -26,8 +26,9 @@ jobs:
   verifica:
     name: Verifică sursele
     if: github.repository == 'mdbxlabs/undeseducbaniinostri' && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # Unde rulează și ETL-urile: verificarea prin reproducere descarcă din aceleași surse.
+    runs-on: ${{ fromJSON(vars.ETL_RUNS_ON || '"ubuntu-latest"') }}
+    timeout-minutes: 180
     permissions:
       contents: write
       issues: write

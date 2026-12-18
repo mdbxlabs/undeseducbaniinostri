@@ -26,7 +26,7 @@ export function createMcpServer() {
     {
       title: 'Lista seturilor de date',
       description:
-        'Seturile de date disponibile, cu coloanele lor, sursa oficială și dacă sursa a fost verificată de un om. Doar citire.',
+        'Seturile de date disponibile, cu coloanele lor, sursa oficială și dacă sursa a fost verificată (automat sau de un om). Doar citire.',
       annotations: { readOnlyHint: true, openWorldHint: false },
     },
     async () => {
@@ -79,7 +79,7 @@ export function createMcpServer() {
           dataset,
           verified: false,
           message:
-            'Sursa nu a fost încă verificată de un om; datele nu sunt publicate (docs/VERIFICARE.md).',
+            'Sursa nu a fost încă verificată; datele nu sunt publicate (docs/VERIFICARE.md).',
         })
       }
       const unknown = Object.keys(filters ?? {}).filter((c) => !(c in d.columns))

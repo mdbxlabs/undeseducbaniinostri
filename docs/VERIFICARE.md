@@ -14,18 +14,41 @@ manual) rulează `udbn-etl verifica` pentru sursele care au un verificator
 2. cere sursei oficiale **doar acea celulă** și o citește cu un parser separat de cel din ETL;
 3. compară valorile ca `Decimal`, exact; fiecare descărcare lasă o chitanță (`fetch_id`).
 
-| Nivel | Când                                                                                                      | Ce se întâmplă                                                                    |
-| ----- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| verde | cel puțin 10 celule identice, nicio diferență, licență cunoscută (CC BY 4.0, CC0), domeniu oficial        | sursa devine `activ`, `verifiedBy: "automat"`; pe site scrie „verificată automat” |
-| gri   | licență „de verificat”, celule nedescărcate, prea puține celule, date revizuite de sursă după instantaneu | nimic nu se schimbă; problemă `de-verificat-om` cu motivele                       |
-| roșu  | o valoare diferă de sursa oficială fără o revizie care s-o explice, sau lipsește la sursă                 | o sursă activă revine `in-lucru` (cifrele dispar); problemă `date-gresite`        |
+| Nivel | Când                                                                                                 | Ce se întâmplă                                                                    |
+| ----- | ---------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| verde | cel puțin 10 celule identice, nicio diferență, domeniu oficial                                       | sursa devine `activ`, `verifiedBy: "automat"`; pe site scrie „verificată automat” |
+| gri   | celule nedescărcate, prea puține celule, date revizuite de sursă după instantaneu, domeniu neoficial | nimic nu se schimbă; problemă `de-verificat-om` cu motivele                       |
+| roșu  | o valoare diferă de sursa oficială fără o revizie care s-o explice, sau lipsește la sursă            | o sursă activă revine `in-lucru` (cifrele dispar); problemă `date-gresite`        |
 
 O verificare umană (`verifiedBy: "om"`) nu e înlocuită de una automată, dar un roșu o
 dezactivează. Rapoartele, cu fiecare celulă comparată, sunt în `docs/verificari/`.
 
-Surse cu verificator automat: `eurostat-cofog`, `eurostat-datorie`, `eurostat-indicatori`,
-`eurostat-recente`. Restul se verifică de un om, după tabelele de mai jos, până primesc
-verificatorul lor.
+Licența nu este o poartă de publicare (decizia 2). Raportul notează temeiul de reutilizare:
+licența deschisă declarată de editor (CC BY 4.0, CC0, OGL-ROU-1.0) sau, când lipsește, Legea
+179/2022 (Directiva (UE) 2019/1024) pentru documentele sectorului public românesc și Decizia
+2011/833/UE pentru documentele Comisiei. Textele oficiale nu sunt protejate de dreptul de autor
+(Legea 8/1996, art. 9). La fel procedează DoveVannoINostriSoldi: `not-declared` e o mențiune
+de reutilizare, nu un filtru, iar lipsa licenței se acoperă prin art. 52 CAD.
+
+Surse cu verificator pe celulă: `eurostat-cofog`, `eurostat-datorie`, `eurostat-indicatori`,
+`eurostat-recente`.
+
+### Verificarea prin reproducere
+
+Pentru sursele fără interogare pe celulă (MF, MDLPA, TED, Senat, Rezultate Vot, fondurile de
+coeziune, buletinul petrolier), verificatorul rulează din nou ETL-ul, cu descărcare nouă, într-un
+fișier temporar (`etl/src/udbn_etl/verificare/reproducere.py`). Alege 30 de valori din
+instantaneul publicat, prezente și în reproducere, identificate după cheia rândului, nu după
+poziție, și le compară ca `Decimal`.
+
+- Valoare identică: celula e confirmată.
+- Valoare diferită, cu același fișier oficial (sha256 egal): roșu, eroare de citire sau de publicare.
+- Valoare diferită, cu fișier oficial schimbat sau fără amprentă: revizie a sursei, gri; ETL-ul
+  reîmprospătează datele.
+
+Limita: reproducerea folosește parserul ETL-ului, deci confirmă că site-ul arată ce conține azi
+fișierul oficial, nu că parserul e corect. Erorile de citire le prind testele ETL, clasificarea de
+risc la publicare și agenții de verificare (`docs/AUTOMATIZARE.md`).
 
 ## Verificarea de către un om
 

@@ -4,10 +4,14 @@ Un verificator nu reface ETL-ul. Alege la întâmplare (cu o sămânță notată
 din instantaneul publicat pe site, cere sursei oficiale **doar acea celulă**, o citește cu un
 parser separat și compară valorile ca `Decimal`. Rezultatul e un nivel:
 
-- `verde`: destule celule, toate identice, licență cunoscută, adresă oficială. Sursa poate
-  deveni `activ` automat (`verifiedBy: "automat"`).
-- `gri`: nimic greșit, dar nu destul de sigur (licență neclară, celule indisponibile, date
-  revizuite de sursă după instantaneu). Decide un om.
+- `verde`: destule celule, toate identice, adresă oficială. Sursa poate deveni `activ`
+  automat (`verifiedBy: "automat"`).
+- `gri`: nimic greșit, dar nu destul de sigur (celule indisponibile, date revizuite de sursă
+  după instantaneu, adresă neoficială). Se reîmprospătează datele sau decide un om.
+
+Licența nu e o poartă de publicare (ca la DoveVannoINostriSoldi, unde `not-declared` e o
+mențiune, nu un filtru). Raportul notează temeiul de reutilizare: licența declarată sau, când
+lipsește, Legea 179/2022 (Directiva (UE) 2019/1024) pentru documentele sectorului public.
 - `rosu`: o valoare de pe site diferă de sursa oficială fără o revizie care să o explice.
   O sursă activă se dezactivează și se deschide o problemă.
 """
@@ -22,15 +26,37 @@ from urllib.parse import urlparse
 Nivel = Literal["verde", "gri", "rosu"]
 StareProba = Literal["identic", "diferit", "revizuit", "indisponibil", "lipsa-oficial"]
 
-# Licențe care permit reutilizarea fără o decizie juridică nouă. Restul („de verificat”, texte
-# libere) duc sursa în zona gri: licența e o întrebare juridică, nu una de calcul.
-LICENTE_VERZI = (
+# Licențe deschise declarate explicit de editor.
+LICENTE_DESCHISE = (
     "CC BY 4.0",
     "CC0 1.0",
+    "OGL-ROU-1.0",
 )
+TEMEI_SECTOR_PUBLIC = (
+    "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public "
+    "(Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor "
+    "(Legea 8/1996, art. 9)"
+)
+TEMEI_UE = "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei"
 
-# Domenii oficiale: instituții publice românești și instituțiile UE.
-DOMENII_OFICIALE = (".gov.ro", ".europa.eu", "europa.eu")
+# Domenii oficiale: instituții publice românești și instituțiile UE. Instituțiile cu domeniu
+# propriu (în afara .gov.ro) sunt enumerate explicit.
+DOMENII_OFICIALE = (
+    ".gov.ro",
+    ".europa.eu",
+    "europa.eu",
+    "senat.ro",
+    "cdep.ro",
+    "just.ro",
+    "ccr.ro",
+    "mdlpa.ro",
+    "insse.ro",
+    "anaf.ro",
+    "roaep.ro",
+    "rezultatevot.ro",
+    "integritate.eu",
+    "cnair.ro",
+)
 
 MIN_PROBE = 10
 
@@ -57,6 +83,7 @@ class Raport:
     instantaneu_sha256: str | None
     instantaneu_fetched_at: str | None
     probe: list[Proba] = field(default_factory=list)
+    temei: str = ""
     nivel: Nivel = "gri"
     motive: list[str] = field(default_factory=list)
 
@@ -74,11 +101,21 @@ def la_fel(a: str, b: str) -> bool:
         return a.strip() == b.strip()
 
 
-def licenta_verde(licenta: str) -> bool:
+def licenta_deschisa(licenta: str) -> bool:
     text = licenta.lower()
     if "de verificat" in text:
         return False
-    return any(text.startswith(x.lower()) for x in LICENTE_VERZI)
+    return any(text.startswith(x.lower()) for x in LICENTE_DESCHISE)
+
+
+def temei_reutilizare(licenta: str, url: str) -> str:
+    """Licența declarată, dacă e deschisă; altfel temeiul legal al reutilizării."""
+    if licenta_deschisa(licenta):
+        return licenta
+    host = (urlparse(url).hostname or "").lower()
+    if host.endswith("europa.eu"):
+        return TEMEI_UE
+    return TEMEI_SECTOR_PUBLIC
 
 
 def adresa_oficiala(url: str) -> bool:
@@ -90,6 +127,7 @@ def puncteaza(raport: Raport, min_probe: int = MIN_PROBE) -> Raport:
     """Stabilește nivelul și motivele. Roșul are întâietate, apoi griul."""
     motive: list[str] = []
     stari = [p.stare for p in raport.probe]
+    raport.temei = temei_reutilizare(raport.licenta, raport.url_sursa)
 
     diferite = [p for p in raport.probe if p.stare in ("diferit", "lipsa-oficial")]
     if diferite:
@@ -108,8 +146,6 @@ def puncteaza(raport: Raport, min_probe: int = MIN_PROBE) -> Raport:
         motive.append(f"{stari.count('indisponibil')} celule nu au putut fi descărcate")
     if identice < min_probe:
         motive.append(f"doar {identice} celule identice (minim {min_probe})")
-    if not licenta_verde(raport.licenta):
-        motive.append(f"licența „{raport.licenta}” cere o decizie umană")
     if not adresa_oficiala(raport.url_sursa):
         motive.append(f"adresa {raport.url_sursa} nu e pe un domeniu oficial cunoscut")
 

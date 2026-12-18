@@ -42,6 +42,9 @@ Cifrele rămân „Previzualizare” până la verificarea surselor de către un
 - TED: fiecare anunț de atribuire are chitanța descărcării (`fetch_id`) în instantaneu.
 - Verificare automată cu punctaj (verde, gri, roșu): COFOG, datorie, indicatori și date recente
   sunt active, cu cifre identice cu Eurostat; chitanțele verificării se publică pe ramura `date`.
+- Verificare prin reproducere pentru MF, MDLPA, TED, Senat, Rezultate Vot, fonduri de coeziune
+  și buletinul petrolier; licența nu mai blochează publicarea, raportul notează temeiul de
+  reutilizare (decizia 11).
 - Agenți de verificare pe serverul din România (`docs/AUTOMATIZARE.md`): rezolvă problemele de date deschise de
   sistem prin PR-uri, cu rețete în `.claude/skills/` și o poartă care interzice `verifiedAt`,
   `/aproba`, workflow-uri și infrastructură. COFOG se actualizează lunar, nu săptămânal.
