@@ -7,7 +7,6 @@ RUN corepack enable
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 COPY apps/web/package.json apps/web/
 COPY packages/registry/package.json packages/registry/
-COPY packages/db/package.json packages/db/
 RUN pnpm install --frozen-lockfile
 COPY . .
 # Opțiuni de build (Dokploy: „Build Args”). VITE_PREVIEW=1 arată și datele încă

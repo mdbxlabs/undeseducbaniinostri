@@ -7,14 +7,11 @@ Proiect: site civic despre banii publici și legile României. Citește
 
 - `pnpm verify`: lint (Biome) + tipuri (tsc) + teste (Vitest) + build. Trebuie să treacă.
 - `cd etl && uv run pytest && uv run ruff check . && uv run ruff format --check .`
-- Teste cu baza de date: setează `TEST_DATABASE_URL` (Postgres 16, utilizator care
-  poate crea baze de date).
-- Schema: modifici `packages/db/src/schema.ts`, apoi `pnpm --filter @udbn/db generate`.
 
 ## Reguli care nu se negociază
 
 - Nu inventa date. Fixture-urile sunt sintetice, construite în teste, marcate ca atare.
-- Bani: `numeric` în SQL, `Decimal` în Python, string în TypeScript. Niciodată float.
+- Bani: `Decimal` în Python, `DECIMAL` în SQL și Parquet, string în JSON și TypeScript. Niciodată float.
 - `NULL` ≠ 0. Măsuri contabile diferite (coloana `measure`) nu se adună.
 - Orice fapt are `fetch_id`. O sursă căzută produce o chitanță `eroare`, nu zero.
 - O sursă trece în `activ` doar cu `verifiedAt`: de la un om (`verifiedBy: "om"`) sau de la

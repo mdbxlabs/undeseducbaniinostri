@@ -1,11 +1,10 @@
-"""Linia de comandă: `udbn-etl cofog [--fixture FIȘIER] [--database-url URL]`."""
+"""Linia de comandă: `udbn-etl cofog [--fixture FIȘIER]`."""
 
 from __future__ import annotations
 
 import argparse
 import hashlib
 import json
-import os
 import sys
 import time
 from collections.abc import Callable
@@ -69,19 +68,6 @@ def _cmd_cofog(args: argparse.Namespace) -> int:
         }
         out.write_text(json.dumps(snapshot, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"instantaneu scris în {out}")
-
-    if args.database_url:
-        import psycopg
-
-        from .db import insert_fetch, upsert_cofog
-
-        if receipt is None:
-            print("Fixture-urile nu se încarcă în baza de date.", file=sys.stderr)
-            return 1
-        with psycopg.connect(args.database_url) as conn:
-            fetch_id = insert_fetch(conn, receipt)
-            n = upsert_cofog(conn, rows, fetch_id)
-        print(f"{n} rânduri încărcate")
     return 0
 
 
@@ -1281,7 +1267,6 @@ def main(argv: list[str] | None = None) -> int:
         "--geo", default=",".join(cofog.DEFAULT_GEOS), help="coduri separate prin virgulă"
     )
     p.add_argument("--fixture", help="parsează un fișier local în loc să descarce")
-    p.add_argument("--database-url", default=os.environ.get("DATABASE_URL"))
     p.add_argument("--export", help="scrie un instantaneu JSON normalizat (valori ca text)")
     p.set_defaults(func=_cmd_cofog)
 

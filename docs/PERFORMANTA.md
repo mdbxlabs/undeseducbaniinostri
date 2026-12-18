@@ -39,9 +39,12 @@ au istoric, se revizuiesc într-un PR și se verifică automat. Costul crește �
 
 ## Plan pentru volume mari (necesită decizii și secrete de la Marius)
 
-1. **Postgres pe serverul existent** (Dokploy), deja prevăzut în `packages/db` (PostGIS, pg_trgm,
-   `tsvector` pentru căutare). Seturile mari se încarcă prin `COPY` din ETL; site-ul le citește
-   prin `createServerFn`, cu paginare pe cursor și indexuri, nu prin JSON în imagine.
+1. **Parquet și DuckDB, fără server de bază de date.** Seturile mari se scriu ca Parquet (ZSTD,
+   `DECIMAL` pentru sume) într-un spațiu de stocare de obiecte; DuckDB le interoghează în ETL și
+   produce instantaneele. Măsurătoare din 18.12.2026, pe 630.000 de rânduri reale (avizele TED
+   2024–2026 și voturile Camerei): Parquet ZSTD 9 ocupă 2,7 MB, Postgres 62,1 MB cu indexuri,
+   CSV 21,3 MB; numărarea câștigătorilor distincți pe CPV durează 49 ms față de 733 ms; sumele sunt
+   identice la ban în ambele.
 2. **Manifest în depozit pentru fiecare set din bază**: număr de rânduri, sumă de control,
    `fetch_id` și data; verificatorul automat compară manifestul cu sursa oficială.
 3. **Publicare fără rebuild** pentru datele din bază: imaginea nu se mai reface la fiecare

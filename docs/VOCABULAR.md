@@ -144,7 +144,7 @@ este o vină.
 
 - **Română:** instantaneu (fișierul compact cu datele pentru site)
 - **Definiție:** fișierul compact cu datele unei surse, citit de site din `apps/web/src/data/*.json`, care ajunge pe site printr-un PR acceptat de un om.
-- **Nu spune:** „baza de date”, pentru că site-ul citește JSON azi, iar Postgres e pentru ETL; nu spune „date în timp real”.
+- **Nu spune:** „baza de date”, pentru că site-ul citește fișiere JSON, nu o bază de date; nu spune „date în timp real”.
 - **Sursă:** `docs/ARHITECTURA.md` (fluxul datelor reale); `docs/revizii/README.md`.
 
 ### sursă verificată / neverificată
