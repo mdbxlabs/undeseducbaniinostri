@@ -563,6 +563,34 @@ def _cmd_sicap(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_cdep(args: argparse.Namespace) -> int:
+    from .cdep import componenta as cc
+
+    ledger = Ledger(Path(args.data_dir))
+    pagini: dict[str, str] = {}
+    chitante: dict[str, dict] = {}
+    for cheie, url in (("lista", cc.URL_LISTA), ("grupuri", cc.URL_GRUPURI)):
+        receipt, content = ledger.fetch(cc.SOURCE_ID, url, suffix=".html")
+        if content is None:
+            print(f"EROARE {cheie}: {receipt.error}", file=sys.stderr)
+            return 2
+        pagini[cheie] = content.decode("utf-8", errors="replace")
+        chitante[cheie] = {"url": url, "sha256": receipt.sha256, "fetchedAt": receipt.fetched_at}
+    try:
+        snap = cc.instantaneu(pagini["lista"], pagini["grupuri"], chitante)
+    except cc.CdepFormatError as exc:
+        print(f"EROARE format: {exc}", file=sys.stderr)
+        return 1
+    out = Path(args.web)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(
+        f"{snap['seats']} deputați în {len(snap['groups'])} grupuri, "
+        f"{len(snap['ended'])} mandate încetate; {out}"
+    )
+    return 0
+
+
 def _cmd_drumuri_ted(args: argparse.Namespace) -> int:
     from .ted import drumuri
 
@@ -873,6 +901,7 @@ _REPRODUCIBILE: dict[str, tuple[str, Callable[[Path, dict], list[str]]]] = {
         lambda o, s: ["bgc", "--since", f"{date.today().year - 1}-01-01", "--web", str(o)],
     ),
     "mf-lista-entitati-publice": ("entitati.json", lambda o, s: ["entitati", "--web", str(o)]),
+    "cdep-componenta": ("cdep.json", lambda o, s: ["cdep", "--web", str(o)]),
     "mdlpa-bugete-locale-uat": (
         "bugete-locale.json",
         lambda o, s: ["bugete-locale", "--years", _ultimul_an(s), "--web", str(o)],
@@ -1191,6 +1220,10 @@ def main(argv: list[str] | None = None) -> int:
     sic.add_argument("--since", default="2025-01-01", help="doar contractele de la această dată")
     sic.add_argument("--web", required=True)
     sic.set_defaults(func=_cmd_sicap)
+
+    cd = sub.add_parser("cdep", help="Camera Deputaților: grupuri parlamentare și deputați")
+    cd.add_argument("--web", required=True, help="instantaneul pentru site")
+    cd.set_defaults(func=_cmd_cdep)
     fon = sub.add_parser("fonduri", help="Fonduri UE de coeziune 2014-2020 (date deschise CE)")
     fon.add_argument("--web", required=True)
     fon.set_defaults(func=_cmd_fonduri)
