@@ -99,10 +99,9 @@ Datele din surse neverificate nu se servesc în producție, nici pe site, nici p
 
 | Subiect                                | Document                                                                                             |
 | -------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| Arhitectura și fluxul datelor          | [docs/ARHITECTURA.md](docs/ARHITECTURA.md)                                                           |
+| Arhitectura, fluxul datelor, rularea   | [docs/ARHITECTURA.md](docs/ARHITECTURA.md)                                                           |
 | Automatizarea și agenții de verificare | [docs/AUTOMATIZARE.md](docs/AUTOMATIZARE.md)                                                         |
 | Verificarea surselor                   | [docs/VERIFICARE.md](docs/VERIFICARE.md)                                                             |
-| Găzduirea și serverul din România      | [docs/HOSTING.md](docs/HOSTING.md)                                                                   |
 | Performanța și datele mari             | [docs/PERFORMANTA.md](docs/PERFORMANTA.md)                                                           |
 | Asistentul Ban                         | [docs/ASISTENT.md](docs/ASISTENT.md)                                                                 |
 | Modulul de legi                        | [docs/LEGI.md](docs/LEGI.md)                                                                         |

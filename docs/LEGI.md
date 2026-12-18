@@ -29,6 +29,6 @@ nu îl avem nu e raportată ca ruptă.
 ## Următorii pași
 
 - Corpusul: serviciul web al Portalului legislativ, de pe serverul din România
-  (vezi [HOSTING.md](HOSTING.md#runner-ul-din-românia)).
+  (vezi [ARHITECTURA.md](ARHITECTURA.md#rulare-și-publicare)).
 - Dubluri și contradicții: candidați găsiți prin similaritate (embeddings), apoi
   revizuiți de un om. Nu publicăm candidați nerevizuiți.

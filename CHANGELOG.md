@@ -63,8 +63,8 @@ Cifrele rămân „Previzualizare” până la verificarea surselor.
   paginile Drumuri, Mobilitate, Societate și temele trimit doar datele afișate.
 - Toate cele 17 surse active sunt verificate automat, cu cifre identice cu fișierele oficiale.
 - Postgres și Drizzle, nefolosite în producție, au fost eliminate; site-ul citește instantanee JSON.
-- Documentația a fost revizuită: planurile și propunerile depășite au fost scoase, serverul din
-  România și opțiunile de build sunt descrise în `docs/HOSTING.md`.
+- Documentația a fost revizuită: planurile, propunerile și detaliile de infrastructură care nu
+  privesc cititorii au fost scoase; rularea și opțiunile de build sunt în `docs/ARHITECTURA.md`.
 
 ## 0.9.0-beta.1 (11.12.2026): prima versiune pre-stabilă
 

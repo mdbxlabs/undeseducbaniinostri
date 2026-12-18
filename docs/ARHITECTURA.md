@@ -34,8 +34,8 @@ packages/registry/sources.json ── citit de ETL (Pydantic) și de site (Zod) 
    ([VERIFICARE.md](VERIFICARE.md)): verde se publică pe `main`, risc așteaptă `/aproba` într-un
    PR, blocat deschide o problemă.
 3. Site-ul arată cifrele unei surse doar dacă sursa e `activ`.
-4. Fiecare commit pe `main` produce imaginea Docker; Dokploy o pornește pe serverul din România
-   ([HOSTING.md](HOSTING.md)).
+4. Fiecare commit pe `main` produce imaginea Docker, pe care serverul o descarcă și o pornește
+   (vezi „Rulare și publicare”).
 
 Unele site-uri guvernamentale refuză conexiunile din centre de date străine (data.gov.ro,
 legislatie.just.ro, cdep.ro). Nu ocolim aceste blocări: ETL-urile lor rulează pe runner-ul din
@@ -51,6 +51,34 @@ rulării. Direcția pentru arhiva pe termen lung este în [PERFORMANTA.md](PERFO
 - **Fără server de bază de date**: site-ul citește instantanee JSON, revizuibile într-un PR, iar
   ETL-ul lucrează în loturi. Pentru seturile mari direcția este Parquet interogat cu DuckDB.
 - **Python pentru ETL**: cele mai bune unelte pentru Excel, PDF și HTML în română.
+
+## Rulare și publicare
+
+Imaginea `ghcr.io/mdbxlabs/undeseducbaniinostri:main` se construiește pe runner-ele GitHub
+(`imagine.yml`) și pornește un server Node pe portul 3000. `/api/health` răspunde `ok`.
+
+| Variabilă de mediu (server)   | Rol                                                               |
+| ----------------------------- | ----------------------------------------------------------------- |
+| `NODE_ENV=production`         | obligatoriu în producție                                          |
+| `ANTHROPIC_API_KEY` și altele | asistentul Ban, opțional ([ASISTENT.md](ASISTENT.md))             |
+| `CACHE_RASPUNSURI=0`          | oprește cache-ul de răspunsuri ([PERFORMANTA.md](PERFORMANTA.md)) |
+
+Un volum pe `/data` păstrează contoarele zilnice ale asistentului.
+
+Opțiunile de build se setează în GitHub → Settings → Variables → Actions. Nu sunt secrete: ajung
+în JavaScript-ul public.
+
+| Variabilă de build       | Rol                                                                            |
+| ------------------------ | ------------------------------------------------------------------------------ |
+| `VITE_PREVIEW`           | `1` arată și sursele neverificate, cu banda „Previzualizare”; gol în producție |
+| `VITE_NEWSLETTER_ACTION` | adresa formularului de abonare de pe `/sustine`                                |
+| `VITE_DONATE_URL`        | pagina de donații de pe `/sustine`                                             |
+
+Secretul `DOKPLOY_DEPLOY_URL`, dacă există, pornește imaginea nouă pe server după fiecare build.
+
+Sursele care răspund doar din România rulează pe un runner GitHub propriu, instalat cu
+`infra/runner-ro/setup.sh`. Depozitul fiind public, workflow-urile acelui runner pornesc doar
+programat sau manual, niciodată pe o cerere de modificare.
 
 ## Navigarea
 

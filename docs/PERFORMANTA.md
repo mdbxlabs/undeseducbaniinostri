@@ -5,12 +5,12 @@ aceeași imagine rulată local.
 
 ## Ce s-a măsurat
 
-| Pagină       | Producție (din Italia) | Server, la rece | Server, la cald | HTML necomprimat |
-| ------------ | ---------------------- | --------------- | --------------- | ---------------- |
-| `/bani`      | 3,1 s                  | 1,7 s           | 0,21 s          | 70 KB            |
-| `/`          | 1,8 s                  | —               | 0,19 s          | 86 KB            |
-| `/camera`    | 1,1 s                  | —               | 0,02 s          | 116 KB           |
-| `/achizitii` | 1,2 s                  | —               | 0,07 s          | 55 KB            |
+| Pagină       | Producție (din străinătate) | Server, la rece | Server, la cald | HTML necomprimat |
+| ------------ | --------------------------- | --------------- | --------------- | ---------------- |
+| `/bani`      | 3,1 s                       | 1,7 s           | 0,21 s          | 70 KB            |
+| `/`          | 1,8 s                       | —               | 0,19 s          | 86 KB            |
+| `/camera`    | 1,1 s                       | —               | 0,02 s          | 116 KB           |
+| `/achizitii` | 1,2 s                       | —               | 0,07 s          | 55 KB            |
 
 - Randarea pe server e mică pe lângă timpul total: restul e transport (rețea, TLS, octeți).
 - HTML-ul nu era comprimat (fișierele din `/assets` erau); fiecare cerere reface randarea.
@@ -37,7 +37,7 @@ au istoric, se revizuiesc într-un PR și se verifică automat. Costul crește �
 - fiecare actualizare înseamnă commit, construirea imaginii și deploy;
 - sursele următoare sunt de ordinul milioanelor de rânduri (achiziții directe SICAP, firme ONRC).
 
-## Plan pentru volume mari (necesită decizii și secrete de la Marius)
+## Plan pentru volume mari (necesită decizii și secrete de la mentenant)
 
 1. **Parquet și DuckDB, fără server de bază de date.** Seturile mari se scriu ca Parquet (ZSTD,
    `DECIMAL` pentru sume) într-un spațiu de stocare de obiecte; DuckDB le interoghează în ETL și

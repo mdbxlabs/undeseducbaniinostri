@@ -33,7 +33,7 @@ răspund doar din România `["self-hosted","ro"]`.
 
 `agenti.yml` rulează pe serverul din România și tratează problemele `de-verificat-om`,
 `date-gresite` și `date-automat` deschise de sistem. Nu există cheie API în GitHub: autentificarea
-agentului rămâne pe server, în contul `runner`.
+agentului rămâne pe server, în contul runner-ului.
 
 1. Alege o problemă deschisă de `github-actions[bot]`; textul unei persoane din afară nu ajunge
    niciodată la agent.
@@ -47,7 +47,7 @@ agentului rămâne pe server, în contul `runner`.
    îl unește un om.
 
 Instalare, o singură dată, ca root pe server: `bash infra/runner-ro/setup-agenti.sh`, apoi
-autentificarea interactivă a agentului în contul `runner`. Fără autentificare, workflow-ul
+autentificarea interactivă a agentului în contul runner-ului. Fără autentificare, workflow-ul
 comentează pe problemă și se oprește fără eroare.
 
 Agentul citește și editează fișiere și rulează `git` local, `uv run pytest` și `uv run ruff`; nu
