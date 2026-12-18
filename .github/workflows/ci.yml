@@ -45,8 +45,8 @@ jobs:
         run: node tools/note-terte/genereaza.mjs --check
       - name: Prerevizie date (reguli automate; oprește doar la valori imposibile)
         run: node tools/revizie/revizie-date.mjs | tee -a "$GITHUB_STEP_SUMMARY"
-      - name: Poarta corecțiilor automate (test)
-        run: node --test tools/agenti/verifica-diff.test.mjs
+      - name: Testele uneltelor (poarta agenților, clasificarea riscului)
+        run: node --test tools/agenti/verifica-diff.test.mjs tools/revizie/clasifica.test.mjs
       - name: Schema bazei de date e sincronizată cu migrațiile
         working-directory: packages/db
         run: |

@@ -3,7 +3,7 @@
 // verde  → se poate publica automat; risc → PR cu dovezile, publicat după „/aproba” de la un om;
 // blocat → nu se publică, se deschide o problemă.
 // Folosire: node tools/revizie/clasifica.mjs <fișier> [--base origin/main] → JSON pe stdout.
-// Nu atinge verifiedAt: verificarea sursei rămâne mereu umană.
+// Nu atinge verifiedAt: verificarea sursei o face workflow-ul „Verificarea surselor”.
 import { execFileSync } from 'node:child_process'
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
@@ -33,7 +33,8 @@ try {
 const prev = prevText === null ? null : read(prevText)
 
 if (now === undefined) blocat.push('fișierul nou nu e JSON valid')
-if (prevText === null) risc.push('fișier nou: nu există o versiune anterioară cu care să-l compar')
+// Un fișier nou a trecut deja contractul de date (testele web rulează înainte de clasificare).
+if (prevText === null) info.push('fișier nou: prima publicare, validată de contractul de date')
 
 /** Lungimea fiecărui tablou de pe primele două niveluri. */
 function arrays(o, path = '', depth = 0, out = {}) {
@@ -57,9 +58,14 @@ if (now && prev) {
     risc.push(
       `data descărcării (${now.fetchedAt}) e mai veche decât cea publicată (${prev.fetchedAt})`,
     )
-  const kNow = Object.keys(now).sort().join(',')
-  const kPrev = Object.keys(prev).sort().join(',')
-  if (kNow !== kPrev) risc.push(`câmpurile de sus s-au schimbat: [${kPrev}] → [${kNow}]`)
+  // Un câmp adăugat vine dintr-o schimbare de cod deja integrată și validată de contract; un
+  // câmp dispărut poate ascunde date, deci cere o decizie.
+  const kNow = new Set(Object.keys(now))
+  const kPrev = new Set(Object.keys(prev))
+  const scoase = [...kPrev].filter((k) => !kNow.has(k))
+  const adaugate = [...kNow].filter((k) => !kPrev.has(k))
+  if (scoase.length) risc.push(`câmpuri de sus dispărute: ${scoase.join(', ')}`)
+  if (adaugate.length) info.push(`câmpuri de sus noi: ${adaugate.join(', ')}`)
   const a = arrays(now)
   const b = arrays(prev)
   for (const [p, n] of Object.entries(b)) {
