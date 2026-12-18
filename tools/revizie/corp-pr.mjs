@@ -7,28 +7,30 @@ const c = JSON.parse(readFileSync(clsFile, 'utf8'))
 const list = (xs) => (xs.length ? xs.map((x) => `- ${x}`).join('\n') : '- nimic')
 const d = c.dovezi ?? {}
 const links = [
-  d.url ? `- [ ] Sursa oficială răspunde și arată aceleași valori: ${d.url}` : null,
-  d.sha256 ? `- [ ] Amprenta fișierului descărcat: \`${d.sha256}\`` : null,
-  d.fetchedAt ? `- [ ] Data descărcării e plauzibilă: ${d.fetchedAt}` : null,
-  `- [ ] Diferențele din fila „Files changed” se explică prin motivele de mai sus`,
-  `- [ ] Rularea și jurnalul complet: ${runUrl}`,
+  d.url ? `- Sursa oficială: ${d.url}` : null,
+  d.sha256 ? `- Amprenta fișierului descărcat: \`${d.sha256}\`` : null,
+  d.fetchedAt ? `- Data descărcării: ${d.fetchedAt}` : null,
+  `- Rularea și jurnalul complet: ${runUrl}`,
 ].filter(Boolean)
 
-console.log(`Instantaneu nou pentru \`${file}\`, clasificat **risc**: porțile automate au trecut, dar ceva e neobișnuit și cere ochii unui om.
+console.log(`## Ce se schimbă
 
-## De ce nu s-a publicat automat
+Instantaneu nou pentru \`${file}\`, clasificat **risc**: porțile automate au trecut, dar
+schimbarea iese din tiparul obișnuit al sursei.
+
+Motivele clasificării:
 ${list(c.risc)}
 
-## Ce verifici
-${links.join('\n')}
-
-## Alte schimbări observate
+Alte schimbări observate:
 ${list(c.info.slice(0, 30))}
 
-## Cum decizi
-- Comentează \`/aproba\` ca să publici (doar mentenanții).
-- Comentează \`/respinge <motiv>\` ca să închizi fără publicare.
+## Dovezi
 
-Aprobarea publică doar acest instantaneu. Nu marchează sursa ca verificată (\`verifiedAt\` rămâne separat).
+${links.join('\n')}
 
-🤖 Generat automat de pipeline-ul de date.`)
+## Decizie
+
+- \`/aproba\`: publică acest instantaneu (doar mentenanții).
+- \`/respinge <motiv>\`: închide fără publicare.
+
+Aprobarea publică doar acest instantaneu și nu modifică \`verifiedAt\`.`)

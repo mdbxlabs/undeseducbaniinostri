@@ -59,7 +59,14 @@ case "$level" in
     issue "nu am putut publica pe main după 3 încercări" ;;
   risc)
     branch="date-site/$name-${GITHUB_RUN_ID}"
-    git checkout -q -b "$branch"
+    # Ramura pornește de la main-ul de acum, cu un singur fișier schimbat. Pornită de la checkout-ul
+    # de la începutul rulării, ar putea conține versiuni vechi ale workflow-urilor, pe care
+    # GITHUB_TOKEN nu are voie să le scrie (rularea 50259049713).
+    cp "$file" "$RUNNER_TEMP/instantaneu-$name.json"
+    git checkout -q -- "$file"
+    git fetch -q origin main
+    git checkout -q -B "$branch" origin/main
+    cp "$RUNNER_TEMP/instantaneu-$name.json" "$file"
     git add "$file"
     git commit -q -m "Date: $title (de aprobat, rularea ${GITHUB_RUN_ID})"
     git push -q origin "$branch"
@@ -73,7 +80,7 @@ case "$level" in
     done
     gh pr create --base main --head "$branch" --label date-de-verificat \
       --title "Date de aprobat: $title" --body-file "$body" \
-      || issue "instantaneul are risc și cere aprobare, dar Actions nu poate deschide PR-ul; ramura $branch e publicată (activează „Allow GitHub Actions to create and approve pull requests”)"
+      || issue "instantaneul are risc și cere aprobare, dar Actions nu poate deschide PR-ul; ramura $branch e publicată (se activează Allow GitHub Actions to create and approve pull requests)"
     echo "Risc: PR deschis, așteaptă /aproba." >> "$GITHUB_STEP_SUMMARY" ;;
   *) issue "nivel de risc necunoscut: $level" ;;
 esac
