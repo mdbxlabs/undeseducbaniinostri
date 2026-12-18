@@ -1,0 +1,33 @@
+# Camera Deputaților: voturi respinse la prima rulare (lista nominală goală, antet lipsă, eroare 500).
+
+[[probe]]
+id = "voturi-nominal-34907"
+url = "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34907&idl=1"
+
+[[probe]]
+id = "voturi-nominal-34912"
+url = "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34912&idl=1"
+
+[[probe]]
+id = "voturi-nominal-35076"
+url = "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35076&idl=1"
+
+[[probe]]
+id = "voturi-nominal-37406"
+url = "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37406&idl=1"
+
+[[probe]]
+id = "voturi-nominal-37564"
+url = "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37564&idl=1"
+
+[[probe]]
+id = "voturi-nominal-34553"
+url = "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34553&idl=1"
+
+[[probe]]
+id = "voturi-nominal-34906"
+url = "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34906&idl=1"
+
+[[probe]]
+id = "voturi-xml-nominal-34907"
+url = "https://www.cdep.ro/ords/pls/steno/evot2015.xml?par1=2&par2=34907"
