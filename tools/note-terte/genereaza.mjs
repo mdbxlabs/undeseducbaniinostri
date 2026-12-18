@@ -1,4 +1,4 @@
-// Generează THIRD_PARTY_NOTICES.md din registrul surselor. Rulează: node tools/note-terte/genereaza.mjs
+// Generează docs/THIRD_PARTY_NOTICES.md din registrul surselor. Rulează: node tools/note-terte/genereaza.mjs
 // Cu --check nu scrie nimic: iese cu cod 1 dacă fișierul nu e la zi.
 import { readFileSync, writeFileSync } from 'node:fs'
 
@@ -14,9 +14,9 @@ const rows = sources
 
 const out = `# Note despre datele terțe
 
-Licența din \`LICENSE\` se aplică codului proiectului. Datele afișate pe site vin din surse oficiale
+Licența din [\`LICENSE\`](../LICENSE) se aplică codului proiectului. Datele afișate pe site vin din surse oficiale
 și își păstrează licența și cerințele de atribuire ale titularilor. Tabelul se generează din
-[registrul surselor](packages/registry/sources.json) cu \`node tools/note-terte/genereaza.mjs\`;
+[registrul surselor](../packages/registry/sources.json) cu \`node tools/note-terte/genereaza.mjs\`;
 nu-l edita de mână.
 
 „de verificat” înseamnă că licența nu a fost încă confirmată de un om pe pagina oficială. Până atunci
@@ -38,7 +38,7 @@ ${rows}
 Pachetele npm și Python folosite sunt în \`pnpm-lock.yaml\` și \`etl/uv.lock\`, fiecare cu licența lui.
 `
 
-const target = new URL('THIRD_PARTY_NOTICES.md', root)
+const target = new URL('docs/THIRD_PARTY_NOTICES.md', root)
 if (process.argv.includes('--check')) {
   let current = ''
   try {
@@ -51,7 +51,9 @@ if (process.argv.includes('--check')) {
       .replace(/ ?\| ?/g, '|')
       .trim()
   if (norm(current) !== norm(out)) {
-    console.error('THIRD_PARTY_NOTICES.md nu e la zi: rulează node tools/note-terte/genereaza.mjs')
+    console.error(
+      'docs/THIRD_PARTY_NOTICES.md nu e la zi: rulează node tools/note-terte/genereaza.mjs',
+    )
     process.exit(1)
   }
 } else {

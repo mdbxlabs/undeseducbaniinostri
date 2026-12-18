@@ -84,7 +84,7 @@ def svg(w,h,body,title):
             f'<title>{title}</title>{body}</svg>\n')
 
 TITLE='Unde se duc banii noștri?'
-out=str(ROOT/'brand')+'/'
+out=str(ROOT/'tools'/'brand')+'/'
 import os; os.makedirs(out,exist_ok=True)
 # 1) Semnul (ștampila), complet
 open(out+'semn.svg','w').write(svg(200,200,mark(200),TITLE))

@@ -1,6 +1,6 @@
 # Cum contribui
 
-Mulțumim! Citește întâi [docs/PRINCIPII.md](docs/PRINCIPII.md) și [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+Mulțumim! Citește întâi [docs/PRINCIPII.md](../docs/PRINCIPII.md) și [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 Site-ul e **doar în română**: textele, mesajele de commit și discuțiile sunt în română.
 
 ## Ce poți face
@@ -10,7 +10,7 @@ Site-ul e **doar în română**: textele, mesajele de commit și discuțiile sun
 - **Propui o sursă nouă.** Folosește formularul „Sursă nouă de date”: instituția, adresa oficială,
   licența, formatul, frecvența, identificatorii și **ce nu măsoară**. Apoi se adaugă în
   `packages/registry/sources.json` cu `status: "planificat"`.
-- **Verifici o sursă din zona gri.** Compari cifrele cu documentul oficial după [docs/VERIFICARE.md](docs/VERIFICARE.md) și scrii rezultatul în problema deschisă.
+- **Verifici o sursă din zona gri.** Compari cifrele cu documentul oficial după [docs/VERIFICARE.md](../docs/VERIFICARE.md) și scrii rezultatul în problema deschisă.
 - **Corectezi cod sau text.** Începe cu o problemă deschisă sau cu una marcată `bun-prim-contribuție`.
 
 ## Cod
@@ -24,8 +24,8 @@ pnpm verify                    # lint (Biome) + tipuri + teste + build, ca în C
 cd etl && uv sync && uv run pytest && uv run ruff check . && uv run ruff format --check .
 ```
 
-- Text nou în interfață? Doar prin Paraglide (`m.cheie()`), cheia în `apps/web/messages/ro.json`. Cuvintele: [docs/VOCABULAR.md](docs/VOCABULAR.md).
-- Pagină nouă? Pașii sunt în [docs/ARHITECTURA.md](docs/ARHITECTURA.md#navigarea).
+- Text nou în interfață? Doar prin Paraglide (`m.cheie()`), cheia în `apps/web/messages/ro.json`. Cuvintele: [docs/VOCABULAR.md](../docs/VOCABULAR.md).
+- Pagină nouă? Pașii sunt în [docs/ARHITECTURA.md](../docs/ARHITECTURA.md#navigarea).
 - Stil: Biome (2 spații, ghilimele simple, fără `;`), TypeScript strict.
 - Identitate vizuală: hârtie de registru, cerneală `ink`; tricolorul doar în marcă; datele într-o singură nuanță `stamp`; fără carduri cu umbre și fără etichete cu litere mari.
 
@@ -54,5 +54,5 @@ Pentru vulnerabilități vezi [SECURITY.md](SECURITY.md). Nu le deschide ca prob
 
 ## Licența
 
-Contribuind, accepți ca modificările tale să fie sub licența proiectului, AGPL-3.0-or-later (vezi `LICENSE` și `COMMERCIAL.md`).
-Datele din surse oficiale își păstrează licențele lor: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Contribuind, accepți ca modificările tale să fie sub licența proiectului, AGPL-3.0-or-later (vezi [LICENSE](../LICENSE) și [docs/COMMERCIAL.md](../docs/COMMERCIAL.md)).
+Datele din surse oficiale își păstrează licențele lor: [THIRD_PARTY_NOTICES.md](../docs/THIRD_PARTY_NOTICES.md).
