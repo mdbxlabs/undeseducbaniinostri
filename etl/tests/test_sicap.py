@@ -1,0 +1,163 @@
+"""ETL SICAP: fișier „Contracte” sintetic, construit în test (nu date reale)."""
+
+import io
+
+import openpyxl
+import pytest
+
+from udbn_etl.sicap.contracte import (
+    Agregat,
+    SicapFormatError,
+    citeste,
+    cui,
+    instantaneu,
+    resurse_contracte,
+    suma,
+)
+
+ANTET = [
+    "Autoritate contractanta",
+    "CUI autoritate contractanta",
+    "Tip anunt",
+    "Tip procedura",
+    "Numar anunt initiere",
+    "Data publicare",
+    "Tip legislatie",
+    "Tip incheiere contract",
+    "Tip contract",
+    "Tip criterii de atribuire",
+    "Cod CPV",
+    "Denumire CPV",
+    "Numar lot",
+    "Numar anunt atribuire",
+    "Data publicare",
+    "Data contract",
+    "Numar contract",
+    "Incheiat prin",
+    "Valoare contract (RON)",
+    "Ofertant castigator",
+    "CUI ofertant castigator",
+]
+
+
+def _rand(aut, anunt, lot, nr, incheiat, valoare, cast, data="2026-07-10 00:00:00", tip="Lucrari"):
+    return [
+        f"Autoritatea {aut}",
+        aut,
+        "Anunt",
+        "Licitatie deschisa",
+        "CN1",
+        "2026-01-01",
+        "Legea 98",
+        "Un contract",
+        tip,
+        "Pret",
+        "45000000-7",
+        "Lucrari",
+        lot,
+        anunt,
+        "2026-07-11",
+        data,
+        nr,
+        incheiat,
+        valoare,
+        f"Firma {cast}",
+        f"RO {cast}",
+    ]
+
+
+def _xlsx(randuri):
+    wb = openpyxl.Workbook()
+    ws = wb.active
+    ws.append(ANTET)
+    for r in randuri:
+        ws.append(r)
+    buf = io.BytesIO()
+    wb.save(buf)
+    return buf.getvalue()
+
+
+def test_contract_repetat_si_asocierea_se_numara_o_data():
+    a = Agregat()
+    citeste(
+        _xlsx(
+            [
+                _rand("111", "CAN1", 1, "10", "Fara acord cadru", 3577156660, "201"),
+                _rand("111", "CAN1", 1, "10", "Fara acord cadru", 3577156660, "202"),  # asociat
+            ]
+        ),
+        a,
+    )
+    citeste(
+        _xlsx([_rand("111", "CAN1", 1, "10", "Fara acord cadru", 3577156660, "201")]), a
+    )  # republicat
+    s = instantaneu(a, [], "x", "2026-01-01")
+    assert s["contracts"] == 1 and s["repeatedRows"] == 2
+    aut = s["authorities"][0]
+    assert aut["contract"] == {"contracte": 1, "valoare": "3577156660", "faraValoare": 0}
+    assert {w["cui"]: w["inAsociere"] for w in s["winners"]} == {"201": 1, "202": 1}
+    assert s["largest"][0]["valoare"] == "3577156660"  # fără notație cu exponent
+
+
+def test_masurile_nu_se_aduna_si_acordul_cadru_nu_e_cheltuiala():
+    a = Agregat()
+    citeste(
+        _xlsx(
+            [
+                _rand("111", "CAN2", 1, "1", "Cu acord cadru", 1000000, "201"),
+                _rand("111", "CAN2", 1, "1/1", "Cu acord cadru subsecvent", 200000, "201"),
+                _rand("111", "CAN3", 1, "5", "Fara acord cadru", 50000.5, "203"),
+            ]
+        ),
+        a,
+    )
+    s = instantaneu(a, [], "x", "2026-01-01")
+    aut = s["authorities"][0]
+    assert aut["acord-cadru"]["valoare"] == "1000000"
+    assert aut["subsecvent"]["valoare"] == "200000"
+    assert aut["contract"]["valoare"] == "50000.5"
+    assert all(c["masura"] != "acord-cadru" for c in s["largest"])
+    assert set(s["quarters"]["2026-T3"]) == {"acord-cadru", "contract", "subsecvent"}
+
+
+def test_contractele_vechi_republicate_raman_in_afara_ferestrei():
+    a = Agregat()
+    citeste(
+        _xlsx([_rand("111", "CAN4", 1, "1", "Fara acord cadru", 10, "201", data="2020-03-05")]), a
+    )
+    s = instantaneu(a, [], "x", "2024-01-01")
+    assert s["contracts"] == 0 and s["olderContracts"] == 1
+
+
+def test_valoare_lipsa_nu_e_zero():
+    a = Agregat()
+    citeste(_xlsx([_rand("111", "CAN5", 1, "1", "Fara acord cadru", None, "201")]), a)
+    s = instantaneu(a, [], "x", "2026-01-01")
+    assert s["authorities"][0]["contract"] == {"contracte": 1, "valoare": "0", "faraValoare": 1}
+
+
+def test_antet_schimbat_e_eroare():
+    with pytest.raises(SicapFormatError):
+        citeste(_xlsx_fara_valoare(), Agregat())
+
+
+def _xlsx_fara_valoare():
+    wb = openpyxl.Workbook()
+    wb.active.append([c for c in ANTET if c != "Valoare contract (RON)"])
+    buf = io.BytesIO()
+    wb.save(buf)
+    return buf.getvalue()
+
+
+def test_utilitare():
+    assert cui("RO 13588469") == "13588469" and cui("n/a") is None
+    assert str(suma(477300.0)) == "477300" and suma("") is None
+    pachet = {
+        "resources": [
+            {"name": "Contracte TIII 2026", "url": "u3"},
+            {"name": "Contracte T IV 2025", "url": "u4"},
+            {"name": "Date din modificare contract TI 2026", "url": "x"},
+            {"name": "Contracte TI 2026", "url": "u1"},
+        ]
+    }
+    assert resurse_contracte(pachet) == [(1, "u1"), (3, "u3"), (4, "u4")]

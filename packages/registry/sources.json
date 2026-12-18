@@ -185,24 +185,24 @@
       "id": "anap-sicap",
       "domain": "achizitii",
       "phase": 1,
-      "status": "planificat",
-      "institution": "Agenția Națională pentru Achiziții Publice",
+      "status": "in-lucru",
+      "institution": "Autoritatea pentru Digitalizarea României (operatorul SEAP)",
       "name": {
         "ro": "Achiziții publice (SEAP/SICAP)",
         "en": "Public procurement (SEAP/SICAP)"
       },
-      "url": "https://data.gov.ro",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
       "measures": {
-        "ro": "Anunțuri de atribuire, contracte și achiziții directe publicate în SICAP.",
-        "en": "Award notices, contracts and direct purchases published in SICAP."
+        "ro": "Contractele atribuite prin SEAP, inclusiv sub pragurile UE: autoritatea, câștigătorul, tipul, procedura, data și valoarea atribuită, pe trei măsuri separate (contracte, contracte subsecvente, acorduri-cadru).",
+        "en": "Contracts awarded through SEAP, including below EU thresholds: authority, winner, type, procedure, date and awarded value, as three separate measures (contracts, call-off contracts, framework agreements)."
       },
       "notMeasured": {
-        "ro": "Valoarea atribuită nu este valoarea plătită; modificările de contract pot lipsi.",
-        "en": "Awarded value is not the amount paid; contract amendments may be missing."
+        "ro": "Valoarea atribuită nu este valoarea plătită; un acord-cadru arată plafonul, nu cheltuiala; macheta nu precizează dacă valoarea include TVA. Achizițiile directe nu sunt incluse încă.",
+        "en": "Awarded value is not the amount paid; a framework agreement shows its ceiling, not spending; the template does not state whether VAT is included. Direct purchases are not included yet."
       },
       "access": "bulk",
       "format": ["csv", "xlsx"],
-      "license": "OGL-ROU-1.0 (de verificat)",
+      "license": "CC BY 4.0",
       "frequency": "trimestrial",
       "verifiedAt": null
     },

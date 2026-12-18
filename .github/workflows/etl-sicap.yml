@@ -1,0 +1,52 @@
+name: ETL contracte SICAP
+
+# Contractele atribuite prin SEAP (data.gov.ro, Autoritatea pentru Digitalizarea României, CC BY 4.0).
+# Fișierele sunt trimestriale; verificarea lunară prinde publicarea fără o zi fixă.
+# data.gov.ro răspunde de pe serverul din România, deci rulează pe runner-ul `ro`.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "11 5 8 * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  sicap:
+    runs-on: [self-hosted, ro]
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: etl
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --locked
+      - name: Descarcă și verifică
+        run: |
+          set -o pipefail
+          mkdir -p data
+          uv run udbn-etl sicap --web ../apps/web/src/data/sicap.json 2>&1 | tee data/run.log | tee -a "$GITHUB_STEP_SUMMARY"
+      # Fișierele xlsx (circa 200 MB pe an) nu se copiază pe ramura date: chitanța fiecăruia
+      # păstrează adresa și SHA-256, iar data.gov.ro rămâne sursa lor.
+      - name: Publică chitanțele pe ramura date
+        if: always()
+        working-directory: .
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          find etl/data -type f -name '*.xlsx' -delete
+          bash .github/scripts/publish-date.sh etl/data "surse/anap-sicap" "SICAP ${{ github.run_id }}"
+      - name: Publică instantaneul (clasificare de risc)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        uses: ./.github/actions/publica-instantaneu
+        with:
+          file: apps/web/src/data/sicap.json
+          title: "contracte SICAP"

@@ -504,6 +504,60 @@ def _cmd_fonduri(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_sicap(args: argparse.Namespace) -> int:
+    from .sicap import contracte as sc
+
+    ledger = Ledger(Path(args.data_dir))
+    start, end = (int(x) for x in args.years.split("-"))
+    agregat = sc.Agregat()
+    fisiere: list[dict] = []
+    erori = 0
+    for an in range(start, end + 1):
+        receipt, content = ledger.fetch(sc.SOURCE_ID, sc.API.format(an=an), suffix=".json")
+        if content is None:
+            print(f"EROARE {an}: catalog indisponibil ({receipt.error})", file=sys.stderr)
+            erori += 1
+            continue
+        pachet = json.loads(content)["result"]
+        for trim, url in sc.resurse_contracte(pachet):
+            r, xlsx = ledger.fetch(sc.SOURCE_ID, url, suffix=".xlsx", timeout=600)
+            if xlsx is None:
+                print(f"EROARE {an}-T{trim}: {r.error}", file=sys.stderr)
+                erori += 1
+                continue
+            try:
+                n = sc.citeste(xlsx, agregat)
+            except sc.SicapFormatError as exc:
+                print(f"EROARE {an}-T{trim}: {exc}", file=sys.stderr)
+                erori += 1
+                continue
+            fisiere.append(
+                {
+                    "an": an,
+                    "trimestru": trim,
+                    "url": url,
+                    "sha256": r.sha256,
+                    "fetchedAt": r.fetched_at,
+                    "rows": n,
+                }
+            )
+            print(f"{an}-T{trim}: {n} rânduri", file=sys.stderr)
+    if not fisiere:
+        return 2
+    snap = sc.instantaneu(
+        agregat, fisiere, datetime.now(UTC).isoformat(timespec="seconds"), args.since
+    )
+    out = Path(args.web)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(
+        f"{snap['contracts']} contracte unice din {snap['rows']} rânduri "
+        f"({snap['repeatedRows']} repetate, {snap['olderContracts']} anterioare lui {args.since}); "
+        f"{out} ({out.stat().st_size // 1024} KB)"
+    )
+    return 0 if erori == 0 else 1
+
+
 def _cmd_drumuri_ted(args: argparse.Namespace) -> int:
     from .ted import drumuri
 
@@ -1110,6 +1164,11 @@ def main(argv: list[str] | None = None) -> int:
     st = sub.add_parser("stiri", help="Titlurile presei din fluxurile RSS, pe teme")
     st.add_argument("--web", required=True)
     st.set_defaults(func=_cmd_stiri)
+    sic = sub.add_parser("sicap", help="SEAP/SICAP: contractele atribuite (data.gov.ro, ADR)")
+    sic.add_argument("--years", default=f"2024-{date.today().year}", help="ex. 2024-2026")
+    sic.add_argument("--since", default="2024-01-01", help="doar contractele de la această dată")
+    sic.add_argument("--web", required=True)
+    sic.set_defaults(func=_cmd_sicap)
     fon = sub.add_parser("fonduri", help="Fonduri UE de coeziune 2014-2020 (date deschise CE)")
     fon.add_argument("--web", required=True)
     fon.set_defaults(func=_cmd_fonduri)
