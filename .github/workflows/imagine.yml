@@ -36,12 +36,13 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: imagine
-  cancel-in-progress: true
-
 jobs:
   build:
+    # Concurența stă pe job, nu pe workflow: o rulare sărită (workflow_run al unei rulări care nu a
+    # reușit pe main) nu mai anulează construirea deja pornită, fiindcă un job sărit nu intră în grup.
+    concurrency:
+      group: imagine
+      cancel-in-progress: true
     # La workflow_run: doar după o rulare reușită pe main. Construiește ultimul commit de pe main.
     if: >-
       github.event_name != 'workflow_run' ||
