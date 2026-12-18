@@ -59,6 +59,8 @@ DOMENII_OFICIALE = (
 )
 
 MIN_PROBE = 10
+# Partea maximă de valori actualizate de sursă după instantaneu care lasă sursa verde.
+PRAG_REVIZII = 0.2
 
 
 @dataclass(frozen=True)
@@ -139,11 +141,16 @@ def puncteaza(raport: Raport, min_probe: int = MIN_PROBE) -> Raport:
         return raport
 
     identice = stari.count("identic")
-    if stari.count("revizuit"):
+    revizuite = stari.count("revizuit")
+    note: list[str] = []
+    # Câteva valori actualizate de sursă după instantaneu (un anunț TED corectat, stadiul unei
+    # legi) înseamnă date cu câteva ore mai vechi, nu greșite; ETL-ul le reîmprospătează.
+    if revizuite and revizuite > PRAG_REVIZII * len(stari):
         motive.append(
-            f"{stari.count('revizuit')} celule revizuite de sursă după instantaneu: "
-            "de reîmprospătat datele"
+            f"{revizuite} celule revizuite de sursă după instantaneu: de reîmprospătat datele"
         )
+    elif revizuite:
+        note.append(f"{revizuite} actualizate de sursă după instantaneu")
     if stari.count("indisponibil"):
         motive.append(f"{stari.count('indisponibil')} celule nu au putut fi descărcate")
     if identice < min_probe:
@@ -152,5 +159,5 @@ def puncteaza(raport: Raport, min_probe: int = MIN_PROBE) -> Raport:
         motive.append(f"adresa {raport.url_sursa} nu e pe un domeniu oficial cunoscut")
 
     raport.nivel = "gri" if motive else "verde"
-    raport.motive = motive or [f"{identice} celule identice cu sursa oficială"]
+    raport.motive = motive or ["; ".join([f"{identice} celule identice cu sursa oficială", *note])]
     return raport
