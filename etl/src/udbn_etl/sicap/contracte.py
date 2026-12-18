@@ -36,20 +36,22 @@ API = "https://data.gov.ro/api/3/action/package_show?id=achizitii-publice-{an}"
 
 # Antetul machetei „Contracte”. „Data publicare” apare de două ori, deci coloanele se iau
 # după poziția numelui unic, nu după toate numele.
-COLOANE = {
-    "autoritate": "autoritate contractanta",
-    "cui_autoritate": "cui autoritate contractanta",
-    "procedura": "tip procedura",
-    "tip_contract": "tip contract",
-    "cpv": "cod cpv",
-    "lot": "numar lot",
-    "anunt": "numar anunt atribuire",
-    "data_contract": "data contract",
-    "numar_contract": "numar contract",
-    "incheiat": "incheiat prin",
-    "valoare": "valoare contract (ron)",
-    "castigator": "ofertant castigator",
-    "cui_castigator": "cui ofertant castigator",
+COLOANE: dict[str, tuple[str, ...]] = {
+    # Prima variantă: macheta din 2024 T4 încolo; a doua: macheta din 2024 T1-T3
+    # (cu greșeala „incheiar prin” din original).
+    "autoritate": ("autoritate contractanta",),
+    "cui_autoritate": ("cui autoritate contractanta", "cui"),
+    "procedura": ("tip procedura",),
+    "tip_contract": ("tip contract",),
+    "cpv": ("cod cpv",),
+    "lot": ("numar lot",),
+    "anunt": ("numar anunt atribuire",),
+    "data_contract": ("data contract",),
+    "numar_contract": ("numar contract",),
+    "incheiat": ("incheiat prin", "incheiar prin"),
+    "valoare": ("valoare contract (ron)",),
+    "castigator": ("ofertant castigator", "ofertant"),
+    "cui_castigator": ("cui ofertant castigator", "cui ofertant"),
 }
 # „Contracte TIII 2026”, „Contracte T IV 2025”, „Contracte publicate T I 2024”,
 # „Raport Contracte publicate T II 2024”, „Contracte T IV”.
@@ -194,10 +196,11 @@ def citeste(content: bytes, agregat: Agregat) -> int:
         raise SicapFormatError(f"fișierul nu se poate citi: {exc}") from exc
     antet = [norm(c) for c in next(rows, ())]
     idx: dict[str, int] = {}
-    for cheie, nume in COLOANE.items():
-        if nume not in antet:
-            raise SicapFormatError(f"lipsește coloana „{nume}” din antet: {antet}")
-        idx[cheie] = antet.index(nume)
+    for cheie, variante in COLOANE.items():
+        gasit = next((v for v in variante if v in antet), None)
+        if gasit is None:
+            raise SicapFormatError(f"lipsește coloana „{variante[0]}” din antet: {antet}")
+        idx[cheie] = antet.index(gasit)
     n = 0
     for row in rows:
         if not row or all(c is None for c in row):

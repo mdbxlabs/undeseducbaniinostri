@@ -179,3 +179,79 @@ def test_numele_resurselor_din_toti_anii():
 def test_fisier_care_nu_e_foaie_de_calcul_e_eroare_de_format():
     with pytest.raises(SicapFormatError):
         citeste(b"<html>eroare</html>", Agregat())
+
+
+ANTET_2024 = [
+    "Autoritate contractanta",
+    "CUI",
+    "Tip autoritate",
+    "Tip activitate",
+    "Tip anunt",
+    "Tip procedura",
+    "Tip legislatie",
+    "Tip incheiere contract",
+    "Tip contract",
+    "Modalitate de desfasurare",
+    "Cu licitatie electronica?",
+    "Tip criteriu de atribuire",
+    "Cod CPV",
+    "Denumire CPV",
+    "Numar anunt initiere",
+    "Data publicare",
+    "Numar lot",
+    "Numar anunt atribuire",
+    "Data publicare",
+    "Data contract",
+    "Numar contract",
+    "Incheiar prin",
+    "Valoare contract (RON)",
+    "Ofertant",
+    "CUI ofertant",
+    "Oras",
+    "Tara",
+]
+
+
+def test_macheta_veche_din_2024():
+    wb = openpyxl.Workbook()
+    ws = wb.active
+    ws.append(ANTET_2024)
+    ws.append(
+        [
+            "Primaria X",
+            "111",
+            "a",
+            "b",
+            "c",
+            "Licitatie deschisa",
+            "L98",
+            "Un contract",
+            "Lucrari",
+            "d",
+            "Nu",
+            "Pret",
+            "45000000-7",
+            "Lucrari",
+            "CN1",
+            "2024-01-01",
+            1,
+            "CAN9",
+            "2024-02-01",
+            "2024-02-10",
+            "7",
+            "Fara acord cadru",
+            1234.5,
+            "Firma Y",
+            "RO 222",
+            "Iasi",
+            "Romania",
+        ]
+    )
+    buf = io.BytesIO()
+    wb.save(buf)
+    a = Agregat()
+    citeste(buf.getvalue(), a)
+    s = instantaneu(a, [], "x", "2024-01-01")
+    assert s["contracts"] == 1
+    assert s["authorities"][0]["contract"]["valoare"] == "1234.5"
+    assert s["winners"][0]["cui"] == "222"
