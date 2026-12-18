@@ -101,7 +101,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh issue comment "$PROBLEMA" --body "Agentul Claude nu e autentificat pe serverul din România. Pe server: \`sudo -iu runner\`, apoi \`claude\`, \`/login\`, \`/exit\`. După aceea rulează din nou workflow-ul Agentul Claude."
+          gh issue comment "$PROBLEMA" --body "Agentul Claude nu este autentificat pe serverul din România. Pe server: \`sudo -iu runner\`, apoi \`claude\`, \`/login\`, \`/exit\`. Apoi se rulează din nou workflow-ul Agentul Claude."
           echo "::warning::Claude nu e autentificat pe server."
 
       - name: Lucrează Claude (fără rețea, fără token)
@@ -150,16 +150,27 @@ jobs:
           rezultat="$RUNNER_TEMP/REZULTAT.md"; [ -f "$rezultat" ] || echo "Agentul nu a lăsat un REZULTAT.md." > "$rezultat"
           run_url="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
           if [ "$POARTA" = "failure" ]; then
-            { echo "Agentul Claude a pregătit o corecție, dar poarta de siguranță a refuzat-o (vezi rularea). Nu am publicat nimic."; echo; cat "$rezultat"; echo; echo "$run_url"; } > "$RUNNER_TEMP/c.md"
+            { echo "Corecția pregătită de agentul Claude a fost refuzată de poarta de siguranță; nu s-a publicat nimic. Motivele sunt în rulare."; echo; cat "$rezultat"; echo; echo "$run_url"; } > "$RUNNER_TEMP/c.md"
             gh issue comment "$PROBLEMA" --body-file "$RUNNER_TEMP/c.md"; exit 0
           fi
           if [ "$SCHIMBAT" != "true" ]; then
-            { echo "Agentul Claude a analizat problema și nu a găsit nimic de corectat în cod:"; echo; cat "$rezultat"; echo; echo "$run_url"; } > "$RUNNER_TEMP/c.md"
+            { echo "Agentul Claude a analizat problema; nu există nimic de corectat în cod. Rezultat:"; echo; cat "$rezultat"; echo; echo "$run_url"; } > "$RUNNER_TEMP/c.md"
             gh issue comment "$PROBLEMA" --body-file "$RUNNER_TEMP/c.md"; exit 0
           fi
           branch="agent/problema-$PROBLEMA"
           git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:refs/heads/$branch"
-          { cat "$rezultat"; echo; echo "Închide #$PROBLEMA. Pregătit de agentul Claude, verificat de poarta tools/agent/verifica-diff.mjs; nu schimbă verifiedAt și nu aprobă date. Rularea: $run_url"; } > "$RUNNER_TEMP/pr.md"
+          {
+            echo "## Ce se schimbă"; echo
+            cat "$rezultat"; echo
+            echo "Închide #$PROBLEMA."; echo
+            echo "## Dovezi"; echo
+            echo "- [x] Diferența a trecut poarta \`tools/agent/verifica-diff.mjs\` (fără \`verifiedAt\`, \`/aproba\`, workflow-uri sau infrastructură)."
+            echo "- [x] Rularea agentului: $run_url"
+            echo "- [ ] CI pornit explicit pe ramură; se confirmă înainte de îmbinare."
+            echo "- [x] Nu am setat \`verifiedAt\` de mână."; echo
+            echo "## Ce nu am verificat"; echo
+            echo "Corecția e pregătită de agent și nu e revizuită de un om. Rezultatul pe date reale se confirmă la următoarea rulare a verificării surselor."
+          } > "$RUNNER_TEMP/pr.md"
           titlu=$(git log -1 --format=%s)
           gh label create agent --color 0e8a16 --description "Corecție pregătită de agentul Claude" 2>/dev/null || true
           gh pr create --base main --head "$branch" --title "$titlu" --body-file "$RUNNER_TEMP/pr.md" \
