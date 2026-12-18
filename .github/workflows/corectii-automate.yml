@@ -1,9 +1,9 @@
-name: Agentul Claude
+name: Corecții automate
 
-# Rezolvă problemele de date deschise de sistem (docs/AGENT.md), cu Claude Code instalat pe VPS-ul
-# din România și cu abonamentul lui Marius (fără chei API în GitHub).
+# Pregătește corecții pentru problemele de date deschise de sistem (docs/AGENT.md), pe serverul
+# din România, fără chei API în GitHub.
 #   1. Alege o problemă `de-verificat-om`, `date-gresite` sau `date-automat`, deschisă de bot.
-#   2. Claude lucrează pe un ramură locală, urmând rețeta din .claude/skills/, FĂRĂ token GitHub.
+#   2. Un asistent de cod lucrează pe o ramură locală, urmând rețeta din .claude/skills/, FĂRĂ token GitHub.
 #   3. tools/agent/verifica-diff.mjs refuză orice atinge verifiedAt, /aproba, workflow-uri sau infra.
 #   4. Doar apoi workflow-ul împinge ramura și deschide un PR. Omul îl unește.
 on:
@@ -20,7 +20,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: agent-claude
+  group: corectii-automate
   cancel-in-progress: false
 
 jobs:
@@ -53,13 +53,13 @@ jobs:
           for n in ${CERUTA:-$eligibile}; do
             if ! grep -qx "$n" <<<"$eligibile"; then echo "Problema #$n nu e eligibilă."; continue; fi
             # O singură încercare pe problemă: dacă există deja o ramură a agentului, trecem mai departe.
-            if gh api "repos/$GH_REPO/git/ref/heads/agent/problema-$n" >/dev/null 2>&1; then continue; fi
+            if gh api "repos/$GH_REPO/git/ref/heads/corectie/problema-$n" >/dev/null 2>&1; then continue; fi
             echo "problema=$n" >> "$GITHUB_OUTPUT"; echo "Aleasă: #$n"; exit 0
           done
           echo "Nicio problemă eligibilă."
 
   rezolva:
-    name: Claude rezolvă problema
+    name: Pregătește corecția
     needs: alege
     if: needs.alege.outputs.problema != ''
     runs-on: [self-hosted, ro] # doar codul din main și textul unei probleme deschise de bot
@@ -86,7 +86,7 @@ jobs:
           jq -r '"# " + .title + "\n\n" + .body' "$RUNNER_TEMP/problema.json" > "$RUNNER_TEMP/problema.md"
           jq -r '[.labels[].name] | join(",")' "$RUNNER_TEMP/problema.json" > "$RUNNER_TEMP/etichete.txt"
 
-      - name: Verifică autentificarea Claude pe server
+      - name: Verifică autentificarea pe server
         id: auth
         run: |
           export PATH="$HOME/.local/bin:$PATH"
@@ -101,16 +101,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh issue comment "$PROBLEMA" --body "Agentul Claude nu este autentificat pe serverul din România. Pe server: \`sudo -iu runner\`, apoi \`claude\`, \`/login\`, \`/exit\`. Apoi se rulează din nou workflow-ul Agentul Claude."
-          echo "::warning::Claude nu e autentificat pe server."
+          gh issue comment "$PROBLEMA" --body "Asistentul de cod nu este autentificat pe serverul din România. Pe server: \`sudo -iu runner\`, apoi \`claude\`, \`/login\`, \`/exit\`. Apoi se rulează din nou workflow-ul Corecții automate."
+          echo "::warning::Asistentul de cod nu e autentificat pe server."
 
-      - name: Lucrează Claude (fără rețea, fără token)
+      - name: Pregătește corecția (fără rețea, fără token)
         if: steps.auth.outputs.ok == 'true'
         run: |
           export PATH="$HOME/.local/bin:$PATH"
           git config user.name "udbn-bot"
           git config user.email "udbn-bot@users.noreply.github.com"
-          git checkout -q -b "agent/problema-$PROBLEMA"
+          git checkout -q -b "corectie/problema-$PROBLEMA"
           if grep -q "date-automat" "$RUNNER_TEMP/etichete.txt"; then reteta="reteta-sursa-cazuta"; else reteta="reteta-verificare-surse"; fi
           cat > "$RUNNER_TEMP/prompt.md" <<PROMPT
           Urmează rețeta din .claude/skills/$reteta/SKILL.md pentru problema de mai jos.
@@ -126,7 +126,7 @@ jobs:
             --max-turns 40 \
             --allowedTools "Read,Glob,Grep,Edit,Write,Bash(git status:*),Bash(git diff:*),Bash(git add:*),Bash(git commit:*),Bash(git log:*),Bash(uv run pytest:*),Bash(uv run ruff:*)" \
             --disallowedTools "WebFetch,WebSearch,Bash(curl:*),Bash(wget:*),Bash(git push:*),Bash(gh:*)" \
-            --output-format text > "$RUNNER_TEMP/claude.log" 2>&1 || echo "Claude s-a oprit cu eroare; verific ce a rămas."
+            --output-format text > "$RUNNER_TEMP/claude.log" 2>&1 || echo "Pregătirea s-a oprit cu eroare; se verifică ce a rămas."
           tail -c 4000 "$RUNNER_TEMP/claude.log" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Porți de siguranță
@@ -147,17 +147,17 @@ jobs:
           POARTA: ${{ steps.poarta.outcome }}
           SCHIMBAT: ${{ steps.poarta.outputs.schimbat }}
         run: |
-          rezultat="$RUNNER_TEMP/REZULTAT.md"; [ -f "$rezultat" ] || echo "Agentul nu a lăsat un REZULTAT.md." > "$rezultat"
+          rezultat="$RUNNER_TEMP/REZULTAT.md"; [ -f "$rezultat" ] || echo "Nu există un rezumat al analizei." > "$rezultat"
           run_url="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
           if [ "$POARTA" = "failure" ]; then
-            { echo "Corecția pregătită de agentul Claude a fost refuzată de poarta de siguranță; nu s-a publicat nimic. Motivele sunt în rulare."; echo; cat "$rezultat"; echo; echo "$run_url"; } > "$RUNNER_TEMP/c.md"
+            { echo "Corecția pregătită automat a fost refuzată de poarta de siguranță; nu s-a publicat nimic. Motivele sunt în rulare."; echo; cat "$rezultat"; echo; echo "$run_url"; } > "$RUNNER_TEMP/c.md"
             gh issue comment "$PROBLEMA" --body-file "$RUNNER_TEMP/c.md"; exit 0
           fi
           if [ "$SCHIMBAT" != "true" ]; then
-            { echo "Agentul Claude a analizat problema; nu există nimic de corectat în cod. Rezultat:"; echo; cat "$rezultat"; echo; echo "$run_url"; } > "$RUNNER_TEMP/c.md"
+            { echo "Problema a fost analizată automat; nu există nimic de corectat în cod. Rezultat:"; echo; cat "$rezultat"; echo; echo "$run_url"; } > "$RUNNER_TEMP/c.md"
             gh issue comment "$PROBLEMA" --body-file "$RUNNER_TEMP/c.md"; exit 0
           fi
-          branch="agent/problema-$PROBLEMA"
+          branch="corectie/problema-$PROBLEMA"
           git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:refs/heads/$branch"
           {
             echo "## Ce se schimbă"; echo
@@ -165,15 +165,15 @@ jobs:
             echo "Închide #$PROBLEMA."; echo
             echo "## Dovezi"; echo
             echo "- [x] Diferența a trecut poarta \`tools/agent/verifica-diff.mjs\` (fără \`verifiedAt\`, \`/aproba\`, workflow-uri sau infrastructură)."
-            echo "- [x] Rularea agentului: $run_url"
+            echo "- [x] Rularea: $run_url"
             echo "- [ ] CI pornit explicit pe ramură; se confirmă înainte de îmbinare."
             echo "- [x] Nu am setat \`verifiedAt\` de mână."; echo
             echo "## Ce nu am verificat"; echo
-            echo "Corecția e pregătită de agent și nu e revizuită de un om. Rezultatul pe date reale se confirmă la următoarea rulare a verificării surselor."
+            echo "Corecția este pregătită automat și nu a fost revizuită de un om. Rezultatul pe date reale se confirmă la următoarea rulare a verificării surselor."
           } > "$RUNNER_TEMP/pr.md"
           titlu=$(git log -1 --format=%s)
-          gh label create agent --color 0e8a16 --description "Corecție pregătită de agentul Claude" 2>/dev/null || true
+          gh label create corectie-automata --color 0e8a16 --description "Corecție pregătită automat, de revizuit" 2>/dev/null || true
           gh pr create --base main --head "$branch" --title "$titlu" --body-file "$RUNNER_TEMP/pr.md" \
-            --label agent || gh pr create --base main --head "$branch" --title "$titlu" --body-file "$RUNNER_TEMP/pr.md"
+            --label corectie-automata || gh pr create --base main --head "$branch" --title "$titlu" --body-file "$RUNNER_TEMP/pr.md"
           # PR-urile deschise cu GITHUB_TOKEN nu pornesc CI singure: îl pornim explicit pe ramură.
           gh workflow run ci.yml --ref "$branch" || echo "::warning::Nu am putut porni CI pe $branch."

@@ -4,7 +4,7 @@ on:
   pull_request:
   push:
     branches: [main]
-  workflow_dispatch: # pornit de agentul Claude pe ramura PR-ului său
+  workflow_dispatch: # pornit de workflow-ul Corecții automate pe ramura PR-ului
 
 permissions:
   contents: read
@@ -45,7 +45,7 @@ jobs:
         run: node tools/note-terte/genereaza.mjs --check
       - name: Prerevizie date (reguli automate; oprește doar la valori imposibile)
         run: node tools/revizie/revizie-date.mjs | tee -a "$GITHUB_STEP_SUMMARY"
-      - name: Poarta agentului Claude (test)
+      - name: Poarta corecțiilor automate (test)
         run: node --test tools/agent/verifica-diff.test.mjs
       - name: Schema bazei de date e sincronizată cu migrațiile
         working-directory: packages/db
