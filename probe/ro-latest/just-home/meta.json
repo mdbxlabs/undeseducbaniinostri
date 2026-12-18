@@ -6,20 +6,20 @@
   "final_url": "https://legislatie.just.ro/",
   "headers": {
     "server": "nginx/1.24.0 (Ubuntu)",
-    "date": "Fri, 18 Dec 2026 00:17:13 GMT",
+    "date": "Fri, 18 Dec 2026 00:30:55 GMT",
     "content-type": "text/html; charset=utf-8",
-    "content-length": "23428",
+    "content-length": "23427",
     "connection": "keep-alive",
     "cache-control": "private",
     "content-encoding": "gzip",
     "vary": "Accept-Encoding",
     "x-aspnetmvc-version": "4.0",
     "x-aspnet-version": "4.0.30319",
-    "set-cookie": "__RequestVerificationToken=x8I4UBq7D9ps8iNXoZeKGqhScVW8D2Xrqg8p-27uWmnVBXdQxGYV-pJokWqfRwvep626BPataE_u6FIBx7RTIvZhjx-GENlG-qMORMSTugg1; path=/; HttpOnly",
+    "set-cookie": "__RequestVerificationToken=1rR3tRC2VZaxK2TsXA-9v8fvmvCzolJkj60VpMlI-bvFDaMjjqEsyI0qNRnrTDNiK-NytsxnMBlAZDYlwLNsQasQ5hIIY6EDLCFrV6SHCoM1; path=/; HttpOnly",
     "x-ip": "150.241.128.252",
     "x-country": "RO",
     "x-block": "0"
   },
   "bytes": 90886,
-  "sha256": "5db0d81de9898c1c60db78000d865830a92ed7d396b51c2e154bb808ab5e6356"
+  "sha256": "bd84784bc88387ada89ac7ea99406ccc911ad2a09d35de980d8e42bbc377b071"
 }

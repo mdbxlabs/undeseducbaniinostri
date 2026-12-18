@@ -7,3 +7,5 @@ datagov-siruta	200	65830	application/json;charset=utf-8
 datagov-achizitii	200	1102650	application/json;charset=utf-8	
 ccr-home	200	1386265	text/html; charset=UTF-8	
 just-ws-gettoken	500	0		
+just-ws-wsdl-http	500	3425	text/html; charset=utf-8	
+just-ws-gettoken-http	404	0		

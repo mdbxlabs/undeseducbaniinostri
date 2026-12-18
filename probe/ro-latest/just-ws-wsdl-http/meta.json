@@ -1,0 +1,18 @@
+{
+  "id": "just-ws-wsdl-http",
+  "url": "http://legislatie.just.ro/apiws/FreeWebService.svc?wsdl",
+  "method": "GET",
+  "status": 500,
+  "final_url": "http://legislatie.just.ro/apiws/FreeWebService.svc?wsdl",
+  "headers": {
+    "server": "nginx/1.24.0 (Ubuntu)",
+    "date": "Fri, 18 Dec 2026 00:30:58 GMT",
+    "content-type": "text/html; charset=utf-8",
+    "content-length": "3425",
+    "connection": "keep-alive",
+    "cache-control": "private",
+    "x-aspnet-version": "4.0.30319"
+  },
+  "bytes": 3425,
+  "sha256": "a09c4f59a6fbccc1aa35cc4211d3bda6cad5c2a45423a62124262e41ad7fe667"
+}
