@@ -20,6 +20,7 @@ describe('încărcătoarele paginilor acceptă instantaneele', () => {
     ['indicatori', async () => (await import('./indicators')).loadIndicators()],
     ['cofog', async () => (await import('./cofog')).loadCofog()],
     ['sicap', async () => (await import('./sicap')).loadSicap()],
+    ['cdep', async () => (await import('./cdep')).loadCdep()],
   ]
   for (const [name, load] of loaders) {
     it(name, async () => {

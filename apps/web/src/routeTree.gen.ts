@@ -15,6 +15,7 @@ import { Route as AlegeriRouteImport } from './routes/alegeri'
 import { Route as AsistentRouteImport } from './routes/asistent'
 import { Route as BaniRouteImport } from './routes/bani'
 import { Route as BugetRouteImport } from './routes/buget'
+import { Route as CameraRouteImport } from './routes/camera'
 import { Route as ConfidentialitateRouteImport } from './routes/confidentialitate'
 import { Route as ContracteRouteImport } from './routes/contracte'
 import { Route as ControlRouteImport } from './routes/control'
@@ -86,6 +87,11 @@ const BaniRoute = BaniRouteImport.update({
 const BugetRoute = BugetRouteImport.update({
   id: '/buget',
   path: '/buget',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CameraRoute = CameraRouteImport.update({
+  id: '/camera',
+  path: '/camera',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ConfidentialitateRoute = ConfidentialitateRouteImport.update({
@@ -306,6 +312,7 @@ export interface FileRoutesByFullPath {
   '/asistent': typeof AsistentRoute
   '/bani': typeof BaniRoute
   '/buget': typeof BugetRoute
+  '/camera': typeof CameraRoute
   '/confidentialitate': typeof ConfidentialitateRoute
   '/contracte': typeof ContracteRoute
   '/control': typeof ControlRoute
@@ -356,6 +363,7 @@ export interface FileRoutesByTo {
   '/asistent': typeof AsistentRoute
   '/bani': typeof BaniRoute
   '/buget': typeof BugetRoute
+  '/camera': typeof CameraRoute
   '/confidentialitate': typeof ConfidentialitateRoute
   '/contracte': typeof ContracteRoute
   '/control': typeof ControlRoute
@@ -407,6 +415,7 @@ export interface FileRoutesById {
   '/asistent': typeof AsistentRoute
   '/bani': typeof BaniRoute
   '/buget': typeof BugetRoute
+  '/camera': typeof CameraRoute
   '/confidentialitate': typeof ConfidentialitateRoute
   '/contracte': typeof ContracteRoute
   '/control': typeof ControlRoute
@@ -459,6 +468,7 @@ export interface FileRouteTypes {
     | '/asistent'
     | '/bani'
     | '/buget'
+    | '/camera'
     | '/confidentialitate'
     | '/contracte'
     | '/control'
@@ -509,6 +519,7 @@ export interface FileRouteTypes {
     | '/asistent'
     | '/bani'
     | '/buget'
+    | '/camera'
     | '/confidentialitate'
     | '/contracte'
     | '/control'
@@ -559,6 +570,7 @@ export interface FileRouteTypes {
     | '/asistent'
     | '/bani'
     | '/buget'
+    | '/camera'
     | '/confidentialitate'
     | '/contracte'
     | '/control'
@@ -610,6 +622,7 @@ export interface RootRouteChildren {
   AsistentRoute: typeof AsistentRoute
   BaniRoute: typeof BaniRoute
   BugetRoute: typeof BugetRoute
+  CameraRoute: typeof CameraRoute
   ConfidentialitateRoute: typeof ConfidentialitateRoute
   ContracteRoute: typeof ContracteRoute
   ControlRoute: typeof ControlRoute
@@ -696,6 +709,13 @@ declare module '@tanstack/react-router' {
       path: '/buget'
       fullPath: '/buget'
       preLoaderRoute: typeof BugetRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/camera': {
+      id: '/camera'
+      path: '/camera'
+      fullPath: '/camera'
+      preLoaderRoute: typeof CameraRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/confidentialitate': {
@@ -1002,6 +1022,7 @@ const rootRouteChildren: RootRouteChildren = {
   AsistentRoute: AsistentRoute,
   BaniRoute: BaniRoute,
   BugetRoute: BugetRoute,
+  CameraRoute: CameraRoute,
   ConfidentialitateRoute: ConfidentialitateRoute,
   ContracteRoute: ContracteRoute,
   ControlRoute: ControlRoute,
