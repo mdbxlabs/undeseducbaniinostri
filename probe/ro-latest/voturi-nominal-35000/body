@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="ro">
 <head> 
-  <title>Deputaţi neafiliaţi</title>
+  <title>VOT ELECTRONIC</title>
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
   <!-- meta charset="ISO-8859-2" / -->
   <meta name="viewport" content="width=device-width, minimum-scale=1.0, initial-scale=1" /> <link rel="stylesheet" href="/site2015/css/style-menu.css" type="text/css" />
@@ -52,6 +52,86 @@
             </ul>
           </div>
         </div>
+<div class="calendar">
+  <div class="js-date"></div>
+</div>
+
+<script>
+var strDays = "";
+$(document).ready(function(){
+    if($(".js-date").length > 0){
+       $(".js-date").datepicker({
+           onSelect: function() {
+                var data = $.datepicker.formatDate("yymmdd",$(".js-date").datepicker("getDate")); 
+                window.location.href = "/ords/pls/steno/evot2015.data?dat="+data;
+ 
+                requestAnimationFrame(function() {
+                    if (typeof manipulateCalendar2025 === "function") {
+                        manipulateCalendar2025();
+                    }
+                });
+           },
+           beforeShowDay: function(date) {
+                var dd = date.getDate().toString();
+              
+                if (dd.length == 1) dd = "0" + dd;
+                var mm = (date.getMonth()+1).toString();
+               
+                if (mm.length == 1) mm = "0" + mm;
+                var yy = date.getFullYear().toString();
+              
+                if (strDays.indexOf(","+yy+mm+dd) == -1)                    
+                    return [false, "" ];
+                else 
+                    return [true, "" ];
+           },
+           onChangeMonthYear: function(year, month, inst) {
+              strDays = "";
+              DoAjax("/ords/pls/steno/evot2015.zile_vot", month, year);
+           },
+           monthNames: ["Ianuarie","Februarie","Martie","Aprilie","Mai","Iunie","Iulie","August","Septembrie","Octombrie","Noiembrie","Decembrie"],
+           monthNamesShort: ["Ian","Feb","Mar","Apr","Mai","Iun","Iul","Aug","Sep","Oct","Noi","Dec"],
+           dayNames: ["Duminica", "Luni", "Marti", "Miercuri", "Joi", "Vineri", "Sâmbata"],
+           dayNamesShort: ["Dum", "Lun", "Mar", "Mie", "Joi", "Vin", "Sâm"],
+           dayNamesMin: ["Du", "Lu", "Ma", "Mi", "Jo", "Vi", "Sâ"],
+           firstDay: 1,
+           showOtherMonths: true,
+           showMonthAfterYear: false,
+           changeYear: true,
+           dateFormat: "yymmdd",  
+           yearRange: "2006:2026"
+       });
+          var dd = $(".js-date").datepicker("option", "defaultDate");     
+          DoAjax("/ords/pls/steno/evot2015.zile_vot", dd.substr(4, 2), dd.substr(0, 4));
+       
+       if (typeof manipulateCalendar2025 === "function") {
+           manipulateCalendar2025();
+       }
+   }
+});
+function DoAjax(url, lu, an) {
+  strDays = "";
+  ajaxIni = 1;
+
+	$.ajax({
+		type: "GET",
+		url:  url,
+		data: "lu="+lu+"&an="+an+"", 
+		success: function(data) {
+		  strDays = data;
+		  $(".js-date").datepicker("refresh");
+		  setTimeout(function() {
+		      if (typeof manipulateCalendar2025 === "function") {
+		          manipulateCalendar2025();
+		      }
+		      // Remove loading indicator
+		      $calendarWrapper.removeClass("calendar-loading2025");
+		  }, 0);
+		}
+	});
+}
+</script>
+
       </div>
 
       <div class="header-nav2025">
@@ -171,7 +251,7 @@
               <li class="nav-item2025 language-selector2025" role="none">
                 <button class="language-btn2025" type="button" aria-label="Selecteaza limba" aria-haspopup="true" aria-expanded="false">RO
                 </button>
-                <ul class="language-dropdown2025" role="menu"><li role="none"><a href="/ords/pls/parlam/structura2015.gp?cam=2&leg=2024&idl=2&idg=0" role="menuitem">EN</a></li><li role="none"><a href="/ords/pls/parlam/structura2015.gp?cam=2&leg=2024&idl=3&idg=0" role="menuitem">FR</a></li>
+                <ul class="language-dropdown2025" role="menu"><li role="none"><a href="/ords/pls/steno/evot2015.nominal?idv=35000&idl=2" role="menuitem">EN</a></li><li role="none"><a href="/ords/pls/steno/evot2015.nominal?idv=35000&idl=3" role="menuitem">FR</a></li>
                 </ul>
               </li>
             </ul>
@@ -184,351 +264,72 @@
 <div id="content">
   <!-- Main content wrapper start -->
   <div class="content-wrapper clearfix">
-<!-- Left content start --><div class="content-left2025">
+<!-- Left content start --><div class="content-left" style="padding-top: 110px;">
 
-<!-- Box start -->
-<div class="page-navigation-menu2025">
-  <div class="box-title" style="padding-left: 6%; padding-top: 15px;">
-    <h3 style="font-size: 14px;">Grupuri parlamentare</h3>
-  </div>
-  <div class="resurse-list">
-  <ul>
-  <a href="/ords/pls/parlam/structura2015.gp?idl=1&cam=2&leg=2024" class="btn-primary">Grupurile parlamentare ale Camerei Deputatilor</a>
-  <a href="/ords/pls/parlam/structura2015.gp?idl=1&cam=1&leg=2024" class="btn-primary">Grupurile parlamentare ale Senatului</a><a href="/ords/pls/dic/site2015.page?id=227" class="btn-primary">Mai multe detalii despre grupurile parlamentare</a></ul>      
-    </ul>
-  </div>
-</div>
-<!-- Box end -->
 </div><!-- Left content end -->
 <!-- Right content start --><div class="content-right">
 <div class="stiri-box">
-<div class="d-none2025 cale clearfix"><table style="width:100%; border: none;"><tr  style="vertical-align: top;">
-<td class="cale-left" style="white-space:nowrap;">Sunteţi aici: </td>
-<td class="cale-right" style="width: 100%;"><a href="/ords/pls/dic/site2015.home?idl=1">Prima pagina</a> &gt; <a href="/ords/pls/parlam/structura2015.home?leg=2024&cam=2&idl=1">Legislatura 2024-prezent / Camera Deputatilor</a> &gt; <a href="/ords/pls/parlam/structura2015.gp?cam=2&leg=2024&idl=1&idg=">Grupuri parlamentare</a> &gt; Neafiliaţi</td>
+<div class="cale clearfix"><table width="100%" border=0><tr valign="top">
+<td class="cale-left" nowrap>Sunteti aici: </td>
+<td class="cale-right" width="100%"><a href="/ords/pls/dic/site2015.home?idl=1">Prima pagina</a> &gt; <a href="/ords/pls/steno/evot2015.data?dat=&cam=&idl=1"></a> &gt; </td>
 </tr></table></div>
-<div class="box-title d-none2025 clearfix">
-<div style="float: left;"><h3>Camera Deputaţilor</h3></div>
-<div style="float: right;"><h3>Legislatura 2024-prezent</h3></div>
+<div class="box-title clearfix"><h3>VOT ELECTRONIC</h3></div>
+<div class="program-lucru-detalii clearfix">
+<div class="boxTitle">
+<h1 style="line-height: 120%;">, </h1>
+<div class="clearfix"></div>
 </div>
-<div class="program-lucru-detalii padding-02025 border-none2025 clearfix">
-<div class="mp-profile-card2025 gp-profile-card2025">
-<div class="mp-profile-photo2025 gp-profile-photo2025">
-</div>
-<div class="mp-profile-info2025 gp-profile-info2025">
-<div class="gp-profile-header2025">
-<h1 class="mp-profile-name2025 gp-profile-name2025">Deputaţi neafiliaţi</h1>
-</div>
-<div class="gp-profile-details2025">
-<div class="gp-profile-links2025">
-<div class="gp-link-item2025"><a href="/ords/pls/parlam/structura2015.gp?cam=2&leg=2024&idl=1&idg=0&poz=1">Lista cu fotografii <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="gp-link-arrow2025"><path d="M6 12L10 8L6 4" stroke="#212121" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-<div class="gp-link-item2025"><a href="/ords/pls/parlam/structura2015.gp?idg=0&leg=2024&cam=2&pag=cp">Comunicate de presa <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="gp-link-arrow2025"><path d="M6 12L10 8L6 4" stroke="#212121" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-<div class="gp-link-item2025">Propuneri legislative din: 
-<a href="/ords/pls/parlam/structura2015.gp?idg=0&leg=2024&cam=2&pag=pl2026">2026</a>
- |
-<a href="/ords/pls/parlam/structura2015.gp?idg=0&leg=2024&cam=2&pag=pl2025">2025</a>
-</div>
-<div class="gp-link-item2025">Întrebări şi interpelări din: 
-<a href="/ords/pls/parlam/structura2015.gp?idg=0&leg=2024&cam=2&pag=ii2026">2026</a>
- |
-<a href="/ords/pls/parlam/structura2015.gp?idg=0&leg=2024&cam=2&pag=ii2025">2025</a>
-</div>
-</div>
-</div>
-</div>
-</div>
+<style>td {padding: 5px;}</style>
+<div id="olddiv">
 
-  <div class="grup-parlamentar-list grupuri-parlamentare-list table-2025" style="overflow: hidden;"><table><thead>
-  <tr bgcolor="#14247C" align=center>
-  <th width=5%></th>
-  <th style="text-align: left;">Nume si prenume</th><th>Neafiliat din</th>
-  </tr></thead><tbody>
-<tr>
-<td width=5%>1.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=3&cam=2&leg=2024">Albu Dumitriţa</a></b>
-</td>
-<td>21 mai 2025</td>
-</tr>
-<tr class="even">
-<td width=5%>2.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=5&cam=2&leg=2024">Alecu Robert</a></b>
-</td>
-<td>15 apr. 2025</td>
-</tr>
-<tr>
-<td width=5%>3.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=7&cam=2&leg=2024">Andrei Alexandru-Ioan</a></b>
-</td>
-<td>14 dec. 2026</td>
-</tr>
-<tr class="even">
-<td width=5%>4.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=23&cam=2&leg=2024">Becali George</a></b>
-</td>
-<td>14 mar. 2025</td>
-</tr>
-<tr>
-<td width=5%>5.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=30&cam=2&leg=2024">Bode Lucian Nicolae</a></b>
-</td>
-<td>14 dec. 2026</td>
-</tr>
-<tr class="even">
-<td width=5%>6.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=62&cam=2&leg=2024">Ciubuc Ciprian</a></b>
-</td>
-<td>10 iun. 2025</td>
-</tr>
-<tr>
-<td width=5%>7.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=70&cam=2&leg=2024">Coarnă Dumitru</a></b>
-</td>
-<td>31 mar. 2025</td>
-</tr>
-<tr class="even">
-<td width=5%>8.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=86&cam=2&leg=2024">Csillag Andrei</a></b>
-</td>
-<td>2 iun. 2026</td>
-</tr>
-<tr>
-<td width=5%>9.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=88&cam=2&leg=2024">Culeafă Mihai</a></b>
-</td>
-<td>14 dec. 2026</td>
-</tr>
-<tr class="even">
-<td width=5%>10.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=101&cam=2&leg=2024">Enachi Raisa</a></b>
-</td>
-<td>14 sep. 2026</td>
-</tr>
-<tr>
-<td width=5%>11.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=129&cam=2&leg=2024">Gorghiu Alina-Ştefania</a></b>
-</td>
-<td>14 dec. 2026</td>
-</tr>
-<tr class="even">
-<td width=5%>12.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=133&cam=2&leg=2024">Grosaru Ioana</a></b>
-</td>
-<td></td>
-</tr>
-<tr>
-<td width=5%>13.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=150&cam=2&leg=2024">Ionescu Monica</a></b>
-</td>
-<td>17 feb. 2025</td>
-</tr>
-<tr class="even">
-<td width=5%>14.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=151&cam=2&leg=2024">Ionescu Radu-Mihail</a></b>
-</td>
-<td>17 feb. 2025</td>
-</tr>
-<tr>
-<td width=5%>15.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=153&cam=2&leg=2024">Iordache Ion</a></b>
-</td>
-<td>14 dec. 2026</td>
-</tr>
-<tr class="even">
-<td width=5%>16.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=182&cam=2&leg=2024">Matei Aneta</a></b>
-</td>
-<td>14 dec. 2026</td>
-</tr>
-<tr>
-<td width=5%>17.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=199&cam=2&leg=2024">Mititelu Eduard-Tatian</a></b>
-</td>
-<td>7 dec. 2026</td>
-</tr>
-<tr class="even">
-<td width=5%>18.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=218&cam=2&leg=2024">Nagy Vasile</a></b>
-</td>
-<td>29 iun. 2026</td>
-</tr>
-<tr>
-<td width=5%>19.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=234&cam=2&leg=2024">Pandea Ciprian</a></b>
-</td>
-<td>14 dec. 2026</td>
-</tr>
-<tr class="even">
-<td width=5%>20.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=245&cam=2&leg=2024">Pîclişan Gheorghe-Petru</a></b>
-</td>
-<td>2 iun. 2026</td>
-</tr>
-<tr>
-<td width=5%>21.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=276&cam=2&leg=2024">Scarlat George</a></b>
-</td>
-<td>14 dec. 2026</td>
-</tr>
-<tr class="even">
-<td width=5%>22.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=280&cam=2&leg=2024">Simu Aurora-Tasica</a></b>
-</td>
-<td>21 mai 2025</td>
-</tr>
-<tr>
-<td width=5%>23.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=289&cam=2&leg=2024">Stroe Ionuţ-Marian</a></b>
-</td>
-<td>14 dec. 2026</td>
-</tr>
-<tr class="even">
-<td width=5%>24.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=300&cam=2&leg=2024">Teslariu Andrei-Ionuţ</a></b>
-</td>
-<td>14 dec. 2026</td>
-</tr>
-<tr>
-<td width=5%>25.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=330&cam=2&leg=2024">Zakarias Zoltán</a></b>
-</td>
-<td>29 apr. 2026</td>
-</tr>
-</tbody></table>
-</div>
-<h2 class="page-subtitle2025">Fosti deputati neafiliati:</h2>
+<style type="text/css"> 
+  thead {display: table-header-group;}
+  tfoot {display: table-footer-group;}
+</style>
+<div id="olddiv">
+<p><table>
+<tr valign="top"><td align="right" bgcolor="#fffef2" nowrap>Sedinta:</td><td>comuna a Camerei Deputatilor si Senatului</td></tr>
+<tr valign="top"><td align="right" bgcolor="#fffef2" nowrap>Subiect vot:</td><td><b>
 
-  <div class="grup-parlamentar-list grupuri-parlamentare-list table-2025" style="overflow: hidden;"><table><thead>
-  <tr bgcolor="#14247C" align=center>
-  <th width=5%></th>
-  <th style="text-align: left;">Nume si prenume</th><th>Neafiliat din</th><th>Neafiliat până</th>
-  </tr></thead><tbody>
-<tr>
-<td width=5%>1.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=8&cam=2&leg=2024">Andrei Cosmin</a></b>
+</b>
+</td></tr>
+</table>
+<table class="flex-table2021none" border=1 width="100%" cellspacing=0 cellpadding=3>
+<tr valign="top" bgcolor="#f0f0f0"><td class=OraTableColumnHeader nowrap valign="middle"><b>Optiune:</b></td><td class=OraTableColumnHeader nowrap align="center" valign="middle"><b>Total</b>
 </td>
-<td>3 feb. 2025</td>
-<td align="center">2 iun. 2025</td>
 </tr>
-<tr class="even">
-<td width=5%>2.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=10&cam=2&leg=2024">Andruşcă Lucian-Nicolae</a></b>
+<tr valign="top"><td nowrap>- Prezenti:</td><td align="center"><b></td>
+</tr>
+<tr valign="top" bgcolor="#f7f7e7"><td nowrap>- Pentru (DA):</td><td align="center"><b></td>
+</tr>
+<tr valign="top"><td nowrap>- Contra (NU):</td><td align="center"><b></td>
+</tr>
+<tr valign="top" bgcolor="#f7f7e7"><td nowrap>- Abtineri (AB):</td><td align="center"><b></td>
+</tr>
+<tr valign="top"><td nowrap>- Nu au votat (-):</td><td align="center"><b></td>
+</tr>
+</table>
+<p><table width="100%" cellspacing=0 cellpadding=0><tr valign="top"><td>
 </td>
-<td>21 mai 2025</td>
-<td align="center">10 iun. 2025</td>
-</tr>
-<tr>
-<td width=5%>3.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=22&cam=2&leg=2024">Băişanu Ştefan-Alexandru</a></b>
+<td align="right"><div style="font-size:85%; font-style:italic;"><a href="/ords/pls/steno/evot2015.xml?par1=2&par2=35000" target="XML">lista de vot în format xml</a></div></a>
+</tr><table>
+<p><table width="100%" border=0 cellspacing=0 cellpadding=3>
+<thead>
+<tr align="center">
+<td nowrap class=OraTableColumnHeader width="5%">#</td>
+<td nowrap class=OraTableColumnHeader align=left style="border:2px outset #f7f7e7">
+<a href="/ords/pls/steno/evot2015.nominal?idv=35000&ord=1&sns=D" class=OraTableColumnHeader>Nume si prenume</a>
+<a href="/ords/pls/steno/evot2015.nominal?idv=35000&ord=1&sns=D"><img align="top" src="/img/sort_a.gif" border="0"></a>
 </td>
-<td>3 feb. 2025</td>
-<td align="center">2 iun. 2025</td>
-</tr>
-<tr class="even">
-<td width=5%>4.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=67&cam=2&leg=2024">Cîmpianu Andreea-Petronela</a></b>
+<td nowrap class=OraTableColumnHeader style="border:2px outset #f7f7e7" width="15%">
+<a href="/ords/pls/steno/evot2015.nominal?idv=35000&ord=2" class=OraTableColumnHeader>Grup</a>
 </td>
-<td>30 iun. 2026</td>
-<td align="center">21 sep. 2026</td>
-</tr>
-<tr>
-<td width=5%>5.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=86&cam=2&leg=2024">Csillag Andrei</a></b>
+<td nowrap class=OraTableColumnHeader style="border:2px outset #f7f7e7" width="15%">
+<a href="/ords/pls/steno/evot2015.nominal?idv=35000&ord=3" class=OraTableColumnHeader>Vot</a>
 </td>
-<td>21 mai 2025</td>
-<td align="center">7 apr. 2026</td>
 </tr>
-<tr class="even">
-<td width=5%>6.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=101&cam=2&leg=2024">Enachi Raisa</a></b>
-</td>
-<td>29 aug. 2025</td>
-<td align="center">15 iun. 2026</td>
-</tr>
-<tr>
-<td width=5%>7.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=103&cam=2&leg=2024">Făget Mădălin-Laurenţiu</a></b>
-</td>
-<td>24 iun. 2025</td>
-<td align="center">15 iun. 2026</td>
-</tr>
-<tr class="even">
-<td width=5%>8.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=103&cam=2&leg=2024">Făget Mădălin-Laurenţiu</a></b>
-</td>
-<td>2 noi. 2026</td>
-<td align="center">23 noi. 2026</td>
-</tr>
-<tr>
-<td width=5%>9.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=135&cam=2&leg=2024">Groza Călin-Florin</a></b>
-</td>
-<td>21 mai 2025</td>
-<td align="center">7 apr. 2026</td>
-</tr>
-<tr class="even">
-<td width=5%>10.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=158&cam=2&leg=2024">Jianu Iosif-Florin</a></b>
-</td>
-<td>28 mai 2025</td>
-<td align="center">2 iun. 2025</td>
-</tr>
-<tr>
-<td width=5%>11.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=204&cam=2&leg=2024">Moiseev Alexandrin</a></b>
-</td>
-<td>3 feb. 2025</td>
-<td align="center">2 iun. 2025</td>
-</tr>
-<tr class="even">
-<td width=5%>12.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=221&cam=2&leg=2024">Neacşu Andreea-Firuţa</a></b>
-</td>
-<td>30 iun. 2025</td>
-<td align="center">8 sep. 2025</td>
-</tr>
-<tr>
-<td width=5%>13.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=245&cam=2&leg=2024">Pîclişan Gheorghe-Petru</a></b>
-</td>
-<td>21 mai 2025</td>
-<td align="center">7 apr. 2026</td>
-</tr>
-<tr class="even">
-<td width=5%>14.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=246&cam=2&leg=2024">Plopeanu Rodica</a></b>
-</td>
-<td>24 iun. 2025</td>
-<td align="center">6 mai 2026</td>
-</tr>
-<tr>
-<td width=5%>15.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=251&cam=2&leg=2024">Popa Dorin</a></b>
-</td>
-<td>6 mai 2025</td>
-<td align="center">10 iun. 2025</td>
-</tr>
-<tr class="even">
-<td width=5%>16.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=292&cam=2&leg=2024">Szőke Ecaterina-Mariana</a></b>
-</td>
-<td>3 feb. 2025</td>
-<td align="center">2 iun. 2025</td>
-</tr>
-<tr>
-<td width=5%>17.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=300&cam=2&leg=2024">Teslariu Andrei-Ionuţ</a></b>
-</td>
-<td>19 mar. 2025</td>
-<td align="center">21 mai 2025</td>
-</tr>
-<tr class="even">
-<td width=5%>18.</td>
-<td style="text-align: left;"><b><a href="/ords/pls/parlam/structura2015.mp?idm=318&cam=2&leg=2024">Vârgă Mariana</a></b>
-</td>
-<td>24 iun. 2025</td>
-<td align="center">15 iun. 2026</td>
-</tr>
-</tbody></table>
-</div>
+</thead>
+</table>
 </div>
 </div>
 </div>

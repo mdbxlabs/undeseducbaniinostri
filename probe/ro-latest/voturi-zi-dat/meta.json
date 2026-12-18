@@ -1,0 +1,20 @@
+{
+  "id": "voturi-zi-dat",
+  "url": "https://www.cdep.ro/ords/pls/steno/evot2015.data?dat=16.12.2026&idl=1",
+  "method": "GET",
+  "status": 500,
+  "final_url": "https://www.cdep.ro/ords/pls/steno/evot2015.data?dat=16.12.2026&idl=1",
+  "headers": {
+    "date": "Fri, 18 Dec 2026 15:26:17 GMT",
+    "referrer-policy": "origin",
+    "x-content-type-options": "nosniff",
+    "strict-transport-security": "max-age=63072000; preload; includeSubDomains",
+    "content-length": "452710",
+    "x-xss-protection": "1; mode=block",
+    "x-frame-options": "SAMEORIGIN",
+    "connection": "close",
+    "content-type": "text/html"
+  },
+  "bytes": 452710,
+  "sha256": "920c7d08e547ffdaf9ad9dded5e13a02effd718934b012ca2a2d2a18ce1e67ec"
+}

@@ -1,15 +1,15 @@
 {
-  "id": "cdep-deputati-litera",
-  "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?par=AA&idl=1",
+  "id": "voturi-nominal-33000",
+  "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=33000&idl=1",
   "method": "GET",
   "status": 200,
-  "final_url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?par=AA&idl=1",
+  "final_url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=33000&idl=1",
   "headers": {
-    "date": "Fri, 18 Dec 2026 14:29:46 GMT",
+    "date": "Fri, 18 Dec 2026 15:26:18 GMT",
     "referrer-policy": "origin",
     "x-content-type-options": "nosniff",
     "strict-transport-security": "max-age=63072000; preload; includeSubDomains",
-    "x-oracle-dms-ecid": "006Oi_MxqweBx0GqywYfMG00BnNi00BCgP",
+    "x-oracle-dms-ecid": "006OicXB5FnBx0GqywV^6G00FUp900B4nY",
     "x-oracle-dms-rid": "0:1",
     "x-ords_debug": "false",
     "x-xss-protection": "1; mode=block",
@@ -17,8 +17,8 @@
     "keep-alive": "timeout=5, max=99",
     "connection": "Keep-Alive",
     "content-type": "text/html; charset=UTF-8",
-    "content-length": "40059"
+    "content-length": "119019"
   },
-  "bytes": 40059,
-  "sha256": "4aa21a79b975c6c6968563bfb95bdcdcdb2c9831cf6696fc27ec6e7da2d77859"
+  "bytes": 119019,
+  "sha256": "74ad46cbb2be6c0ca68a5757d1eb3dbe7a36fe4d68268ed389ffd9a057b8dec2"
 }
