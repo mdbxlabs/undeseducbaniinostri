@@ -1,0 +1,19 @@
+{
+  "id": "cdep-voturi",
+  "url": "https://www.cdep.ro/pls/steno/evot2015.data",
+  "method": "GET",
+  "status": 404,
+  "final_url": "https://www.cdep.ro/pls/steno/evot2015.data",
+  "headers": {
+    "date": "Fri, 18 Dec 2026 00:17:13 GMT",
+    "referrer-policy": "origin",
+    "x-content-type-options": "nosniff",
+    "strict-transport-security": "max-age=63072000; preload; includeSubDomains",
+    "content-length": "196",
+    "keep-alive": "timeout=5, max=99",
+    "connection": "Keep-Alive",
+    "content-type": "text/html; charset=iso-8859-1"
+  },
+  "bytes": 196,
+  "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880"
+}
