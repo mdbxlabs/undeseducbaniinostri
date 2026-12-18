@@ -9,13 +9,13 @@ import {
   Unverified,
   valueFormatter,
 } from '../components/theme-page'
-import { indicatorsQuery, THEMES } from '../lib/indicators'
+import { THEMES, themeHeadsQuery } from '../lib/indicators'
 import { isOverview, NAV } from '../lib/site-navigation'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
 
 export const Route = createFileRoute('/societate')({
-  loader: ({ context }) => context.queryClient.ensureQueryData(indicatorsQuery),
+  loader: ({ context }) => context.queryClient.ensureQueryData(themeHeadsQuery),
   head: () => ({ meta: [{ title: `${m.soc_title()} | ${m.site_name()}` }] }),
   component: SocietyPage,
 })
@@ -23,7 +23,7 @@ export const Route = createFileRoute('/societate')({
 const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 
 function SocietyPage() {
-  const { data } = useSuspenseQuery(indicatorsQuery)
+  const { data } = useSuspenseQuery(themeHeadsQuery)
   const locale = getLocale()
   if (!data.verified && !PREVIEW) return <Unverified heading={m.soc_title()} lede={m.soc_lede()} />
   return (

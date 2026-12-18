@@ -5,11 +5,11 @@ import { availableMembers, compareSeries } from '../lib/countries'
 import { formatDecimal, formatPercent } from '../lib/decimal'
 import {
   type Indicator,
-  indicatorsQuery,
   indicatorValue,
   latestYear,
   THEMES,
   type Theme,
+  themeIndicatorsQuery,
 } from '../lib/indicators'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
@@ -120,7 +120,7 @@ export function Unverified({ heading, lede }: { heading: string; lede: string })
 }
 
 export function ThemePage({ theme, children }: { theme: Theme; children?: ReactNode }) {
-  const { data } = useSuspenseQuery(indicatorsQuery)
+  const { data } = useSuspenseQuery(themeIndicatorsQuery(theme))
   const [selected] = useCompareCountries()
   const locale = getLocale()
   const heading = themeTitle[theme]()
