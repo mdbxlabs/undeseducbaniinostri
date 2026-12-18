@@ -27,6 +27,7 @@ const STATIC = [
   '/achizitii',
   '/contracte',
   '/camera',
+  '/voturi',
   '/legislativ',
   '/alegeri',
   '/partide',

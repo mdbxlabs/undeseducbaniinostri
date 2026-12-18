@@ -102,6 +102,7 @@ export const NAV: readonly NavSection[] = [
       { href: '/alegeri', label: m.nav_elections, note: m.navn_elections, question: m.q_alegeri },
       { href: '/partide', label: m.nav_parties, note: m.navn_parties, question: m.q_partide },
       { href: '/camera', label: m.nav_cdep, note: m.navn_cdep, question: m.q_camera },
+      { href: '/voturi', label: m.nav_voturi, note: m.navn_voturi, question: m.q_voturi },
     ],
   },
   {

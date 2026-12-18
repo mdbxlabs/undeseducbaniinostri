@@ -21,6 +21,7 @@ describe('încărcătoarele paginilor acceptă instantaneele', () => {
     ['cofog', async () => (await import('./cofog')).loadCofog()],
     ['sicap', async () => (await import('./sicap')).loadSicap()],
     ['cdep', async () => (await import('./cdep')).loadCdep()],
+    ['cdep-voturi', async () => (await import('./cdep-voturi')).loadVoturi()],
   ]
   for (const [name, load] of loaders) {
     it(name, async () => {
