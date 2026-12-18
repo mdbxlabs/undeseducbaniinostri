@@ -591,6 +591,111 @@ def _cmd_cdep(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_cdep_voturi(args: argparse.Namespace) -> int:
+    from .cdep import voturi as cv
+
+    ledger = Ledger(Path(args.data_dir))
+    web = Path(args.web)
+
+    def pagina(idv: int) -> str | None:
+        time.sleep(args.pauza)
+        receipt, content = ledger.fetch(cv.SOURCE_ID, cv.URL_VOT.format(idv=idv), suffix=".html")
+        if content is None:
+            print(f"EROARE vot {idv}: {receipt.error}", file=sys.stderr)
+            return None
+        return content.decode("utf-8", errors="replace")
+
+    receipt, zi = ledger.fetch(cv.SOURCE_ID, cv.URL_ZI, suffix=".html")
+    ultim = cv.ultimul_id(zi.decode("utf-8", errors="replace")) if zi else None
+    if ultim is None:
+        print(f"EROARE: pagina zilei nu listează voturi ({receipt.error})", file=sys.stderr)
+        return 2
+
+    voturi: list[dict] = []
+    deputati: dict[str, dict] = {}
+    sarite: list[int] = []
+    respinse: list[dict] = []
+    inceput = None
+    if web.exists():
+        prev = json.loads(web.read_text("utf-8"))
+        if prev.get("since") == args.since and prev.get("lastId"):
+            voturi = prev["votes"]
+            deputati = {d["id"]: d for d in prev["deputies"]}
+            sarite = [i for i in prev["skippedIds"] if i <= prev["lastId"]]
+            respinse = [r for r in prev["rejected"] if int(r["id"]) <= prev["lastId"]]
+            inceput = prev["lastId"] + 1
+    if inceput is None:
+        inceput = _prim_vot_dupa(args.since, ultim, pagina)
+    print(f"voturi de la {inceput} până la {ultim} (maximum {args.max_noi} într-o rulare)")
+
+    noi = 0
+    for idv in range(inceput, ultim + 1):
+        if noi >= args.max_noi:
+            print(f"Oprit la {noi} voturi noi; restul la următoarea rulare.")
+            break
+        html = pagina(idv)
+        if html is None:
+            respinse.append({"id": str(idv), "motiv": "pagină indisponibilă"})
+            continue
+        try:
+            vot = cv.citeste_vot(html, idv)
+        except cv.VotFormatError as exc:
+            print(f"RESPINS: {exc}", file=sys.stderr)
+            respinse.append({"id": str(idv), "motiv": str(exc)[:200]})
+            continue
+        if vot is None:
+            sarite.append(idv)
+            continue
+        if vot["at"][:10] < args.since:
+            continue
+        cv.adauga_in_totaluri(deputati, vot)
+        voturi.append(vot)
+        noi += 1
+    if not voturi:
+        return 2
+    snap = cv.instantaneu(
+        voturi,
+        deputati,
+        fetched_at=datetime.now(UTC).isoformat(timespec="seconds"),
+        since=args.since,
+        sarite=sarite,
+        respinse=respinse,
+    )
+    web.parent.mkdir(parents=True, exist_ok=True)
+    web.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(
+        f"{len(snap['votes'])} voturi ({noi} noi), {len(snap['deputies'])} deputați, "
+        f"{len(sarite)} id-uri sărite, {len(respinse)} respinse; {web}"
+    )
+    return 1 if len(respinse) * 50 > len(snap["votes"]) else 0
+
+
+def _prim_vot_dupa(since: str, ultim: int, pagina: Callable[[int], str | None]) -> int:
+    """Primul id al unui vot din ziua `since` sau mai târziu (căutare binară pe data votului)."""
+    from .cdep import voturi as cv
+
+    def la(idv: int) -> tuple[int, str] | None:
+        for i in range(idv, min(idv + 15, ultim + 1)):
+            html = pagina(i)
+            try:
+                vot = cv.citeste_vot(html, i) if html else None
+            except cv.VotFormatError:
+                continue
+            if vot:
+                return i, vot["at"][:10]
+        return None
+
+    jos, sus = 30000, ultim
+    while sus - jos > 1:
+        mijloc = (jos + sus) // 2
+        gasit = la(mijloc)
+        if gasit is None or gasit[1] >= since:
+            sus = mijloc
+        else:
+            jos = mijloc
+    return sus
+
+
 def _cmd_drumuri_ted(args: argparse.Namespace) -> int:
     from .ted import drumuri
 
@@ -1023,6 +1128,7 @@ def _cmd_verifica(args: argparse.Namespace) -> int:
         *sorted(_VERIFICABILE),
         *sorted(x for x in _REPRODUCIBILE if x not in lungi),
         *[x for x in lungi if x in _REPRODUCIBILE],
+        "cdep-voturi",
         "rezultatevot",
     ]
     if args.fara:
@@ -1033,6 +1139,27 @@ def _cmd_verifica(args: argparse.Namespace) -> int:
     _salveaza(registru, sumar, out, False)
 
     for sid in surse:
+        if sid == "cdep-voturi":
+            from .verificare import voturi as ver_voturi
+
+            sursa = reg.get(sid)
+
+            def fetch_cv(url: str) -> tuple[bytes | None, str | None]:
+                time.sleep(1.0)
+                receipt, content = ledger.fetch("cdep-voturi", url, suffix=".html")
+                return (content if receipt.status != "eroare" else None), receipt.sha256
+
+            raport = ver_voturi.verifica(
+                json.loads((_WEB_DATA / "cdep-voturi.json").read_text("utf-8")),
+                fetch_cv,
+                licenta=sursa.license,
+                url_sursa=str(sursa.url),
+                samanta=samanta,
+            )
+            registru, sumar_sursa = _inregistreaza(raport, out, registru, args.aplica, azi)
+            sumar.append(sumar_sursa)
+            _salveaza(registru, sumar, out, args.aplica)
+            continue
         if sid == "rezultatevot":
             from .verificare import alegeri as ver_alegeri
 
@@ -1224,6 +1351,13 @@ def main(argv: list[str] | None = None) -> int:
     cd = sub.add_parser("cdep", help="Camera Deputaților: grupuri parlamentare și deputați")
     cd.add_argument("--web", required=True, help="instantaneul pentru site")
     cd.set_defaults(func=_cmd_cdep)
+
+    cv_ = sub.add_parser("cdep-voturi", help="Camera Deputaților: voturile electronice")
+    cv_.add_argument("--web", required=True, help="instantaneul (citit și rescris, incremental)")
+    cv_.add_argument("--since", default="2024-12-20", help="prima zi citită (AAAA-LL-ZZ)")
+    cv_.add_argument("--max-noi", type=int, default=3500, help="voturi noi pe rulare")
+    cv_.add_argument("--pauza", type=float, default=1.0, help="secunde între cereri")
+    cv_.set_defaults(func=_cmd_cdep_voturi)
     fon = sub.add_parser("fonduri", help="Fonduri UE de coeziune 2014-2020 (date deschise CE)")
     fon.add_argument("--web", required=True)
     fon.set_defaults(func=_cmd_fonduri)
