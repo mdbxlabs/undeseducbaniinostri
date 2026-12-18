@@ -511,6 +511,7 @@ def _cmd_sicap(args: argparse.Namespace) -> int:
     start, end = (int(x) for x in args.years.split("-"))
     agregat = sc.Agregat()
     fisiere: list[dict] = []
+    lipsa: list[dict] = []
     erori = 0
     for an in range(start, end + 1):
         receipt, content = ledger.fetch(sc.SOURCE_ID, sc.API.format(an=an), suffix=".json")
@@ -523,13 +524,13 @@ def _cmd_sicap(args: argparse.Namespace) -> int:
             r, xlsx = ledger.fetch(sc.SOURCE_ID, url, suffix=".xlsx", timeout=600)
             if xlsx is None:
                 print(f"EROARE {an}-T{trim}: {r.error}", file=sys.stderr)
-                erori += 1
+                lipsa.append({"an": an, "trimestru": trim, "url": url, "motiv": str(r.error)})
                 continue
             try:
                 n = sc.citeste(xlsx, agregat)
             except sc.SicapFormatError as exc:
                 print(f"EROARE {an}-T{trim}: {exc}", file=sys.stderr)
-                erori += 1
+                lipsa.append({"an": an, "trimestru": trim, "url": url, "motiv": str(exc)[:200]})
                 continue
             fisiere.append(
                 {
@@ -545,7 +546,7 @@ def _cmd_sicap(args: argparse.Namespace) -> int:
     if not fisiere:
         return 2
     snap = sc.instantaneu(
-        agregat, fisiere, datetime.now(UTC).isoformat(timespec="seconds"), args.since
+        agregat, fisiere, datetime.now(UTC).isoformat(timespec="seconds"), args.since, lipsa
     )
     out = Path(args.web)
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -555,7 +556,11 @@ def _cmd_sicap(args: argparse.Namespace) -> int:
         f"({snap['repeatedRows']} repetate, {snap['olderContracts']} anterioare lui {args.since}); "
         f"{out} ({out.stat().st_size // 1024} KB)"
     )
-    return 0 if erori == 0 else 1
+    # Un fișier lipsă e notat în instantaneu (`missingFiles`), nu înlocuit cu zero. Peste un sfert
+    # de fișiere lipsă, sau un catalog anual indisponibil, rularea eșuează și nu publică.
+    if erori or len(lipsa) * 4 > len(fisiere) + len(lipsa):
+        return 1
+    return 0
 
 
 def _cmd_drumuri_ted(args: argparse.Namespace) -> int:

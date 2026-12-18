@@ -161,3 +161,21 @@ def test_utilitare():
         ]
     }
     assert resurse_contracte(pachet) == [(1, "u1"), (3, "u3"), (4, "u4")]
+
+
+def test_numele_resurselor_din_toti_anii():
+    pachet = {
+        "resources": [
+            {"name": "Contracte publicate T I 2024", "url": "a"},
+            {"name": "Raport Contracte publicate T II 2024", "url": "b"},
+            {"name": " Contracte publicate T III 2024", "url": "c"},
+            {"name": "Contracte T IV", "url": "d"},
+            {"name": "Date din modificare contract T IV", "url": "x"},
+        ]
+    }
+    assert resurse_contracte(pachet) == [(1, "a"), (2, "b"), (3, "c"), (4, "d")]
+
+
+def test_fisier_care_nu_e_foaie_de_calcul_e_eroare_de_format():
+    with pytest.raises(SicapFormatError):
+        citeste(b"<html>eroare</html>", Agregat())
