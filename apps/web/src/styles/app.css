@@ -1,0 +1,192 @@
+@import "tailwindcss";
+@import "bklit-tanstack-charts/styles.css";
+@import "@fontsource-variable/bricolage-grotesque/wdth.css";
+@import "@fontsource-variable/atkinson-hyperlegible-next/wght.css";
+
+/*
+ * Identitate vizuală: hârtie de registru contabil, cerneală albastru-negru
+ * și ștampila violet a documentelor oficiale. Ștampila e singurul element
+ * îndrăzneț; restul rămâne liniștit.
+ */
+@theme {
+  --color-paper: #f2f4f1;
+  --color-paper-deep: #e6ebe5;
+  --color-rule: #c9d3cb;
+  --color-ink: #18202c;
+  --color-ink-soft: #4a5563;
+  --color-stamp: #5b3e9e;
+  --color-ledger: #2e6b5a;
+  /* Tricolorul: doar în marcă (logo, banda de sus); datele rămân într-o nuanță neutră. */
+  --color-ro-blue: #002b7f;
+  --color-ro-yellow: #fcd116;
+  --color-ro-red: #ce1126;
+  --color-caution: #8a560b;
+
+  --font-display: "Bricolage Grotesque Variable", "Bricolage Grotesque", ui-sans-serif, sans-serif;
+  --font-body:
+    "Atkinson Hyperlegible Next Variable", "Atkinson Hyperlegible Next", ui-sans-serif, system-ui,
+    sans-serif;
+
+  /* Scară tipografică modulară 1.25 pe bază de 1.0625rem */
+  --text-sm: 0.875rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.328rem;
+  --text-xl: 1.66rem;
+  --text-2xl: 2.075rem;
+  --text-3xl: 2.594rem;
+}
+
+@layer base {
+  html {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: 100%;
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    font-size: var(--text-base);
+    line-height: 1.6;
+    font-variant-numeric: tabular-nums;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    line-height: 1.1;
+    text-wrap: balance;
+    letter-spacing: -0.01em;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  a {
+    color: inherit;
+    text-decoration-line: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+
+  a:hover {
+    text-decoration-thickness: 2px;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-stamp);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      /* biome-ignore-start lint/complexity/noImportantStyles: preferința de mișcare redusă trebuie să câștige */
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      /* biome-ignore-end lint/complexity/noImportantStyles: - */
+    }
+  }
+}
+
+@layer components {
+  /* Liniatura registrului: linii orizontale + marginea dublă din stânga */
+  .ledger {
+    /* Marginea registrului: mai aproape de margine pe ecrane mici, ca să nu
+       treacă peste text. */
+    --ledger-margin: 0.6rem;
+    background-image:
+      linear-gradient(
+        to right,
+        transparent var(--ledger-margin),
+        color-mix(in oklab, var(--color-stamp) 45%, transparent) var(--ledger-margin),
+        color-mix(in oklab, var(--color-stamp) 45%, transparent) calc(var(--ledger-margin) + 1px),
+        transparent calc(var(--ledger-margin) + 1px),
+        transparent calc(var(--ledger-margin) + 4px),
+        color-mix(in oklab, var(--color-stamp) 45%, transparent) calc(var(--ledger-margin) + 4px),
+        color-mix(in oklab, var(--color-stamp) 45%, transparent) calc(var(--ledger-margin) + 5px),
+        transparent calc(var(--ledger-margin) + 5px)
+      ),
+      repeating-linear-gradient(
+        to bottom,
+        transparent 0,
+        transparent calc(2rem - 1px),
+        var(--color-rule) calc(2rem - 1px),
+        var(--color-rule) 2rem
+      );
+  }
+
+  @media (min-width: 40rem) {
+    .ledger {
+      --ledger-margin: 2.5rem;
+    }
+  }
+
+  .stamp-in {
+    animation: stamp-in 520ms cubic-bezier(0.2, 0.9, 0.3, 1.2) 250ms both;
+  }
+
+  @keyframes stamp-in {
+    from {
+      opacity: 0;
+      transform: rotate(-14deg) scale(1.35);
+    }
+    to {
+      opacity: 0.92;
+      transform: rotate(-9deg) scale(1);
+    }
+  }
+}
+
+/*
+ * Grafice Bklit: datele într-o singură nuanță neutră (stamp, violet), ca nicio
+ * culoare de partid să nu se citească în ele. Variabilele --chart-* sunt cele publice ale pachetului.
+ */
+:root {
+  --chart-1: var(--color-stamp);
+  --chart-2: color-mix(in oklab, var(--color-stamp) 70%, var(--color-paper));
+  --chart-3: color-mix(in oklab, var(--color-stamp) 45%, var(--color-paper));
+  --chart-4: color-mix(in oklab, var(--color-stamp) 25%, var(--color-paper));
+  --chart-5: color-mix(in oklab, var(--color-stamp) 12%, var(--color-paper));
+  --chart-line-primary: var(--color-stamp);
+  --chart-line-secondary: var(--color-ink-soft);
+  --chart-foreground: var(--color-ink-soft);
+  --chart-label: var(--color-ink-soft);
+  --chart-grid: var(--color-rule);
+  --chart-crosshair: var(--color-ink);
+  --chart-tooltip-background: var(--color-paper);
+  --chart-tooltip-foreground: var(--color-ink);
+  --chart-tooltip-muted: var(--color-ink-soft);
+  --chart-indicator-color: var(--color-ink);
+  --chart-date-pill-background: var(--color-ink);
+  --chart-date-pill-foreground: var(--color-paper);
+}
+
+/* Tipărire: fără antet, căutare și butoane; linkurile din text își arată adresa. */
+@media print {
+  header,
+  footer,
+  [data-print-hide],
+  button {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+  main a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+    word-break: break-all;
+  }
+  section,
+  table,
+  figure {
+    break-inside: avoid;
+  }
+}

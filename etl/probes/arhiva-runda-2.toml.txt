@@ -1,0 +1,36 @@
+# Runda 2: MF (execuție bugetară), TEMPO pivot, SICAP.
+# Doar site-uri care au răspuns în runda 1, cu antetul nostru obișnuit.
+
+[[probe]]
+id = "tempo-pivot-pop107d-alba"
+url = "http://statistici.insse.ro:8077/tempo-ins/pivot"
+method = "POST"
+json_file = "corpuri/pop107d-alba.json"
+
+[[probe]]
+id = "mf-info-executie"
+url = "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara"
+
+[[probe]]
+id = "mf-indicatori-lunari"
+url = "https://mfinante.gov.ro/seturi-de-date-indicatori-lunari"
+
+[[probe]]
+id = "mf-seturi-date"
+url = "https://mfinante.gov.ro/seturi-de-date-mfp"
+
+[[probe]]
+id = "mf-salariati"
+url = "https://mfinante.gov.ro/domenii/bugetul-de-stat/numar-salariati-bugetari"
+
+[[probe]]
+id = "mf-buget-2026"
+url = "https://mfinante.gov.ro/buget-2026"
+
+[[probe]]
+id = "mf-extranet-executie"
+url = "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA"
+
+[[probe]]
+id = "sicap-app-js"
+url = "https://www.e-licitatie.ro/assets/min/app.home.min.js"

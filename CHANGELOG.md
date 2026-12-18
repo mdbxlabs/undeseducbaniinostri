@@ -1,0 +1,91 @@
+# Istoricul versiunilor
+
+## 1.0.0-pre (17.12.2026): pre-lansare, cod public
+
+Depozit nou, `undeseducbaniinostri`, cu numele corect, și domeniul `undeseducbaniinostri.ro`.
+Cifrele rămân „Previzualizare” până la verificarea surselor de către un om.
+
+### Pagini și date noi
+
+- Drumuri: contractele CNAIR pentru autostrăzi și drumuri expres din TED (2008–2023), pe ani,
+  câștigători și oferte unice.
+- Mobilitate: kilometri de autostradă pe regiuni, decese rutiere, autoturisme; prețul
+  carburanților din Buletinul petrolier al UE, cu un calculator anual exact.
+- Știri: titlurile din nouă redacții, pe teme, puse lângă paginile cu date.
+- Comparații cu oricare dintre cele 27 de țări ale UE (până la trei alese de tine) și profil
+  radar al localității față de localitățile similare.
+- Pagina principală și paginile de secțiune refăcute: hărți și atlase, întrebări cu răspuns
+  în date, cuprins pe fiecare pagină.
+- „Semnalează…” pe fiecare grafic și tabel.
+
+### Cum e făcut
+
+- Componente Base UI peste tot (butoane, câmpuri, meniu mobil).
+- Publicarea datelor după risc: verde direct, risc cu PR și `/aproba`, blocat cu problemă;
+  paznicul deschide o problemă când o sursă nu se mai actualizează.
+- Imaginea Docker se construiește pe GitHub și se publică în GitHub Container Registry;
+  serverul doar o descarcă.
+- Ban: limite pe zi păstrate după repornire, adresa clientului luată de la proxy, IPv6 pe /64.
+
+### Licență
+
+- AGPL-3.0-or-later în loc de GPL-3.0, plus `COMMERCIAL.md`.
+
+### După depozitul public (17.12.2026)
+
+- Securitate: Content-Security-Policy și Strict-Transport-Security pe toate răspunsurile;
+  restul header-elor (nosniff, referrer-policy, x-frame-options, permissions-policy) rămân.
+- Semnătură: „un proiect mdbxlabs” în subsol și pe pagina de credite.
+- Control: secțiunea are pagină de prezentare (`/control`), cu cifra anunțurilor de atribuire.
+- Legi și politică: cifra legilor adoptate din ultimul an complet.
+- Fișa localității pe file: Sinteză, Buget, Comparație, Contracte; alegerea e în adresă (`?fila=`).
+- TED: fiecare anunț de atribuire are chitanța descărcării (`fetch_id`) în instantaneu.
+- Verificare automată cu punctaj (verde, gri, roșu): COFOG, datorie, indicatori și date recente
+  sunt active, cu cifre identice cu Eurostat; chitanțele verificării se publică pe ramura `date`.
+- Pagina `/contracte`: contractele din SEAP pe trimestre, autoritățile și câștigătorii cu cele mai mari
+  contracte, cele mai mari contracte și valorile improbabile, excluse din totaluri.
+- ETL SICAP (`udbn-etl sicap`): contractele atribuite prin SEAP, inclusiv sub pragurile UE, din
+  setul ADR de pe data.gov.ro. Contractele republicate și asocierile se numără o dată; contractele,
+  contractele subsecvente și acordurile-cadru rămân măsuri separate.
+- Verificare prin reproducere pentru MF, MDLPA, TED, Senat, Rezultate Vot, fonduri de coeziune
+  și buletinul petrolier; licența nu mai blochează publicarea, raportul notează temeiul de
+  reutilizare (decizia 11).
+- Agenți de verificare pe serverul din România (`docs/AUTOMATIZARE.md`): rezolvă problemele de date deschise de
+  sistem prin PR-uri, cu rețete în `.claude/skills/` și o poartă care interzice `verifiedAt`,
+  `/aproba`, workflow-uri și infrastructură. COFOG se actualizează lunar, nu săptămânal.
+
+## 0.9.0-beta.1 (11.12.2026): prima versiune pre-stabilă
+
+Tot ce e în site e construit din surse oficiale, dar **nicio sursă nu e încă verificată de un
+om** (vezi `docs/VERIFICARE.md`). De aceea versiunea beta se rulează cu
+`VITE_PREVIEW=1`: cifrele apar cu avertismentul „Previzualizare”.
+
+### Pagini
+
+- Bani publici: buget pe funcții, execuție bugetară lunară, datorie publică, fonduri europene
+  de coeziune 2014-2020, bugete locale pe UAT (hartă și pe locuitor).
+- Societate și economie: sărăcie, sănătate, educație, pensii, economie, cele mai recente cifre
+  (inflație, șomaj, PIB, salarii).
+- Legi și politică: inițiative legislative (Senat), alegeri, partide.
+- Achiziții și instituții: anunțuri TED, registrul instituțiilor publice, „Cosa controlăm”,
+  date deschise (CSV/JSON).
+- Ban, asistentul datelor (necesită o cheie AI), server MCP, harta site-ului, confidențialitate
+  și termeni.
+
+### Cum e făcut
+
+- Navigare pe 5 secțiuni cu bară de secțiune, meniu mobil și pagini de prezentare.
+- Prerevizie automată a datelor în CI și agentul `revizor-date`.
+- 54 de teste end-to-end cu verificare de accesibilitate, teste unitare și ETL în CI.
+
+### Cunoscute, încă nefăcute
+
+- Nicio sursă verificată de un om; privacy și termeni de revizuit juridic.
+- Inflația Eurostat se oprește la 12.2025 (pagina o spune).
+- Fără pagina Imprese, fără comparația salarii/pensii cu inflația (lipsesc surse verificabile).
+- SICAP, ONRC, voturile Camerei și corpusul de legi cer un server cu IP din România.
+- Versiunea în engleză nu a fost recitită integral.
+
+## Ce înseamnă „beta”, „rc”, „stabilă”
+
+Vezi `docs/RELEASE.md`.

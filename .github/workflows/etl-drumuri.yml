@@ -1,0 +1,58 @@
+name: ETL contracte de drumuri (TED CSV)
+
+# Atribuirile companiei naționale de drumuri din fișierele anuale TED CSV (data.europa.eu).
+# Fișierele anuale se publică rar: lunar e suficient.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 4 3 * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  drumuri:
+    runs-on: ${{ fromJSON(vars.ETL_RUNS_ON || '"ubuntu-latest"') }}
+    timeout-minutes: 120
+    defaults:
+      run:
+        working-directory: etl
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --locked
+      - name: Descarcă și verifică
+        run: |
+          set -o pipefail
+          mkdir -p data
+          uv run udbn-etl drumuri-ted --web ../apps/web/src/data/drumuri-ted.json 2>&1 | tee data/run.log | cut -c1-600 | tee -a "$GITHUB_STEP_SUMMARY"
+      # Arhivele anuale (sute de MB) nu intră în git; chitanțele cu hash-ul lor da.
+      - name: Publică chitanțele și jurnalul pe ramura date
+        if: always()
+        working-directory: .
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/drumuri"
+          cp etl/data/receipts.jsonl etl/data/run.log "$RUNNER_TEMP/drumuri/" 2>/dev/null || true
+          bash .github/scripts/publish-date.sh "$RUNNER_TEMP/drumuri" "surse/ted-csv" "Drumuri ${{ github.run_id }}"
+      - name: Instantaneul ca artefact (pentru verificare)
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: drumuri-ted-${{ github.run_id }}
+          path: apps/web/src/data/drumuri-ted.json
+          retention-days: 30
+      - name: Publică instantaneul (clasificare de risc)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        uses: ./.github/actions/publica-instantaneu
+        with:
+          file: apps/web/src/data/drumuri-ted.json
+          title: "contracte de drumuri (TED CSV)"

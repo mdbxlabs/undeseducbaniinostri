@@ -1,0 +1,95 @@
+# Runda 1: descoperirea formatelor reale. Adresele sunt ipoteze de verificat.
+
+# --- data.gov.ro (CKAN)
+[[probe]]
+id = "datagov-executie"
+url = "https://data.gov.ro/api/3/action/package_search?q=executie%20bugetara&rows=50"
+
+[[probe]]
+id = "datagov-buget-local"
+url = "https://data.gov.ro/api/3/action/package_search?q=buget%20local&rows=50"
+
+[[probe]]
+id = "datagov-achizitii"
+url = "https://data.gov.ro/api/3/action/package_search?q=achizitii%20publice&rows=50"
+
+[[probe]]
+id = "datagov-siruta"
+url = "https://data.gov.ro/api/3/action/package_search?q=siruta&rows=30"
+
+[[probe]]
+id = "datagov-populatie"
+url = "https://data.gov.ro/api/3/action/package_search?q=populatia%20localitati&rows=30"
+
+[[probe]]
+id = "datagov-onrc"
+url = "https://data.gov.ro/api/3/action/package_search?q=onrc%20firme&rows=30"
+
+[[probe]]
+id = "datagov-limite"
+url = "https://data.gov.ro/api/3/action/package_search?q=limite%20administrative&rows=30"
+
+[[probe]]
+id = "datagov-orgs"
+url = "https://data.gov.ro/api/3/action/organization_list?all_fields=true&limit=500"
+
+# --- Ministerul Finanțelor
+[[probe]]
+id = "mf-transparenta"
+url = "https://mfinante.gov.ro/transparenta-bugetara"
+
+[[probe]]
+id = "mf-home"
+url = "https://mfinante.gov.ro/"
+
+[[probe]]
+id = "mf-executie-bgc"
+url = "https://mfinante.gov.ro/domenii/buget/executia-bugetara"
+
+# --- INS TEMPO
+[[probe]]
+id = "insse-tempo-matrices"
+url = "http://statistici.insse.ro:8077/tempo-ins/matrix/matrices"
+
+[[probe]]
+id = "insse-tempo-pop107d"
+url = "http://statistici.insse.ro:8077/tempo-ins/matrix/POP107D"
+
+# --- SICAP
+[[probe]]
+id = "sicap-home"
+url = "https://www.e-licitatie.ro/pub"
+
+# --- Legi
+[[probe]]
+id = "just-home"
+url = "https://legislatie.just.ro/"
+
+[[probe]]
+id = "just-wsdl"
+url = "https://legislatie.just.ro/apiws/FreeWebService.svc?wsdl"
+
+[[probe]]
+id = "just-ws-info"
+url = "https://legislatie.just.ro/ServiciulWebLegislatie.htm"
+
+[[probe]]
+id = "ccr-home"
+url = "https://www.ccr.ro/"
+
+# --- Firme
+[[probe]]
+id = "anaf-ws-info"
+url = "https://static.anaf.ro/static/10/Anaf/Informatii_R/index_webservice.htm"
+
+# --- Parlament
+[[probe]]
+id = "cdep-home"
+url = "https://www.cdep.ro/pls/dic/site.home"
+
+# --- TED
+[[probe]]
+id = "ted-search-ro"
+url = "https://api.ted.europa.eu/v3/notices/search"
+method = "POST"
+json = { query = "buyer-country=ROU AND publication-date>=20261101", fields = ["publication-number", "notice-title", "buyer-name", "total-value"], limit = 5 }

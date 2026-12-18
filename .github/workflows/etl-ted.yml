@@ -1,0 +1,64 @@
+name: ETL TED anunțuri de atribuire
+
+# Anunțurile de atribuire publicate în Jurnalul Oficial al UE de autoritățile din România.
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "Prima lună (AAAA-LL)"
+        default: "2024-01"
+  schedule:
+    - cron: "17 5 * * 1" # săptămânal; TED publică zilnic
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  ted:
+    runs-on: ${{ fromJSON(vars.ETL_RUNS_ON || '"ubuntu-latest"') }}
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: etl
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --locked
+      - name: Descarcă și verifică
+        env:
+          START: ${{ inputs.start || '2024-01' }}
+        run: |
+          set -o pipefail
+          mkdir -p data
+          uv run udbn-etl ted --start "$START" --web ../apps/web/src/data/achizitii-ted.json 2>&1 | tee data/run.log | tail -40 >> "$GITHUB_STEP_SUMMARY"
+      # Paginile brute (sute de MB) nu intră în git: rămân 90 de zile ca artefact, iar
+      # chitanțele (cu hash-ul fiecărei pagini) se publică pe ramura date.
+      - name: Păstrează paginile brute
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ted-brut-${{ github.run_id }}
+          path: etl/data/raw
+          retention-days: 90
+      - name: Publică chitanțele și jurnalul pe ramura date
+        if: always()
+        working-directory: .
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/ted"
+          cp etl/data/receipts.jsonl etl/data/run.log "$RUNNER_TEMP/ted/" 2>/dev/null || true
+          bash .github/scripts/publish-date.sh "$RUNNER_TEMP/ted" "surse/ted-ro" "TED ${{ github.run_id }}"
+      - name: Publică instantaneul (clasificare de risc)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        uses: ./.github/actions/publica-instantaneu
+        with:
+          file: apps/web/src/data/achizitii-ted.json
+          title: "anunțuri de atribuire TED"

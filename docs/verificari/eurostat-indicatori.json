@@ -1,0 +1,123 @@
+{
+  "source_id": "eurostat-indicatori",
+  "licenta": "CC BY 4.0 (Eurostat)",
+  "url_sursa": "https://ec.europa.eu/eurostat/databrowser/view/ilc_peps01n/default/table",
+  "samanta": 20261218,
+  "instantaneu_sha256": null,
+  "instantaneu_fetched_at": null,
+  "probe": [
+    {
+      "eticheta": "arope FI 2019",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_peps01n?format=JSON&lang=EN&unit=PC&age=TOTAL&sex=T&geo=FI&time=2019",
+      "pe_site": "14.5",
+      "oficial": "14.5",
+      "stare": "identic",
+      "fetch_sha256": "bb67a8363f0d64e0a8fbb054cda00fd7afddf6d1dd229af9b9bb2249269bff2f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "arope RO 2018",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_peps01n?format=JSON&lang=EN&unit=PC&age=TOTAL&sex=T&geo=RO&time=2018",
+      "pe_site": "38.7",
+      "oficial": "38.7",
+      "stare": "identic",
+      "fetch_sha256": "f65d33c914a65b83426815af8e8da4a07f8900b2c0d7a7e90689e49a80701c3a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "autostrazi_km RO 2001",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_if_motorwa?format=JSON&lang=EN&tra_infr=MWAY&unit=KM&geo=RO&time=2001",
+      "pe_site": "113",
+      "oficial": "113",
+      "stare": "identic",
+      "fetch_sha256": "2d1b6270a272fa83cfe6621bb75b3cf95351a84255427d9726d2b390d85ae018",
+      "detaliu": null
+    },
+    {
+      "eticheta": "autoturisme DE 2009",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_eqs_carhab?format=JSON&lang=EN&unit=NR&geo=DE&time=2009",
+      "pe_site": "510",
+      "oficial": "510",
+      "stare": "identic",
+      "fetch_sha256": "f6cafb33a2702c0dbc48a8a3071fed4767ad6db10f699b27f1621a5b04c8e3e3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "autoturisme RO 2021",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_eqs_carhab?format=JSON&lang=EN&unit=NR&geo=RO&time=2021",
+      "pe_site": "400",
+      "oficial": "400",
+      "stare": "identic",
+      "fetch_sha256": "e6d419055f3eec212e4bc80601b0482ee951e146597470703c6d68553ef22961",
+      "detaliu": null
+    },
+    {
+      "eticheta": "decese_rutiere PT 2014",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sdg_11_40?format=JSON&lang=EN&tra_infr=TOTAL&unit=RT&geo=PT&time=2014",
+      "pe_site": "6.1",
+      "oficial": "6.1",
+      "stare": "identic",
+      "fetch_sha256": "250a37bb35d5d6ae3f327746d479cbafd35b5387ab06b5a8afa8ea2f05dce2a7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "inflatie EL 2012",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?format=JSON&lang=EN&unit=RCH_A_AVG&coicop=CP00&geo=EL&time=2012",
+      "pe_site": "1.0",
+      "oficial": "1.0",
+      "stare": "identic",
+      "fetch_sha256": "eb8f03964d283aee6d905f17bf09153c4d6d1ace1aad804db0129516b0c566a1",
+      "detaliu": null
+    },
+    {
+      "eticheta": "inflatie LT 2002",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?format=JSON&lang=EN&unit=RCH_A_AVG&coicop=CP00&geo=LT&time=2002",
+      "pe_site": "0.3",
+      "oficial": "0.3",
+      "stare": "identic",
+      "fetch_sha256": "022cff93552c520d5aac5688b041722af00c7c077048fbd74e994a8a3b92bdd6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "parasire_scoala RO 2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/edat_lfse_14?format=JSON&lang=EN&unit=PC&sex=T&wstatus=POP&age=Y18-24&geo=RO&time=2024",
+      "pe_site": "16.8",
+      "oficial": "16.8",
+      "stare": "identic",
+      "fetch_sha256": "cc5aa1712c97936b2ae2cbf9367edb8a453554cf6eb38f8da6a668fb135b74a0",
+      "detaliu": null
+    },
+    {
+      "eticheta": "pensii_batranete HR 2005",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&unit=PC_GDP&sector=S13&na_item=TE&cofog99=GF1002&geo=HR&time=2005",
+      "pe_site": "7.8",
+      "oficial": "7.8",
+      "stare": "identic",
+      "fetch_sha256": "f5086ad23ad19550285b75c80eb73066e5c73f29a02c5d9d35242fd72ec2b32c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "pensii_batranete RO 2002",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&unit=PC_GDP&sector=S13&na_item=TE&cofog99=GF1002&geo=RO&time=2002",
+      "pe_site": "8.0",
+      "oficial": "8.0",
+      "stare": "identic",
+      "fetch_sha256": "3b9798ff0d4864c9239ca26b8182d2ec739a7e9a3299db9a7992c917834ed585",
+      "detaliu": null
+    },
+    {
+      "eticheta": "pil_locuitor RO 2004",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?format=JSON&lang=EN&unit=CP_PPS_EU27_2020_HAB&na_item=B1GQ&geo=RO&time=2004",
+      "pe_site": "7346.0",
+      "oficial": "7346.0",
+      "stare": "identic",
+      "fetch_sha256": "ed24ce0ba53d7383f26964216419dabbc9efd8b4418fa1ed4763c95d031c9153",
+      "detaliu": null
+    }
+  ],
+  "temei": "CC BY 4.0 (Eurostat)",
+  "nivel": "verde",
+  "motive": [
+    "12 celule identice cu sursa oficială"
+  ]
+}

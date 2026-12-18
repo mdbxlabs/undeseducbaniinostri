@@ -1,0 +1,669 @@
+{
+  "$comment": "Registrul surselor. Fiecare sursă trebuie verificată (verifiedAt) înainte de a trece în status 'activ': de un om (verifiedBy: om) sau de verificatorul automat, doar pe nivelul verde (verifiedBy: automat). Vezi docs/SURSE.md.",
+  "sources": [
+    {
+      "id": "mf-transparenta-bugetara",
+      "domain": "buget",
+      "phase": 1,
+      "status": "planificat",
+      "institution": "Ministerul Finanțelor",
+      "name": {
+        "ro": "Transparență bugetară (Forexebug)",
+        "en": "Budget transparency (Forexebug)"
+      },
+      "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA",
+      "measures": {
+        "ro": "Execuția bugetară raportată de fiecare instituție publică, identificată prin CUI.",
+        "en": "Budget execution reported by each public institution, identified by its tax code (CUI)."
+      },
+      "notMeasured": {
+        "ro": "Rapoartele pe instituție se consultă individual, prin formular cu cod de siguranță; nu există un fișier complet descărcabil. Nu arată contractele sau beneficiarii plăților.",
+        "en": "Per-institution reports can only be viewed one at a time through a form with a security code; there is no complete downloadable file. Does not show contracts or payees."
+      },
+      "access": "scrape",
+      "format": ["html", "xlsx"],
+      "license": "de verificat",
+      "frequency": "lunar",
+      "verifiedAt": null
+    },
+    {
+      "id": "mf-executie-bgc",
+      "domain": "buget",
+      "phase": 0,
+      "status": "activ",
+      "institution": "Ministerul Finanțelor",
+      "name": {
+        "ro": "Execuția bugetului general consolidat",
+        "en": "General consolidated budget execution"
+      },
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "measures": {
+        "ro": "Venituri și cheltuieli lunare ale bugetului general consolidat, pe componente.",
+        "en": "Monthly revenue and spending of the general consolidated budget, by component."
+      },
+      "notMeasured": {
+        "ro": "Cifre agregate în bani (cash); nu se compară direct cu datele SEC 2010 Eurostat.",
+        "en": "Aggregated cash figures; not directly comparable with Eurostat ESA 2010 data."
+      },
+      "access": "bulk",
+      "format": ["xlsx"],
+      "license": "de verificat",
+      "frequency": "lunar",
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
+    },
+    {
+      "id": "mf-lista-entitati-publice",
+      "domain": "buget",
+      "phase": 1,
+      "status": "activ",
+      "institution": "Ministerul Finanțelor",
+      "name": {
+        "ro": "Lista entităților publice",
+        "en": "List of public entities"
+      },
+      "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
+      "measures": {
+        "ro": "Toate entitățile publice înregistrate în sistemul de raportare bugetară: CUI, județ, localitate și ordonatorul principal de credite.",
+        "en": "All public entities registered in the budget reporting system: tax code, county, locality and principal budget holder."
+      },
+      "notMeasured": {
+        "ro": "Nu conține sume. Adresa și localitatea sunt cele declarate de entitate și pot fi neactualizate.",
+        "en": "Contains no amounts. Address and locality are self-declared and may be out of date."
+      },
+      "access": "bulk",
+      "format": ["xlsx"],
+      "license": "de verificat",
+      "frequency": "lunar",
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
+    },
+    {
+      "id": "mdlpa-populatie-uat",
+      "domain": "statistici",
+      "phase": 1,
+      "status": "in-lucru",
+      "institution": "Institutul Național de Statistică (publicat de DPFBL)",
+      "name": {
+        "ro": "Populația după domiciliu pe UAT",
+        "en": "Population by legal residence, by municipality"
+      },
+      "url": "https://dpfbl.mdlpa.ro/populatie_uat-uri.html",
+      "measures": {
+        "ro": "Numărul de locuitori cu domiciliul în fiecare UAT la 1 ianuarie, cu codul SIRUTA.",
+        "en": "Number of residents with legal address in each municipality on 1 January, with SIRUTA code."
+      },
+      "notMeasured": {
+        "ro": "Populația după domiciliu diferă de populația care locuiește efectiv acolo (cea rezidentă), mai ales unde emigrarea e mare.",
+        "en": "Population by legal address differs from the population actually living there (resident population), especially where emigration is high."
+      },
+      "access": "bulk",
+      "format": ["xlsx"],
+      "license": "de verificat",
+      "frequency": "anual",
+      "verifiedAt": null
+    },
+    {
+      "id": "mdlpa-bugete-locale-uat",
+      "domain": "buget",
+      "phase": 1,
+      "status": "activ",
+      "institution": "Ministerul Dezvoltării, Lucrărilor Publice și Administrației (DPFBL)",
+      "name": {
+        "ro": "Veniturile și cheltuielile bugetelor locale pe UAT",
+        "en": "Local budget revenue and spending by municipality"
+      },
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "measures": {
+        "ro": "Execuția anuală a bugetului fiecărei primării și fiecărui consiliu județean: venituri pe surse, cheltuieli pe titluri și pe funcții.",
+        "en": "Annual budget execution of every city hall and county council: revenue by source, spending by type and by function."
+      },
+      "notMeasured": {
+        "ro": "Nu include instituțiile din subordinea primăriilor finanțate din venituri proprii, nici contractele. Formatul fișierului se schimbă de la un an la altul.",
+        "en": "Does not include self-financed institutions under city halls, nor contracts. The file layout changes from year to year."
+      },
+      "access": "bulk",
+      "format": ["xlsx"],
+      "license": "Legea 179/2022 (de verificat)",
+      "frequency": "anual",
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
+    },
+    {
+      "id": "eurostat-cofog",
+      "domain": "buget",
+      "phase": 0,
+      "status": "activ",
+      "institution": "Eurostat",
+      "name": {
+        "ro": "Cheltuieli publice pe funcții (COFOG)",
+        "en": "Government expenditure by function (COFOG)"
+      },
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table",
+      "measures": {
+        "ro": "Cheltuielile administrației publice pe funcții, comparabile între statele UE.",
+        "en": "General government spending by function, comparable across EU countries."
+      },
+      "notMeasured": {
+        "ro": "Date anuale, publicate cu întârziere; nu coboară la nivel de instituție.",
+        "en": "Annual data, published with a lag; no breakdown by institution."
+      },
+      "access": "api",
+      "format": ["json-stat", "sdmx"],
+      "license": "CC BY 4.0",
+      "frequency": "anual",
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
+    },
+    {
+      "id": "eurostat-datorie",
+      "domain": "buget",
+      "phase": 0,
+      "status": "activ",
+      "institution": "Eurostat",
+      "name": {
+        "ro": "Datoria publică, deficitul și dobânzile (notificarea EDP)",
+        "en": "Government debt, deficit and interest (EDP notification)"
+      },
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table",
+      "measures": {
+        "ro": "Datoria brută consolidată a administrației publice (stoc la 31 decembrie), deficitul sau surplusul și dobânzile plătite, anual, în lei și în procente din PIB.",
+        "en": "General government consolidated gross debt (stock at 31 December), deficit or surplus and interest paid, yearly, in lei and as a share of GDP."
+      },
+      "notMeasured": {
+        "ro": "Datoria companiilor de stat și garanțiile nu sunt incluse; cifrele sunt revizuite la fiecare notificare.",
+        "en": "Debt of state-owned companies and guarantees are not included; figures are revised at each notification."
+      },
+      "access": "api",
+      "format": ["json"],
+      "license": "CC BY 4.0 (Eurostat)",
+      "frequency": "anual",
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
+    },
+    {
+      "id": "anap-sicap",
+      "domain": "achizitii",
+      "phase": 1,
+      "status": "in-lucru",
+      "institution": "Autoritatea pentru Digitalizarea României (operatorul SEAP)",
+      "name": {
+        "ro": "Achiziții publice (SEAP/SICAP)",
+        "en": "Public procurement (SEAP/SICAP)"
+      },
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "measures": {
+        "ro": "Contractele atribuite prin SEAP, inclusiv sub pragurile UE: autoritatea, câștigătorul, tipul, procedura, data și valoarea atribuită, pe trei măsuri separate (contracte, contracte subsecvente, acorduri-cadru).",
+        "en": "Contracts awarded through SEAP, including below EU thresholds: authority, winner, type, procedure, date and awarded value, as three separate measures (contracts, call-off contracts, framework agreements)."
+      },
+      "notMeasured": {
+        "ro": "Valoarea atribuită nu este valoarea plătită; un acord-cadru arată plafonul, nu cheltuiala; macheta nu precizează dacă valoarea include TVA. Achizițiile directe nu sunt incluse încă.",
+        "en": "Awarded value is not the amount paid; a framework agreement shows its ceiling, not spending; the template does not state whether VAT is included. Direct purchases are not included yet."
+      },
+      "access": "bulk",
+      "format": ["csv", "xlsx"],
+      "license": "CC BY 4.0",
+      "frequency": "trimestrial",
+      "verifiedAt": null
+    },
+    {
+      "id": "ted-ro",
+      "domain": "achizitii",
+      "phase": 1,
+      "status": "activ",
+      "institution": "Oficiul pentru Publicații al UE",
+      "name": {
+        "ro": "Anunțuri TED pentru România",
+        "en": "TED notices for Romania"
+      },
+      "url": "https://ted.europa.eu",
+      "measures": {
+        "ro": "Anunțurile de achiziție peste pragurile UE publicate în Jurnalul Oficial.",
+        "en": "Procurement notices above EU thresholds published in the Official Journal."
+      },
+      "notMeasured": {
+        "ro": "Nu include achizițiile sub pragurile UE.",
+        "en": "Does not include procurement below EU thresholds."
+      },
+      "access": "api",
+      "format": ["json", "xml"],
+      "license": "reutilizare liberă cu atribuire",
+      "frequency": "zilnic",
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
+    },
+    {
+      "id": "ted-csv",
+      "domain": "achizitii",
+      "phase": 1,
+      "status": "activ",
+      "institution": "Oficiul pentru Publicații al UE",
+      "name": {
+        "ro": "Anunțuri de atribuire TED (set CSV anual)",
+        "en": "TED contract award notices (annual CSV subset)"
+      },
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "measures": {
+        "ro": "Atribuirile din anunțurile publicate în Jurnalul Oficial al UE, câte un rând pe lot câștigat, cu valoarea în euro.",
+        "en": "Awards from notices published in the EU Official Journal, one row per awarded lot, with value in euro."
+      },
+      "notMeasured": {
+        "ro": "Nu arată plățile efective, actele adiționale sau achizițiile sub pragurile UE. Ultimii ani pot lipsi până la publicarea fișierului.",
+        "en": "Does not show actual payments, amendments or below-threshold procurement. Recent years may be missing until published."
+      },
+      "access": "bulk",
+      "format": ["csv"],
+      "license": "de verificat",
+      "frequency": "anual",
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
+    },
+    {
+      "id": "ue-buletin-petrolier",
+      "domain": "statistici",
+      "phase": 1,
+      "status": "activ",
+      "institution": "Comisia Europeană (DG Energie)",
+      "name": {
+        "ro": "Buletinul petrolier săptămânal",
+        "en": "Weekly Oil Bulletin"
+      },
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "measures": {
+        "ro": "Prețul mediu la pompă al benzinei și motorinei, cu toate taxele, raportat săptămânal de fiecare stat membru.",
+        "en": "Average pump prices of petrol and diesel including taxes, reported weekly by each member state."
+      },
+      "notMeasured": {
+        "ro": "Nu arată prețul unei benzinării anume și nici diferențele între regiuni. Prețurile sunt în euro, convertite de Comisie cu cursul săptămânii.",
+        "en": "Does not show the price at a given station or regional differences. Prices are in euro, converted by the Commission at the weekly rate."
+      },
+      "access": "bulk",
+      "format": ["xlsx"],
+      "license": "de verificat",
+      "frequency": "săptămânal",
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
+    },
+    {
+      "id": "onrc-firme",
+      "domain": "firme",
+      "phase": 1,
+      "status": "planificat",
+      "institution": "Oficiul Național al Registrului Comerțului",
+      "name": {
+        "ro": "Firme înregistrate",
+        "en": "Registered companies"
+      },
+      "url": "https://data.gov.ro",
+      "measures": {
+        "ro": "Lista firmelor înregistrate, cu CUI, sediu, cod CAEN și stare.",
+        "en": "Registered companies with tax code, address, NACE code and status."
+      },
+      "notMeasured": {
+        "ro": "Nu include beneficiarii reali sau situațiile financiare.",
+        "en": "Does not include beneficial owners or financial statements."
+      },
+      "access": "bulk",
+      "format": ["csv"],
+      "license": "OGL-ROU-1.0 (de verificat)",
+      "frequency": "trimestrial",
+      "verifiedAt": null
+    },
+    {
+      "id": "anaf-ws",
+      "domain": "firme",
+      "phase": 1,
+      "status": "planificat",
+      "institution": "Agenția Națională de Administrare Fiscală",
+      "name": {
+        "ro": "Serviciul web ANAF (date fiscale)",
+        "en": "ANAF web service (tax data)"
+      },
+      "url": "https://static.anaf.ro/static/10/Anaf/Informatii_R/index_webservice.htm",
+      "measures": {
+        "ro": "Starea fiscală a unui CUI: denumire, adresă, TVA, inactivitate.",
+        "en": "Tax status of a company: name, address, VAT, inactivity."
+      },
+      "notMeasured": {
+        "ro": "Interogare punctuală, nu un set complet de date.",
+        "en": "Point lookup, not a complete dataset."
+      },
+      "access": "api",
+      "format": ["json"],
+      "license": "de verificat",
+      "frequency": "zilnic",
+      "verifiedAt": null
+    },
+    {
+      "id": "insse-tempo",
+      "domain": "statistici",
+      "phase": 1,
+      "status": "planificat",
+      "institution": "Institutul Național de Statistică",
+      "name": {
+        "ro": "TEMPO-Online",
+        "en": "TEMPO-Online"
+      },
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "measures": {
+        "ro": "Populație și indicatori statistici pe județe și localități (pentru calcule pe locuitor).",
+        "en": "Population and statistics by county and locality (for per-capita figures)."
+      },
+      "notMeasured": {
+        "ro": "API-ul nu este documentat oficial și se poate schimba.",
+        "en": "The API is not officially documented and may change."
+      },
+      "access": "api",
+      "format": ["json", "csv"],
+      "license": "de verificat",
+      "frequency": "anual",
+      "verifiedAt": null
+    },
+    {
+      "id": "just-portal-legislativ",
+      "domain": "legi",
+      "phase": 2,
+      "status": "planificat",
+      "institution": "Ministerul Justiției",
+      "name": {
+        "ro": "Portalul legislativ",
+        "en": "Legislative portal"
+      },
+      "url": "https://legislatie.just.ro",
+      "measures": {
+        "ro": "Textele actelor normative, cu forme consolidate și legături între acte.",
+        "en": "Texts of legal acts, with consolidated versions and links between acts."
+      },
+      "notMeasured": {
+        "ro": "Forma consolidată nu are valoare oficială; textul oficial este cel din Monitorul Oficial.",
+        "en": "Consolidated text is not official; the official text is the one in the Official Gazette."
+      },
+      "access": "api",
+      "format": ["html", "soap"],
+      "license": "de verificat",
+      "frequency": "zilnic",
+      "verifiedAt": null
+    },
+    {
+      "id": "ccr-decizii",
+      "domain": "legi",
+      "phase": 2,
+      "status": "planificat",
+      "institution": "Curtea Constituțională a României",
+      "name": {
+        "ro": "Decizii CCR",
+        "en": "Constitutional Court decisions"
+      },
+      "url": "https://www.ccr.ro",
+      "measures": {
+        "ro": "Deciziile prin care prevederi legale sunt declarate neconstituționale.",
+        "en": "Decisions declaring legal provisions unconstitutional."
+      },
+      "notMeasured": {
+        "ro": "Nu spune singură dacă Parlamentul a pus legea de acord cu decizia.",
+        "en": "Does not by itself say whether Parliament amended the law accordingly."
+      },
+      "access": "scrape",
+      "format": ["html", "pdf"],
+      "license": "de verificat",
+      "frequency": "săptămânal",
+      "verifiedAt": null
+    },
+    {
+      "id": "senat-legis",
+      "domain": "parlament",
+      "phase": 3,
+      "status": "activ",
+      "institution": "Senatul României",
+      "name": {
+        "ro": "Fișele inițiativelor legislative (Senat)",
+        "en": "Senate bill records"
+      },
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "measures": {
+        "ro": "Pentru fiecare inițiativă înregistrată la Senat: inițiatori, tip, procedura de urgență, stadiul, legea rezultată și pașii procedurii, cu voturile consemnate în fișă.",
+        "en": "For each bill registered in the Senate: initiators, type, urgency procedure, stage, resulting law and procedural steps, with the votes recorded on the record."
+      },
+      "notMeasured": {
+        "ro": "Nu conține textul legilor și nici voturile nominale ale senatorilor; voturile apar doar când fișa le consemnează.",
+        "en": "It does not contain the text of laws or senators' individual votes; votes appear only when the record lists them."
+      },
+      "access": "scrape",
+      "format": ["html"],
+      "license": "de verificat",
+      "frequency": "săptămânal",
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
+    },
+    {
+      "id": "rezultatevot",
+      "domain": "parlament",
+      "phase": 3,
+      "status": "activ",
+      "institution": "Code for Romania (rezultate oficiale AEP)",
+      "name": {
+        "ro": "Rezultatele alegerilor (Rezultate Vot)",
+        "en": "Election results (Rezultate Vot)"
+      },
+      "url": "https://rezultatevot.ro",
+      "measures": {
+        "ro": "Alegători înscriși, prezenți, voturi valabile și voturile fiecărei formațiuni, național, pe județ și pe UAT, republicate din rezultatele oficiale ale AEP.",
+        "en": "Registered voters, turnout, valid votes and votes per party, nationally, by county and by municipality, republished from the official AEP results."
+      },
+      "notMeasured": {
+        "ro": "Votul arată preferința alegătorilor, nu ce a făcut un partid; diaspora nu are geografie.",
+        "en": "A vote shows voters' preference, not what a party did; the diaspora has no geography."
+      },
+      "access": "api",
+      "format": ["json"],
+      "license": "de verificat",
+      "frequency": "anual",
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
+    },
+    {
+      "id": "cdep-voturi",
+      "domain": "parlament",
+      "phase": 3,
+      "status": "planificat",
+      "institution": "Camera Deputaților",
+      "name": {
+        "ro": "Proiecte și voturi nominale",
+        "en": "Bills and roll-call votes"
+      },
+      "url": "https://www.cdep.ro",
+      "measures": {
+        "ro": "Parcursul proiectelor de lege și voturile nominale ale deputaților.",
+        "en": "Progress of bills and roll-call votes of deputies."
+      },
+      "notMeasured": {
+        "ro": "Absența de la vot nu înseamnă absența de la muncă.",
+        "en": "Not voting does not mean not working."
+      },
+      "access": "scrape",
+      "format": ["html"],
+      "license": "de verificat",
+      "frequency": "zilnic",
+      "verifiedAt": null
+    },
+    {
+      "id": "ani-declaratii",
+      "domain": "integritate",
+      "phase": 3,
+      "status": "planificat",
+      "institution": "Agenția Națională de Integritate",
+      "name": {
+        "ro": "Declarații de avere și interese",
+        "en": "Asset and interest declarations"
+      },
+      "url": "https://declaratii.integritate.eu",
+      "measures": {
+        "ro": "Declarațiile depuse de demnitari și funcționari publici.",
+        "en": "Declarations filed by officials and civil servants."
+      },
+      "notMeasured": {
+        "ro": "Documente scanate; valorile sunt declarate, nu verificate.",
+        "en": "Scanned documents; values are declared, not verified."
+      },
+      "access": "pdf",
+      "format": ["pdf"],
+      "license": "de verificat",
+      "frequency": "anual",
+      "verifiedAt": null
+    },
+    {
+      "id": "kohesio-ro",
+      "domain": "fonduri",
+      "phase": 3,
+      "status": "planificat",
+      "institution": "Comisia Europeană",
+      "name": {
+        "ro": "Proiecte cu fonduri UE (Kohesio)",
+        "en": "EU-funded projects (Kohesio)"
+      },
+      "url": "https://kohesio.ec.europa.eu",
+      "measures": {
+        "ro": "Proiectele finanțate din politica de coeziune, cu beneficiar și buget.",
+        "en": "Cohesion-policy projects, with beneficiary and budget."
+      },
+      "notMeasured": {
+        "ro": "Bugetul aprobat nu este suma plătită; PNRR nu este inclus.",
+        "en": "Approved budget is not the amount paid; the recovery plan (PNRR) is not included."
+      },
+      "access": "api",
+      "format": ["json"],
+      "license": "CC BY 4.0 (de verificat)",
+      "frequency": "lunar",
+      "verifiedAt": null
+    },
+    {
+      "id": "gisco-nuts3",
+      "domain": "statistici",
+      "phase": 1,
+      "status": "in-lucru",
+      "institution": "Eurostat (GISCO)",
+      "name": {
+        "ro": "Limitele județelor (NUTS 3)",
+        "en": "County boundaries (NUTS 3)"
+      },
+      "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+      "measures": {
+        "ro": "Conturul fiecărui județ, folosit doar pentru desenarea hărții.",
+        "en": "The outline of each county, used only to draw the map."
+      },
+      "notMeasured": {
+        "ro": "Contururile sunt simplificate (precizie de circa 1 km); nu sunt potrivite pentru măsurători.",
+        "en": "Outlines are simplified (about 1 km precision); not suitable for measurement."
+      },
+      "access": "bulk",
+      "format": ["geojson"],
+      "license": "© EuroGeographics, reutilizare cu atribuire",
+      "frequency": "anual",
+      "verifiedAt": null
+    },
+    {
+      "id": "eurostat-indicatori",
+      "domain": "buget",
+      "phase": 0,
+      "status": "activ",
+      "institution": "Eurostat",
+      "name": {
+        "ro": "Indicatori sociali: sărăcie, sănătate, educație, pensii",
+        "en": "Social indicators: poverty, health, education, pensions"
+      },
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_peps01n/default/table",
+      "measures": {
+        "ro": "Rata persoanelor în risc de sărăcie sau excluziune socială, rata riscului de sărăcie, cheltuielile totale de sănătate, părăsirea timpurie a școlii și cheltuielile publice pentru bătrânețe, anual, pentru România, UE și vecini.",
+        "en": "People at risk of poverty or social exclusion, at-risk-of-poverty rate, total health expenditure, early school leaving and public spending on old age, yearly, for Romania, the EU and neighbours."
+      },
+      "notMeasured": {
+        "ro": "Nu măsoară calitatea serviciilor și nu explică cauzele diferențelor. Seriile se schimbă în timp prin revizuiri și schimbări de metodă; fiecare indicator are unitatea lui și nu se adună cu altul.",
+        "en": "It does not measure service quality or explain the causes of differences. Series change over time through revisions and method changes; each indicator has its own unit and they are not added together."
+      },
+      "access": "api",
+      "format": ["json"],
+      "license": "CC BY 4.0 (Eurostat)",
+      "frequency": "anual",
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
+    },
+    {
+      "id": "ue-coeziune",
+      "domain": "fonduri",
+      "phase": 0,
+      "status": "activ",
+      "institution": "Comisia Europeană",
+      "name": {
+        "ro": "Fonduri de coeziune 2014-2020, pe țară și fond",
+        "en": "Cohesion funds 2014-2020, by country and fund"
+      },
+      "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+      "measures": {
+        "ro": "Suma alocată din UE, planul financiar total și cheltuielile eligibile declarate, în euro, pe țară și fond, la ultima raportare a fiecărui program.",
+        "en": "EU amount allocated, total financial plan and declared eligible expenditure, in euro, by country and fund, at each programme's latest report."
+      },
+      "notMeasured": {
+        "ro": "Cheltuiala declarată nu este suma plătită efectiv și poate depăși planul; de aceea nu calculăm rata de absorbție. Nu include perioada 2021-2027 și nici PNRR.",
+        "en": "Declared expenditure is not the amount actually paid and can exceed the plan, so no absorption rate is computed. It excludes the 2021-2027 period and the recovery plan (PNRR)."
+      },
+      "access": "api",
+      "format": ["json"],
+      "license": "CC0 1.0 (domeniu public, Comisia Europeană)",
+      "frequency": "anual",
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
+    },
+    {
+      "id": "eurostat-recente",
+      "domain": "statistici",
+      "phase": 0,
+      "status": "activ",
+      "institution": "Eurostat",
+      "name": {
+        "ro": "Cele mai recente cifre: inflație, șomaj, PIB, salarii",
+        "en": "Latest figures: inflation, unemployment, GDP, wages"
+      },
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_manr/default/table",
+      "measures": {
+        "ro": "Inflația anuală lunară (IPCA), rata șomajului lunară, creșterea trimestrială a PIB și creșterea anuală a salariilor pe oră, pentru România, UE și vecini.",
+        "en": "Monthly annual inflation (HICP), monthly unemployment rate, quarterly GDP growth and yearly growth of hourly wages, for Romania, the EU and neighbours."
+      },
+      "notMeasured": {
+        "ro": "Fiecare serie are propria ei dată de ultimă actualizare, care poate rămâne în urmă. Salariile sunt costul pe oră al forței de muncă (salarii brute), nu salariul net al unei persoane; nu sunt corectate cu inflația și nu sunt pensii.",
+        "en": "Each series has its own last-update date, which can lag. Wages are hourly labour cost (gross wages), not a person's net pay; they are not adjusted for inflation and are not pensions."
+      },
+      "access": "api",
+      "format": ["json"],
+      "license": "CC BY 4.0 (Eurostat)",
+      "frequency": "lunar",
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
+    },
+    {
+      "id": "presa-rss",
+      "domain": "presa",
+      "phase": 1,
+      "status": "activ",
+      "institution": "Publicații de presă din România",
+      "name": {
+        "ro": "Titlurile presei (fluxuri RSS)",
+        "en": "Press headlines (RSS feeds)"
+      },
+      "url": "https://www.realitatea.net/rss",
+      "measures": {
+        "ro": "Titlul, legătura, data și publicația articolelor din fluxurile RSS publice ale câtorva publicații, clasificate pe teme după cuvintele din titlu.",
+        "en": "Title, link, date and outlet of articles from the public RSS feeds of several outlets, sorted into topics by words in the title."
+      },
+      "notMeasured": {
+        "ro": "Nu verificăm știrile și nu copiem textul lor. Clasificarea pe teme e automată și poate greși. Lista de publicații nu e completă.",
+        "en": "We do not check the stories or copy their text. Topic sorting is automatic and can be wrong. The list of outlets is not complete."
+      },
+      "access": "api",
+      "format": ["xml"],
+      "license": "titluri și legături, fără text; drepturile rămân ale publicațiilor",
+      "frequency": "zilnic",
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "source_id": "eurostat-cofog",
+  "licenta": "CC BY 4.0",
+  "url_sursa": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table",
+  "samanta": 20261218,
+  "instantaneu_sha256": "80d575106cbab8022c6d3f87bc42e8b14a586c87d6a7e0a0d4fb9c1c82830799",
+  "instantaneu_fetched_at": "2026-12-18T08:42:04.457965+00:00",
+  "probe": [
+    {
+      "eticheta": "BE GF10 PC_TOT 1999",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog99=GF10&geo=BE&unit=PC_TOT&time=1999",
+      "pe_site": "33.5",
+      "oficial": "33.5",
+      "stare": "identic",
+      "fetch_sha256": "0afa7ed70417e3d41c2ce652a11f49cfa061ac888819f30aaee97ffec79fbd17",
+      "detaliu": null
+    },
+    {
+      "eticheta": "ES GF07 PC_TOT 2019",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog99=GF07&geo=ES&unit=PC_TOT&time=2019",
+      "pe_site": "14.4",
+      "oficial": "14.4",
+      "stare": "identic",
+      "fetch_sha256": "b33600a00b9d09ace81c0cd9fed95d2e50ba62ace7e15668117d9dc33afd7f27",
+      "detaliu": null
+    },
+    {
+      "eticheta": "IE GF04 PC_TOT 2012",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog99=GF04&geo=IE&unit=PC_TOT&time=2012",
+      "pe_site": "7.7",
+      "oficial": "7.7",
+      "stare": "identic",
+      "fetch_sha256": "c20d7a2f976cdd8d9be021d4d0322ac9eda715b1798dd55a19ca3f51f425857f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "IT GF09 PC_TOT 2003",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog99=GF09&geo=IT&unit=PC_TOT&time=2003",
+      "pe_site": "9.7",
+      "oficial": "9.7",
+      "stare": "identic",
+      "fetch_sha256": "3008d4c6b0df0880967eb7de697ef178f1418fdfb4b07ac1f4ae5c8011683c4a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "PL GF02 PC_GDP 2018",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog99=GF02&geo=PL&unit=PC_GDP&time=2018",
+      "pe_site": "1.6",
+      "oficial": "1.6",
+      "stare": "identic",
+      "fetch_sha256": "374abf32dee8e83621d6fca8d24c88435cfd39b4c9be7c07f1f2be1e934643b6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "PT GF03 PC_TOT 2018",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog99=GF03&geo=PT&unit=PC_TOT&time=2018",
+      "pe_site": "4.0",
+      "oficial": "4.0",
+      "stare": "identic",
+      "fetch_sha256": "b708e29df700913853ed820d4cf977e0847b01342f41a0e44a0b6ad4b1d38f2f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "RO GF02 PC_TOT 2022",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog99=GF02&geo=RO&unit=PC_TOT&time=2022",
+      "pe_site": "3.3",
+      "oficial": "3.3",
+      "stare": "identic",
+      "fetch_sha256": "6665d1b60d98fd924752b88f0766c79d5f8567ca1e2042b20f1efe3da9862920",
+      "detaliu": null
+    },
+    {
+      "eticheta": "RO GF04 PC_GDP 2007",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog99=GF04&geo=RO&unit=PC_GDP&time=2007",
+      "pe_site": "8.4",
+      "oficial": "8.4",
+      "stare": "identic",
+      "fetch_sha256": "44f41449c0ad284d0e1d2f5d173e0337aa97a0e18a26de5e5296b3e84f4a7b28",
+      "detaliu": null
+    },
+    {
+      "eticheta": "RO GF05 PC_TOT 1995",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog99=GF05&geo=RO&unit=PC_TOT&time=1995",
+      "pe_site": "0.5",
+      "oficial": "0.5",
+      "stare": "identic",
+      "fetch_sha256": "8c8a471e570a70c7b3d925d307656bbd06f2048713c1a0c0c62a6f62470f6531",
+      "detaliu": null
+    },
+    {
+      "eticheta": "RO GF05 PC_TOT 2013",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog99=GF05&geo=RO&unit=PC_TOT&time=2013",
+      "pe_site": "2.3",
+      "oficial": "2.3",
+      "stare": "identic",
+      "fetch_sha256": "1d7824bc954002976c60e8453b998c863606ecbf5fd8b99250d26fa34de9a7cd",
+      "detaliu": null
+    },
+    {
+      "eticheta": "RO GF07 MIO_NAC 2003",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog99=GF07&geo=RO&unit=MIO_NAC&time=2003",
+      "pe_site": "6765.1",
+      "oficial": "6765.1",
+      "stare": "identic",
+      "fetch_sha256": "6afa0a902684fcf60c3c29277fd84cdd4c866a793d2df77a23b8ea1a467d5490",
+      "detaliu": null
+    },
+    {
+      "eticheta": "RO GF10 PC_TOT 2003",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&sector=S13&na_item=TE&cofog99=GF10&geo=RO&unit=PC_TOT&time=2003",
+      "pe_site": "28.2",
+      "oficial": "28.2",
+      "stare": "identic",
+      "fetch_sha256": "25bc3aadea3f6bbfc5e695160ff10b2a34db7b7ddd662d34dd393266eb22947d",
+      "detaliu": null
+    }
+  ],
+  "temei": "CC BY 4.0",
+  "nivel": "verde",
+  "motive": [
+    "12 celule identice cu sursa oficială"
+  ]
+}

@@ -1,0 +1,60 @@
+name: ETL rezultatele alegerilor (Rezultate Vot)
+
+# Rezultatele pe județ și pe UAT, o cerere pe secundă. Pornit manual după fiecare alegere.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Id-urile alegerilor din nomenclatorul Rezultate Vot (ex. 93,94)"
+        default: "93,94"
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  alegeri:
+    runs-on: ${{ fromJSON(vars.ETL_RUNS_ON || '"ubuntu-latest"') }}
+    timeout-minutes: 300
+    defaults:
+      run:
+        working-directory: etl
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --locked
+      - name: Descarcă și verifică
+        env:
+          IDS: ${{ inputs.ids }}
+        run: |
+          set -o pipefail
+          mkdir -p data
+          uv run udbn-etl alegeri --ids "$IDS" --bugete ../apps/web/src/data/bugete-locale.json --web ../apps/web/src/data/alegeri.json 2>&1 | tee data/run.log | tail -30 >> "$GITHUB_STEP_SUMMARY"
+      - name: Păstrează răspunsurile brute
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: alegeri-brut-${{ github.run_id }}
+          path: etl/data/raw
+          retention-days: 90
+      - name: Publică chitanțele și jurnalul pe ramura date
+        if: always()
+        working-directory: .
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/alegeri"
+          cp etl/data/receipts.jsonl etl/data/run.log "$RUNNER_TEMP/alegeri/" 2>/dev/null || true
+          bash .github/scripts/publish-date.sh "$RUNNER_TEMP/alegeri" "surse/rezultatevot" "Alegeri ${{ github.run_id }}"
+      - name: Publică instantaneul (clasificare de risc)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        uses: ./.github/actions/publica-instantaneu
+        with:
+          file: apps/web/src/data/alegeri.json
+          title: "rezultatele alegerilor"

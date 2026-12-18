@@ -1,0 +1,97 @@
+name: Imaginea site-ului
+
+# Construiește imaginea Docker pe runner-ele GitHub (niciodată pe serverul nostru) și o publică
+# în GitHub Container Registry. Serverul doar descarcă imaginea gata făcută, deci nu are nevoie
+# de memorie pentru build. Datele sunt în imagine: fiecare push pe `main` (cod sau date) o refac.
+on:
+  push:
+    branches: [main]
+  # Publicările automate de date se fac cu GITHUB_TOKEN, iar un push cu GITHUB_TOKEN nu pornește
+  # alte workflow-uri. Fără acest declanșator, datele noi de pe main nu ajung niciodată în imagine.
+  workflow_run:
+    workflows:
+      - ETL rezultatele alegerilor (Rezultate Vot)
+      - ETL MF execuție BGC
+      - ETL MDLPA bugete locale pe UAT
+      - ETL prețurile carburanților
+      - ETL Eurostat COFOG
+      - ETL Eurostat datorie și deficit
+      - ETL autostrăzi pe regiuni
+      - ETL contracte de drumuri (TED CSV)
+      - ETL MF lista entităților publice
+      - ETL fonduri UE de coeziune
+      - ETL hartă UAT-uri (GISCO LAU)
+      - ETL Eurostat indicatori sociali
+      - ETL INS populația pe localitate (TEMPO)
+      - ETL cele mai recente cifre Eurostat
+      - ETL Senat fișe legislative
+      - ETL titlurile presei (RSS)
+      - ETL TED anunțuri de atribuire
+      - ETL contracte SICAP
+      - Aprobă date
+      - Verificarea surselor
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: imagine
+  cancel-in-progress: true
+
+jobs:
+  build:
+    # La workflow_run: doar după o rulare reușită pe main. Construiește ultimul commit de pe main.
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Numele imaginii
+        id: nume
+        run: echo "imagine=ghcr.io/${GITHUB_REPOSITORY,,}" >> "$GITHUB_OUTPUT"
+      - uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        with:
+          context: .
+          push: true
+          tags: |
+            ${{ steps.nume.outputs.imagine }}:main
+            ${{ steps.nume.outputs.imagine }}:sha-${{ github.sha }}
+          labels: |
+            org.opencontainers.image.source=${{ github.server_url }}/${{ github.repository }}
+            org.opencontainers.image.revision=${{ github.sha }}
+            org.opencontainers.image.licenses=AGPL-3.0-or-later
+          # Opțiuni publice de build (Settings → Variables), nu secrete.
+          build-args: |
+            VITE_PREVIEW=${{ vars.VITE_PREVIEW }}
+            VITE_NEWSLETTER_ACTION=${{ vars.VITE_NEWSLETTER_ACTION }}
+            VITE_DONATE_URL=${{ vars.VITE_DONATE_URL }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      # Opțional: Dokploy repornește site-ul cu imaginea nouă. Adresa webhook-ului e un secret
+      # (Settings → Secrets → DOKPLOY_DEPLOY_URL); fără el pasul nu face nimic.
+      - name: Publicare pe server
+        env:
+          DEPLOY_URL: ${{ secrets.DOKPLOY_DEPLOY_URL }}
+        run: |
+          if [ -z "$DEPLOY_URL" ]; then
+            echo "Fără DOKPLOY_DEPLOY_URL: imaginea e publicată, serverul o ia la următoarea publicare."
+            exit 0
+          fi
+          curl -fsS -X POST --max-time 30 "$DEPLOY_URL" >/dev/null
+          echo "Publicarea a pornit pe server."

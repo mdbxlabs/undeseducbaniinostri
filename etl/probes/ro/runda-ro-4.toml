@@ -1,0 +1,19 @@
+# SICAP pe data.gov.ro (set publicat de Autoritatea pentru Digitalizarea României, CC BY 4.0):
+# metadatele resursei „Contracte TIII 2026” și fișierul însuși, pentru antetul coloanelor.
+
+[[probe]]
+id = "sicap-resursa-contracte"
+url = "https://data.gov.ro/api/3/action/resource_show?id=a71cec4f-eb69-4e25-9a96-8a85be7d0564"
+
+[[probe]]
+id = "sicap-pachet-2026"
+url = "https://data.gov.ro/api/3/action/package_show?id=achizitii-publice-2026"
+
+[[probe]]
+id = "sicap-contracte-tiii-2026"
+url = "https://data.gov.ro/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564"
+
+[[probe]]
+id = "sicap-contracte-tiii-2026-fisier"
+url = "https://data.gov.ro/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564/download/raport-contracte-tiii.xlsx"
+max_bytes = 40000000

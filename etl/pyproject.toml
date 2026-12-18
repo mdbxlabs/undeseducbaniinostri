@@ -1,0 +1,41 @@
+[project]
+name = "udbn-etl"
+version = "0.1.0"
+description = "Descărcarea și verificarea surselor oficiale pentru Unde se duc banii noștri"
+license = "AGPL-3.0-or-later"
+requires-python = ">=3.12"
+dependencies = [
+  "httpx>=0.28",
+  "pydantic>=2.11",
+  "psycopg[binary]>=3.2",
+  "openpyxl>=3.1.5",
+  "cryptography>=51.0.1",
+  "certifi>=2026.11.20",
+  "shapely>=2.2.0",
+  "ijson>=3.6.0",
+  "defusedxml>=0.7.1",
+  "python-calamine>=0.4",
+]
+
+[project.scripts]
+udbn-etl = "udbn_etl.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8.4", "ruff>=0.12", "respx>=0.22"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/udbn_etl"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

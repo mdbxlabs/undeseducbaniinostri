@@ -1,0 +1,22 @@
+name: Propunere sau idee
+description: O pagină, o comparație sau o funcție care ar ajuta cetățenii
+title: "Propunere: "
+labels: ["propunere"]
+body:
+  - type: textarea
+    id: nevoie
+    attributes:
+      label: Ce vrea să afle sau să facă cineva
+      description: Descrie nevoia, nu soluția.
+    validations:
+      required: true
+  - type: textarea
+    id: date
+    attributes:
+      label: Ce date oficiale ar trebui folosite
+      description: Dacă știi sursa, scrie-o. Nu inventăm date.
+  - type: textarea
+    id: riscuri
+    attributes:
+      label: Ce ar putea fi înțeles greșit
+      description: Un semnal nu e o vină. Cum evităm o concluzie pe care datele nu o susțin?
