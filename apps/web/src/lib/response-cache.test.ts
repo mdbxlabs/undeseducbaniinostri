@@ -1,5 +1,5 @@
 import { brotliDecompressSync, gunzipSync } from 'node:zlib'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import { acceptedEncoding, createResponseCache } from './response-cache'
 
 const html = (body: string, init: ResponseInit = {}) =>
@@ -90,10 +90,12 @@ describe('cache de răspunsuri', () => {
     tick(1500)
     const stale = await cache.handle(get('/p'))
     expect(stale.headers.get('x-cache')).toBe('STALE')
-    await new Promise((r) => setTimeout(r, 10))
+    // Reîmprospătarea se termină asincron; se așteaptă înlocuirea intrării, nu un interval fix.
+    await vi.waitFor(async () => {
+      const fresh = await cache.handle(get('/p'))
+      expect(fresh.headers.get('x-cache')).toBe('HIT')
+    })
     expect(renders()).toBe(2)
-    const fresh = await cache.handle(get('/p'))
-    expect(fresh.headers.get('x-cache')).toBe('HIT')
   })
 
   it('peste fereastra SWR randează din nou', async () => {
