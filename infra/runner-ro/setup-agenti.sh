@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# Instalează uneltele pentru corecții automate pe serverul din România (utilizatorul runner).
+# Instalează uneltele agenților de verificare pe serverul din România (utilizatorul runner).
 #
 # Folosire (ca root, o singură dată, după setup.sh):
-#   bash infra/runner-ro/setup-corectii.sh
+#   bash infra/runner-ro/setup-agenti.sh
 #
 # Ce face: Node.js 22 din depozitul oficial Node, Claude Code într-un prefix al utilizatorului
 # „runner” (fără sudo, fără acces global) și un test că binarul pornește.
