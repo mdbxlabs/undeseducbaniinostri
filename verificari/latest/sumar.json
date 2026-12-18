@@ -1,11 +1,11 @@
 [
   {
-    "sursa": "senat-legis",
-    "nivel": "verde",
+    "sursa": "anap-sicap",
+    "nivel": "gri",
     "motive": [
-      "30 celule identice cu sursa oficială"
+      "12 celule revizuite de sursă după instantaneu: de reîmprospătat datele"
     ],
-    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "senat-legis: activ, verificată automat la 2026-12-18"
+    "temei": "CC BY 4.0",
+    "schimbare": null
   }
 ]
