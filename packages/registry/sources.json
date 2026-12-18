@@ -413,7 +413,7 @@
       "id": "senat-legis",
       "domain": "parlament",
       "phase": 3,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Senatul României",
       "name": {
         "ro": "Fișele inițiativelor legislative (Senat)",
@@ -432,7 +432,8 @@
       "format": ["html"],
       "license": "de verificat",
       "frequency": "săptămânal",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
     },
     {
       "id": "rezultatevot",

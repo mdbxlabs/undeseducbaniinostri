@@ -4,282 +4,283 @@
   "url_sursa": "https://www.senat.ro/legis/lista.aspx",
   "samanta": 20261218,
   "instantaneu_sha256": null,
-  "instantaneu_fetched_at": "2026-12-10T17:36:06+00:00",
+  "instantaneu_fetched_at": "2026-12-18T10:57:45+00:00",
   "probe": [
     {
-      "eticheta": "$.bills[id=L550/2026].events",
+      "eticheta": "$.bills[id=L359/2026].v",
       "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "22",
-      "oficial": "22",
+      "pe_site": "2",
+      "oficial": "2",
       "stare": "identic",
-      "fetch_sha256": "30e898a6254cb6399e988d5d4d850623005749854166f54c9a079b138eccddea",
+      "fetch_sha256": "eaffd571aef2c05af4da325efd47a0dfcecbf610c5f3586bbff03dc5b5cac654",
       "detaliu": null
     },
     {
-      "eticheta": "$.bills[id=L112/2026].votes[#0].for",
+      "eticheta": "$.bills[id=L108/2026].votes[#0].abstain",
       "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "199",
-      "oficial": "199",
+      "pe_site": "3",
+      "oficial": "3",
       "stare": "identic",
-      "fetch_sha256": "911cc9cc6d85c0ee809f60d6179d350c552773a621f095af0b90d8fed609b5ef",
+      "fetch_sha256": "ceeedad4b79e842ffe99dfa36c31e1ee954830a46a7ae1526f5cea5655bb095d",
       "detaliu": null
     },
     {
-      "eticheta": "$.bills[id=L392/2026].events",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "17",
-      "oficial": "17",
-      "stare": "identic",
-      "fetch_sha256": "93f2e7f01e6a8fe52e50ea047bed6a316e8b44a3c0ba0f809fdc04ddd81eae98",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L412/2026].events",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "32",
-      "oficial": "32",
-      "stare": "identic",
-      "fetch_sha256": "564add3a0e7e3fee18d01e1184e0ff19bd735beda32637644214f0a919602f98",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L121/2026].votes[#0].for",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "213",
-      "oficial": "213",
-      "stare": "identic",
-      "fetch_sha256": "f568ffd0275bdf4b6b5d837f8a69d532355a222ee6bbe2db001d43277f81a11d",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L424/2026].events",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "17",
-      "oficial": "17",
-      "stare": "identic",
-      "fetch_sha256": "e7da4594f4aa691d4ea7fa9cbb6e8ddc68d361653763ba7b03bff537d2527c0f",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L633/2026].ordinance.year",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "2026",
-      "oficial": "2026",
-      "stare": "identic",
-      "fetch_sha256": "755fb138a4e7e959cea05dddca51c0d383be31939a67ba22f45b94ba160ca75d",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L663/2026].ordinance.number",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "47",
-      "oficial": "47",
-      "stare": "identic",
-      "fetch_sha256": "3f19d088b8f8ec4b9ae04f8243f161e3d5ffcbfaa6c846d6cae4e08c8cb8f209",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L242/2026].events",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "22",
-      "oficial": "22",
-      "stare": "identic",
-      "fetch_sha256": "f4c61dcc5316877291c6da9f386a71104b850fe22475b3d0d81cadf0862b44a4",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L374/2026].events",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "18",
-      "oficial": "18",
-      "stare": "identic",
-      "fetch_sha256": "35e7080249410a1484b44f60bd1275597a4fb0dddc718d4abf069deee9c0d02d",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L553/2026].events",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "30",
-      "oficial": "30",
-      "stare": "identic",
-      "fetch_sha256": "ad44361117579809b41d9123fce77f2c8705681c07bb932dfce6742e8daabc15",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L69/2026].votes[#0].against",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "1",
-      "oficial": "1",
-      "stare": "identic",
-      "fetch_sha256": "3d38918b13ab3398d39b9379f1be5dc607fd6fd1aec126c603577baab8c44186",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L58/2026].events",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "37",
-      "oficial": "37",
-      "stare": "identic",
-      "fetch_sha256": "ce18cbbeeaa692380d3d7025e627a7d40ba89d5ba02f5b00b1a6b3d8782bfa9f",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L305/2026].events",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "11",
-      "oficial": "11",
-      "stare": "identic",
-      "fetch_sha256": "64a95e6e84b476518c87ac12f504f3ec081fa3dbb2d28a63043a1b5ce1ea9486",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L114/2026].events",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "26",
-      "oficial": "26",
-      "stare": "identic",
-      "fetch_sha256": "83ba605ddf404943185f0947b268b03d0a852b37466fb5dfb773d2944bf40878",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L216/2026].events",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "25",
-      "oficial": "25",
-      "stare": "identic",
-      "fetch_sha256": "0e38e195c407753ca7bc40a5653b2b1c0cf241216c45b4509cbe0e3020131149",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L42/2026].events",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "19",
-      "oficial": "19",
-      "stare": "identic",
-      "fetch_sha256": "f75233b990b2e2c9547b0da6f970036c5b6dccfced924cd2ef2c262bfcd8f72f",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L434/2026].events",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "24",
-      "oficial": "24",
-      "stare": "identic",
-      "fetch_sha256": "e4d480d6faa19ec10f71593e16f1e2a45fa733b6c8c4213c884065f8b786139a",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L276/2026].law.number",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "193",
-      "oficial": "193",
-      "stare": "identic",
-      "fetch_sha256": "dd7552d1c4409f2932e059d40ba5eaaf7931cb07f0f8fbf3db57e44487b3ca5e",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L437/2026].events",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "17",
-      "oficial": "17",
-      "stare": "identic",
-      "fetch_sha256": "0fd2ff09378a93faa1a586070a01e64e86dd7828de3c05bab557656c25f412ef",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L569/2026].votes[#0].abstain",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "1",
-      "oficial": "1",
-      "stare": "identic",
-      "fetch_sha256": "b4764e70792c56517edf02a1f8e2c28ccd81db8be8d45408846d56d2c0848001",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L382/2026].law.number",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "214",
-      "oficial": "214",
-      "stare": "identic",
-      "fetch_sha256": "328e6ecacd5f15457d15a525ce5c950e68fc4733807b67f3889397c4572bc388",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L660/2026].events",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "8",
-      "oficial": "10",
-      "stare": "revizuit",
-      "fetch_sha256": "fed2a8bacf555ee7d73fb57001ff766cebdc7274643f4d03a8c007245723d207",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L460/2026].law.number",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "167",
-      "oficial": "167",
-      "stare": "identic",
-      "fetch_sha256": "acdaeefcfb6496a2b07989fde688c49c919d5a17b09825695a1f3f613a3b2f8e",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L315/2026].events",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "31",
-      "oficial": "31",
-      "stare": "identic",
-      "fetch_sha256": "6aaa600b6436d65745653e3b33521cb4728c27e60e62368c8fa2143b65b9d5b5",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L227/2026].events",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "17",
-      "oficial": "17",
-      "stare": "identic",
-      "fetch_sha256": "f91080c36092a024935f92d9c9e2c5c09755029d767df898e223a8ffe64c6d57",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L235/2026].events",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "24",
-      "oficial": "24",
-      "stare": "identic",
-      "fetch_sha256": "77ad16dcf2d59eac21bee8d9234ed58e84cf6e1fbcc77e1501ea06d5641bfaa8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L127/2026].ordinance.number",
-      "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "8",
-      "oficial": "8",
-      "stare": "identic",
-      "fetch_sha256": "1389dd5de34930e5be21be9bd09af7b4dd61b376324b6245b69ac5187f07ca63",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.bills[id=L561/2026].events",
+      "eticheta": "$.bills[id=L81/2026].events",
       "url": "https://www.senat.ro/legis/lista.aspx",
       "pe_site": "29",
       "oficial": "29",
       "stare": "identic",
-      "fetch_sha256": "1025126fa9972206697f178e36634508ca358103a72b4c079446f77b1b232bb7",
+      "fetch_sha256": "e77453af9b50acf0d529ad60acb45dced12b2cbcab9c457de6f65a0b15459b15",
       "detaliu": null
     },
     {
-      "eticheta": "$.bills[id=L569/2026].votes[#0].against",
+      "eticheta": "$.bills[id=L50/2026].v",
       "url": "https://www.senat.ro/legis/lista.aspx",
-      "pe_site": "0",
-      "oficial": "0",
+      "pe_site": "2",
+      "oficial": "2",
       "stare": "identic",
-      "fetch_sha256": "b4764e70792c56517edf02a1f8e2c28ccd81db8be8d45408846d56d2c0848001",
+      "fetch_sha256": "05d56c26f90f764c326daf6b431efa019cbd186bf81d337f66207d39b4f24b24",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L274/2026].ordinance.number",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "30",
+      "oficial": "30",
+      "stare": "identic",
+      "fetch_sha256": "98719f14a8e2a5f4ed98cab278b5169d3c3f481e5657e12cbe68335175176839",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L282/2026].v",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "ad9127106766d0499d84304f81c89ec0872b3efe226596744c2c9b38f3a1ba30",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L116/2026].votes[#0].for",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "283",
+      "oficial": "283",
+      "stare": "identic",
+      "fetch_sha256": "949576496bb734a87756c1b6ac1c2d23405542221e67eb0f67391c783934d3b4",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L670/2026].events",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "16",
+      "oficial": "16",
+      "stare": "identic",
+      "fetch_sha256": "10ed434195389e3996df583606658f2bef0a46f37259f136b2583b91051da901",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L29/2026].law.number",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "98",
+      "oficial": "98",
+      "stare": "identic",
+      "fetch_sha256": "4333ae8725d3b9eb31c005921f7f7626eb1ac3175e0d88e78b2ac19be2e2a999",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L408/2026].v",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "0379d436152b1b29ec22e243a31d29298e76bdd42a0e8174806661ba372380cd",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L567/2026].events",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "22",
+      "oficial": "22",
+      "stare": "identic",
+      "fetch_sha256": "5f3f091c663b8c4c1ce65134bf1399d1dacf95a314b8896a869279ba2a1e406a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L425/2026].v",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "23eb2a6748f182032e41d8c735ff06cd4c298dd436760c6407d44b57f01db8cd",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L589/2026].events",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "17",
+      "oficial": "17",
+      "stare": "identic",
+      "fetch_sha256": "83279c1f54851fe7bd648420be753733316b69efdf6f439be7f93faf5a3c9724",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L187/2026].events",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "22",
+      "oficial": "22",
+      "stare": "identic",
+      "fetch_sha256": "803f8d8f45e4de0c4560c3157929439cc1a573e621c29dd8886faca83a3e19f9",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L263/2026].v",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "d71c9bfa7099800eaaca5490e3fd713317f16229841b6be9e034844eab0d7402",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L361/2026].v",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "74ea6701d265caa62c37e06269567009289c17aa062391334a45863b2d71c6b0",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L436/2026].v",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "9b8a9b3b309438035b4fd88a2db9fdf485a0971f01575c38014c37595281f540",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L380/2026].v",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "2480feee30d0b3abe15e2cb9b2545c879f5ae50c59b0eca47783b33d29e182a1",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L653/2026].events",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "27",
+      "oficial": "27",
+      "stare": "identic",
+      "fetch_sha256": "4b870cd037af8beb3cd4498695cfac4a57747c5249a28838bb48f36c177d0798",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L220/2026].votes[#0].against",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "7",
+      "oficial": "7",
+      "stare": "identic",
+      "fetch_sha256": "c372d2f85a1c89cfb4656cd32aee64fdf489cf6bcc5378dc6633e8f8d92df9ad",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L693/2026].v",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "cae261ab58843a0462301b3028fd4b9747e456e8585cd866bc60bb85507c094d",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L468/2026].events",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "26",
+      "oficial": "26",
+      "stare": "identic",
+      "fetch_sha256": "094d8d97f006fb01488f964227d6f7ea52e5bfb6cfcfe088312c4ff19b1d0463",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L11/2026].events",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "18",
+      "oficial": "18",
+      "stare": "identic",
+      "fetch_sha256": "b82d830f65dead5967697ed0119883f56a15d78db75f725d96704dd3cb5396a2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L169/2026].v",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "40329b90f9059bfdcd507d096231d653e6f832ae454c243d629ae064f8a240c2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L289/2026].events",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "16",
+      "oficial": "16",
+      "stare": "identic",
+      "fetch_sha256": "175b5c31c3cb7394a31de059237aa87fd76b667fd049057b53d7662de52da02f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L295/2026].v",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "ea1dd2a941ce797835cd6360a7c02b102c70acb872498a96ab20e2ecd502cc1f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L204/2026].events",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "22",
+      "oficial": "22",
+      "stare": "identic",
+      "fetch_sha256": "6edce66a5e4e3dd8a5ca78188ce067ec33de0f1d3541553930ada8f02d94047d",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L297/2026].events",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "19",
+      "oficial": "19",
+      "stare": "identic",
+      "fetch_sha256": "963fe08ec2d71ae92529d5d401feec6fb960227dcd9fd40cb821fbaf6dbb0fd7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L373/2026].events",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "27",
+      "oficial": "27",
+      "stare": "identic",
+      "fetch_sha256": "d78b63a34fe6e5c48d5fa748695dcfcd416898ff012c26cbb76669817598de1e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bills[id=L27/2026].v",
+      "url": "https://www.senat.ro/legis/lista.aspx",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "d42dba7f71c1e5ff65a7db1d982057fc268735d51a68a1e2762f62e821891096",
       "detaliu": null
     }
   ],
   "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-  "nivel": "gri",
+  "editor_propriu": false,
+  "nivel": "verde",
   "motive": [
-    "1 celule revizuite de sursă după instantaneu: de reîmprospătat datele"
+    "30 celule identice cu sursa oficială"
   ]
 }
