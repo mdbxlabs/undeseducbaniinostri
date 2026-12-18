@@ -59,7 +59,7 @@ body{--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: 
 <script type="text/javascript" src="https://cnair.ro/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
 <script type="text/javascript" id="pirate-forms-custom-spam-js-extra">
 /* <![CDATA[ */
-var pf = {"spam":{"label":"I'm human!","value":"495a290798"}};
+var pf = {"spam":{"label":"I'm human!","value":"a12e3c6ad8"}};
 /* ]]> */
 </script>
 <script type="text/javascript" src="https://cnair.ro/wp-content/plugins/pirate-forms/public/js/custom-spam.js?ver=6.4.15" id="pirate-forms-custom-spam-js"></script>
@@ -285,7 +285,7 @@ We already integrate with 1000+ apps, you just need to map the data into your ow
 							
 																<div class="address-contact">
 										<span class="fa-stack"><i class="fa fa-circle fa-stack-2x"></i><i class="fa fa-envelope-o fa-stack-1x fa-inverse"></i></span>
-										<div class="address-content"><a href="mailto:co&#110;t&#97;&#99;&#116;&#64;&#99;&#110;a&#105;r.&#114;o">c&#111;n&#116;a&#99;t&#64;&#99;&#110;ai&#114;.ro</a></div>
+										<div class="address-content"><a href="mailto:c&#111;n&#116;act&#64;&#99;&#110;a&#105;r&#46;&#114;o">co&#110;tact&#64;cn&#97;&#105;r&#46;r&#111;</a></div>
 									</div>
 							
 													</div>

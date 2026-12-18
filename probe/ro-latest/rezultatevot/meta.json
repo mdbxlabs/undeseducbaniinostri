@@ -5,7 +5,7 @@
   "status": 200,
   "final_url": "https://rezultatevot.ro/alegeri/alegeri-prima-general-bucuresti-2025/rezultate",
   "headers": {
-    "date": "Fri, 18 Dec 2026 00:39:18 GMT",
+    "date": "Fri, 18 Dec 2026 13:01:49 GMT",
     "content-type": "text/html; charset=utf-8",
     "transfer-encoding": "chunked",
     "connection": "keep-alive",
@@ -13,19 +13,19 @@
     "cache-control": "max-age=0, must-revalidate, no-cache, no-store, private",
     "pragma": "no-cache",
     "expires": "Fri, 01 Jan 1990 00:00:00 GMT",
-    "set-cookie": "XSRF-TOKEN=eyJpdiI6IjllMnVHV3RTTm11VHFNaHpvNHdtbnc9PSIsInZhbHVlIjoiQUJ3SDViN3l6TDVmVkVvZFZCeVBaVTVZcXBIM3NWN1RVYVkycENQZlRRMVlHOUIvUFhmMG1wSmRDV1dWVlJUNDFwc1B5WUtibEk4YXJHVVkvSk9tVnRXZnJHWXY0M3VNeU5ad0hjbUpmekZOdnhibTJ6UHpqTkFDWURzV2pLeGsiLCJtYWMiOiJkNjg3ZjBiMjE2MGZlY2M3ZjI1YTI4NTlkOTA5YmQ0M2Y5ZDZkNzZmYTc4YWQwNjQ4ZTcyZjNmN2VkODk0NWZlIiwidGFnIjoiIn0%3D; expires=Fri, 18 Dec 2026 02:39:18 GMT; Max-Age=7200; path=/; secure; samesite=lax, rezultatevot_session=eyJpdiI6Im9QNGdKS1VlQjN0d3VXOTNDYU80N3c9PSIsInZhbHVlIjoiVmlXZkNDNXVBRGkxUnd1NXVWRjlTd2ZQUTF0bEIvZTdKUUNVcy8wY0ljOFQzYlltcXAwN2srWFdaV2I5TTBkN2IwemU3WGRLcGhQTUc3dFM1NEg2UENkMlhNVGd5bTdjU3NPUnFheFp5cmZ3WGlzVTFBU0ZNdXNvaTF4RkxRZjUiLCJtYWMiOiJkN2NjYTY2YjliMzlkMjc2YmQ1ZGQ3ODEzODdlMTE4MjA1MTFlMjNiZjFjNzVhNzU4OTE2YWRmZTlkZjI0NWJhIiwidGFnIjoiIn0%3D; expires=Fri, 18 Dec 2026 02:39:18 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax",
+    "set-cookie": "XSRF-TOKEN=eyJpdiI6InQ0UEU0WkJ6L25KU1ZzcDJ0YVBDMVE9PSIsInZhbHVlIjoienY4bEJWVEE4Z0JqbzloblJZSnpLbVozeHc5VE5FZlNxRWJiWGt1MzdwWC9ESWhjcUhNVnVxbWRaem5PNlJFdUdZbzNNalJSVE43V1B6bUZtckp6U2hEb1VUVmZFKzF4b0pnMDRUeWZ5cUpmY1YrQXUyaVFoMFlsZGdkR2FMTFciLCJtYWMiOiI1YjRhNmE1NmQxOWEzMzJlYTc4NTkyZmQzZDc1OGE4ZGM4NjQzOWYwY2UwOTdjZGVkOGZkYWJlM2QyNWVmNjRlIiwidGFnIjoiIn0%3D; expires=Fri, 18 Dec 2026 15:01:49 GMT; Max-Age=7200; path=/; secure; samesite=lax, rezultatevot_session=eyJpdiI6Im01YzNNa2YwUCs3Y3R4VHhpVStRTlE9PSIsInZhbHVlIjoiUTVvazFjbjduQUU5NXNHKzF6aHRCU0FvSHBMdUNWMWtsblErU0wrazNJWmxyNFkyblh3TGs4U3lPdVYveU9EeXJYc2hXM3ZxUjNDU1J2aXZhQWlBUDJJdzA1Rjd5SUt1SE0xZC9HRWxvQjlEZCtFNWxjaitxVjBXQWt3Uk1JV2giLCJtYWMiOiIzNjk0YWYwZTg1ZDM5YmUxNWJlOTk5NDI0ZTA3MzFhNzA4YzQzMWQzNmYyNzgxOWI2MGU3ZWI4ZGRlOGRiYzFhIiwidGFnIjoiIn0%3D; expires=Fri, 18 Dec 2026 15:01:49 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax",
     "x-frame-options": "SAMEORIGIN",
     "x-content-type-options": "nosniff",
     "referrer-policy": "strict-origin-when-cross-origin",
     "strict-transport-security": "max-age=31536000; includeSubDomains",
     "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
     "cf-cache-status": "DYNAMIC",
-    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3AvIS6vQlLzLWz7EVQY3NfOWQoIadjyLEdHajnn1Eqp35E2t0qdTnQgLrrYSJtI%2BbNyJQSpGv3UmY0zMETu5SUBThKjyUqdyIBgKVAk5W2hg96X%2F%2B%2Fwc0b%2B9vO7ULCKlRUb%2B8%3D\"}]}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3AHC2LV9yYbNn0lKuoQBMjD9qSaaM1Q7y0KEpSgTbsRWuuOiqFTxLHJWir2LWtUIuGIdOLyb5Wsvr3Aq6AhYeCbn4Rr1TIubQe7FxjB3wpR9aQrKCcN7xNrBIR%2BvUNoTND1w0%3D\"}]}",
     "content-encoding": "gzip",
     "server": "cloudflare",
-    "cf-ray": "a6ba1c10cf03e456-OTP",
+    "cf-ray": "a6be5bbbf834645c-OTP",
     "alt-svc": "h3=\":443\"; ma=86400"
   },
   "bytes": 158581,
-  "sha256": "e4c2e301be44df6e8d4eee0fa5e175c4137462f5de24c7bfd8d0e55dd5646b93"
+  "sha256": "a42c1d0c3c2ff550d36092e62ccef2804d91052067a056a9d4b790ea642b13e7"
 }

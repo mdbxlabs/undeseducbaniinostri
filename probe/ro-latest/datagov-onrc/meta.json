@@ -6,7 +6,7 @@
   "final_url": "https://data.gov.ro/api/3/action/package_search?q=onrc&rows=20",
   "headers": {
     "server": "nginx",
-    "date": "Fri, 18 Dec 2026 00:39:19 GMT",
+    "date": "Fri, 18 Dec 2026 13:01:51 GMT",
     "content-type": "application/json;charset=utf-8",
     "content-length": "164773",
     "connection": "keep-alive",
@@ -20,5 +20,5 @@
     "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type"
   },
   "bytes": 164773,
-  "sha256": "e7d5c1e4dfe3d6b6d817ddc49589c6ed554999bb021acab5f31e9f4586926292"
+  "sha256": "1f83110961a6661999febc29d4cd10b7b3dbf6d9bd071741a6980fec38d1e045"
 }

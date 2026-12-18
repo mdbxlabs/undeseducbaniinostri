@@ -5,14 +5,17 @@
   "status": 404,
   "final_url": "https://static.anaf.ro/static/10/Anaf/Informatii_R/index_webservice.htm",
   "headers": {
-    "date": "Fri, 18 Dec 2026 00:39:16 GMT",
+    "date": "Fri, 18 Dec 2026 13:02:01 GMT",
     "access-control-allow-origin": "https://www.anaf.ro",
-    "content-length": "365",
+    "accept-ranges": "bytes",
+    "vary": "Accept-Encoding",
+    "content-encoding": "gzip",
+    "content-length": "314",
     "keep-alive": "timeout=10, max=100",
     "connection": "Keep-Alive",
-    "content-type": "text/html; charset=iso-8859-1",
-    "set-cookie": "TS01e0ba7b=01a05af4aebb97698e8a2858ff536513877850278b35088e098698bce353d747cf5aec7eac621b167ec288f59b6a0cfc88ac5cd617; Path=/; Domain=.static.anaf.ro"
+    "content-type": "text/html",
+    "set-cookie": "TS01e0ba7b=01a05af4aef0df27038403a073e59b0fce6476ac4c1b769075c53c6ab93e065fdbd9b1f3cf3c5981af57636edacdd49210f16e3d8c; Path=/; Domain=.static.anaf.ro"
   },
-  "bytes": 365,
-  "sha256": "ee9e2d8bfb504cdccfc926a14ff7fcff5ce3ea64800308190b7f723a3587b7f7"
+  "bytes": 628,
+  "sha256": "e6d15df796630ebc5c53157403d7829f693bd29e8812c7a3637ca9873aa0dca4"
 }

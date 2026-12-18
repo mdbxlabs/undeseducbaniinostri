@@ -6,7 +6,7 @@
   "final_url": "https://data.gov.ro/api/3/action/license_list",
   "headers": {
     "server": "nginx",
-    "date": "Fri, 18 Dec 2026 00:39:19 GMT",
+    "date": "Fri, 18 Dec 2026 13:01:51 GMT",
     "content-type": "application/json;charset=utf-8",
     "content-length": "6133",
     "connection": "keep-alive",

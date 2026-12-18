@@ -6,7 +6,7 @@
   "final_url": "https://legislatie.just.ro/apiws/FreeWebService.svc?wsdl",
   "headers": {
     "server": "nginx/1.24.0 (Ubuntu)",
-    "date": "Fri, 18 Dec 2026 00:39:10 GMT",
+    "date": "Fri, 18 Dec 2026 13:01:41 GMT",
     "content-type": "text/xml; charset=UTF-8",
     "content-length": "1031",
     "connection": "keep-alive",

@@ -1,9 +1,21 @@
-<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<html><head>
-<title>404 Not Found</title>
-</head><body>
-<h1>Not Found</h1>
-<p>The requested URL /static/10/Anaf/Informatii_R/index_webservice.htm was not found on this server.</p>
-<p>Additionally, a 404 Not Found
-error was encountered while trying to use an ErrorDocument to handle the request.</p>
-</body></html>
+<html>
+<head>
+
+</head>
+<body>
+<p align="center">
+<img src="https://static.anaf.ro/static/10/Anaf/anaf.jpg">
+</p>
+<table align="center" height="75%" style=" font: Verdana, Arial, Helvetica, sans-serif">
+<tr><td>
+<b style="font-size:24px">404</b></td><td ><img src="https://static.anaf.ro/static/10/Anaf/error.png"> </td><td ><b> Server-ul nu a gasit pagina ceruta. Va rugam, reveniti!</b></td></tr>
+<tr>
+<td colspan="3" align="center">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>
+
+<tr>
+<td colspan="3" align="center"><b>www.anaf.ro</b></td>
+</tr></table>
+
+</body>
+
+</html>

@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<!--[if IE 9]> <html lang="ro" class="ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html lang="ro"> <!--<![endif]-->
+  <head>
+    <link rel="stylesheet" type="text/css" href="/fanstatic/vendor/:version:2019-07-03T17:11:48/select2/select2.css" />
+<link rel="stylesheet" type="text/css" href="/fanstatic/css/:version:2019-07-03T17:11:48/main.min.css" />
+<link rel="stylesheet" type="text/css" href="/fanstatic/vendor/:version:2019-07-03T17:11:48/font-awesome/css/font-awesome.min.css" />
+<link rel="stylesheet" type="text/css" href="/fanstatic/ckanext-geoview/:version:2020-12-02T00:30:34/css/geo-resource-styles.css" />
+<link rel="stylesheet" type="text/css" href="/fanstatic/pages/:version:2020-12-02T00:33:27/:bundle:css/medium-editor.css;css/bootstrap.css" />
+
+    <meta charset="utf-8" />
+      <meta name="generator" content="ckan 2.8.3" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achiziții publice 2026 - Contracte TIII 2026 - data.gov.ro</title>
+
+    
+    
+    
+    <link rel="shortcut icon" href="/base/images/ckan.ico" />
+    
+    
+        <script type="text/javascript">
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-45331345-1', 'auto', {});
+     
+  ga('set', 'anonymizeIp', true);
+  ga('send', 'pageview');
+</script>
+    
+
+
+    <!--[if IE]>
+    <script src="/classList.min.js"></script>
+    <![endif]-->
+
+    
+    
+    
+    
+
+    
+    
+      
+    
+    <link href="https://fonts.googleapis.com/css?family=Montserrat|Nunito|Titillium+Web&display=swap" rel="stylesheet">
+    <!-- <link href="//netdna.bootstrapcdn.com/font-awesome/3.2.1/css/font-awesome.css" rel="stylesheet"> -->
+    <link href="/assets/css/datagovro.css" rel="stylesheet" type="text/css" />
+    <link href="/assets/css/mycss.css" rel="stylesheet" type="text/css" />
+    <link href="/assets/css/header-1.css" rel="stylesheet" type="text/css" />
+
+    
+    
+
+
+    
+      
+      
+    
+  
+  <meta property="og:title" content="Achiziții publice 2026 - Contracte TIII 2026 - data.gov.ro">
+  <meta property="og:description" content="Contracte publicate în SEAP, trimestrul III, 2026">
+<style>
+        [role=main] { min-height: 0px;}
+
+      </style>
+    
+  </head>
+
+  
+  <body data-site-root="https://data.gov.ro/" data-locale-root="https://data.gov.ro/" >
+
+    
+    <div class="hide"><a href="#content">Mergi la conținut</a></div>
+  
+
+  
+     
+    
+    <div id="topBar">
+        <div class="container">
+             
+            
+
+            <ul class="top-links list-inline pull-right">
+                
+                <li><a href="/user/login">Autentificare</a></li>
+                
+                <li><a class="sub" href="/user/register">Înregistrare</a></li>
+                 
+            </ul>
+            <ul class="top-links list-inline">
+                <li class="hidden-xs"><a href="/contact">CONTACT</a></li>
+                
+
+<li>
+    
+    
+    <a class="dropdown-toggle no-text-underline" data-toggle="dropdown" href="#"><img class="flag-lang" src="/assets/images/flags/ro.png" width="16" height="11" alt="lang" /> română</a>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <ul class="dropdown-langs dropdown-menu">
+        
+        <li><a tabindex="-1" href="/ro/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564"><img class="flag-lang" src="/assets/images/flags/ro.png" width="16" height="11" alt="lang" /> română</a></li>
+        <li class="divider"></li>
+        
+        <li><a tabindex="-1" href="/en/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564"><img class="flag-lang" src="/assets/images/flags/en.png" width="16" height="11" alt="lang" /> English</a></li>
+        <li class="divider"></li>
+        
+        <li><a tabindex="-1" href="/it/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564"><img class="flag-lang" src="/assets/images/flags/it.png" width="16" height="11" alt="lang" /> italiano</a></li>
+        <li class="divider"></li>
+        
+        <li><a tabindex="-1" href="/fr/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564"><img class="flag-lang" src="/assets/images/flags/fr.png" width="16" height="11" alt="lang" /> français</a></li>
+        <li class="divider"></li>
+        
+        <li><a tabindex="-1" href="/es/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564"><img class="flag-lang" src="/assets/images/flags/es.png" width="16" height="11" alt="lang" /> español</a></li>
+        <li class="divider"></li>
+        
+        <li><a tabindex="-1" href="/de/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564"><img class="flag-lang" src="/assets/images/flags/de.png" width="16" height="11" alt="lang" /> Deutsch</a></li>
+        <li class="divider"></li>
+        
+    </ul>
+</li>
+            </ul>
+             
+            
+        </div>
+    </div>
+    
+    <div id="header" class="sticky shadow-after-3 clearfix">
+          
+        <!-- TOP NAV -->
+        <header id="topNav">
+            <div class="container">
+                <!-- Mobile Menu Button -->
+                <button class="btn btn-mobile" data-toggle="collapse" data-target=".nav-main-collapse">
+                    <i class="fa fa-bars"></i>
+                </button>
+
+                <!-- BUTTONS -->
+                <ul class="pull-right nav nav-pills nav-second-main">
+                
+                    <!-- SEARCH -->
+                    
+                    <li class="search">
+                        <a href="javascript:;">
+                            <i class="fa fa-search"></i>
+                        </a>
+                        <div class="search-box">
+                            <form action="/dataset" method="get">
+                                <div class="input-group">
+                                    <input id="field-sitewide-search" type="text" class="form-control" name="q" placeholder="Caută" />
+                                    <span class="input-group-btn">
+                                        <button class="btn btn-primary" type="submit">Caută</button>
+                                    </span>
+                                </div>
+                            </form>
+                        </div>
+                    </li>
+                    
+                
+                </ul>
+                <!-- /BUTTONS -->
+                <!-- Logo -->
+                <a class="logo pull-left" href="/">
+                    <!-- <img src="/uploads/admin/data-gov-ro-logo.png" alt="" /> -->
+                    <img src="/assets/images/gov/gov3.png" alt="" />
+                </a>
+
+                <div class="navbar-collapse pull-right nav-main-collapse collapse submenu-dark">
+                    
+                    <nav class="nav-main">
+                        <ul id="topMain" class="nav nav-pills nav-main">
+                            <!-- ('group_index', _('Groups')|upper), -->
+                            <li><a href="/dataset">SETURI DE DATE</a></li><li><a href="/organization">INSTITUȚII</a></li><li><a href="/pages/hvds">HVDs</a></li>
+                            <li><a href="/blog">NOUTĂȚI</a></li>
+                            <!-- <li><a href="/blog">Noutăți</a></li> -->
+                            <li><a href="/showcase">APLICAȚII</a></li>
+                            <li><a href="/pages/resources">RESURSE</a></li>
+                            <li class="dropdown">
+                                <a class="dropdown-toggle fa fa-bars" href="#"></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="/pages/publish"><i class="fa fa-bullhorn"></i> GHID DE PUBLICARE</a></li>
+                                    <li><a href="/pages/reutilizare"><i class="ico-category et-beaker"></i> REUTILIZARE</a></li>
+                                    <li><a href="/pages/developers"><i class="ico-category et-heart"></i> DEZVOLTATORI</a></li>
+                                    <li><a href="/pages/solicitare-date"><i class="fa fa-edit"></i> SOLICITĂRI DATE</a></li>
+                                    <li><a href="/pages/licence"><i class="fa fa-trophy"></i> LICENȚĂ</a></li>
+                                    <!-- <li><a href="/base/images/logoinst/OGL-ROU-1.0.pdf" target="_blank"><i class="fa fa-trophy"></i> LICENȚĂ</a></li> -->
+                                    <li><a href="/stats"><i class="fa fa-bar-chart"></i> STATISTICI</a></li>
+                                    <li><a href="/contact"><i class="ico-category et-map-pin"></i> CONTACT</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </nav>
+                    
+                </div>
+            </div>
+        </header>
+    </div>
+
+  
+    <div role="main">
+      <div id="content" class="container">
+        
+          
+            <div class="flash-messages">
+              
+                
+              
+            </div>
+          
+
+          
+            <div class="toolbar">
+              
+                
+                  <ol class="breadcrumb">
+                    
+<li class="home"><a href="/"><i class="fa fa-home"></i><span> Acasă</span></a></li>
+                    
+  
+  
+    
+    
+      
+      
+      <li><a href="/organization">Instituții</a></li>
+      <li><a href="/organization/agentia-pentru-agenda-digitala-a-romaniei">Autoritatea pentru ...</a></li>
+    
+    <li><a href="/dataset/achizitii-publice-2026">Achiziții publice 2026</a></li>
+  
+
+  <li class="active"><a href="">Contracte TIII 2026</a></li>
+
+                  </ol>
+                
+              
+            </div>
+          
+
+          <div class="row wrapper no-nav">
+            
+            
+  
+    <section class="module module-resource">
+      
+      <div class="module-content">
+        <div class="actions">
+          
+          <ul>
+            
+  
+            
+            
+              <li>
+                <div class="btn-group">
+                <a class="btn btn-primary resource-url-analytics resource-type-None" href="https://data.gov.ro/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564/download/raport-contracte-tiii.xlsx">
+                  
+                    <i class="fa fa-arrow-circle-o-down"></i> Descărcare
+                  
+                </a>
+                 
+                   
+                </div>
+              </li>
+            
+            
+  
+
+          </ul>
+          
+        </div>
+        
+          <h1 class="page-heading">Contracte TIII 2026</h1>
+          
+            
+              <p class="text-muted ellipsis">URL: <a class="resource-url-analytics" href="https://data.gov.ro/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564/download/raport-contracte-tiii.xlsx" title="https://data.gov.ro/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564/download/raport-contracte-tiii.xlsx">https://data.gov.ro/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564/download/raport-contracte-tiii.xlsx</a></p>
+            
+          
+          <div class="prose notes" property="rdfs:label">
+            
+              <p>Contracte publicate în SEAP, trimestrul III, 2026</p>
+            
+            
+          </div>
+        
+      
+      
+        
+          
+          
+
+        
+          
+            <div class="resource-view">
+              
+              
+              
+                
+                <div class="data-viewer-info">
+                  <p>Nu există descriere pentru această resursă</p>
+                  
+                </div>
+              
+            </div>
+          
+        </div>
+      
+      
+      
+    </section>
+  
+
+
+            
+              <aside class="secondary col-sm-3">
+                
+                
+
+  
+    
+
+
+  
+    <section class="module module-narrow resources">
+      
+        
+          <h2 class="module-heading"><i class="fa fa-files-o"></i> Resurse</h2>
+        
+        
+          <ul class="list-unstyled nav nav-simple">
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/5bcff70e-a97d-494d-a028-ac031b431dae?inner_span=True"><span>Achizitii directe TI 2026</span></a>
+              </li>
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/728c1bb4-c417-40b7-a4fa-e52a94281ee6?inner_span=True"><span>Notificari de ...</span></a>
+              </li>
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/5720192a-dc9a-428f-9ac6-bd055a06da95?inner_span=True"><span>Anunturi de initiere ...</span></a>
+              </li>
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/5dda0ea6-ef91-481c-bd00-8098c86e5b49?inner_span=True"><span>Invitatii de depunere ...</span></a>
+              </li>
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/f78b2b07-8f7c-4367-9a96-cd7318572f20?inner_span=True"><span>Contracte TI 2026</span></a>
+              </li>
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/6d72d696-1046-43a7-b323-d023f850558d?inner_span=True"><span>Anunturi de atribuire ...</span></a>
+              </li>
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/6df70e9f-7f58-42c7-9690-2fb6038dcdd3?inner_span=True"><span>Date din modificare ...</span></a>
+              </li>
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/5ea63810-6fbd-489c-aa41-0b0852a2902e?inner_span=True"><span>Achizitii directe TII ...</span></a>
+              </li>
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/510c84d6-e240-4782-a003-aa6e5e132e27?inner_span=True"><span>Notificari de ...</span></a>
+              </li>
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/80a3d434-29c7-42eb-8d25-eb1457175101?inner_span=True"><span>Anunturi de intiere ...</span></a>
+              </li>
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/a7d800ba-34f4-43fe-b054-a3840a842cb3?inner_span=True"><span>Invitatii de depunere ...</span></a>
+              </li>
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/2c9237d1-b9c0-4fc3-ad8a-959a7973cc2c?inner_span=True"><span>Contracte TII 2026</span></a>
+              </li>
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/05c683c9-8902-4914-8bc1-974520c86471?inner_span=True"><span>Anunturi de atribuire ...</span></a>
+              </li>
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/77545760-4638-4a19-ab57-eee8f3841527?inner_span=True"><span>Date din modificare ...</span></a>
+              </li>
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/57dc5b3c-137e-4566-ac7f-ab0fa5f38280?inner_span=True"><span>Achizitii directe ...</span></a>
+              </li>
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/31267867-3644-401b-92d8-759d162651fc?inner_span=True"><span>Notificari de ...</span></a>
+              </li>
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/bfdbebd2-f563-4fe7-aa2e-d98c48025a62?inner_span=True"><span>Anunturi de intiere ...</span></a>
+              </li>
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/6b1336d4-022c-4f26-8581-acb23766c92b?inner_span=True"><span>Invitatii de depunere ...</span></a>
+              </li>
+            
+              <li class="nav-item active">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564?inner_span=True"><span>Contracte TIII 2026</span></a>
+              </li>
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/3e46636b-29e8-4097-a317-8ad944272da8?inner_span=True"><span>Anunturi de atribuire ...</span></a>
+              </li>
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/a67da3d0-2ad2-4885-b76e-37eacb4a1dcb?inner_span=True"><span>Date din modificare ...</span></a>
+              </li>
+            
+              <li class="nav-item">
+                <a class=" active" href="/dataset/achizitii-publice-2026/resource/976f1759-6fe3-4e43-85d8-b8819386acea?inner_span=True"><span>Raport Achizitii ...</span></a>
+              </li>
+            
+          </ul>
+        
+      
+    </section>
+  
+
+  
+
+  
+    
+
+  <section class="module module-narrow social">
+    
+      <h2 class="module-heading"><i class="fa fa-share-square-o"></i> Reţele de socializare</h2>
+    
+    
+      <ul class="nav nav-simple">
+        <li class="nav-item"><a href="https://twitter.com/share?url=https://data.gov.ro/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564" target="_blank"><i class="fa fa-twitter-square"></i> Twitter</a></li>
+        <li class="nav-item"><a href="https://www.facebook.com/sharer.php?u=https://data.gov.ro/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564" target="_blank"><i class="fa fa-facebook-square"></i> Facebook</a></li>
+      </ul>
+    
+  </section>
+
+  
+
+              </aside>
+            
+
+            
+              <div class="primary col-sm-9 col-xs-12">
+                
+                
+  
+    
+      <section class="module">
+        
+  
+  
+  
+  
+    
+        <div class="module-content">
+          <h2>Alte informații</h2>
+          <table class="table table-striped table-bordered table-condensed" data-module="table-toggle-more">
+            <thead>
+              <tr>
+                <th scope="col">Câmp</th>
+                <th scope="col">Valoare</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Ultima actualizare</th>
+                <td>6 Octombrie 2026</td>
+              </tr>
+              <tr>
+                <th scope="row">Created</th>
+                <td>necunoscut</td>
+              </tr>
+              <tr>
+                <th scope="row">Format</th>
+                <td>.xls</td>
+              </tr>
+              <tr>
+                <th scope="row">Licență</th>
+                <td>
+
+
+    
+        
+        
+  
+    <a href="https://creativecommons.org/licenses/by/4.0/" rel="dc:rights">Creative Commons Attribution 4.0</a>
+  
+
+        
+    
+</td>
+              </tr>
+              
+              
+                <tr class="toggle-more"><th scope="row">Created</th><td>2 luni în urmă</td></tr>
+              
+                <tr class="toggle-more"><th scope="row">Media type</th><td>application/vnd.openxmlformats-officedocument.spreadsheetml.sheet</td></tr>
+              
+                <tr class="toggle-more"><th scope="row">Size</th><td>22.202.917</td></tr>
+              
+                <tr class="toggle-more"><th scope="row">datagovro download url</th><td>https://data.gov.ro/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564/download/raport-contracte-tiii.xlsx</td></tr>
+              
+                <tr class="toggle-more"><th scope="row">format</th><td>.xls</td></tr>
+              
+                <tr class="toggle-more"><th scope="row">id</th><td>a71cec4f-eb69-4e25-9a96-8a85be7d0564</td></tr>
+              
+                <tr class="toggle-more"><th scope="row">last modified</th><td>2 luni în urmă</td></tr>
+              
+                <tr class="toggle-more"><th scope="row">on same domain</th><td>True</td></tr>
+              
+                <tr class="toggle-more"><th scope="row">package id</th><td>e8d22de4-f8ce-4b42-8561-98d2481ddef9</td></tr>
+              
+                <tr class="toggle-more"><th scope="row">position</th><td>18</td></tr>
+              
+                <tr class="toggle-more"><th scope="row">revision id</th><td>7155ac24-5f4a-460e-9528-1e8aba810c0c</td></tr>
+              
+                <tr class="toggle-more"><th scope="row">state</th><td>active</td></tr>
+              
+                <tr class="toggle-more"><th scope="row">url type</th><td>upload</td></tr>
+              
+            </tbody>
+          </table>
+        </div>
+
+  
+<div class="archiver link-not-broken">Link is ok<br>
+    
+  <span>Link checked: 26 Noiembrie 2026</span><br>
+</div>
+<br>
+  
+<div class="archiver link-cached"><a href="https://data.gov.ro/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564/download/raport-contracte-tiii.xlsx">
+      <span class="icon icon-download-alt"></span>
+      Download cached copy
+    </a><br>
+    Size: 22.2 MB <br>
+    Cached on: 26 Noiembrie 2026
+    <br>
+  
+</div>
+
+
+
+
+  <br>
+  
+<div class="qa openness-2">
+  
+    Openness: 
+<span class="star-rating"><span class="star-rating-stars"><span class="fa fa-star"></span><span class="fa fa-star"></span><span class="fa fa-star-o"></span><span class="fa fa-star-o"></span><span class="fa fa-star-o"></span></span></span>
+ <br/>
+    Reason: Content of file appeared to be format &#34;XLSX&#34; which receives openness score: 2. <br/>
+  <span>Checked: 26 Noiembrie 2026</span><br/>
+  
+</div>
+
+
+
+
+      </section>
+    
+  
+
+              </div>
+            
+          </div>
+        
+      </div>
+    </div>
+  
+    <footer class="site-footer">
+  <div class="container">
+    
+    <div class="row">
+      <div class="col-md-8 footer-links">
+        
+          <ul class="list-unstyled">
+            
+              <li><a href="/about">Despre data.gov.ro</a></li>
+            
+          </ul>
+          <ul class="list-unstyled">
+            
+    <li><a href="/termeni.html">Termeni și Condiții</a></li>
+    <li><a href="/cookie.html">Politică Cookies</a></li>
+    <li><a href="http://docs.ckan.org/en/2.8/api/">API CKAN</a></li>
+    <li><a href="http://www.okfn.org/">Fundația pentru Cunoaștere Deschisă </a></li>
+    <li><a href="https://github.com/govro/">Sursele Libere pe Github</a></li>
+    <li><a href="/stats">Statistici</a></li>
+    <li><a href="/datarequest">Solicitări Seturi de Date</a></li>
+    <li><a href="/datagovro_theme/ga">Statistici ale traficului</a></li>
+    <li><a href="https://data.gov.ro/feeds/dataset.atom" target="_blank">Feeds</a></li>
+
+          </ul>
+        
+      </div>
+      <div class="col-md-4 attribution">
+        
+          <p><strong>Powered by</strong> <a class="hide-text ckan-footer-logo" href="http://ckan.org">CKAN</a></p>
+        
+        
+          
+<form class="form-inline form-select lang-select" action="/util/redirect" data-module="select-switch" method="POST">
+  <label for="field-lang-select">Limbă</label>
+  <select id="field-lang-select" name="url" data-module="autocomplete" data-module-dropdown-class="lang-dropdown" data-module-container-class="lang-container">
+    
+      <option value="/ro/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564" selected="selected">
+        română
+      </option>
+    
+      <option value="/en/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564" >
+        English
+      </option>
+    
+      <option value="/it/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564" >
+        italiano
+      </option>
+    
+      <option value="/fr/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564" >
+        français
+      </option>
+    
+      <option value="/es/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564" >
+        español
+      </option>
+    
+      <option value="/de/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564" >
+        Deutsch
+      </option>
+    
+  </select>
+  <button class="btn btn-default js-hide" type="submit">Go</button>
+</form>
+        
+      </div>
+    </div>
+    
+  </div>
+
+  
+    
+  
+</footer>
+  
+    
+    
+    
+      
+    
+  
+
+    
+    
+    
+        
+        
+        <div class="js-hide" data-module="google-analytics"
+             data-module-googleanalytics_resource_prefix="">
+        </div>
+    
+
+<script type="text/javascript">var plugin_path = '/assets/plugins/';</script>
+<script type="text/javascript" src="/assets/plugins/jquery/jquery-2.2.3.min.js"></script>
+<script type="text/javascript" src="/assets/js/scripts.js"></script>
+
+
+      
+  <script>document.getElementsByTagName('html')[0].className += ' js';</script>
+<script type="text/javascript" src="/fanstatic/vendor/:version:2019-07-03T17:11:48/jquery.min.js"></script>
+<script type="text/javascript" src="/fanstatic/vendor/:version:2019-07-03T17:11:48/:bundle:bootstrap/js/bootstrap.min.js;jed.min.js;moment-with-locales.js;select2/select2.min.js"></script>
+<script type="text/javascript" src="/fanstatic/base/:version:2019-07-03T17:11:48/:bundle:plugins/jquery.inherit.min.js;plugins/jquery.proxy-all.min.js;plugins/jquery.url-helpers.min.js;plugins/jquery.date-helpers.min.js;plugins/jquery.slug.min.js;plugins/jquery.slug-preview.min.js;plugins/jquery.truncator.min.js;plugins/jquery.masonry.min.js;plugins/jquery.form-warning.min.js;plugins/jquery.images-loaded.min.js;sandbox.min.js;module.min.js;pubsub.min.js;client.min.js;notify.min.js;i18n.min.js;main.min.js;modules/select-switch.min.js;modules/slug-preview.min.js;modules/basic-form.min.js;modules/confirm-action.min.js;modules/api-info.min.js;modules/autocomplete.min.js;modules/custom-fields.min.js;modules/data-viewer.min.js;modules/table-selectable-rows.min.js;modules/resource-form.min.js;modules/resource-upload-field.min.js;modules/resource-reorder.min.js;modules/resource-view-reorder.min.js;modules/follow.min.js;modules/activity-stream.min.js;modules/dashboard.min.js;modules/resource-view-embed.min.js;view-filters.min.js;modules/resource-view-filters-form.min.js;modules/resource-view-filters.min.js;modules/table-toggle-more.min.js;modules/dataset-visibility.min.js;modules/media-grid.min.js;modules/image-upload.min.js;modules/followers-counter.min.js"></script>
+<script type="text/javascript" src="/fanstatic/base/:version:2019-07-03T17:11:48/tracking.min.js"></script>
+<script type="text/javascript" src="/fanstatic/ckanext-googleanalytics/:version:2020-12-02T00:34:11/googleanalytics_event_tracking.js"></script>
+<script type="text/javascript" src="/fanstatic/pages/:version:2020-12-02T00:33:27/:bundle:js/pages-editor.js;js/medium-editor.min.js"></script></body>
+</html>
