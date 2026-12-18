@@ -101,6 +101,96 @@ export async function loadRoads(): Promise<RoadsData | null> {
 export const getRoads = createServerFn({ method: 'GET' }).handler(() => loadRoads())
 export const roadsQuery = queryOptions({ queryKey: ['roads'], queryFn: () => getRoads() })
 
+export const TOP = 40
+export type RoadKind = 'toate' | 'autostrada'
+
+/** Premiile cu valoare și fără acorduri-cadru, cele mai mari întâi: ce arată tabelul și căutarea. */
+export function eligibleAwards(awards: readonly Award[]): Award[] {
+  return awards
+    .filter((a) => a.valueEur !== null && !a.framework)
+    .sort((x, y) => (euros(y.valueEur as string) > euros(x.valueEur as string) ? 1 : -1))
+}
+
+/** Primele `n` premii după valoare, cu filtrul de tip și căutarea în titlu sau câștigător. */
+export function topAwards(awards: readonly Award[], kind: RoadKind, text: string, n = TOP) {
+  const q = text.trim().toLocaleLowerCase('ro')
+  return eligibleAwards(awards)
+    .filter((a) => kind === 'toate' || a.kind !== null)
+    .filter(
+      (a) =>
+        !q ||
+        a.title.toLocaleLowerCase('ro').includes(q) ||
+        (a.winner ?? '').toLocaleLowerCase('ro').includes(q),
+    )
+    .slice(0, n)
+}
+
+/**
+ * Ce se trimite în HTML-ul paginii: sume, câștigători și primele rânduri, nu toate premiile
+ * (circa 1,2 MB). Căutarea după text cere setul întreg, descărcat separat doar atunci.
+ */
+export type RoadsView = {
+  fetchedAt: string | null
+  years: RoadsData['years']
+  verified: boolean
+  count: number
+  yearSums: {
+    year: number
+    motorway: string
+    other: string
+    count: number
+    missingValue: number
+    singleOffer: number
+    withOffers: number
+    framework: number
+  }[]
+  winners: { name: string; total: string; count: number }[]
+  top: Record<RoadKind, Award[]>
+}
+
+export async function loadRoadsView(): Promise<RoadsView | null> {
+  const data = await loadRoads()
+  if (!data) return null
+  return {
+    fetchedAt: data.fetchedAt,
+    years: data.years,
+    verified: data.verified,
+    count: data.awards.length,
+    yearSums: byYear(data.awards).map((y) => ({
+      ...y,
+      motorway: String(y.motorway),
+      other: String(y.other),
+    })),
+    winners: topWinners(data.awards, 15).map((w) => ({ ...w, total: String(w.total) })),
+    top: {
+      toate: topAwards(data.awards, 'toate', ''),
+      autostrada: topAwards(data.awards, 'autostrada', ''),
+    },
+  }
+}
+
+export const getRoadsView = createServerFn({ method: 'GET' }).handler(() => loadRoadsView())
+export const roadsViewQuery = queryOptions({
+  queryKey: ['roads-view'],
+  queryFn: () => getRoadsView(),
+})
+
+/** Setul întreg pentru căutare, servit ca fișier JSON separat, reținut de browser și de cache. */
+export const ROADS_AWARDS_URL = '/data/drumuri.json'
+export async function loadRoadsAwards(): Promise<Award[]> {
+  const data = await loadRoads()
+  return data ? eligibleAwards(data.awards) : []
+}
+export const roadsAwardsQuery = queryOptions({
+  queryKey: ['roads-awards'],
+  staleTime: Number.POSITIVE_INFINITY,
+  queryFn: async (): Promise<Award[]> => {
+    const r = await fetch(ROADS_AWARDS_URL)
+    if (!r.ok) throw new Error(`drumuri.json: ${r.status}`)
+    return r.json()
+  },
+})
+
 /** Euro întregi, fără virgulă mobilă. */
 export const euros = (v: string) => BigInt(v.split('.')[0] as string)
 

@@ -1,4 +1,4 @@
-import { useSuspenseQuery } from '@tanstack/react-query'
+import { useQuery, useSuspenseQuery } from '@tanstack/react-query'
 import { createFileRoute, Link } from '@tanstack/react-router'
 import { useMemo, useState } from 'react'
 import { StackedBars } from '../components/charts/stacked-bars'
@@ -7,43 +7,52 @@ import { PreviewBanner, Shell, Unverified } from '../components/theme-page'
 import { TextField } from '../components/ui/input'
 import { SelectField } from '../components/ui/select'
 import { formatDecimal, shiftDecimal } from '../lib/decimal'
-import { type Award, byYear, euros, roadsQuery, topWinners, winnerLabel } from '../lib/roads'
+import {
+  type Award,
+  type RoadKind,
+  roadsAwardsQuery,
+  roadsViewQuery,
+  TOP,
+  topAwards,
+  winnerLabel,
+} from '../lib/roads'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
 
 export const Route = createFileRoute('/drumuri')({
-  loader: ({ context }) => context.queryClient.ensureQueryData(roadsQuery),
+  loader: ({ context }) => context.queryClient.ensureQueryData(roadsViewQuery),
   head: () => ({ meta: [{ title: `${m.roads_title()} | ${m.site_name()}` }] }),
   component: RoadsPage,
 })
 
 const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
-const TOP = 40
 
 function RoadsPage() {
-  const { data } = useSuspenseQuery(roadsQuery)
+  const { data } = useSuspenseQuery(roadsViewQuery)
   const locale = getLocale()
   const heading = m.roads_title()
   const lede = m.roads_lede()
-  const [kind, setKind] = useState('toate')
+  const [kind, setKind] = useState<RoadKind>('toate')
   const [text, setText] = useState('')
-  const awards = data?.awards ?? []
-  const years = useMemo(() => byYear(awards), [awards])
+  const searching = text.trim().length > 0
+  // Fără text, primele rânduri vin gata calculate din HTML; căutarea după text descarcă setul întreg.
+  const full = useQuery({ ...roadsAwardsQuery, enabled: searching })
   const shown = useMemo(() => {
-    const q = text.trim().toLocaleLowerCase('ro')
-    return awards
-      .filter((a) => a.valueEur !== null && !a.framework)
-      .filter((a) => kind === 'toate' || a.kind !== null)
-      .filter(
-        (a) =>
-          !q ||
-          a.title.toLocaleLowerCase('ro').includes(q) ||
-          (a.winner ?? '').toLocaleLowerCase('ro').includes(q),
-      )
-      .sort((x, y) => (euros(y.valueEur as string) > euros(x.valueEur as string) ? 1 : -1))
-      .slice(0, TOP)
-  }, [awards, kind, text])
-  const winners = useMemo(() => topWinners(awards, 15), [awards])
+    if (!data) return []
+    if (!searching) return data.top[kind]
+    return full.data ? topAwards(full.data, kind, text, TOP) : data.top[kind]
+  }, [data, full.data, kind, searching, text])
+  const loadingFull = searching && full.isPending
+  const years = useMemo(
+    () =>
+      (data?.yearSums ?? []).map((y) => ({
+        ...y,
+        motorway: BigInt(y.motorway),
+        other: BigInt(y.other),
+      })),
+    [data],
+  )
+  const winners = data?.winners ?? []
 
   if (data === null) {
     return (
@@ -75,7 +84,7 @@ function RoadsPage() {
           {m.roads_head_value({ from: String(first), to: String(last) })}
         </p>
         <p className="mt-3 text-ink-soft">
-          {m.roads_head_count({ count: formatDecimal(String(awards.length), 0, locale) })}
+          {m.roads_head_count({ count: formatDecimal(String(data.count), 0, locale) })}
         </p>
       </section>
 
@@ -155,7 +164,7 @@ function RoadsPage() {
           <SelectField
             label={m.roads_filter_kind()}
             value={kind}
-            onValueChange={setKind}
+            onValueChange={(v) => setKind(v as RoadKind)}
             options={[
               { value: 'toate', label: m.roads_kind_all() },
               { value: 'autostrada', label: m.roads_kind_motorway() },
@@ -169,7 +178,12 @@ function RoadsPage() {
             placeholder={m.roads_search_placeholder()}
           />
         </search>
-        {shown.length === 0 ? (
+        {loadingFull ? (
+          <p className="mt-6 text-sm text-ink-soft" role="status">
+            {m.roads_search_loading()}
+          </p>
+        ) : null}
+        {shown.length === 0 && !loadingFull ? (
           <p className="mt-6 text-ink-soft">{m.roads_empty_filter()}</p>
         ) : (
           <div className="mt-6 overflow-x-auto">
