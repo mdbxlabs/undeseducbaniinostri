@@ -19,6 +19,7 @@ from .ledger import USER_AGENT
 from .tls import context_with_intermediates
 
 MAX_BYTES = 4_000_000
+MAX_BYTES_SONDA = 40_000_000
 
 
 def run(probe_files: list[Path], out: Path) -> int:
@@ -49,9 +50,12 @@ def run(probe_files: list[Path], out: Path) -> int:
                         headers=p.get("headers"),
                     ) as r:
                         body = b""
+                        # O sondă poate cere un plafon mai mare (fișiere xlsx: arhiva trunchiată
+                        # nu se poate citi), dar nu peste 40 MB, sub limita ramurii `date`.
+                        plafon = min(int(p.get("max_bytes", MAX_BYTES)), MAX_BYTES_SONDA)
                         for chunk in r.iter_bytes():
                             body += chunk
-                            if len(body) >= MAX_BYTES:
+                            if len(body) >= plafon:
                                 meta["truncated"] = True
                                 break
                         meta.update(
