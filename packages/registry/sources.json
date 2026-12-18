@@ -440,7 +440,7 @@
       "id": "cdep-componenta",
       "domain": "parlament",
       "phase": 3,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Camera Deputaților",
       "name": {
         "ro": "Componența Camerei Deputaților",
@@ -459,7 +459,8 @@
       "format": ["html"],
       "license": "de verificat",
       "frequency": "săptămânal",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
     },
     {
       "id": "rezultatevot",
