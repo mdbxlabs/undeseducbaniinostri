@@ -23,7 +23,7 @@ manual) rulează `udbn-etl verifica` pentru sursele care au un verificator
 O verificare umană (`verifiedBy: "om"`) nu e înlocuită de una automată, dar un roșu o
 dezactivează. Rapoartele, cu fiecare celulă comparată, sunt în `docs/verificari/`.
 
-Licența nu este o poartă de publicare (decizia 2). Raportul notează temeiul de reutilizare:
+Licența nu este o poartă de publicare (decizia 11). Raportul notează temeiul de reutilizare:
 licența deschisă declarată de editor (CC BY 4.0, CC0, OGL-ROU-1.0) sau, când lipsește, Legea
 179/2022 (Directiva (UE) 2019/1024) pentru documentele sectorului public românesc și Decizia
 2011/833/UE pentru documentele Comisiei. Textele oficiale nu sunt protejate de dreptul de autor
@@ -67,7 +67,7 @@ Pentru fiecare sursă de mai jos:
 2. Dacă se potrivesc, verifică și licența / condițiile de reutilizare.
 3. În `packages/registry/sources.json`, la sursa respectivă, pune
    `"status": "activ"`, `"verifiedAt": "AAAA-LL-ZZ"` (data verificării) și `"verifiedBy": "om"`.
-   Sau scrie-i lui Claude „sursa X e verificată”.
+   Doar mentenantul face acest pas.
 
 Dacă o cifră nu se potrivește, **nu** activa sursa: deschide o problemă pe GitHub.
 
@@ -172,8 +172,8 @@ Dacă toate cinci coincid, setează `verifiedAt` și statusul `activ` pentru sur
 
 ## Publicarea automată a instantaneelor (din 12.12.2026)
 
-Verificarea de mai sus privește **sursa** (`verifiedAt`) și rămâne umană. Instantaneele noi ale
-unei surse se publică după o clasificare automată a riscului (`tools/revizie/clasifica.mjs`):
+Verificarea de mai sus privește **sursa** (`verifiedAt`). Instantaneele noi ale unei surse se
+publică după o clasificare automată a riscului (`tools/revizie/clasifica.mjs`):
 
 | Nivel  | Când                                                                                                                      | Ce se întâmplă                                                                                                                                          |
 | ------ | ------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |

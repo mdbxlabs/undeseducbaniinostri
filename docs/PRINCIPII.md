@@ -4,7 +4,7 @@ Acestea sunt reguli de produs, nu sugestii. Un PR care le încalcă nu intră.
 
 ## Date
 
-1. **Nicio cifră fără sursă și dată.** Fiecare fapt din baza de date are un `fetch_id`
+1. **Nicio cifră fără sursă și dată.** Fiecare fapt dintr-un instantaneu are un `fetch_id`
    care duce la chitanța descărcării: adresă, dată, hash SHA-256, licență.
 2. **Nu inventăm date.** Fixture-urile de test sunt sintetice și marcate ca atare;
    nu ajung niciodată pe site.
@@ -12,7 +12,7 @@ Acestea sunt reguli de produs, nu sugestii. Un PR care le încalcă nu intră.
    plăți, valoarea atribuită a unui contract și estimările din fișele financiare sunt
    lucruri diferite. Coloana `measure` le ține separate.
 4. **Lipsa nu este zero.** O valoare lipsă rămâne `NULL` și se afișează ca lipsă.
-5. **Banii sunt `numeric`.** Niciodată float, nici în Python (`Decimal`), nici în SQL.
+5. **Banii sunt zecimale exacte.** `Decimal` în Python, `DECIMAL` în SQL și Parquet, șir în JSON. Niciodată float.
 6. **Identitatea vine din coduri, nu din nume.** Instituțiile se leagă prin CUI,
    localitățile prin SIRUTA. Un nume asemănător nu dovedește că e aceeași entitate.
 7. **O sursă care nu răspunde rămâne vizibil căzută.** Eroarea devine chitanță cu
@@ -25,7 +25,7 @@ Acestea sunt reguli de produs, nu sugestii. Un PR care le încalcă nu intră.
 9. **Spunem ce nu măsoară sursa.** Fiecare sursă din registru are câmpul `notMeasured`.
 10. **Comparăm doar ce e comparabil**, și spunem explicit când o comparație are limite.
 
-## Legi (faza 2)
+## Legi
 
 11. **Textul oficial este cel din Monitorul Oficial.** Forma consolidată ajută la
     citire, dar nu are valoare oficială.
@@ -36,4 +36,4 @@ Acestea sunt reguli de produs, nu sugestii. Un PR care le încalcă nu intră.
 ## Interfață
 
 13. Accesibilitate WCAG 2.2 AA, navigare din tastatură, mișcare redusă respectată.
-14. Română și engleză au aceleași chei de traducere (verificat în teste).
+14. Site-ul e doar în română; orice text din interfață trece prin Paraglide (`messages/ro.json`).
