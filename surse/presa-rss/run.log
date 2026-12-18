@@ -1,10 +1,10 @@
-EROARE libertatea: HTTPStatusError("Client error '429 Too Many Requests' for url 'https://www.libertatea.ro/rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429")
+EROARE recorder: HTTPStatusError("Client error '415 Unsupported Media Type' for url 'https://recorder.ro/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/415")
 realitatea: 48 articole, 9 pe temele site-ului
-digi24: 308 articole, 55 pe temele site-ului
-hotnews: 20 articole, 3 pe temele site-ului
+digi24: 298 articole, 56 pe temele site-ului
+hotnews: 20 articole, 1 pe temele site-ului
 g4media: 30 articole, 9 pe temele site-ului
-zf: 20 articole, 7 pe temele site-ului
-economica: 10 articole, 3 pe temele site-ului
-profit: 10 articole, 2 pe temele site-ului
-recorder: 10 articole, 0 pe temele site-ului
-160 titluri păstrate; ../apps/web/src/data/stiri.json
+zf: 20 articole, 5 pe temele site-ului
+economica: 10 articole, 5 pe temele site-ului
+profit: 10 articole, 3 pe temele site-ului
+libertatea: 106 articole, 13 pe temele site-ului
+196 titluri păstrate; ../apps/web/src/data/stiri.json
