@@ -9,7 +9,6 @@
     "includes": [
       "**",
       "!**/routeTree.gen.ts",
-      "!**/drizzle/meta",
       "!etl",
       "!**/*.gen.*",
       "!**/src/data",
