@@ -1,8 +1,8 @@
 # Note despre datele terțe
 
-Licența din `LICENSE` se aplică codului proiectului. Datele afișate pe site vin din surse oficiale
+Licența din [`LICENSE`](../LICENSE) se aplică codului proiectului. Datele afișate pe site vin din surse oficiale
 și își păstrează licența și cerințele de atribuire ale titularilor. Tabelul se generează din
-[registrul surselor](packages/registry/sources.json) cu `node tools/note-terte/genereaza.mjs`;
+[registrul surselor](../packages/registry/sources.json) cu `node tools/note-terte/genereaza.mjs`;
 nu-l edita de mână.
 
 „de verificat” înseamnă că licența nu a fost încă confirmată de un om pe pagina oficială. Până atunci

@@ -1,7 +1,7 @@
 # Licență comercială
 
 Codul proiectului „Unde se duc banii noștri?” este publicat sub
-[GNU Affero General Public License v3.0 sau ulterioară](LICENSE) (AGPL-3.0-or-later).
+[GNU Affero General Public License v3.0 sau ulterioară](../LICENSE) (AGPL-3.0-or-later).
 
 ## Ce poți face fără să ne întrebi
 
@@ -19,7 +19,7 @@ Dacă vrei să folosești codul, sau o parte importantă din el, într-un produs
 
 Licența comercială e un acord scris între părți, nu se acordă automat, și acoperă doar codul pentru
 care mentenantul deține drepturile. Pentru o cerere, deschide o
-[problemă](../../issues/new/choose) sau scrie mentenantului din [GOVERNANCE.md](GOVERNANCE.md).
+[problemă](https://github.com/mdbxlabs/undeseducbaniinostri/issues/new/choose) sau scrie mentenantului din [GOVERNANCE.md](GOVERNANCE.md).
 
 ## Ce nu acoperă nicio licență de-a noastră
 

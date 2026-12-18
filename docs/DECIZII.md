@@ -10,7 +10,7 @@ Starea la 18.12.2026.
 | 2   | Server în România              | un server în România, cu runner-ul `ro` pentru sursele care răspund doar de acolo                                                         | 17.12.2026 |
 | 3   | Găzduirea site-ului            | pe același server, cu Dokploy; imaginea se construiește pe GitHub                                                                         | 17.12.2026 |
 | 4   | Domeniul                       | `undeseducbaniinostri.ro`; vechiul `undesaducbaniinostri.ro` redirecționează                                                              | 17.12.2026 |
-| 5   | Licența codului                | AGPL-3.0-or-later, plus [COMMERCIAL.md](../COMMERCIAL.md)                                                                                 | 17.12.2026 |
+| 5   | Licența codului                | AGPL-3.0-or-later, plus [COMMERCIAL.md](COMMERCIAL.md)                                                                                    | 17.12.2026 |
 | 6   | Monitorul Oficial              | baza lui de date nu se extrage sistematic; textele legilor vin din Portalul legislativ                                                    | 10.12.2026 |
 | 8   | Depozit public                 | public; CI și imaginea pe runner-ele GitHub, runner-ul `ro` doar pe workflow-uri programate sau manuale, niciodată pe PR-uri              | 17.12.2026 |
 | 9   | PR-uri automate cu date        | GitHub Actions poate deschide PR-uri; instantaneele cu risc ajung ca PR `date-de-verificat`                                               | 12.12.2026 |

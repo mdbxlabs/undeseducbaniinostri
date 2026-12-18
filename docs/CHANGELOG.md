@@ -65,6 +65,9 @@ Cifrele rămân „Previzualizare” până la verificarea surselor.
 - Postgres și Drizzle, nefolosite în producție, au fost eliminate; site-ul citește instantanee JSON.
 - Documentația a fost revizuită: planurile, propunerile și detaliile de infrastructură care nu
   privesc cititorii au fost scoase; rularea și opțiunile de build sunt în `docs/ARHITECTURA.md`.
+- Rădăcina depozitului păstrează doar `README.md`, `LICENSE`, `AGENTS.md`, `CITATION.cff` și
+  configurația; documentele comunității sunt în `.github/`, celelalte în `docs/`, iar sursele
+  identității vizuale în `tools/brand/`.
 
 ## 0.9.0-beta.1 (11.12.2026): prima versiune pre-stabilă
 

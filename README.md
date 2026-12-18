@@ -97,15 +97,15 @@ Datele din surse neverificate nu se servesc în producție, nici pe site, nici p
 
 ### Documentație
 
-| Subiect                                | Document                                                                                             |
-| -------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| Arhitectura, fluxul datelor, rularea   | [docs/ARHITECTURA.md](docs/ARHITECTURA.md)                                                           |
-| Automatizarea și agenții de verificare | [docs/AUTOMATIZARE.md](docs/AUTOMATIZARE.md)                                                         |
-| Verificarea surselor                   | [docs/VERIFICARE.md](docs/VERIFICARE.md)                                                             |
-| Performanța și datele mari             | [docs/PERFORMANTA.md](docs/PERFORMANTA.md)                                                           |
-| Asistentul Ban                         | [docs/ASISTENT.md](docs/ASISTENT.md)                                                                 |
-| Modulul de legi                        | [docs/LEGI.md](docs/LEGI.md)                                                                         |
-| Decizii și versiuni                    | [docs/DECIZII.md](docs/DECIZII.md), [docs/RELEASE.md](docs/RELEASE.md), [CHANGELOG.md](CHANGELOG.md) |
+| Subiect                                | Document                                                                                                  |
+| -------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| Arhitectura, fluxul datelor, rularea   | [docs/ARHITECTURA.md](docs/ARHITECTURA.md)                                                                |
+| Automatizarea și agenții de verificare | [docs/AUTOMATIZARE.md](docs/AUTOMATIZARE.md)                                                              |
+| Verificarea surselor                   | [docs/VERIFICARE.md](docs/VERIFICARE.md)                                                                  |
+| Performanța și datele mari             | [docs/PERFORMANTA.md](docs/PERFORMANTA.md)                                                                |
+| Asistentul Ban                         | [docs/ASISTENT.md](docs/ASISTENT.md)                                                                      |
+| Modulul de legi                        | [docs/LEGI.md](docs/LEGI.md)                                                                              |
+| Decizii și versiuni                    | [docs/DECIZII.md](docs/DECIZII.md), [docs/RELEASE.md](docs/RELEASE.md), [CHANGELOG.md](docs/CHANGELOG.md) |
 
 Nicio cheie sau parolă nu stă în depozit: cheile (de exemplu `ANTHROPIC_API_KEY` pentru Ban) se
 pun doar în variabilele de mediu ale serverului.
@@ -113,15 +113,15 @@ pun doar în variabilele de mediu ale serverului.
 ## Contribuie
 
 - O cifră greșită: butonul „Semnalează…” de pe site sau o [problemă nouă](https://github.com/mdbxlabs/undeseducbaniinostri/issues/new/choose), cu sursa oficială.
-- O sursă nouă, o corectură de cod sau de text: [CONTRIBUTING.md](CONTRIBUTING.md).
-- O vulnerabilitate: privat, după [SECURITY.md](SECURITY.md).
-- [Cod de conduită](CODE_OF_CONDUCT.md) · [Cum se conduce proiectul](GOVERNANCE.md) · [Licențele datelor](THIRD_PARTY_NOTICES.md)
+- O sursă nouă, o corectură de cod sau de text: [CONTRIBUTING.md](.github/CONTRIBUTING.md).
+- O vulnerabilitate: privat, după [SECURITY.md](.github/SECURITY.md).
+- [Cod de conduită](.github/CODE_OF_CONDUCT.md) · [Cum se conduce proiectul](docs/GOVERNANCE.md) · [Licențele datelor](docs/THIRD_PARTY_NOTICES.md)
 
 ## Licență
 
 Codul: [GNU Affero General Public License v3.0 sau ulterioară](LICENSE) (AGPL-3.0-or-later). Cine
 rulează o versiune modificată ca site publică și codul ei. Pentru folosire într-un produs închis:
-[COMMERCIAL.md](COMMERCIAL.md). Datele își păstrează licențele surselor oficiale
-([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
+[COMMERCIAL.md](docs/COMMERCIAL.md). Datele își păstrează licențele surselor oficiale
+([THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md)).
 
 Copyright © 2026 Marius Daniel Buzatu și contributorii. Un proiect mdbxlabs.
