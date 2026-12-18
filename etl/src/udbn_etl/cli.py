@@ -598,12 +598,18 @@ def _cmd_cdep_voturi(args: argparse.Namespace) -> int:
     web = Path(args.web)
 
     def pagina(idv: int) -> str | None:
-        time.sleep(args.pauza)
-        receipt, content = ledger.fetch(cv.SOURCE_ID, cv.URL_VOT.format(idv=idv), suffix=".html")
-        if content is None:
-            print(f"EROARE vot {idv}: {receipt.error}", file=sys.stderr)
-            return None
-        return content.decode("utf-8", errors="replace")
+        def incearca():
+            time.sleep(args.pauza)
+            receipt, content = ledger.fetch(
+                cv.SOURCE_ID, cv.URL_VOT.format(idv=idv), suffix=".html"
+            )
+            return content, receipt.error
+
+        # Fiecare încercare eșuată rămâne ca chitanță „eroare”.
+        content = cv.cu_reincercari(
+            incearca, scrie=lambda m: print(f"EROARE vot {idv}, {m}", file=sys.stderr)
+        )
+        return None if content is None else content.decode("utf-8", errors="replace")
 
     receipt, zi = ledger.fetch(cv.SOURCE_ID, cv.URL_ZI, suffix=".html")
     ultim = cv.ultimul_id(zi.decode("utf-8", errors="replace")) if zi else None
