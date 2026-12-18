@@ -24,6 +24,13 @@ Proiect: site civic despre banii publici și legile României. Citește
   doar workflow-ul „Verificarea surselor” îl scrie, din rezultatul măsurat.
 - Texte UI: doar prin Paraglide (`m.cheie()`), în `messages/ro.json`. Site-ul e doar în română (decizie confirmată de Marius).
 
+## Proză în issue-uri, PR-uri și comentarii
+
+- Registru de firmă: impersonal, formal, concis, fără tonuri prietenoase, fără glume, fără „te rog” și fără adresare directă.
+- PR-urile urmează `.github/pull_request_template.md` (Ce se schimbă, Dovezi, Ce nu am verificat); problemele urmează șabloanele din `.github/ISSUE_TEMPLATE/`.
+- Titlul PR-ului este mesajul commit-ului îmbinat: `tip(zonă): descriere`, la prezent, fără punct final.
+- Fapte verificabile (adrese oficiale, date, numere de rulare), nu impresii. Ce nu s-a verificat se spune explicit.
+
 ## TanStack (versiuni recente, API-uri noi)
 
 - Start 1.17x: rute cu `createFileRoute`, citiri prin `createServerFn`, endpoint-uri
