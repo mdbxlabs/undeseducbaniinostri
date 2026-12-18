@@ -27,6 +27,7 @@ on:
       - ETL Senat fișe legislative
       - ETL titlurile presei (RSS)
       - ETL TED anunțuri de atribuire
+      - ETL contracte SICAP
       - Aprobă date
       - Verificarea surselor
     types: [completed]
