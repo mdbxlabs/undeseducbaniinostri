@@ -15,7 +15,7 @@ Site-ul e **doar în română**: textele, mesajele de commit și discuțiile sun
 
 ## Cod
 
-Cerințe: Node 22+, pnpm 10, Python 3.12+ cu [uv](https://docs.astral.sh/uv/), Postgres 16 pentru testele cu baza de date.
+Cerințe: Node 22+, pnpm 10, Python 3.12+ cu [uv](https://docs.astral.sh/uv/).
 
 ```bash
 pnpm install
@@ -24,9 +24,6 @@ pnpm verify                    # lint (Biome) + tipuri + teste + build, ca în C
 cd etl && uv sync && uv run pytest && uv run ruff check . && uv run ruff format --check .
 ```
 
-Testele cu baza de date rulează când `TEST_DATABASE_URL` e setată.
-
-- Schimbi schema? `pnpm --filter @udbn/db generate` și adaugi migrația.
 - Text nou în interfață? Doar prin Paraglide (`m.cheie()`), cheia în `apps/web/messages/ro.json`.
 - Stil: Biome (2 spații, ghilimele simple, fără `;`), TypeScript strict.
 - Identitate vizuală: hârtie de registru, cerneală `ink`; tricolorul doar în marcă; datele într-o singură nuanță `stamp`; fără carduri cu umbre și fără etichete cu litere mari.

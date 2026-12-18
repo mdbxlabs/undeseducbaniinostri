@@ -51,7 +51,7 @@ Detalii în [docs/PRINCIPII.md](docs/PRINCIPII.md).
 
 ## Pentru dezvoltatori
 
-Cerințe: Node 22+, pnpm 10, Python 3.12+ cu [uv](https://docs.astral.sh/uv/), Postgres 16.
+Cerințe: Node 22+, pnpm 10, Python 3.12+ cu [uv](https://docs.astral.sh/uv/).
 
 ```bash
 pnpm install
@@ -62,9 +62,6 @@ cd etl && uv sync
 uv run pytest
 uv run udbn-etl registry   # lista surselor
 ```
-
-Testele cu baza de date rulează când e setată `TEST_DATABASE_URL`, de exemplu
-`postgres://udbn:udbn@localhost:5432/postgres`.
 
 | Ce                         | Unde                                                                                        |
 | -------------------------- | ------------------------------------------------------------------------------------------- |
