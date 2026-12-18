@@ -8,16 +8,16 @@
     "content-language": "ro",
     "content-location": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA/Rapoarte_Forexe/!ut/p/a1/04_Sj9CPykssy0xPLMnMz0vMAfGjzOLdLTwMDC2DDbwMzPwtDBwDDJw8zPy8jQwsDIAKIoEKDHAARwPi9ONS4G5ESH-4fhReJSATwArwOLEgNzTCINNREQBLQVnx/dl5/d5/L2dBISEvZ0FBIS9nQSEh/",
     "content-type": "text/html; charset=UTF-8",
-    "date": "Fri, 18 Dec 2026 14:30:05 GMT",
+    "date": "Fri, 18 Dec 2026 15:26:24 GMT",
     "p3p": "CP=\"NON CUR OTPi OUR NOR UNI\"",
     "vary": "User-Agent,Cookie",
     "cache-control": "no-cache, no-store, must-revalidate",
     "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
     "ibm-web2-location": "/anaf/extranet/EXECUTIEBUGETARA/Rapoarte_Forexe/!ut/p/a1/04_Sj9CPykssy0xPLMnMz0vMAfGjzOLdLTwMDC2DDbwMzPwtDBwDDJw8zPy8jQwsDIAKIoEKDHAARwPi9ONS4G5ESH-4fhReJSATwArwOLEgNzTCINNREQBLQVnx/dl5/d5/L2dBISEvZ0FBIS9nQSEh/",
     "pragma": "no-cache",
-    "set-cookie": "AMWEBJCT!%2Fanaf%2Fextranet!%2Fanaf%2Fextranet%2F!JSESSIONID=0001Tbtk-NJawHW9Jt5YchVaDKd:2E3NNDVB6I; Path=/, BIGipServerSF_EXT_ANAF_GOV_TCP_83=!wE7tYBat09pO5qkvzLPVepVt1b2CD+a3fmeyfJlLTTZ31V6JrgPsyjkAvM9sEVV4XFAPOVI+atGrbHc=; path=/; Httponly; Secure, TS0148a966=01a05af4ae2f09ea09851227a098b97ddd268ffb0d27f74fbabc12f9a70eb567971bf9c04efb545f146611c3ea653d2197594ca1ae; Path=/; Domain=.extranet.anaf.mfinante.gov.ro",
+    "set-cookie": "AMWEBJCT!%2Fanaf%2Fextranet!%2Fanaf%2Fextranet%2F!JSESSIONID=0001sOnC6xZ-XviOCGfw8o6hO18:JBVPVVOFO; Path=/, BIGipServerSF_EXT_ANAF_GOV_TCP_83=!eogKUGjtC39rENYvzLPVepVt1b2CD0j0p/yeCRwNGtFs4vfwnapoU6MNHsAj25dPl5Dx+0Z0YXaiw2g=; path=/; Httponly; Secure, TS0148a966=01a05af4aef338e5a0ab3784074729c073707feec3c2e7adc161ab22be1b5340fd96ea40c459f0d9b49e94e8cd812af6afd38caf88; Path=/; Domain=.extranet.anaf.mfinante.gov.ro",
     "transfer-encoding": "chunked"
   },
   "bytes": 39805,
-  "sha256": "a73d6fa2ebd99255edeead03966aa50975164fbc263bfb43632d9287d273d2e9"
+  "sha256": "9be0b1f50dea27534a4be6c8fcc474f1aae1762ec27626790fe5f75be3515f5f"
 }
