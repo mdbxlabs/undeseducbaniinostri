@@ -28,6 +28,7 @@ on:
       - ETL titlurile presei (RSS)
       - ETL TED anunțuri de atribuire
       - ETL contracte SICAP
+      - ETL componența Camerei Deputaților
       - Aprobă date
       - Verificarea surselor
     types: [completed]

@@ -6,7 +6,7 @@ name: Verificarea surselor
 #   gri   → nimic nu se schimbă; o problemă „de-verificat-om” spune ce trebuie decis;
 #   roșu  → o sursă activă revine în lucru (cifrele dispar de pe site) și se deschide o problemă.
 # Majoritatea surselor se verifică pe runner-ele GitHub. Reproducerea SICAP descarcă de pe
-# data.gov.ro, care nu răspunde din afara României: se rulează pe runner-ul din România
+# data.gov.ro și cdep.ro, care nu răspund din afara României: se rulează pe runner-ul din România
 # (job separat, fără `gh`), iar rezultatul se îmbină în job-ul principal.
 on:
   schedule:
@@ -29,7 +29,7 @@ jobs:
     name: Verifică sursele cu acces din România
     if: >-
       github.repository == 'mdbxlabs/undeseducbaniinostri' && github.ref == 'refs/heads/main' &&
-      (inputs.sursa == '' || inputs.sursa == 'anap-sicap')
+      (inputs.sursa == '' || inputs.sursa == 'anap-sicap' || inputs.sursa == 'cdep-componenta')
     runs-on: [self-hosted, ro]
     timeout-minutes: 120
     permissions:
@@ -42,8 +42,8 @@ jobs:
         run: |
           uv sync --locked
           mkdir -p "$RUNNER_TEMP/ro"
-          uv run udbn-etl --data-dir "$RUNNER_TEMP/ro/ledger" verifica --sursa anap-sicap \
-            --out "$RUNNER_TEMP/ro/rapoarte"
+          uv run udbn-etl --data-dir "$RUNNER_TEMP/ro/ledger" verifica \
+            --sursa anap-sicap --sursa cdep-componenta --out "$RUNNER_TEMP/ro/rapoarte"
           # Fișierele mari nu intră pe ramura date; chitanțele păstrează hash-ul lor.
           find "$RUNNER_TEMP/ro" -type f \( -name '*.xlsx' -o -name '*.xls' -o -name '*.ods' \) -delete
       - name: Încarcă rezultatul
@@ -78,7 +78,7 @@ jobs:
           SURSA: ${{ inputs.sursa }}
         run: |
           uv sync --locked
-          args=(--fara anap-sicap)
+          args=(--fara anap-sicap --fara cdep-componenta)
           [ -n "$SURSA" ] && args+=(--sursa "$SURSA")
           uv run udbn-etl --data-dir "$RUNNER_TEMP/ledger" verifica "${args[@]}" \
             --out ../docs/verificari --aplica
@@ -93,7 +93,7 @@ jobs:
       - name: Îmbină rezultatul din România
         if: ${{ !cancelled() && needs.verifica-ro.result == 'success' }}
         run: |
-          cp "$RUNNER_TEMP"/ro/rapoarte/anap-sicap.json docs/verificari/
+          find "$RUNNER_TEMP/ro/rapoarte" -name '*.json' ! -name sumar.json -exec cp {} docs/verificari/ \;
           jq -s 'add' docs/verificari/sumar.json "$RUNNER_TEMP/ro/rapoarte/sumar.json" > "$RUNNER_TEMP/sumar-comun.json"
           mv "$RUNNER_TEMP/sumar-comun.json" docs/verificari/sumar.json
           mkdir -p "$RUNNER_TEMP/ledger"

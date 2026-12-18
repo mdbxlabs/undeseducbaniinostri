@@ -436,6 +436,31 @@
       "verifiedBy": "automat"
     },
     {
+      "id": "cdep-componenta",
+      "domain": "parlament",
+      "phase": 3,
+      "status": "in-lucru",
+      "institution": "Camera Deputaților",
+      "name": {
+        "ro": "Componența Camerei Deputaților",
+        "en": "Composition of the Chamber of Deputies"
+      },
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "measures": {
+        "ro": "Deputații în funcție, circumscripția și grupul parlamentar al fiecăruia, numărul oficial de membri al fiecărui grup și deputații cu mandat încetat înainte de terminarea legislaturii.",
+        "en": "Sitting deputies, each one's constituency and parliamentary group, the official member count of each group and deputies whose mandate ended before the end of the term."
+      },
+      "notMeasured": {
+        "ro": "Nu conține voturile nominale și nici activitatea deputaților; mandatele vin din listele oficiale, nu se deduc din voturi.",
+        "en": "It does not contain roll-call votes or deputies' activity; seats come from the official lists and are not inferred from votes."
+      },
+      "access": "scrape",
+      "format": ["html"],
+      "license": "de verificat",
+      "frequency": "săptămânal",
+      "verifiedAt": null
+    },
+    {
       "id": "rezultatevot",
       "domain": "parlament",
       "phase": 3,
