@@ -12,3 +12,7 @@ url = "https://data.gov.ro/api/3/action/package_show?id=achizitii-publice-2026"
 [[probe]]
 id = "sicap-contracte-tiii-2026"
 url = "https://data.gov.ro/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564"
+
+[[probe]]
+id = "sicap-contracte-tiii-2026-fisier"
+url = "https://data.gov.ro/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564/download/raport-contracte-tiii.xlsx"
