@@ -29,4 +29,4 @@ creează o problemă **publică**: nu-l folosi pentru vulnerabilități.
 
 ## Versiuni
 
-Se corectează doar ramura `main`. Proiectul e în versiune beta (`0.9.x`).
+Se corectează doar ramura `main`. Versiunea actuală e `1.0.0-pre`.

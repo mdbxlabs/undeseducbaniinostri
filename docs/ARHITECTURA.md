@@ -1,51 +1,94 @@
-# Arhitectură
+# Arhitectura
 
 ```text
-surse oficiale ──► etl/ (Python) ──► instantanee JSON (PR, /aproba) ──► apps/web (TanStack Start) ──► cititor
-                     │                    apps/web/src/data/*.json                 │
-                     ▼                                                             └─► /api/* (JSON) și, curând, MCP
-              data/raw/<sursă>/<sha256> + chitanțe pe ramura `date`
-
-packages/registry/sources.json ── citit de ETL (Pydantic) și de site (Zod)
+surse oficiale ──► etl/ (Python, GitHub Actions) ──► instantaneu JSON ──► clasificarea de risc ──► main
+                        │                                                     │
+                        ▼                                                     ▼
+                ramura `date`: chitanțe, jurnale,                imaginea site-ului (ghcr.io) ──► Dokploy
+                fișiere originale, rapoarte de verificare                                          │
+                                                                                                   ▼
+packages/registry/sources.json ── citit de ETL (Pydantic) și de site (Zod)            apps/web ──► cititor
+                                                                                       /api/mcp, /api/date
 ```
 
 ## Componente
 
-- **`packages/registry`**: registrul surselor. Un singur fișier JSON, validat la
-  încărcare în TypeScript și în Python cu aceleași reguli (id-uri unice; o sursă
-  `activ` trebuie să aibă `verifiedAt`).
-- **`etl/`**: fiecare sursă are un modul care descarcă (`Ledger.fetch`), parsează,
-  verifică și scrie un instantaneu JSON determinist. Fișierele brute primesc un nume
-  după hash, deci orice cifră poate fi urmărită până la fișierul exact.
-- **`apps/web`**: TanStack Start (SSR), Router cu rute tipizate și parametri de căutare
-  validați cu Zod, Query pentru date, Table v9 pentru tabele, Tailwind v4, Paraglide
-  pentru română/engleză (`/` și `/en/`). Citirile trec prin funcții de server
-  (`createServerFn`), astfel încât sursa datelor se poate schimba fără să atingem paginile.
+- **`packages/registry`**: registrul surselor, un singur fișier JSON validat cu aceleași reguli în
+  TypeScript și în Python (id-uri unice; o sursă `activ` are `verifiedAt`).
+- **`etl/`**: un modul pe sursă, care descarcă (`Ledger.fetch`), citește, verifică și scrie un
+  instantaneu JSON determinist. Fiecare fișier descărcat primește o chitanță și un nume după
+  hash-ul SHA-256. Verificatorul automat al surselor e în `etl/src/udbn_etl/verificare/`.
+- **`apps/web`**: TanStack Start (randare pe server), Router cu rute și parametri de căutare
+  validați cu Zod, Query pentru date, Table v9, Base UI, Tailwind v4, Paraglide pentru texte
+  (doar română). Paginile citesc datele prin `createServerFn`, deci sursa lor se poate schimba
+  fără să atingem paginile. TanStack DB servește doar căutarea și filtrele live din browser.
+- **`tools/`**: prerevizia datelor și clasificarea de risc (`revizie/`), notele despre licențe
+  (`note-terte/`), poarta agenților (`agenti/`), paznicul surselor (`paznic/`).
+
+## Fluxul datelor
+
+1. Un workflow `etl-*.yml` descarcă sursa oficială și scrie chitanțele (adresă, dată, SHA-256,
+   licență) în `receipts.jsonl`. Chitanțele, jurnalul și fișierele originale sub 50 MB se publică
+   pe ramura `date`, în `surse/<sursă>/`.
+2. Instantaneul compact pentru site (`apps/web/src/data/*.json`) trece prin clasificarea de risc
+   ([VERIFICARE.md](VERIFICARE.md)): verde se publică pe `main`, risc așteaptă `/aproba` într-un
+   PR, blocat deschide o problemă.
+3. Site-ul arată cifrele unei surse doar dacă sursa e `activ`.
+4. Fiecare commit pe `main` produce imaginea Docker, pe care serverul o descarcă și o pornește
+   (vezi „Rulare și publicare”).
+
+Unele site-uri guvernamentale refuză conexiunile din centre de date străine (data.gov.ro,
+legislatie.just.ro, cdep.ro). Nu ocolim aceste blocări: ETL-urile lor rulează pe runner-ul din
+România.
+
+Limita actuală: ETL-urile TED, Senat, voturi, carburanți, alegeri și presă nu publică fișierele
+originale pe ramura `date`; TED, Senatul și alegerile le păstrează 90 de zile ca artefacte ale
+rulării. Direcția pentru arhiva pe termen lung este în [PERFORMANTA.md](PERFORMANTA.md).
 
 ## De ce aceste alegeri
 
-- **TanStack Start**: tipuri de la rută la server, fără legare de un furnizor de
-  hosting (Nitro: Node, Cloudflare, Vercel, Netlify).
-- **Fără server de bază de date**: site-ul citește instantanee JSON, iar ETL-ul lucrează în loturi.
-  Pentru arhiva pe termen lung direcția este Parquet (ZSTD, `DECIMAL`) interogat cu DuckDB, cu
-  fișierele originale păstrate după hash; măsurătoarea pe date reale e în `docs/PERFORMANTA.md`.
-- **Python pentru ETL**: cele mai bune unelte pentru PDF, Excel și OCR în română.
-- **TanStack DB** (release candidate, versiune fixată) pentru căutare și filtre live în browser,
-  în insule client; nu are SSR, deci conținutul și cifrele rămân redate pe server.
+- **TanStack Start**: tipuri de la rută la server, fără legare de un furnizor de găzduire.
+- **Fără server de bază de date**: site-ul citește instantanee JSON, revizuibile într-un PR, iar
+  ETL-ul lucrează în loturi. Pentru seturile mari direcția este Parquet interogat cu DuckDB.
+- **Python pentru ETL**: cele mai bune unelte pentru Excel, PDF și HTML în română.
 
-## Ce urmează
+## Rulare și publicare
 
-Planul pe faze este în [PLAN.md](PLAN.md).
+Imaginea `ghcr.io/mdbxlabs/undeseducbaniinostri:main` se construiește pe runner-ele GitHub
+(`imagine.yml`) și pornește un server Node pe portul 3000. `/api/health` răspunde `ok`.
 
-## Fluxul datelor reale
+| Variabilă de mediu (server)   | Rol                                                               |
+| ----------------------------- | ----------------------------------------------------------------- |
+| `NODE_ENV=production`         | obligatoriu în producție                                          |
+| `ANTHROPIC_API_KEY` și altele | asistentul Ban, opțional ([ASISTENT.md](ASISTENT.md))             |
+| `CACHE_RASPUNSURI=0`          | oprește cache-ul de răspunsuri ([PERFORMANTA.md](PERFORMANTA.md)) |
 
-1. Un workflow ETL (GitHub Actions) descarcă sursa oficială; fiecare fișier primește
-   o chitanță (adresă, dată, SHA-256, licență) în `receipts.jsonl`.
-2. Fișierele brute și chitanțele se publică pe ramura `date` (istoric separat de cod).
-3. Instantaneul compact pentru site (`apps/web/src/data/*.json`) se propune printr-un
-   PR; CI-ul îl validează, un om îl acceptă.
-4. Site-ul arată cifrele public doar dacă sursa e `activ` (verificată de un om).
+Un volum pe `/data` păstrează contoarele zilnice ale asistentului.
 
-Unele site-uri guvernamentale refuză conexiunile din centre de date străine
-(data.gov.ro, legislatie.just.ro, cdep.ro). Nu ocolim aceste blocări: pentru ele
-e nevoie de un runner în România sau de acordul instituției.
+Opțiunile de build se setează în GitHub → Settings → Variables → Actions. Nu sunt secrete: ajung
+în JavaScript-ul public.
+
+| Variabilă de build       | Rol                                                                            |
+| ------------------------ | ------------------------------------------------------------------------------ |
+| `VITE_PREVIEW`           | `1` arată și sursele neverificate, cu banda „Previzualizare”; gol în producție |
+| `VITE_NEWSLETTER_ACTION` | adresa formularului de abonare de pe `/sustine`                                |
+| `VITE_DONATE_URL`        | pagina de donații de pe `/sustine`                                             |
+
+Secretul `DOKPLOY_DEPLOY_URL`, dacă există, pornește imaginea nouă pe server după fiecare build.
+
+Sursele care răspund doar din România rulează pe un runner GitHub propriu, instalat cu
+`infra/runner-ro/setup.sh`. Depozitul fiind public, workflow-urile acelui runner pornesc doar
+programat sau manual, niciodată pe o cerere de modificare.
+
+## Navigarea
+
+Sursa unică: `apps/web/src/lib/site-navigation.ts`. Din ea ies meniul de sus, bara secțiunii,
+meniul de pe telefon, paginile de prezentare ale secțiunilor și `/harta`. Testul
+`site-navigation.test.ts` verifică următoarele:
+
+- orice pagină statică din `sitemap.xml` apare în meniu, și invers;
+- o pagină aparține unei singure secțiuni;
+- fișele de detaliu (`/localitati/$id`, `/institutii/$cui`, `/firme/$cui`) aparțin secțiunii părinte.
+
+O pagină nouă intră într-o secțiune, primește o frază în `navn_*` (`messages/ro.json`) și apare
+în `sitemap.xml` și în lista din `e2e/pagini.spec.ts`.

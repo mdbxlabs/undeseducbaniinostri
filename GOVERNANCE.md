@@ -18,10 +18,11 @@ Sunt în [docs/PRINCIPII.md](docs/PRINCIPII.md) și în [AGENTS.md](AGENTS.md): 
 
 ## Cine poate declara o sursă „activă”
 
-Numai un om. O sursă trece în `activ` doar cu `verifiedAt` setat de cineva care a comparat cifrele
-de pe site cu documentul oficial, după pașii din [docs/VERIFICARE.md](docs/VERIFICARE.md). Nici un
-instrument automat sau un asistent AI nu setează `verifiedAt`. Până atunci cifrele apar doar în
-versiunea de previzualizare, cu banda „Previzualizare”.
+O sursă trece în `activ` doar cu `verifiedAt`, scris în două feluri (decizia 1,
+[docs/VERIFICARE.md](docs/VERIFICARE.md)): de workflow-ul „Verificarea surselor”, când cifrele
+reproduse din fișierul oficial sunt identice (nivelul verde), sau de mentenant, după o comparație
+făcută de mână. Niciun agent și niciun contributor nu setează `verifiedAt` și nu scrie `/aproba`.
+Până la verificare, cifrele apar doar în versiunea de previzualizare.
 
 ## Cum se iau deciziile
 

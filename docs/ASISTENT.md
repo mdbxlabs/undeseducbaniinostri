@@ -41,7 +41,7 @@ Asistentul este **oprit** până când setezi cheia, ca site-ul să nu coste nim
 | `ASSISTANT_QUOTA_FILE`  | Fișierul în care se salvează contoarele zilei, pe un volum: `/data/asistent-cota.json`.               |
 | `ASSISTANT_IP_HEADER`   | Doar în spatele Cloudflare cu proxy activ: `cf-connecting-ip`. Altfel nu se setează.                  |
 
-Cheia se pune **doar** în Dokploy (serviciul `web` → Environment), niciodată în cod sau într-un
+Cheia se pune **doar** în variabilele de mediu ale serverului, niciodată în cod sau într-un
 fișier din repository. Repository-ul e public: în cod apare doar numele variabilei. Pentru Ban
 folosește o cheie separată, numită de exemplu `udbn-site`, ca să o poți revoca fără să atingi
 altceva. Variabila nu are prefixul `VITE_`, deci nu ajunge niciodată în JavaScript-ul trimis

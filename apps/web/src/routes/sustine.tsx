@@ -8,7 +8,7 @@ export const Route = createFileRoute('/sustine')({
   component: SupportPage,
 })
 
-// Legăturile se configurează la build, după ce sunt create conturile (vezi docs/SUSTINERE.md).
+// Legăturile se configurează la build, după ce sunt create conturile (vezi docs/ARHITECTURA.md, „Rulare și publicare”).
 const DONATE_URL = import.meta.env.VITE_DONATE_URL as string | undefined
 const NEWSLETTER_ACTION = import.meta.env.VITE_NEWSLETTER_ACTION as string | undefined
 
