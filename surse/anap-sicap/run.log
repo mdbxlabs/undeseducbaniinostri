@@ -1,35 +1,12 @@
+EROARE 2024-T1: lipsește coloana „cui autoritate contractanta” din antet: ['autoritate contractanta', 'cui', 'tip autoritate', 'tip activitate', 'tip anunt', 'tip procedura', 'tip legislatie', 'tip incheiere contract', 'tip contract', 'modalitate de desfasurare', 'cu licitatie electronica?', 'tip criteriu de atribuire', 'cod cpv', 'denumire cpv', 'numar anunt initiere', 'data publicare', 'numar lot', 'numar anunt atribuire', 'data publicare', 'data contract', 'numar contract', 'incheiar prin', 'valoare contract (ron)', 'ofertant', 'cui ofertant', 'oras', 'tara']
+EROARE 2024-T2: lipsește coloana „cui autoritate contractanta” din antet: ['autoritate contractanta', 'cui', 'tip autoritate', 'tip activitate', 'tip anunt', 'tip procedura', 'tip legislatie', 'tip incheiere contract', 'tip contract', 'modalitate de desfasurare', 'cu licitatie electronica?', 'tip criteriu de atribuire', 'cod cpv', 'denumire cpv', 'numar anunt initiere', 'data publicare', 'numar lot', 'numar anunt atribuire', 'data publicare', 'data contract', 'numar contract', 'incheiar prin', 'valoare contract (ron)', 'ofertant', 'cui ofertant', 'oras', 'tara']
+EROARE 2024-T3: lipsește coloana „cui autoritate contractanta” din antet: ['autoritate contractanta', 'cui', 'tip autoritate', 'tip activitate', 'tip anunt', 'tip procedura', 'tip legislatie', 'tip incheiere contract', 'tip contract', 'modalitate de desfasurare', 'cu licitatie electronica?', 'tip criteriu de atribuire', 'cod cpv', 'denumire cpv', 'numar anunt initiere', 'data publicare', 'numar lot', 'numar anunt atribuire', 'data publicare', 'data contract', 'numar contract', 'incheiar prin', 'valoare contract (ron)', 'ofertant', 'cui ofertant', 'oras', 'tara']
 2024-T4: 64999 rânduri
 2025-T1: 124086 rânduri
 2025-T2: 210099 rânduri
 2025-T3: 143317 rânduri
 2025-T4: 152322 rânduri
 2026-T1: 229089 rânduri
-Traceback (most recent call last):
-  File "/opt/actions-runner/_work/undeseducbaniinostri/undeseducbaniinostri/etl/.venv/bin/udbn-etl", line 10, in <module>
-    sys.exit(main())
-             ^^^^^^
-  File "/opt/actions-runner/_work/undeseducbaniinostri/undeseducbaniinostri/etl/src/udbn_etl/cli.py", line 1212, in main
-    return int(args.func(args))
-               ^^^^^^^^^^^^^^^
-  File "/opt/actions-runner/_work/undeseducbaniinostri/undeseducbaniinostri/etl/src/udbn_etl/cli.py", line 529, in _cmd_sicap
-    n = sc.citeste(xlsx, agregat)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/actions-runner/_work/undeseducbaniinostri/undeseducbaniinostri/etl/src/udbn_etl/sicap/contracte.py", line 179, in citeste
-    wb = openpyxl.load_workbook(io.BytesIO(content), read_only=True, data_only=True)
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/actions-runner/_work/undeseducbaniinostri/undeseducbaniinostri/etl/.venv/lib/python3.12/site-packages/openpyxl/reader/excel.py", line 348, in load_workbook
-    reader.read()
-  File "/opt/actions-runner/_work/undeseducbaniinostri/undeseducbaniinostri/etl/.venv/lib/python3.12/site-packages/openpyxl/reader/excel.py", line 289, in read
-    self.read_manifest()
-  File "/opt/actions-runner/_work/undeseducbaniinostri/undeseducbaniinostri/etl/.venv/lib/python3.12/site-packages/openpyxl/reader/excel.py", line 134, in read_manifest
-    src = self.archive.read(ARC_CONTENT_TYPES)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/zipfile/__init__.py", line 1605, in read
-    with self.open(name, "r", pwd) as fp:
-         ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/zipfile/__init__.py", line 1642, in open
-    zinfo = self.getinfo(name)
-            ^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/zipfile/__init__.py", line 1570, in getinfo
-    raise KeyError(
-KeyError: "There is no item named '[Content_Types].xml' in the archive"
+2026-T2: 190417 rânduri
+2026-T3: 226876 rânduri
+494663 contracte unice din 1341205 rânduri (744918 repetate, 101102 anterioare lui 2024-01-01); ../apps/web/src/data/sicap.json (643 KB)
