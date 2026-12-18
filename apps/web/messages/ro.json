@@ -1070,5 +1070,6 @@
   "cdep_filter_group": "Grup parlamentar",
   "cdep_filter_all": "Toate grupurile",
   "cdep_search_count": "{count} din {total} de deputați",
-  "cdep_search_more": "Încă {count} de rezultate: restrânge căutarea."
+  "cdep_search_more": "Încă {count} de rezultate: restrânge căutarea.",
+  "roads_search_loading": "Se încarcă toate contractele pentru căutare…"
 }
