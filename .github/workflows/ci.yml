@@ -70,7 +70,21 @@ jobs:
       - run: pnpm install --frozen-lockfile
       # Build de previzualizare: arată și datele încă neverificate, ca să le testăm.
       - run: VITE_PREVIEW=1 pnpm --filter @udbn/web build
-      - run: pnpm --filter @udbn/web exec playwright install --with-deps chromium
+      - name: Versiunea Playwright (cheia memoriei)
+        id: pw
+        run: echo "versiune=$(pnpm --filter @udbn/web exec playwright --version | awk '{print $2}')" >> "$GITHUB_OUTPUT"
+      - name: Memoria browserului Playwright
+        id: pw-cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ steps.pw.outputs.versiune }}
+      - name: Instalează Chromium (cu dependențele de sistem)
+        run: pnpm --filter @udbn/web exec playwright install --with-deps chromium
+        if: steps.pw-cache.outputs.cache-hit != 'true'
+      - name: Dependențele de sistem ale Chromium (browser din memorie)
+        run: pnpm --filter @udbn/web exec playwright install-deps chromium
+        if: steps.pw-cache.outputs.cache-hit == 'true'
       - run: pnpm --filter @udbn/web e2e
 
   etl:
