@@ -51,6 +51,39 @@ export const indicatorsQuery = queryOptions({
   queryFn: () => getIndicators(),
 })
 
+/** Doar indicatorii unei teme: o pagină tematică nu are nevoie de seriile celorlalte. */
+export async function loadThemeIndicators(theme: Theme): Promise<IndicatorData> {
+  const d = await loadIndicators()
+  return { ...d, indicators: d.indicators.filter((i) => i.theme === theme) }
+}
+
+/** Panoramica: primul indicator al fiecărei teme (titlurile întrebărilor), nu seriile tuturor. */
+export async function loadThemeHeads(): Promise<IndicatorData> {
+  const d = await loadIndicators()
+  return {
+    ...d,
+    indicators: THEMES.flatMap((t) => {
+      const first = d.indicators.find((i) => i.theme === t)
+      return first ? [first] : []
+    }),
+  }
+}
+
+export const getThemeHeads = createServerFn({ method: 'GET' }).handler(() => loadThemeHeads())
+export const themeHeadsQuery = queryOptions({
+  queryKey: ['indicators', 'heads'],
+  queryFn: () => getThemeHeads(),
+})
+
+export const getThemeIndicators = createServerFn({ method: 'GET' })
+  .validator(z.enum(THEMES))
+  .handler(({ data }) => loadThemeIndicators(data))
+export const themeIndicatorsQuery = (theme: Theme) =>
+  queryOptions({
+    queryKey: ['indicators', theme],
+    queryFn: () => getThemeIndicators({ data: theme }),
+  })
+
 /** Valoarea exactă (text) sau null; null înseamnă lipsă, nu zero. */
 export function indicatorValue(i: Indicator, geo: string, year: number): string | null {
   return i.series[geo]?.[String(year)]?.[0] ?? null

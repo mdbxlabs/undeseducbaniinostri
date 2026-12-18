@@ -50,7 +50,24 @@ export async function loadFuel(): Promise<FuelData | null> {
   }
 }
 
-export const getFuel = createServerFn({ method: 'GET' }).handler(() => loadFuel())
+/**
+ * Ce are nevoie pagina: prima săptămână din fiecare lună de la 2008 (graficele) și ultima
+ * săptămână cu prețuri pentru România (cifrele și calculatorul). Restul de ~1.100 de
+ * săptămâni nu se mai serializează în HTML.
+ */
+export function trimFuel(d: FuelData | null): FuelData | null {
+  if (!d) return d
+  const keep = new Set<string>(firstWeekOfMonth(d.weeks, CHART_FROM).map((w) => w.date))
+  const latest = latestRo(d.weeks)
+  if (latest) keep.add(latest.date)
+  return { ...d, weeks: d.weeks.filter((w) => keep.has(w.date)) }
+}
+
+export const CHART_FROM = '2008-01-01'
+
+export const getFuel = createServerFn({ method: 'GET' }).handler(async () =>
+  trimFuel(await loadFuel()),
+)
 export const fuelQuery = queryOptions({ queryKey: ['fuel'], queryFn: () => getFuel() })
 
 // Aritmetică zecimală exactă: numere întregi scalate, fără virgulă mobilă.
