@@ -1,11 +1,11 @@
 [
   {
-    "sursa": "presa-rss",
+    "sursa": "ted-ro",
     "nivel": "verde",
     "motive": [
-      "28 celule identice cu sursa oficială; 2 actualizate de sursă după instantaneu"
+      "26 celule identice cu sursa oficială; 4 actualizate de sursă după instantaneu"
     ],
-    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "presa-rss: activ, verificată automat la 2026-12-18"
+    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
+    "schimbare": "ted-ro: activ, verificată automat la 2026-12-18"
   }
 ]
