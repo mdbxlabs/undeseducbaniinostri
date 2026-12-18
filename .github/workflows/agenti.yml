@@ -162,7 +162,7 @@ jobs:
           {
             echo "## Ce se schimbă"; echo
             cat "$rezultat"; echo
-            echo "Închide #$PROBLEMA."; echo
+            echo "Closes #$PROBLEMA"; echo
             echo "## Dovezi"; echo
             echo "- [x] Diferența a trecut poarta \`tools/agenti/verifica-diff.mjs\` (fără \`verifiedAt\`, \`/aproba\`, workflow-uri sau infrastructură)."
             echo "- [x] Rularea: $run_url"

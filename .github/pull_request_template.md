@@ -1,6 +1,6 @@
 ## Ce se schimbă
 
-Rezultatul vizibil și limitele schimbării. Legătura cu problema (`Închide #...`), dacă există.
+Rezultatul vizibil și limitele schimbării. Legătura cu problema (`Closes #...`, singura formă pe care GitHub o recunoaște pentru închidere automată), dacă există.
 
 ## Dovezi
 
