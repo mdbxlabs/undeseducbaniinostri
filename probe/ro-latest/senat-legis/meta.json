@@ -1,0 +1,22 @@
+{
+  "id": "senat-legis",
+  "url": "https://www.senat.ro/legis/lista.aspx",
+  "method": "GET",
+  "status": 200,
+  "final_url": "https://www.senat.ro/legis/lista.aspx",
+  "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "content-length": "51455",
+    "connection": "keep-alive",
+    "cache-control": "private, no-cache, no-store, must-revalidate, max-age=0",
+    "content-encoding": "gzip",
+    "vary": "Accept-Encoding",
+    "set-cookie": "Language=96E8A1F3-26D8-4DE1-8479-BBC9530F259A; expires=Sun, 17-Jan-2027 00:39:17 GMT; path=/; secure; HttpOnly, adAuthCookie=; expires=Mon, 11-Oct-1999 21:00:00 GMT; path=/; HttpOnly; SameSite=Lax",
+    "server": "WTF!!",
+    "date": "Fri, 18 Dec 2026 00:39:16 GMT",
+    "pragma": "no-cache",
+    "x-cache-status": "BYPASS"
+  },
+  "bytes": 130873,
+  "sha256": "f040f372d699c558307cbea45ea328373f4993fbca7f18171808b3d27e14c34c"
+}

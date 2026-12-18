@@ -1,0 +1,1657 @@
+
+
+<!DOCTYPE html>
+
+<html lang="ro">
+<head id="ctl00_Head1">
+
+    <!-- Google tag (gtag.js) -->
+    <script defer async src="https://www.googletagmanager.com/gtag/js?id=G-NS02C62ZMW"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-NS02C62ZMW');
+    </script>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" /><title>
+	
+    Senatul României
+
+</title><meta name="description" content="Senatul României este una din cele două camere ale Parlamentului (acesta fiind bicameral) României. La fel ca și cealaltă cameră, Camera Deputaților, Senatul este ales prin vot universal, liber, secret și direct de către cetățenii cu drept de vot ai României." /><meta name="keywords" content="Senatul României" /><meta name="google-site-verification" content="fyT3TWATEumSG3VKP5IOmUTndFiE_pgRYfdc5YGggqk" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="revisit-after" content="1 days" /><meta name="distribution" content="Global" /><meta name="rating" content="General" /><meta name="author" content="Senatul României" /><meta name="copyright" content="Senatul României" /><meta name="content-language" content="ro" /><meta name="content-type" content="text/html;charset=UTF-8" />
+    
+
+    <!-- Bootstrap CSS -->
+    <!--<link rel="stylesheet" href="/css/bootstrap.min.css" integrity="" crossorigin="anonymous" />-->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap-theme.min.css" integrity="sha384-6pzBo3FDv/PJ8r2KRkGHifhEocL+1X2rVCTTkUfGk7/0pbek5mMa1upzvWbrUbOZ" crossorigin="anonymous" /><link rel="stylesheet" href="/css/all.css" crossorigin="anonymous" /><link rel="stylesheet" href="/css/custom.css" /><link rel="stylesheet" href="/css/newTemplate.css" /><link rel="stylesheet" href="/css/custom-responsive.css" />
+
+    <!-- SmartMenus jQuery Bootstrap 4 Addon CSS -->
+    <link rel="stylesheet" href="/css/jquery.smartmenus.bootstrap-4.css" />
+
+
+    <!--<link rel="stylesheet" href="/css/slick.css" />-->
+    <link rel="stylesheet" href="/css/slick-theme.css" /><link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+
+    <!--<link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/smoothness/jquery-ui.css" />-->
+    <link rel="stylesheet" href="https://releases.jquery.com/git/ui/jquery-ui-git.css" /><link rel="stylesheet" href="/Senat.css" /><link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.9.0/css/bootstrap-datepicker.min.css" rel="stylesheet" /><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <!--<script src="/js/jquery-3.4.1.min.js"></script>-->
+    <!--<script src="/js/jquery-3.6.0.min.js"></script>-->
+    <!--<script src="https://code.jquery.com/jquery-3.6.3.min.js"></script>-->
+    <!--<script src="/js/popper.min.js" crossorigin="anonymous"></script>-->
+    <!--<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" crossorigin="anonymous"></script>-->
+    <!--<script src="/js/bootstrap.min.js" integrity="" crossorigin="anonymous"></script>-->
+    <!--<script src="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/js/bootstrap.min.js" integrity="sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd" crossorigin="anonymous"></script>-->
+    <script src="/js/clipboard.min.js" integrity="" crossorigin="anonymous"></script>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js" integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI" crossorigin="anonymous"></script>
+
+
+    
+
+    <!--<script defer src="https://code.jquery.com/ui/1.13.3/jquery-ui.js" crossorigin="anonymous"></script>-->
+    <script defer src="https://releases.jquery.com/git/ui/jquery-ui-git.js" crossorigin="anonymous"></script>
+
+    <!--<script src="/js/slick.min.js"></script>-->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+    <!-- jQuery -->
+
+    <!-- SmartMenus jQuery plugin -->
+    <script src="/js/jquery.smartmenus.js"></script>
+    <!-- SmartMenus jQuery Bootstrap 4 Addon -->
+    <script src="/js/jquery.smartmenus.bootstrap-4.js"></script>
+
+    <script src="/js/cookie.js"></script>
+    <script src="/js/stiri-scroll.js"></script>
+    <!--<script defer src="/ckeditor/ckeditor.js"></script>-->
+
+    <!--<script src="/js/bootstrap-datepicker-1.6.4-dist/js/bootstrap-datepicker.min.js"></script>-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.9.0/js/bootstrap-datepicker.min.js"></script>
+    <!--<script src="/js/bootstrap-datepicker-1.6.4-dist/locales/bootstrap-datepicker.ro.min.js"></script>-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.9.0/locales/bootstrap-datepicker.ro.min.js"></script>
+    
+    <!--<script src="/js/yall.min.js"></script>-->
+
+    
+    <link rel="stylesheet" type="text/css" href="/css/responsive.dataTables.min.css">
+    <link rel="stylesheet" type="text/css" href="/css/jquery.dataTables.min.css">
+
+    <style type="text/css">
+        .legislative-procedure-table tr.CD-row table tr td:first-child,
+        .legislative-procedure-table tr.CD-row table tr td:nth-child(3) {
+            background-color: #fef8dc !important;
+        }
+    </style>
+    <style type="text/css">
+        a:visited {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="sr-only sr-only-focusable" style="position: absolute; top: 0; left: 0; z-index: 99999; background: #002B49; color: #fff; padding: 8px 16px; text-decoration: none; font-weight: bold;">Sari la conținutul principal</a>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5XKJB8V"
+            height="0" width="0" style="display: none; visibility: hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <form method="post" action="./lista.aspx" id="aspnetForm" enctype="multipart/form-data">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+
+
+<script src="/ScriptResource.axd?d=NJmAwtEo3Ipnlaxl6CMhviXRygIKuObug1TEuG-Aqc56QocSQg4miHuA9gM3IL_ZtRXetlV3EKF4rNlXLjm0GPHQpE-2GYVOuyxzEVoXtUkQHdwhNZbWrj5B_B1Hhtb2iw4gH8slrkLJBMxIcNdt4IwzQdk1&amp;t=ffffffffaac22c18" type="text/javascript"></script>
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="47DE70C1" />
+<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+        
+        
+        <div id="ctl00_pnlPopupWait" class="h-100 w-100 modalBackground" style="display: none">
+	
+            <div class="loading">
+                <div class="loader"></div>
+            </div>
+        
+</div>
+
+        <script>
+            //  register for our events
+            Sys.WebForms.PageRequestManager.getInstance().add_beginRequest(beginRequest);
+            Sys.WebForms.PageRequestManager.getInstance().add_endRequest(endRequest);
+            //Sys.WebForms.PageRequestManager.getInstance().add_pageLoaded(Pannel_OnLoad);
+            function beginRequest(sender, args) {
+                // show the popup
+                try {
+                    $find('ctl00_mdlPopupWait').show();
+                } catch (e) { }
+            }
+
+            function endRequest(sender, args) {
+                //  hide the popup
+                try {
+                    $find('ctl00_mdlPopupWait').hide();
+                } catch (e) { }
+            }
+        </script>
+
+        <!-- COOKIE SECTION -->
+        <div id="SenatCookiesWarning" class="k cookie-notification-wrapper">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        Site-ul Senatului României folosește  href="#">cookie</a>. Navigând în continuare, vă exprimați acordul asupra folosiri cookie-urilor conform 
+					<a target="_blank" rel='noreferrer' href="/PAGINI/OUG13_2012.pdf">OUG 13/24.04.2012</a> și REGULAMENTUL (UE) 2016/679.
+					<a href="#" class="cbtn cookie-button" onclick="hideWarning();">OK</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HEADER SECTION -->
+        <header class="k">
+            <div class="header-social-lang-wrapper">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="lang">
+                                <div class="fButtons">
+                                    <a href="https://www.facebook.com/SenatulRomaniei" target="_blank" rel='noreferrer' class="fa fa-facebook" aria-label="Pagina oficială de Facebook a Senatului României"></a>
+                                    <a href="https://www.youtube.com/SenatulRomaniei" target="_blank" rel='noreferrer' class="fa fa-youtube" aria-label="Canalul oficial de YouTube al Senatului României"></a>
+                                    <a href="https://www.instagram.com/SenatulRomaniei" target="_blank" rel='noreferrer' class="fa fa-instagram" aria-label="Contul oficial de Instagram al Senatului României"></a>
+                                    <a href="https://www.twitter.com/SenatRomania" target="_blank" rel='noreferrer' class="fa fa-twitter" aria-label="Contul oficial de Twitter al Senatului României"></a>
+                                    <a href="https://mail.senat.ro/owa" target="_blank" rel='noreferrer' class="fa fa-envelope" aria-label="Webmail Senatul României" style="background-color: lightblue;"></a>
+                                    <!--
+                                    <a href="#" class="fa fa-google"></a>
+                                    <a href="#" class="fa fa-linkedin"></a>
+                                    <a href="#" class="fa fa-pinterest"></a>
+                                    <a href="#" class="fa fa-snapchat-ghost"></a>
+                                    <a href="#" class="fa fa-skype"></a>
+                                    <a href="#" class="fa fa-android"></a>
+                                    <a href="#" class="fa fa-dribbble"></a>
+                                    <a href="#" class="fa fa-vimeo"></a>
+                                    <a href="#" class="fa fa-tumblr"></a>
+                                    <a href="#" class="fa fa-vine"></a>
+                                    <a href="#" class="fa fa-foursquare"></a>
+                                    <a href="#" class="fa fa-stumbleupon"></a>
+                                    <a href="#" class="fa fa-flickr"></a>
+                                    <a href="#" class="fa fa-yahoo"></a>
+                                    <a href="#" class="fa fa-reddit"></a>
+                                    <a href="#" class="fa fa-rss"></a>
+                                    -->
+                                </div>
+                                <div>
+                                    <a href="https://online.senat.ro" style="color: #fcd115; font-weight: bold;" letter-spacing="1px" target="_blank">Servicii Online Senat</a>
+                                </div>
+                                <ul class="nav">
+                                    <!--<li class="nav-item">
+                                        Limba:</li>-->
+                                    
+                                    
+                                            <li class="nav-item">
+                                                <a id="ctl00_rptLimba_ctl00_btnLink" class="nav-link active" href="javascript:__doPostBack(&#39;ctl00$rptLimba$ctl00$btnLink&#39;,&#39;&#39;)">RO</a>
+                                            </li>
+                                        
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="header-logo-menu-wrapper">
+                <div class="container">
+                    <div class="row">
+                        <div class="left-header">
+                            <div class="logo-senat">
+                                <!--
+                                <a href="/">
+                                    <img alt="Sigla Senatul României" src="/img/LogoSenat.webp" width="85" height="100" style="height: 100px; width: 85px;" />
+                                </a>
+                                -->
+                                <div id="carouselExampleControls" class="carousel slide" data-interval="4000" data-ride="carousel" data-pause="hover" style="width: 85px;">
+                                    <div class="carousel-inner">
+                                        <div class="carousel-item active">
+                                            <a href="/">
+                                                <img alt="Sigla Senatul României" src="/img/LogoSenat.webp" width="85" height="100" style="height: 100px; width: 85px;" />
+                                            </a>
+                                        </div>
+                                        <div class="carousel-item">
+                                            <a href="/PAGINI/160/Album_Senat_160_de_ani_31_mai.pdf" target="_blank">
+                                                <img alt="Album Senat 160 de ani" src="/PAGINI/160/160_web.png" width="85" height="100" style="height: 100px; width: 85px;" />
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="right-header" style="font-size: 0.9rem;">
+                            <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavDropdown" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                                    <span class="navbar-toggler-icon"></span>
+                                </button>
+
+                                <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                                    <ul class="nav navbar-nav mr-auto">
+                                        
+<li class="nav-item dropdown">
+  <a class="nav-link" href="/default.aspx?Sel=1653C279-25A7-488A-9EED-B421EE2F5B56"><svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='currentColor' class='bi bi-house' viewBox='0 0 16 16'>   <path d='M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V8.207l.646.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293zM13 7.207V13.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V7.207l5-5z'/> </svg></a>
+</li>
+<li class="nav-item dropdown">
+  <a class="nav-link" href="#">Senatul României</a>
+  <ul class="dropdown-menu">
+    <li class="dropdown">
+      <a class="dropdown-item" href="#">Organizare şi funcţionare</a>
+      <ul class="dropdown-menu">
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=ABDEA570-660F-413C-962B-24C60B90A534">Preşedintele Senatului</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=8FA7CC1B-F789-494D-A02D-E3270F96486D">Biroul permanent</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=21D1C937-D57B-45F8-B241-48E8D9C035DD">Grupuri parlamentare</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=E73A9F3F-59E7-4323-8819-E310AD26684D">Comisii permanente</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=98681A7B-D104-4271-9C0D-F64B9B79663C">Serviciile Senatului</a>
+        </li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a class="dropdown-item" href="#">Legislaţie</a>
+      <ul class="dropdown-menu">
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=6B8B48EC-8CF6-4399-BED8-9C1D5B274576">Constituţia României</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=C0599D3D-8446-436B-8E22-3338ACA9B00E">Regulamentul Senatului</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=106F6EDD-0A07-4188-9B53-404380606E25">Regulamentul activităților comune ale Camerei Deputaţilor şi Senatului</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=C4DE7828-DA8C-472F-BBD0-3625ECB3C89E">Statutul deputaţilor şi senatorilor</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=129B6F24-F329-4C55-A003-20A12B3FC772">Codul de conduită al deputaților și senatorilor</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=87582CC1-D2B7-45D3-BE7D-A78D991FA84D">Ordinea de precădere în cadrul ceremoniilor oficiale a demnităţilor şi funcţiilor publice</a>
+        </li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a class="dropdown-item" href="#">Legislaţie Internă</a>
+      <ul class="dropdown-menu">
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=6D38696D-C61D-4923-9298-443A97AEE25C">Legea privind statutul funcţionarului public parlamentar republicată</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=975F3713-E153-4E3D-A49F-50D22EBB0D02">Regulamentul de organizare şi funcţionare a serviciilor Senatului</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=ED87A92F-4634-4277-88EA-E0C58D030ED7">Regulamentul Intern al funcţionarilor publici parlamentari din structurile de specialitate ale Senatului</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=9D7E3A4E-4CAF-419F-B8BC-D69B748E120D">Regulamentul intern al personalului din serviciile Senatului</a>
+        </li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a class="dropdown-item" href="#">Repere istorice</a>
+      <ul class="dropdown-menu">
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=F2EB80B1-4840-4502-A0CC-CBC41A37967C">Senatul in istoria României</a>
+        </li>
+        <li class="dropdown">
+          <a class="dropdown-item" href="#">Constitutii</a>
+          <ul class="dropdown-menu">
+            <li>
+              <a class="dropdown-item" href="/default.aspx?Sel=5782BC38-B85E-4C1F-A4F7-9264FE622DFE">Constituţia din 1991</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="/default.aspx?Sel=930AC6EE-BE97-48DE-9BF2-A9C308CBD7B4">Constituţia din 1965</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="/default.aspx?Sel=AE5B2973-F4B1-488D-8A31-8D51EEB0F6EE">Constituţia din 1952</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="/default.aspx?Sel=F714B70D-66A9-4CD4-9BA4-DA66A743526F">Constituţia din 1948</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="/default.aspx?Sel=33A5D5E2-73D4-4BB0-8B25-F83EA1BF94C9">Constituţia din 1938</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="/default.aspx?Sel=F8C694A0-DCE5-4119-9779-DD963073A486">Constituţia din 1923</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="/default.aspx?Sel=A5385984-AFE7-4E1A-990A-862F2EEEB0BD">Constituţia din 1866</a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a class="dropdown-item" href="#">Informații economice</a>
+      <ul class="dropdown-menu">
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=CB2176E2-1A3A-42DE-9DA5-F68D2A2E466F">Bugetul Senatului</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=09E6BE65-1DF4-4E92-8358-6D35E758AB5B">Cheltuieli lunare senatori</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=779F6AE9-1D35-4FFA-A7DD-D0DA6E9FEF02">Transparenţa veniturilor salariale</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a class="dropdown-item" href="/default.aspx?Sel=43649523-C196-4506-8DC4-3E62697D5275">Internship la Senat</a>
+    </li>
+  </ul>
+</li>
+<li class="nav-item dropdown">
+  <a class="nav-link" href="/default.aspx?Sel=D7DEBD6F-EA1F-4652-B584-F1B05E87AF60">Structuri parlamentare</a>
+</li>
+<li class="nav-item dropdown">
+  <a class="nav-link" href="#">Procesul legislativ</a>
+  <ul class="dropdown-menu">
+    <li class="dropdown">
+      <a class="dropdown-item" href="#">Actualitatea parlamentară</a>
+      <ul class="dropdown-menu">
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=AE6CF2C0-6AD7-4DB7-8559-03F62CB0B431">Programul săptămânal</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=FF502D1A-4896-497F-BEEA-EF4BD7C63ACE">Ordinea de zi în plen</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=7B391801-D4FB-497D-A6AB-DA35475FFAF7">Programul activităţilor externe la Senat</a>
+        </li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a class="dropdown-item" href="#">Resurse parlamentare</a>
+      <ul class="dropdown-menu">
+        <li class="dropdown">
+          <a class="dropdown-item" href="#">Controlul parlamentar</a>
+          <ul class="dropdown-menu">
+            <li>
+              <a class="dropdown-item" href="/default.aspx?Sel=6268C3A6-A039-4422-9F1C-FC5B400A98CD">Moțiuni</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="/default.aspx?Sel=9DB12253-9153-417F-BA9F-84DB3461AF08">Întrebări / Interpelări / Declaraţii politice</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="/default.aspx?Sel=19130B7A-53CF-4793-838E-8B1BB17D23F1">Autoritati si Institutii aflate sub controlul Parlamentului</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=6934D872-2C99-495B-8DE5-013D4E46316E">Ordinea de zi a comisiilor permanente - săptămânal</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=C21C0871-2297-417D-89DF-DE532022A6E8">Ordinea de zi a comisiilor permanente - zilnic</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=2ED7973B-902B-4571-9F82-A7CD33A60DDF">Stenogramele şedinţelor plenului</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=AB250766-57A1-49DA-82E2-9C77B1865370">Votul în plen</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=EEDF0BF9-BE0F-4A2C-B80C-44A5CCA45DDE">Buletin legislativ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a class="dropdown-item" href="/default.aspx?Sel=13F99943-D608-4C46-ACCB-1A032FAE31A6">Şedinţele plenului în direct și arhiva video</a>
+    </li>
+    <li>
+      <a class="dropdown-item" href="/default.aspx?Sel=AE2ADAC1-9194-4450-986A-D72D2779FBFA">Urmărirea procesului legislativ</a>
+    </li>
+    <li>
+      <a class="dropdown-item" href="/default.aspx?Sel=AA9D1ED9-0A13-4402-AA20-3C305F9423B0">Proiecte de lege și propuneri legislative primite pentru dezbatere și adoptare la Senat</a>
+    </li>
+    <li>
+      <a class="dropdown-item" href="/default.aspx?Sel=8917D71F-5239-4CB2-A5F1-5B1B367BF37C">Agenda comisiilor</a>
+    </li>
+    <li>
+      <a class="dropdown-item" href="/default.aspx?Sel=998B5C33-FAF2-4B0E-863A-048D0A202E0E">Lista priorităților legislative ale Guvernului</a>
+    </li>
+  </ul>
+</li>
+<li class="nav-item dropdown">
+  <a class="nav-link" href="#">Afaceri europene</a>
+  <ul class="dropdown-menu">
+    <li class="dropdown">
+      <a class="dropdown-item" href="#">Consultări interparlamentare la nivelul UE</a>
+      <ul class="dropdown-menu">
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=B058A03E-17A0-4B94-B2E0-64EC019DCAF1">Reuniuni</a>
+        </li>
+        <li class="dropdown">
+          <a class="dropdown-item" href="#">Adunări parlamentare</a>
+          <ul class="dropdown-menu">
+            <li>
+              <a class="dropdown-item" href="/default.aspx?Sel=8E79EC22-77C7-4FD9-8DED-BD601B033BA4">APUpM</a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a class="dropdown-item" href="/default.aspx?Sel=BD218996-94ED-4880-8DC6-CB7DD7B10786">Controlul Parlamentar (scrutiny)</a>
+    </li>
+    <li>
+      <a class="dropdown-item" href="/default.aspx?Sel=54AF88EA-B780-4431-AFFF-28F5BB161D2C">Documentele transmise de către Comisia Comunităţilor Europene</a>
+    </li>
+    <li>
+      <a class="dropdown-item" href="/default.aspx?Sel=C91DF5A9-2488-4BC6-8FA6-280C6F895542">IPEX</a>
+    </li>
+    <li class="dropdown">
+      <a class="dropdown-item" href="#">Parlamentul European</a>
+      <ul class="dropdown-menu">
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=891B5552-CC30-4030-82BC-62EC10E89632">Parlamentul European</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=E71A8FC4-B520-47B5-8393-12E06926D723">Parlamentarii români aleşi ca membri ai P.E.</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=129FF32C-9E12-40A0-87D8-BA9BF2562838">Comunicate de presă ale Europarlamentarilor</a>
+        </li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a class="dropdown-item" href="#">Instituţiile UE</a>
+      <ul class="dropdown-menu">
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=49B5888D-95CC-4FE1-A162-1333EE2D30B7">Comisia Europeana</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=D20AF5A4-11C4-4AB8-83EF-678610A94816">Consiliul European</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=E02F2EB6-79C6-4E68-A4B2-F5B0A7926043">Consiliul de Miniştri</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=AFDA9E2E-F016-4E87-92A2-103BF8831262">Ombudsman</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=79D9EB98-254B-45C5-A0B3-186B7056AA02">Curtea de Justiţie</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=8662F88F-7F80-4DA5-AFB8-9BF7BD451684">Banca Centrală Europeană</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=F7FC9258-05DD-4292-AD62-D4C8197BE005">Comitetul Economic şi Social</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=4B6BAAF1-A2E2-4A04-9289-EE99C31CD76F">Comitetul Regiunilor</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=DF42A85E-6CEF-45DB-851B-CA29747B14BD">Curtea Europeană de Conturi</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a class="dropdown-item" href="/default.aspx?Sel=6227769C-8AB7-4F72-82ED-63CCB5490C36">Tratatul de la Lisabona</a>
+    </li>
+  </ul>
+</li>
+<li class="nav-item dropdown">
+  <a class="nav-link" href="#">Relaţii internaţionale</a>
+  <ul class="dropdown-menu">
+    <li>
+      <a class="dropdown-item" href="/default.aspx?Sel=B67D28E5-A419-44E0-8829-909078B57F26">Activităţi multilaterale</a>
+    </li>
+    <li class="dropdown">
+      <a class="dropdown-item" href="#">Activităţi bilaterale</a>
+      <ul class="dropdown-menu">
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=D4113244-DAE5-49F9-A7DB-628D4C770008">Activităţi bilaterale</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=61DBE528-1E65-4C02-8BC4-C54538F80CFD">Acorduri bilaterale de cooperare</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=09B96560-E634-4783-A0FD-D5CBA58D30F5">Grupuri de prietenie</a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="/default.aspx?Sel=7529A1B8-230A-4C82-8694-372CEF59D73F">Grupul Pro-America</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</li>
+<li class="nav-item dropdown">
+  <a class="nav-link" href="#">Proiecte europene</a>
+  <ul class="dropdown-menu">
+    <li>
+      <a class="dropdown-item" href="/default.aspx?Sel=5ABFE7C3-51A4-4F06-8F9E-89B8DACE62A9">Senatul României și Inter Pares</a>
+    </li>
+    <li>
+      <a class="dropdown-item" href="/default.aspx?Sel=CE339487-9FF0-4722-A3D1-4F5C8518C4B8">PEO- Dialog Social transparent, deschis și participativ</a>
+    </li>
+    <li>
+      <a class="dropdown-item" href="/default.aspx?Sel=C3A3E043-60A7-4B32-8CB4-E74D05D8141E">Twinning - Parlamentul Republicii Moldova</a>
+    </li>
+    <li>
+      <a class="dropdown-item" href="/default.aspx?Sel=C3C424E2-0E06-4D13-9B85-58C2C0F08828">POCA - Soluții digitale pentru creșterea capacității administrative a Senatului României</a>
+    </li>
+  </ul>
+</li>
+<li class="nav-item dropdown">
+  <a class="nav-link" href="/default.aspx?Sel=460CF816-A7B0-453C-BC46-2AD611A221CE">Mențiune juridică</a>
+</li>
+                                    </ul>
+                                </div>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="header-border-bottom"></div>
+        </header>
+
+        <main id="main-content" role="main">
+        
+        
+        
+    <div class="new-page-lista-legis">
+        <div class="container legislation-list">
+            
+
+<script type="text/javascript">
+    function PrintPanel() {
+        var panel = document.getElementById("ctl00_B_Center_Lista_pnlContents");
+        var printWindow = window.open('', '', 'height=400,width=800');
+        printWindow.document.write('<html>');
+        printWindow.document.write('<head>');
+        printWindow.document.write('<title>Programul Senatului României</title>');
+        printWindow.document.write('<style type="text/css">');
+        printWindow.document.write('@media print {.k {display: none;display: none;}}');
+        printWindow.document.write('</style>');
+        printWindow.document.write('</head>');
+        printWindow.document.write('<body >');
+        printWindow.document.write(panel.innerHTML);
+        printWindow.document.write('</body>');
+        printWindow.document.write('</html>');
+        printWindow.document.close();
+        setTimeout(function () {
+            printWindow.print();
+        }, 500);
+        return false;
+    }
+</script>
+<style>
+    .new-page-senator .senator-details-container select {
+        background: #384699 !important;
+        padding: revert !important;
+        border: revert !important;
+        border-radius: revert !important;
+    }
+</style>
+<div id="ctl00_B_Center_Lista_panou">
+	
+        
+        
+        
+
+
+        <div class="row calendar">
+            <div class="col-md-12 section-title">
+                <h2>Listă Legislație
+                </h2>
+            </div>
+        </div>
+
+
+        <div class="lista-legis-result-wrapper">
+            <ul class="nav nav-tabs lista-legis-tab-list" role="tablist">
+                <li class="nav-item">
+                    <a href="javascript:void(0);" id="tabListaDocumente" class="nav-link active" data-target="#profilul" role="tab" data-toggle="tab">Listă documente</a>
+                </li>
+                <li class="nav-item">
+                    <a href="javascript:void(0);" id="tabFisaAct" class="nav-link" data-target="#buzz" role="tab" data-toggle="tab">Fișă act</a>
+                </li>
+            </ul>
+            <script>
+                $(document).on('click', '#tabListaDocumente', function (e) {
+                    e.preventDefault();
+                    $(this).tab('show');
+                });
+
+                $(document).on('click', '#tabFisaAct', function (e) {
+                    e.preventDefault();
+                    $(this).tab('show');
+                });
+            </script>
+            <!-- Tab panes -->
+            <div class="tab-content">
+                <div id="profilul" role="tabpanel" class="tab-pane active">
+                    
+                        <div class="k lista-legis-box">
+                            <div class="search-title">Caută</div>
+
+                            <div id="ctl00_B_Center_Lista_pnlCauta" class="form">
+		
+                                <div class="row">
+                                    <div class="col-md-4">
+                                        <div class="form-title">Date înregistrare</div>
+
+                                        <div class="form-group">
+                                            <label for="txtNri" class="col-form-label">Număr</label>
+                                            <div class="lista-legis-box-input-flex">
+                                                <div style="width: 100%;">
+                                                    <input name="ctl00$B_Center$Lista$txtNri" type="text" id="ctl00_B_Center_Lista_txtNri" class="form-control" />
+                                                    <small class="form-text text-muted float-right">Numărul începe cu "L sau B" (ex. "L145, B233")</small>
+                                                </div>
+                                                <div style="width: 100%;">
+                                                    <select name="ctl00$B_Center$Lista$ddAni" id="ctl00_B_Center_Lista_ddAni" class="form-control">
+			<option value="">din anul</option>
+			<option selected="selected" value="2026">2026</option>
+			<option value="2025">2025</option>
+			<option value="2024">2024</option>
+			<option value="2023">2023</option>
+			<option value="2022">2022</option>
+			<option value="2021">2021</option>
+			<option value="2020">2020</option>
+			<option value="2019">2019</option>
+			<option value="2018">2018</option>
+			<option value="2017">2017</option>
+			<option value="2016">2016</option>
+			<option value="2015">2015</option>
+			<option value="2014">2014</option>
+			<option value="2013">2013</option>
+			<option value="2012">2012</option>
+			<option value="2011">2011</option>
+			<option value="2010">2010</option>
+			<option value="2009">2009</option>
+			<option value="2008">2008</option>
+			<option value="2007">2007</option>
+			<option value="2006">2006</option>
+			<option value="2005">2005</option>
+			<option value="2004">2004</option>
+			<option value="2003">2003</option>
+			<option value="2002">2002</option>
+			<option value="2001">2001</option>
+			<option value="2000">2000</option>
+			<option value="1999">1999</option>
+			<option value="1998">1998</option>
+			<option value="1997">1997</option>
+			<option value="1996">1996</option>
+			<option value="1995">1995</option>
+			<option value="1994">1994</option>
+			<option value="1993">1993</option>
+			<option value="1992">1992</option>
+			<option value="1991">1991</option>
+			<option value="1990">1990</option>
+
+		</select>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="form-group">
+                                            <label for="ddStadiu" class="col-form-label">Stadiu</label>
+                                            <div>
+                                                
+                                                <select name="ctl00$B_Center$Lista$ddStadiu" id="ctl00_B_Center_Lista_ddStadiu" class="form-control">
+			<option value=""></option>
+			<option value="1">&#238;nregistrate la Biroul permanent</option>
+			<option value="2">&#238;n lucru, la comisii</option>
+			<option value="3">cu raport finalizat</option>
+			<option value="4">&#238;nscrise pe ordinea de zi</option>
+			<option value="5">&#238;n dezbatere</option>
+			<option value="6">adoptate de Senat</option>
+			<option value="7">trimise la Camer&#227;</option>
+			<option value="8">adoptate de ambele Camere</option>
+			<option value="9">&#238;n mediere</option>
+			<option value="10">anunţate &#238;n plen</option>
+			<option value="11">aflate la promulgare</option>
+			<option value="12">&#238;n reexaminare</option>
+			<option value="13">promulgate</option>
+			<option value="14">publicate</option>
+			<option value="15">&#238;nregistrate la Senat pt. informare</option>
+			<option value="16">arhivate</option>
+			<option value="17">respinse</option>
+			<option value="18">Guvernul şi-a angajat răspunderea &#238;n Parlament</option>
+
+		</select>
+                                            </div>
+                                        </div>
+
+
+                                        <div class="form-title">Tip inițiativă legislativă</div>
+
+                                        <div class="form-group">
+                                            <label for="ddTipInitiativa" class="col-form-label">Tip</label>
+                                            <div>
+                                                <select name="ctl00$B_Center$Lista$ddTipInitiativa" id="ctl00_B_Center_Lista_ddTipInitiativa" class="form-control">
+			<option selected="selected" value="">Indiferent</option>
+			<option value="1">Proiect de lege</option>
+			<option value="2">Propunere legislativă</option>
+
+		</select>
+                                            </div>
+                                        </div>
+
+                                        <label class="control control--checkbox">
+                                            <input id="ctl00_B_Center_Lista_chkUrg" type="checkbox" name="ctl00$B_Center$Lista$chkUrg" /><label for="ctl00_B_Center_Lista_chkUrg">În procedură de urgență</label>
+                                            <div class="control__indicator"></div>
+                                        </label>
+                                    </div>
+
+                                    <div class="col-md-4">
+                                        <div class="form-title">Inițiator</div>
+                                        <div class="form-group">
+                                            <label for="ddIni" class="col-form-label">Inițiator</label>
+                                            <div>
+                                                <select name="ctl00$B_Center$Lista$ddIni" id="ctl00_B_Center_Lista_ddIni" class="form-control">
+			<option selected="selected" value="">Indiferent</option>
+			<option value="Guvernul">Guvernul</option>
+			<option value="Cetăţeni cu drept de vot">Cetățeni</option>
+			<option value="Deputați">Deputați</option>
+			<option value="Senatori">Senatori</option>
+			<option value="Senatori și Deputați">Senatori și Deputați</option>
+			<option value="0">Senatori sau Deputați</option>
+
+		</select>
+                                            </div>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="txtIns" class="col-form-label">Nume inițiator</label>
+                                            <div>
+                                                <input name="ctl00$B_Center$Lista$txtIns" type="text" id="ctl00_B_Center_Lista_txtIns" class="form-control" />
+                                            </div>
+                                        </div>
+
+                                        <div class="form-title">Prima Cameră</div>
+                                        <div class="form-group">
+                                            <label for="ddPri" class="col-form-label">Prima Cameră</label>
+                                            <div>
+                                                <select name="ctl00$B_Center$Lista$ddPri" id="ctl00_B_Center_Lista_ddPri" class="form-control">
+			<option selected="selected" value="">Indiferent</option>
+			<option value="1">Senatul Rom&#226;niei</option>
+			<option value="2">Camera Deputaților</option>
+			<option value="3">Ședință comună</option>
+
+		</select>
+                                            </div>
+                                        </div>
+
+                                        <div class="form-check">
+                                            <label class="control control--checkbox">
+                                                <input id="ctl00_B_Center_Lista_chkOpinii" type="checkbox" name="ctl00$B_Center$Lista$chkOpinii" /><label for="ctl00_B_Center_Lista_chkOpinii">Sunt opinii exprimate</label>
+                                                <div class="control__indicator"></div>
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <label class="control control--checkbox">
+                                                <input id="ctl00_B_Center_Lista_chkFaraPaginare" type="checkbox" name="ctl00$B_Center$Lista$chkFaraPaginare" /><label for="ctl00_B_Center_Lista_chkFaraPaginare">Fără paginare</label>
+                                                <div class="control__indicator"></div>
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-md-4">
+                                        <div class="form-title">Cuvinte în titlu</div>
+                                        <div class="form-group">
+                                            <label for="cuvinte" class="col-form-label">Cuvinte</label>
+                                            <div>
+                                                <input name="ctl00$B_Center$Lista$txtTitlu" type="text" id="ctl00_B_Center_Lista_txtTitlu" class="form-control" />
+                                                <small class="form-text text-muted">Wildcard symbol: %</small>
+                                            </div>
+                                        </div>
+
+                                        <div class="form-title">Pentru aprobarea:</div>
+                                        <div class="form-group">
+                                            <label for="txtNri" class="col-form-label">Număr</label>
+                                            <div class="lista-legis-box-input-flex">
+                                                <div style="width: 100%;">
+                                                    <input name="ctl00$B_Center$Lista$txtOrgn" type="text" id="ctl00_B_Center_Lista_txtOrgn" class="form-control" />
+                                                </div>
+                                                <div style="width: 100%;">
+                                                    <select name="ctl00$B_Center$Lista$ddAni2" id="ctl00_B_Center_Lista_ddAni2" class="form-control">
+			<option selected="selected" value="">din anul</option>
+			<option value="2026">2026</option>
+			<option value="2025">2025</option>
+			<option value="2024">2024</option>
+			<option value="2023">2023</option>
+			<option value="2022">2022</option>
+			<option value="2021">2021</option>
+			<option value="2020">2020</option>
+			<option value="2019">2019</option>
+			<option value="2018">2018</option>
+			<option value="2017">2017</option>
+			<option value="2016">2016</option>
+			<option value="2015">2015</option>
+			<option value="2014">2014</option>
+			<option value="2013">2013</option>
+			<option value="2012">2012</option>
+			<option value="2011">2011</option>
+			<option value="2010">2010</option>
+			<option value="2009">2009</option>
+			<option value="2008">2008</option>
+			<option value="2007">2007</option>
+			<option value="2006">2006</option>
+			<option value="2005">2005</option>
+			<option value="2004">2004</option>
+			<option value="2003">2003</option>
+			<option value="2002">2002</option>
+			<option value="2001">2001</option>
+			<option value="2000">2000</option>
+			<option value="1999">1999</option>
+			<option value="1998">1998</option>
+			<option value="1997">1997</option>
+			<option value="1996">1996</option>
+			<option value="1995">1995</option>
+			<option value="1994">1994</option>
+			<option value="1993">1993</option>
+			<option value="1992">1992</option>
+			<option value="1991">1991</option>
+			<option value="1990">1990</option>
+
+		</select>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="ddAprobare" class="col-form-label">Pentru aprobarea:</label>
+                                            <div>
+                                                <select name="ctl00$B_Center$Lista$ddAprobare" id="ctl00_B_Center_Lista_ddAprobare" class="form-control">
+			<option selected="selected" value="">Indiferent</option>
+			<option value="2">Ordonanței Guvernului</option>
+			<option value="3">Ordonanței de Urgență a Guvernului</option>
+
+		</select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="spacer-30"></div>
+
+                                <div class="lista-legis-box-buttons-wrapper">
+                                    <a onclick="window.location.href = &#39;#ListaDocumente&#39;;" id="ctl00_B_Center_Lista_btnCauta2" class="search-yellor-btn btn k" href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$btnCauta2&#39;,&#39;&#39;)">Caută</a>
+                                    <a id="ctl00_B_Center_Lista_btnReset2" class="discard-selection btn k" href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$btnReset2&#39;,&#39;&#39;)">Anulează selecțiile</a>
+                                </div>
+                            
+	</div>
+                        </div>
+                    
+                    <br />
+                    <h4>Rezultate Cautare</h4>
+                        
+                    <div>
+		<table cellspacing="0" rules="all" border="1" id="ctl00_B_Center_Lista_grdLista" width="100%">
+			<tr>
+				<th scope="col" nowrap="nowrap"><a href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista&#39;,&#39;Sort$Pos&#39;)">Nr.</a></th><th scope="col"><a href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista&#39;,&#39;Sort$Numar&#39;)">Numar</a></th><th scope="col"><a href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista&#39;,&#39;Sort$denumire&#39;)">Titlu</a></th><th scope="col"><a href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista&#39;,&#39;Sort$StadiuExtins&#39;)">Stadiu</a></th>
+			</tr><tr>
+				<td>1</td><td align="center" width="100">
+                                    <a id="ctl00_B_Center_Lista_grdLista_ctl02_LinkButton1" href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista$ctl02$LinkButton1&#39;,&#39;&#39;)"><font size="3">B738/2026</font></a>
+                                </td><td>
+                                    <div class="lista-legis-table-title-container">
+                                        <p style="font-size: 16px;"><b>
+                                            Propunere legislativă pentru modificarea și completarea Ordonanței de urgență a Guvernului nr.111/2010 privind concediul și indemnizația lunară pentru creșterea copiilor</b></p>
+                                        <div class="lista-legis-table-initiatori-container">
+                                            <div>
+                                                <p>Inițiatori:</p>
+                                            </div>
+                                            <div style="width: 100%; height: 100px; overflow: auto;">
+                                                Barcari Dorina  - senator AUR; Chelaru Mircia  - senator AUR; Chertif Costache  - senator AUR; Constantinescu Rodica  - senator AUR; Geamănu Ștefan  - senator AUR; Gheorghe Daniel-Paul-Romeo  - senator AUR; Humelnicu Marius  - senator PSD; Iacob Constantin-Ciprian  - senator AUR; Lavric Sorin  - senator AUR; Negru Corneliu  - senator AUR; Onea Olga  - senator AUR; Parasca Teofil  - senator AUR; Păucean-Fernandes Luminița  - senator AUR; Peiu Petrișor-Gabriel  - senator AUR; Petre George-Cezar  - senator AUR; Roman Marius-Valentin  - senator AUR; Sandu Mircea-Ionuț  - senator AUR; Silegeanu Cătălin  - senator AUR; Şipoș Eugen-Cristian  - senator AUR; Spau Dumitru  - senator AUR; Stelea Niculina  - senator AUR; Stoica Ciprian-Titi  - senator AUR; Ţepeluş Laurenţiu-Cristinel  - senator PSD; Vântu Cristian  - senator AUR; Vasile Marian  - senator AUR; Avrămescu Ştefăniţă-Alin  - deputat AUR; Badea Nelu-Valentin  - deputat AUR; Badiu Georgel  - deputat AUR; Barstan Tiberiu-Claudiu  - deputat AUR; Biro Daniel-Răzvan  - deputat AUR; Bordian Alexandru  - deputat AUR; Boşutar Tiberiu-Nicolae  - deputat AUR; Budăi Marius-Constantin  - deputat PSD; Ciornei Daniel-Cătălin  - deputat AUR; Cîrligeanu Ariadna-Elena  - deputat AUR; Ciunt Ionel  - deputat PSD; Corendea Cosmin-Ioan  - deputat AUR; Drăgoescu Cezar-Mihail  - deputat USR; Florea Gabriel-Florinel  - deputat AUR; Gherasim Laura  - deputat AUR; Ghigiu Alexandru-Mihai  - deputat PSD; Govor Mircea-Vasile  - deputat PSD; Gurlui Silviu-Octavian  - deputat AUR; Guşă Andrei-Cosmin  - deputat AUR; Hristu Cosmin  - deputat AUR; Iosub Cosmin-Teodor  - deputat AUR; Matieş Călin-Gheorghe  - deputat AUR; Miclău Samuel-Virgil  - deputat AUR; Mîndrescu Nicolae  - deputat AUR; Mitrea Dumitrina  - deputat AUR; Muncaciu Sorin-Titus  - deputat AUR; Munteanu Valeriu  - deputat AUR; Muşat Doru-Lucian  - deputat AUR; Neamţu George-Mihail  - deputat AUR; Negoescu Mihai-Bogdan  - deputat AUR; Negrea Petru-Gabriel  - deputat AUR; Oancea Silviu-Florin  - deputat AUR; Pascariu Mihai-Cosmin  - deputat AUR; Păunescu Silviu-Titus  - deputat AUR; Popa Maricel  - deputat PSD; Popescu Antonio-Gabi  - deputat AUR; Priescu Ionelia-Florenţa  - deputat AUR; Pușcașu Petre  - deputat AUR; Puşcaşu Lucian-Florin  - deputat AUR; Radu Fabian-Cristian  - deputat AUR; Simion George-Nicolae  - deputat AUR; Tanasă Dan  - deputat AUR; Tilea Dumitru  - deputat AUR; Velcescu Florin-Bogdan  - deputat AUR
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td><td width="100">
+                                     înregistrat la Senat pt. dezbatere
+                                </td>
+			</tr><tr bgcolor="#DFDFDF">
+				<td>2</td><td align="center" width="100">
+                                    <a id="ctl00_B_Center_Lista_grdLista_ctl03_LinkButton1" href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista$ctl03$LinkButton1&#39;,&#39;&#39;)"><font size="3">B737/2026</font></a>
+                                </td><td>
+                                    <div class="lista-legis-table-title-container">
+                                        <p style="font-size: 16px;"><b>
+                                            Propunere legislativă pentru modificarea și completarea articolului 245 din Legea nr.169/2026 privind Codul amenajării teritoriului, urbanismului și construcțiilor</b></p>
+                                        <div class="lista-legis-table-initiatori-container">
+                                            <div>
+                                                <p>Inițiatori:</p>
+                                            </div>
+                                            <div style="width: 100%; height: 100px; overflow: auto;">
+                                                Burduja Sebastian-Ioan  - deputat PNL; Roman Florin-Claudiu  - deputat PNL
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td><td width="100">
+                                     înregistrat la Senat pt. dezbatere
+                                </td>
+			</tr><tr>
+				<td>3</td><td align="center" width="100">
+                                    <a id="ctl00_B_Center_Lista_grdLista_ctl04_LinkButton1" href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista$ctl04$LinkButton1&#39;,&#39;&#39;)"><font size="3">B736/2026</font></a>
+                                </td><td>
+                                    <div class="lista-legis-table-title-container">
+                                        <p style="font-size: 16px;"><b>
+                                            Propunere legislativă pentru completarea Legii nr.217/2003 pentru prevenirea și combaterea violenței domestice</b></p>
+                                        <div class="lista-legis-table-initiatori-container">
+                                            <div>
+                                                <p>Inițiatori:</p>
+                                            </div>
+                                            <div style="width: 100%; height: 100px; overflow: auto;">
+                                                Anghel Răzvan-Paul  - senator USR; Bochileanu George-Cătălin  - senator USR; Bodea Marius  - senator USR; Cernic Sebastian  - senator USR; Cibu Deaconu Ruxandra  - senator USR; Negoi Eugen-Remus  - senator USR; Pălărie Ştefan  - senator USR; Păun Ana-Cynthia-Ioana  - senator USR; Rus Vasile-Ciprian  - senator USR; Şipoș Sorin-Gheorghe  - senator USR; Spătaru Elena-Simona  - senator USR; Stoiciu Victoria  - senator Neafiliat; Buzoianu Diana-Anda  - deputat USR; Coliban Allen  - deputat USR; Csép Éva-Andrea  - deputat UDMR; Gorghiu Alina-Ştefania  - deputat Neafiliat; Mihalcea Silvia-Claudia  - deputat PSD; Ungureanu Emanuel-Dumitru  - deputat USR
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td><td width="100">
+                                     înregistrat la Senat pt. dezbatere
+                                </td>
+			</tr><tr bgcolor="#DFDFDF">
+				<td>4</td><td align="center" width="100">
+                                    <a id="ctl00_B_Center_Lista_grdLista_ctl05_LinkButton1" href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista$ctl05$LinkButton1&#39;,&#39;&#39;)"><font size="3">B735/2026</font></a>
+                                </td><td>
+                                    <div class="lista-legis-table-title-container">
+                                        <p style="font-size: 16px;"><b>
+                                            Propunere legislativă pentru completarea unor acte normative în vederea coordonării integrate a datelor şi intervenţiilor destinate copiilor şi elevilor cu cerinţe educaţionale speciale şi/sau cu dizabilităţi</b></p>
+                                        <div class="lista-legis-table-initiatori-container">
+                                            <div>
+                                                <p>Inițiatori:</p>
+                                            </div>
+                                            <div style="width: 100%; height: 100px; overflow: auto;">
+                                                Anghel Răzvan-Paul  - senator USR; Bodea Marius  - senator USR; Cernic Sebastian  - senator USR; Cibu Deaconu Ruxandra  - senator USR; Mîndru Cătălin-Emil  - senator USR; Oprinoiu Aurel  - senator USR; Pălărie Ştefan  - senator USR; Păun Ana-Cynthia-Ioana  - senator USR; Rus Vasile-Ciprian  - senator USR; Ştefănache Gheorghe  - senator PNL
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td><td width="100">
+                                     înregistrat la Senat pt. informare
+                                </td>
+			</tr><tr>
+				<td>5</td><td align="center" width="100">
+                                    <a id="ctl00_B_Center_Lista_grdLista_ctl06_LinkButton1" href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista$ctl06$LinkButton1&#39;,&#39;&#39;)"><font size="3">B734/2026</font></a>
+                                </td><td>
+                                    <div class="lista-legis-table-title-container">
+                                        <p style="font-size: 16px;"><b>
+                                            Propunere legislativă pentru completarea Legii nr.248/2005 privind regimul liberei circulații a cetățenilor români în străinătate</b></p>
+                                        <div class="lista-legis-table-initiatori-container">
+                                            <div>
+                                                <p>Inițiatori:</p>
+                                            </div>
+                                            <div style="width: 100%; height: 100px; overflow: auto;">
+                                                Anisie Monica-Cristina  - senator Neafiliat; Bică Andra  - senator PSD; Cîmpeanu Sorin-Mihai  - senator Neafiliat; Mihai Daniela  - senator PSD; Niculescu-Ţâgârlaş Cristian-Augustin  - senator PNL; Păucean-Fernandes Luminița  - senator AUR; Păun Ana-Cynthia-Ioana  - senator USR; Stoiciu Victoria  - senator Neafiliat; Adomnicăi Mirela-Elena  - deputat PSD; Bruynseels Ramona-Ioana  - deputat AUR; Chilat Crina-Fiorela  - deputat PSD; Ciocan Doiniţa  - deputat PSD; Csép Éva-Andrea  - deputat UDMR; Gorghiu Alina-Ştefania  - deputat Neafiliat; Hangan Pollyanna-Hanellore  - deputat USR; Matei Aneta  - deputat Neafiliat; Mihalcea Silvia-Claudia  - deputat PSD; Sandu Viorica  - deputat PSD; Teslariu Andrei-Ionuţ  - deputat Neafiliat; Vadim-Tudor Lidia  - deputat AUR
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td><td width="100">
+                                     înregistrat la Senat pt. dezbatere
+                                </td>
+			</tr><tr bgcolor="#DFDFDF">
+				<td>6</td><td align="center" width="100">
+                                    <a id="ctl00_B_Center_Lista_grdLista_ctl07_LinkButton1" href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista$ctl07$LinkButton1&#39;,&#39;&#39;)"><font size="3">B733/2026</font></a>
+                                </td><td>
+                                    <div class="lista-legis-table-title-container">
+                                        <p style="font-size: 16px;"><b>
+                                            Propunere legislativă pentru modificarea și completarea Legii nr.53/2003 - Codul muncii</b></p>
+                                        <div class="lista-legis-table-initiatori-container">
+                                            <div>
+                                                <p>Inițiatori:</p>
+                                            </div>
+                                            <div style="width: 100%; height: 100px; overflow: auto;">
+                                                Vedinaş Verginia  - deputat SOS
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td><td width="100">
+                                     înregistrat la Senat pt. dezbatere
+                                </td>
+			</tr><tr>
+				<td>7</td><td align="center" width="100">
+                                    <a id="ctl00_B_Center_Lista_grdLista_ctl08_LinkButton1" href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista$ctl08$LinkButton1&#39;,&#39;&#39;)"><font size="3">B732/2026</font></a>
+                                </td><td>
+                                    <div class="lista-legis-table-title-container">
+                                        <p style="font-size: 16px;"><b>
+                                            Propunere legislativă privind înregistrarea administrativă și circulația trotinetelor electrice</b></p>
+                                        <div class="lista-legis-table-initiatori-container">
+                                            <div>
+                                                <p>Inițiatori:</p>
+                                            </div>
+                                            <div style="width: 100%; height: 100px; overflow: auto;">
+                                                Vedinaş Verginia  - deputat SOS
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td><td width="100">
+                                     înregistrat la Senat pt. dezbatere
+                                </td>
+			</tr><tr bgcolor="#DFDFDF">
+				<td>8</td><td align="center" width="100">
+                                    <a id="ctl00_B_Center_Lista_grdLista_ctl09_LinkButton1" href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista$ctl09$LinkButton1&#39;,&#39;&#39;)"><font size="3">B731/2026</font></a>
+                                </td><td>
+                                    <div class="lista-legis-table-title-container">
+                                        <p style="font-size: 16px;"><b>
+                                            Propunere legislativă pentru modificarea și completarea unor acte normative privind participarea la competiția electorală generală, reprezentarea specială a minorităților naționale și repartizarea integrală și verificabilă a mandatelor parlamentare</b></p>
+                                        <div class="lista-legis-table-initiatori-container">
+                                            <div>
+                                                <p>Inițiatori:</p>
+                                            </div>
+                                            <div style="width: 100%; height: 100px; overflow: auto;">
+                                                Vedinaş Verginia  - deputat SOS
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td><td width="100">
+                                     înregistrat la Senat pt. dezbatere
+                                </td>
+			</tr><tr>
+				<td>9</td><td align="center" width="100">
+                                    <a id="ctl00_B_Center_Lista_grdLista_ctl10_LinkButton1" href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista$ctl10$LinkButton1&#39;,&#39;&#39;)"><font size="3">B730/2026</font></a>
+                                </td><td>
+                                    <div class="lista-legis-table-title-container">
+                                        <p style="font-size: 16px;"><b>
+                                            Propunere legislativă pentru modificarea şi completarea Legii nr.196/2018 privind înfiinţarea, organizarea şi funcţionarea asociaţiilor de proprietari şi administrarea condominiilor</b></p>
+                                        <div class="lista-legis-table-initiatori-container">
+                                            <div>
+                                                <p>Inițiatori:</p>
+                                            </div>
+                                            <div style="width: 100%; height: 100px; overflow: auto;">
+                                                Anghel Răzvan-Paul  - senator USR; Cernic Sebastian  - senator USR; Dobra Elena-Adelina  - senator USR; Mîndru Cătălin-Emil  - senator USR; Păun Ana-Cynthia-Ioana  - senator USR; Rus Vasile-Ciprian  - senator USR; Atanasiu Corina  - deputat USR; Badea Mihai-Alexandru  - deputat USR; Blaga Daniel-Codruţ  - deputat USR; Botez Mihai-Cătălin  - deputat USR; Bulearcă Marius-Felix  - deputat USR; Cadar Răzvan-Olimpiu  - deputat PNL; Chilat Crina-Fiorela  - deputat PSD; Ciocan Doiniţa  - deputat PSD; Coliban Allen  - deputat USR; Csép Éva-Andrea  - deputat UDMR; Dimitriu Alexandru-Paul  - deputat USR; Echert Adrian  - deputat USR; Gheorghiu Andrei-Florin  - deputat USR; Ion Stelian-Cristian  - deputat USR; Kántor Boglárka  - deputat UDMR; Ladányi László-Zsolt  - deputat UDMR; Lăpuşan Remus-Gabriel  - deputat PSD; Marussi George-Nicolae  - deputat USR; Moș Patricia Simina Arina  - deputat PNL; Murariu Oana  - deputat USR; Năcuţă Sorin  - deputat PNL; Paraschivescu Ovidiu-Romulus  - deputat USR; Pistru-Popa Simona-Geanina  - deputat PNL; Rigman Ciprian-Doru  - deputat USR; Rodeanu Bogdan-Ionel  - deputat USR; Şerban George Cătălin  - deputat PNL; Stoica Alin-Bogdan  - deputat USR; Ţoiu Oana-Silvia  - deputat USR; Ungureanu Emanuel-Dumitru  - deputat USR; Zahoranszki Brigitta-Eva  - deputat UDMR
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td><td width="100">
+                                     înregistrat la Senat pt. dezbatere
+                                </td>
+			</tr><tr bgcolor="#DFDFDF">
+				<td>10</td><td align="center" width="100">
+                                    <a id="ctl00_B_Center_Lista_grdLista_ctl11_LinkButton1" href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista$ctl11$LinkButton1&#39;,&#39;&#39;)"><font size="3">B729/2026</font></a>
+                                </td><td>
+                                    <div class="lista-legis-table-title-container">
+                                        <p style="font-size: 16px;"><b>
+                                            Propunere legislativă pentru completarea art.217 din Legea nr.98/2016 privind achiziţiile publice</b></p>
+                                        <div class="lista-legis-table-initiatori-container">
+                                            <div>
+                                                <p>Inițiatori:</p>
+                                            </div>
+                                            <div style="width: 100%; height: 100px; overflow: auto;">
+                                                Atanasiu Corina  - deputat USR; Blaga Daniel-Codruţ  - deputat USR; Botez Mihai-Cătălin  - deputat USR; Bulai Iulian  - deputat USR; Ion Stelian-Cristian  - deputat USR; Lazăr Teodor  - deputat USR; Marussi George-Nicolae  - deputat USR; Mihaiu Radu-Nicolae  - deputat USR; Paraschivescu Ovidiu-Romulus  - deputat USR; Plujar Andrei George  - deputat USR; Prună Cristina-Mădălina  - deputat USR; Rigman Ciprian-Doru  - deputat USR; Şendroiu Vlad-Ioan  - deputat USR; Tanasă Ştefan  - deputat USR; Ungureanu Emanuel-Dumitru  - deputat USR; Văduva Dumitru  - deputat USR
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td><td width="100">
+                                     înregistrat la Senat pt. dezbatere
+                                </td>
+			</tr><tr>
+				<td colspan="4"><table>
+					<tr>
+						<td><span>1</span></td><td><a href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista&#39;,&#39;Page$2&#39;)">2</a></td><td><a href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista&#39;,&#39;Page$3&#39;)">3</a></td><td><a href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista&#39;,&#39;Page$4&#39;)">4</a></td><td><a href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista&#39;,&#39;Page$5&#39;)">5</a></td><td><a href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista&#39;,&#39;Page$6&#39;)">6</a></td><td><a href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista&#39;,&#39;Page$7&#39;)">7</a></td><td><a href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista&#39;,&#39;Page$8&#39;)">8</a></td><td><a href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista&#39;,&#39;Page$9&#39;)">9</a></td><td><a href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista&#39;,&#39;Page$10&#39;)">10</a></td><td><a href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista&#39;,&#39;Page$11&#39;)">...</a></td><td><a href="javascript:__doPostBack(&#39;ctl00$B_Center$Lista$grdLista&#39;,&#39;Page$Last&#39;)">&gt;&gt;</a></td>
+					</tr>
+				</table></td>
+			</tr>
+		</table>
+	</div>
+                </div>
+
+                <div id="buzz" role="tabpanel" class="tab-pane fade">
+                    <div class="lista-legis-panel-2">
+                        <a href="javascript:PrintPanel()" class="k">
+                            <img alt="Print" title="Print" src="/Images/print.gif" border="0" /></a>
+                        <div id="ctl00_B_Center_Lista_pnlContents" class="not_k">
+                            
+                            <br />
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <span id="ctl00_B_Center_Lista_lbMesaj"></span>
+    
+</div>
+
+
+        </div>
+    </div>
+
+    <script defer type="text/javascript" src="/js/jquery.dataTables.min.js"></script>
+    <script defer type="text/javascript" src="/js/dataTables.responsive.min.js"></script>
+    <script type="text/javascript">
+
+        $(function () {
+            $(document).ready(function () {
+                $('table.display').DataTable({
+                    responsive: true,
+                    paginate: false,
+                    searching: false,
+                    ordering: false,
+                    select: true,
+                    info: false
+                });
+            });
+
+        });
+    </script>
+
+
+        
+        
+        </main>
+
+        <div class="footer new-footer k">
+            <section class="poca-section container">
+                <div class="poca-container">
+                    <img src="/img/poca-logo.webp" alt="Sigla POCA - Programul Operațional Capacitate Administrativă" width="160" height="50" style="width: 160px; height: 50px;" />
+                    <p>Proiect cofinanţat din Fondul Social European prin Programul Operaţional Capacitate Administrativă 2014-2020</p>
+                </div>
+            </section>
+            <div class="footer-contact-container">
+                <div class="container">
+                    <h4 class="contact-title">Contact</h4>
+                    <p class="contact-subtitle">Parlamentul României SENAT</p>
+                    <div class="contact-details-wrapper">
+                        <div class="contact-address">
+                            <h6>Adresă poştală</h6>
+                            <p>Calea 13 Septembrie nr. 1-3, sector 5,</p>
+                            <p>Bucuresti, cod poștal: 050711</p>
+                            <p class="contact-small-title">Centrala:</p>
+                            <a href="tel:+40 21 414 1111">+40 21 414 1111</a>
+                            <a href="tel:+40 21 316 0300">+40 21 316 0300</a>
+                        </div>
+                        <div class="contact-pr-office">
+                            <h6>Biroul relaţii publice</h6>
+                            <p class="pr-office-subtitle">(responsabil cu aplicarea Legii nr. 544/2001)</p>
+                            <p class="contact-small-title">Telefon:</p>
+                            <a href="tel:+40 21 414 27 09">021 414 27 09</a>
+                            <a href="tel:+40 21 414 29 83">021 414 29 83</a>
+                            <a href="tel:+40 21 315 89 42">Fax: 021 315 89 42</a>
+                            <p class="contact-small-title">E-mail:</p>
+                            <a class="contact-email" href="mailto:infopub@senat.ro">infopub@senat.ro</a>
+                        </div>
+                        <div class="contact-press">
+                            <h6>Direcția presă comunicare și imagine</h6>
+                            <p class="contact-small-title">Telefon:</p>
+                            <a href="tel:+40 21 414 27 13">021 414 27 13</a>
+                            <a href="tel:+40 21 315 60 03">Fax: 021 315 60 03</a>
+                            <p class="contact-small-title">E-mail:</p>
+                            <a class="contact-email" href="mailto:presa@senat.ro">presa@senat.ro</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="content-wrap footer-links-wrapper">
+                <div class="container">
+
+                    <div class="row">
+                        <div class="col-sm-12 col-md-12 col-lg-2 logo-footer-responsive">
+                            <div class="footer-item logo-footer">
+                                <a href="/">
+                                    <img src="/img/LogoSenat.webp" alt="Sigla Senatul României" class="logo-bottom" width="90" height="106" style="width: 90px; height: 106px;"></a>
+                            </div>
+                        </div>
+                        
+                        
+                                <div class="col-sm-12 col-md-4 col-lg-3">
+                                    <div class="footer-item">
+                                        <div class="footer-title">
+                                            Relaţii cu mass-media
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-sm-12 col-md-12">
+                                                <ul class="list">
+                                                    <input type="hidden" name="ctl00$Repeater1$ctl00$hMeniu1" id="ctl00_Repeater1_ctl00_hMeniu1" value="9aeb87c4-bc83-4f5b-90d4-477b0f56f372" />
+                                                    
+                                                    
+                                                            
+                                                                <li>
+                                                                    <a href='/default.aspx?Sel=fe00b0fa-b847-4bb6-afda-031d7e348e3a' title='' target="_blank" rel='noreferrer'>
+                                                                        Acreditare jurnalişti
+                                                                    </a>
+                                                                </li>
+                                                            
+                                                            
+
+                                                        
+                                                            
+                                                                <li>
+                                                                    <a href='/default.aspx?Sel=3f1a74c0-3144-45d3-950c-86975a07820d' title='' target="_blank" rel='noreferrer'>
+                                                                        Comunicate de presă
+                                                                    </a>
+                                                                </li>
+                                                            
+                                                            
+
+                                                        
+                                                            
+                                                                <li>
+                                                                    <a href='/default.aspx?Sel=f0340967-2376-4ca6-91af-7ddcccda3836' title='' target="_blank" rel='noreferrer'>
+                                                                        Galerie foto
+                                                                    </a>
+                                                                </li>
+                                                            
+                                                            
+
+                                                        
+                                                            
+                                                            
+                                                                <div class="footer-item">
+                                                                    <div class="footer-title">
+                                                                        Publicații
+                                                                    </div>
+                                                                    <div class="row">
+                                                                        <div class="col-sm-12 col-md-12">
+                                                                            <ul class="list">
+                                                                                <input type="hidden" name="ctl00$Repeater1$ctl00$Repeater2$ctl03$hMeniu2" id="ctl00_Repeater1_ctl00_Repeater2_ctl03_hMeniu2" value="a59e49b7-6210-421c-806d-f5b62374c489" />
+                                                                                        <li>
+                                                                                            <a href='/default.aspx?Sel=caee84d6-fe6f-4f72-b9c2-59fa9740a32a' title='' target="_blank" rel='noreferrer'>
+                                                                                                InfoSenat
+                                                                                            </a>
+                                                                                        </li>
+                                                                                    
+                                                                                        <li>
+                                                                                            <a href='/default.aspx?Sel=947979f9-3b26-4123-9f01-877efaa62e8b' title='' target="_blank" rel='noreferrer'>
+                                                                                                Buletin informativ GRUI
+                                                                                            </a>
+                                                                                        </li>
+                                                                                    
+                                                                                        <li>
+                                                                                            <a href='/default.aspx?Sel=967a22b5-b503-49aa-a425-d9fe58d950d7' title='' target="_blank" rel='noreferrer'>
+                                                                                                Buletin Informativ al Serviciului pentru Afaceri Europene
+                                                                                            </a>
+                                                                                        </li>
+                                                                                    
+                                                                            </ul>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            
+
+                                                        
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            
+                                <div class="col-sm-12 col-md-4 col-lg-3">
+                                    <div class="footer-item">
+                                        <div class="footer-title">
+                                            Relaţii publice
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-sm-12 col-md-12">
+                                                <ul class="list">
+                                                    <input type="hidden" name="ctl00$Repeater1$ctl01$hMeniu1" id="ctl00_Repeater1_ctl01_hMeniu1" value="1904c21e-d0c8-4c0e-a44b-3f24271d93fd" />
+                                                    
+                                                    
+                                                            
+                                                                <li>
+                                                                    <a href='/default.aspx?Sel=88e06044-6f4c-4f4e-a44f-bdf062a44c05' title='' target="_blank" rel='noreferrer'>
+                                                                        Petiţii
+                                                                    </a>
+                                                                </li>
+                                                            
+                                                            
+
+                                                        
+                                                            
+                                                                <li>
+                                                                    <a href='/default.aspx?Sel=2b3b25e8-c07d-49ec-a24e-a4868bdebb2a' title='' target="_blank" rel='noreferrer'>
+                                                                        Acces la informaţii publice
+                                                                    </a>
+                                                                </li>
+                                                            
+                                                            
+
+                                                        
+                                                            
+                                                                <li>
+                                                                    <a href='/default.aspx?Sel=e68ae555-1686-49bd-89c2-61a54614ee6c' title='' target="_blank" rel='noreferrer'>
+                                                                        Legea privind liberul acces la informaţiile de interes public
+                                                                    </a>
+                                                                </li>
+                                                            
+                                                            
+
+                                                        
+                                                            
+                                                                <li>
+                                                                    <a href='/default.aspx?Sel=85214b5c-ba8b-4ea2-9b8b-be39f3303a64' title='' target="_blank" rel='noreferrer'>
+                                                                        Asistare la lucrări
+                                                                    </a>
+                                                                </li>
+                                                            
+                                                            
+
+                                                        
+                                                            
+                                                                <li>
+                                                                    <a href='/default.aspx?Sel=bf708b9c-feb6-4260-aa68-254fbf1c4aca' title='' target="_blank" rel='noreferrer'>
+                                                                        Rapoarte de activitate
+                                                                    </a>
+                                                                </li>
+                                                            
+                                                            
+
+                                                        
+                                                            
+                                                                <li>
+                                                                    <a href='/default.aspx?Sel=5a50430e-70e2-481b-8c91-5002f38494c3' title='' target="_blank" rel='noreferrer'>
+                                                                        Prelucrarea datelor cu caracter personal
+                                                                    </a>
+                                                                </li>
+                                                            
+                                                            
+
+                                                        
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            
+                                <div class="col-sm-12 col-md-4 col-lg-3">
+                                    <div class="footer-item">
+                                        <div class="footer-title">
+                                            Declaraţii de avere şi interese
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-sm-12 col-md-12">
+                                                <ul class="list">
+                                                    <input type="hidden" name="ctl00$Repeater1$ctl02$hMeniu1" id="ctl00_Repeater1_ctl02_hMeniu1" value="34e1ebe5-52b2-48cb-a49b-50a7db0a7dde" />
+                                                    
+                                                    
+                                                            
+                                                                <li>
+                                                                    <a href='/default.aspx?Sel=6618c55c-32b9-42b9-a7c3-da7cab3ba217' title='' target="_blank" rel='noreferrer'>
+                                                                        ale senatorilor
+                                                                    </a>
+                                                                </li>
+                                                            
+                                                            
+
+                                                        
+                                                            
+                                                                <li>
+                                                                    <a href='/default.aspx?Sel=a2e3d523-3753-478f-abde-33c084317d60' title='' target="_blank" rel='noreferrer'>
+                                                                        ale funcţionarilor publici parlamentari şi ale personalului contractual cu funcţii de conducere
+                                                                    </a>
+                                                                </li>
+                                                            
+                                                            
+
+                                                        
+                                                            
+                                                                <li>
+                                                                    <a href='/default.aspx?Sel=31463a29-d967-4df7-a0d2-cb659c4cf0d6' title='' target="_blank" rel='noreferrer'>
+                                                                        ale personalului prevăzut la art. 5 alin. (2) lit. f) din Legea nr. 176/2010
+                                                                    </a>
+                                                                </li>
+                                                            
+                                                            
+
+                                                        
+                                                            
+                                                                <li>
+                                                                    <a href='/default.aspx?Sel=383cf9c3-ece5-4cf2-b029-8885cfd691ae' title='' target="_blank" rel='noreferrer'>
+                                                                        Bunuri primite cu titlu gratuit
+                                                                    </a>
+                                                                </li>
+                                                            
+                                                            
+
+                                                        
+                                                            
+                                                                <li>
+                                                                    <a href='/default.aspx?Sel=98992a55-5440-442f-9923-ce04e0a509fa' title='' target="_blank" rel='noreferrer'>
+                                                                        Formulare
+                                                                    </a>
+                                                                </li>
+                                                            
+                                                            
+
+                                                        
+                                                            
+                                                            
+                                                                <div class="footer-item">
+                                                                    <div class="footer-title">
+                                                                        Integritate instituţională
+                                                                    </div>
+                                                                    <div class="row">
+                                                                        <div class="col-sm-12 col-md-12">
+                                                                            <ul class="list">
+                                                                                <input type="hidden" name="ctl00$Repeater1$ctl02$Repeater2$ctl05$hMeniu2" id="ctl00_Repeater1_ctl02_Repeater2_ctl05_hMeniu2" value="83271f43-2442-4a1f-a613-b59e2196e307" />
+                                                                                        <li>
+                                                                                            <a href='/default.aspx?Sel=70ffad2a-c6c6-4c92-a19b-aa066512bdd4' title='' target="_blank" rel='noreferrer'>
+                                                                                                Integritate instituţională
+                                                                                            </a>
+                                                                                        </li>
+                                                                                    
+                                                                            </ul>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            
+
+                                                        
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            
+                    </div>
+                </div>
+            </div>
+
+            <div class="fmenu">
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col-sm-10 col-md-10">
+                            <div class="navbar-f navbar-expand">
+                                <div class="collapse navbar-collapse">
+                                    <ul class="list-inline">
+                                        
+                                        
+                                                <li class="list-inline-item">
+                                                    <a id="ctl00_MeniuBottom2_ctl00_meniu2a" href="/default.aspx?Sel=77f96156-927b-4b2c-9ada-c0d7e50d2120">Anunțuri administrative</a>
+                                                </li>
+                                            
+                                                <li class="list-inline-item">
+                                                    <a id="ctl00_MeniuBottom2_ctl01_meniu2a" href="/default.aspx?Sel=adc82ca7-c7d6-4c72-ab79-c902a9c4b09e">Achiziții Publice</a>
+                                                </li>
+                                            
+                                                <li class="list-inline-item">
+                                                    <a id="ctl00_MeniuBottom2_ctl02_meniu2a" href="/default.aspx?Sel=9f735419-3deb-48b2-a659-04ed39b5332a">Anunţuri angajare</a>
+                                                </li>
+                                            
+                                                <li class="list-inline-item">
+                                                    <a id="ctl00_MeniuBottom2_ctl03_meniu2a" href="/default.aspx?Sel=186cc360-ab52-4f65-b5a0-21c0ede8144e">În vizită la Senat</a>
+                                                </li>
+                                            
+                                                <li class="list-inline-item">
+                                                    <a id="ctl00_MeniuBottom2_ctl04_meniu2a" href="/default.aspx?Sel=54ad23ab-e73c-40a4-9072-07b8a454e092">Întrebări frecvente</a>
+                                                </li>
+                                            
+                                                <li class="list-inline-item">
+                                                    <a id="ctl00_MeniuBottom2_ctl05_meniu2a" href="/default.aspx?Sel=f5308303-29f2-4592-ad6d-be274419e934">Legături utile</a>
+                                                </li>
+                                            
+                                                <li class="list-inline-item">
+                                                    <a id="ctl00_MeniuBottom2_ctl06_meniu2a" href="/default.aspx?Sel=398920b9-6662-40cd-8841-3efee0bc62d9">Contact</a>
+                                                </li>
+                                            
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-2 col-md-2">
+                            <div class="login">
+                                
+                                        <a id="ctl00_LoginView2_btnLogin" href="javascript:__doPostBack(&#39;ctl00$LoginView2$btnLogin&#39;,&#39;&#39;)">Login</a>
+                                        
+                                    
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fcopy">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-12 col-md-12">
+                            <p class="ftex">Copyright © <span class="color-primary">Parlamentul României SENAT</span>.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--<script src="https://polyfill.io/v2/polyfill.min.js?features=IntersectionObserver"></script>-->
+
+
+        <a href="#" class="back-to-top new-back-to-top k">
+            <img alt="Go to top" title="Go to top of page" style="border: none;" src="/img/up-arrow.webp" />
+        </a>
+    
+
+<script src="/ScriptResource.axd?d=eE6V8nDbUVn0gtG6hKNX_OIh1of7o-ibhIMeZ83DxNtuaeDvNwDBUjtm_ARrSJ7cmQUcjUJCLLCtqWs7rRFVq6AnXWPQ42mXWYUVxs4-s3JUYTu60&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=mcAASOSteirJeuV-3by3Ucbaw_dF_T3Tw_fnCHWYLaARIxFa8Sn-MxQL3hwE5BRPwVmLQKEZZWN4N_ZjVfsZJxE1UwI1&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=jwf4VSQi7LeShc44FJ-gARAJD6YKAO5sP3uyqSW6i4a3TqjBVDTLNI4NQjU1-1Xu_qMBokPT_XFeCdaBtwikmUVlyWf55B1gcRXjv8eACNQDTPBJ0&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=nai7mGcYyE2dix_TwveLDUTiU6B2dcfI4oFNqwcTQxDFTHM87WpPTK0WoPvDbXC68vYufpZiDfJUO-nS086ChYPMjWjCqx9RfCpNFqrzOfTEO1av0&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=yDT7ulzE00Yqzs5zd38bJ34FqIJweuAgBDcI6E1bb6-JyA3dRS9_528_lZEShJ8mduG9XbfKyegDaxKrmgk-Ew1qwxFkhnmCwFVGeiu7eQKzJVuw0&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=HEFpVKbnoeQjkjHkFKu3MMW9E4qIiWRS7hjmNTg5MvwJ7GiRk3-aBgoU-qWmQq7okxTaEcqmCu1o9tdUrlI8AifZPns-xKLs6JAfrVXyK8LOVg680&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=5ib3lCcyinHeLQmkwMF7Et1p8nx7RNw8eeKBBe9XTMe3MC_lTW7_aS2DRZtHoin9jiSGYpVefctz4OEyxsA_Y3jeov074ORdTTIUZCtp_YA1bof30&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=iON9Jxe8QCRam1nkdNLgkTOp6TLBndq8gQQJCZ6XYLFo5UJwtwo4Onw5SkETOx7pcS2L4Dbef3zQgoHSI8IwOP_TND8KvQtgwJ9mSCj_W5oZOPew0&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=xGmPTKfsNy0_1Sr5I58kO99n9YVpouoBtjF1H6Sa9dgKTcn1B8aQvB_Ygs18siu9g7hD25NB8lExAAycCPeWfzTVw-YiMYw2zJi7M-zdmzZlOjdP0&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=LQ1q2RBSthBAZhliMjtG_4-0-dT6G6BhkbMJygLBjRk6ZY85vZKM5lUVu9ZhU_kwXzR_bOloHAooyItwJZAq0-FIFo2OwvRZYcSlWmAuVOQNhQ2i0&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=VOYD8Xe7kQA0lniBYXVpAk2voNXSoY-u_UjL1Vy2wY1nf3Z99x9Z0uNwmrM0i6qyFr6HbSBdMRc5PqPNUlBykMw2paOqygGYRY_3n6ycAqz0ONKr0&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=hOeJu0xhC-uW6Gf8ooKdXlFc_XUAS_EhaYzfvEbLzTxC-E0ztcwK54da0j8Z_p_DkItlXZzQdsJKeixeIzWfzrG5jMjpmdcA1Lqcbxx3jWiW9Axn0&amp;t=7d5986a" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=XlV9GqTk6b5uqDuL38kZ4O_u0EA4HT2Ftts4PbQ5mX_VyK1826jDY5y6WhqjzqiyTLVj0WV6opByB4iGfs0wg27jviiydh7Y4l6lYpklOV3Kfmch0&amp;t=7d5986a" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.ModalPopupBehavior, {"backgroundCssClass":"modalBackground","dynamicServicePath":"/legis/lista.aspx","id":"ctl00_mdlPopupWait","popupControlID":"ctl00_pnlPopupWait","y":100}, null, null, $get("ctl00_pnlPopupWait"));
+});
+//]]>
+</script>
+</form>
+
+    <script>
+        (function ($) {
+            $(function () {
+                if ($.fn.dropdown && $.fn.dropdown.Constructor && !$.fn.dropdown.Constructor._dataApiKeydownHandler) {
+                    $.fn.dropdown.Constructor._dataApiKeydownHandler = function () { };
+                }
+            });
+        })(jQuery);
+
+        function hideWarning() {
+            try {
+                $('#SenatCookiesWarning').hide();
+                $.cookie('SenatCookiesWarning', 'no', { expires: 365 });
+            } catch (e) { }
+        }
+        $(document).ready(function () {
+            try {
+                var SenatCookiesWarning = $.cookie('SenatCookiesWarning');
+                if (SenatCookiesWarning != 'no') {
+                    $('#SenatCookiesWarning').show();
+                }
+                else {
+                    hideWarning();
+                }
+            } catch (e) { }
+        });
+
+        document.addEventListener("DOMContentLoaded", function () {
+            /*
+            yall({
+                observeChanges: true,
+                events: {
+                    load: function (event) {
+                        try {
+                            if (!event.target.classList.contains("lazy") && event.target.nodeName == "IMG") {
+                                event.target.classList.add("yall-loaded");
+                            }
+                        }
+                        catch (err) {
+                            //alert(err.message);
+                        }
+                    },
+                    play: function (event) {
+                        try {
+                            if (event.target.nodeName == "VIDEO") {
+                                event.target.nextElementSibling.classList.add("visible");
+                            }
+                        }
+                        catch (err) {
+                            //alert(err.message);
+                        }
+                    },
+                    error: {
+                        listener: function (event) {
+                            try {
+                                if (!event.target.classList.contains("lazy") && event.target.nodeName == "IMG") {
+                                    event.target.classList.add("yall-error");
+                                    event.target.nextElementSibling.classList.add("visible");
+                                }
+                            }
+                            catch (err) {
+                                //alert(err.message);
+                            }
+
+                        },
+                        options: {
+                            once: true
+                        }
+                    }
+                }
+            });
+            */
+
+            var markupContainer = document.getElementById("dynamic-markup-container");
+            var addMarkupButton = document.getElementById("add-markup");
+            var serverMarkupContainer = document.getElementById("server-markup");
+            if (serverMarkupContainer) {
+                var serverMarkup = document.getElementById("server-markup").innerHTML;
+
+                addMarkupButton.addEventListener("click", function () {
+                    document.body.removeChild(addMarkupButton);
+                    markupContainer.innerHTML = serverMarkup;
+                });
+            }
+
+        });
+
+        try {
+            jQuery(document).ready(function () {
+                var offset = 220;
+                var duration = 500;
+                jQuery(window).scroll(function () {
+                    if (jQuery(this).scrollTop() > offset) {
+                        jQuery('.back-to-top').fadeIn(duration);
+                    } else {
+                        jQuery('.back-to-top').fadeOut(duration);
+                    }
+                });
+
+                jQuery('.back-to-top').click(function (event) {
+                    event.preventDefault();
+                    jQuery('html, body').animate({ scrollTop: 0 }, duration);
+                    return false;
+                })
+            });
+        } catch (e) { }
+    </script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "id": "mdlpa-bugete-locale-uat",
+  "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+  "method": "GET",
+  "status": 200,
+  "final_url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+  "headers": {
+    "date": "Fri, 18 Dec 2026 03:20:30 GMT",
+    "server": "Apache/2.4.29 (Ubuntu)",
+    "last-modified": "Thu, 27 Aug 2026 09:44:26 GMT",
+    "etag": "\"78f9-65a042e80a46a-gzip\"",
+    "accept-ranges": "bytes",
+    "vary": "Accept-Encoding",
+    "content-encoding": "gzip",
+    "content-length": "5661",
+    "keep-alive": "timeout=5, max=100",
+    "connection": "Keep-Alive",
+    "content-type": "text/html",
+    "set-cookie": "cookiesession1=678B286BF3C9EB2E6B784D4D185A0508;Expires=Fri, 17 Dec 2027 23:42:29 GMT;Path=/;HttpOnly"
+  },
+  "bytes": 30969,
+  "sha256": "a4c2753e55fc6424e756d6dd4dbdc08bf01e214241a03f99979642311ccddd41",
+  "tls_note": "intermediar completat prin AIA"
+}

@@ -1,19 +1,24 @@
 {
   "id": "cdep-voturi",
-  "url": "https://www.cdep.ro/pls/steno/evot2015.data",
+  "url": "https://www.cdep.ro",
   "method": "GET",
-  "status": 404,
-  "final_url": "https://www.cdep.ro/pls/steno/evot2015.data",
+  "status": 200,
+  "final_url": "https://www.cdep.ro/ords/pls/dic/site2015.home?idl=1",
   "headers": {
-    "date": "Fri, 18 Dec 2026 00:30:55 GMT",
+    "date": "Fri, 18 Dec 2026 00:39:18 GMT",
     "referrer-policy": "origin",
     "x-content-type-options": "nosniff",
     "strict-transport-security": "max-age=63072000; preload; includeSubDomains",
-    "content-length": "196",
+    "x-oracle-dms-ecid": "006Ohqwzw6rBx0GqywV^6G00Dk3_00CenS",
+    "x-oracle-dms-rid": "0:1",
+    "x-ords_debug": "false",
+    "x-xss-protection": "1; mode=block",
+    "x-frame-options": "SAMEORIGIN",
     "keep-alive": "timeout=5, max=99",
     "connection": "Keep-Alive",
-    "content-type": "text/html; charset=iso-8859-1"
+    "content-type": "text/html; charset=UTF-8",
+    "content-length": "71840"
   },
-  "bytes": 196,
-  "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880"
+  "bytes": 71840,
+  "sha256": "2e19c98aacf1fcc8173a8caa33fb263593050b010a40633d3db5a6cf3587a0d3"
 }

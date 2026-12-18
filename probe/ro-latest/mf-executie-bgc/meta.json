@@ -1,0 +1,23 @@
+{
+  "id": "mf-executie-bgc",
+  "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+  "method": "GET",
+  "status": 200,
+  "final_url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+  "headers": {
+    "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
+    "cache-control": "private, no-cache, no-store, must-revalidate",
+    "set-cookie": "COOKIE_SUPPORT=true; path=/; HttpOnly; Max-Age=31536000; Expires=Sat, 18-Dec-2027 00:39:12 GMT, JSESSIONID=KaXWlDWC9Yoc6eFWGp93CJzJIKl1ZpC88ZxYM8Us.IN2159; path=/; HttpOnly, TS017cfbf2=01a05af4aed434514f0010ef1e2813b29969c8a8ce44203722965c7b758fbce6dd2ab95d08a1180cf6ed0ff3b574169febc46e77f96de1e089628e9f572f1da412c02b7048700d6e94e6633c6e4b4252df28a78359; Path=/; Domain=.mfinante.gov.ro",
+    "x-xss-protection": "1",
+    "pragma": "no-cache",
+    "x-frame-options": "SAMEORIGIN",
+    "date": "Fri, 18 Dec 2026 00:39:12 GMT",
+    "connection": "keep-alive",
+    "x-content-type-options": "nosniff",
+    "content-type": "text/html;charset=UTF-8",
+    "liferay-portal": "Liferay Community Edition Portal 7.3.4 CE GA5 (Athanasius / Build 7304 / August 11, 2020)",
+    "transfer-encoding": "chunked"
+  },
+  "bytes": 667829,
+  "sha256": "09033414264f014e9aaccd9064a7d665decd266b9d0f5702786ab9be5900a6b1"
+}

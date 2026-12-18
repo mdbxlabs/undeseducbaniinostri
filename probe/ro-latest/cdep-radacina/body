@@ -1,0 +1,1267 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+<head> 
+  <title>Camera Deputatilor</title>
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <!-- meta charset="ISO-8859-2" / -->
+  <meta name="viewport" content="width=device-width, minimum-scale=1.0, initial-scale=1" /> <link rel="stylesheet" href="/site2015/css/style-menu.css" type="text/css" />
+  <link type="text/css" rel="stylesheet" href="/site2015/css/style1.css" media="all">
+  <link type="text/css" rel="stylesheet" href="/site2015/css/flexslider.css" media="all">
+  <link rel="stylesheet" href="/site2015/css/general.css" type="text/css" />
+  <link rel="stylesheet" href="/site2015/css/general_roz.css" type="text/css" />
+  <link rel="stylesheet" href="/site2015/css/home.css" type="text/css" />
+  <script src="/site2015/js/jquery-1.11.0.min.js"></script>
+  <script src="/site2015/js/jquery-ui-1.10.4.min.js"></script>
+  <script src="/site2015/js/jquery.cookie.js"></script>
+  <script src="/site2015/js/jquery.flexslider.js"></script>
+  <script src="/site2015/js/scripts.js"></script>
+
+</head>
+<body >
+<script>
+    function emailCurrentPage(){
+        window.location.href="mailto:?subject="+document.title+"&body="+escape(window.location.href);
+    }
+</script>
+
+  <div class="master-wrapper">
+    <!-- Header 2025 start -->
+    <header id="header" class="header2025" role="banner">
+        <style>
+        
+        .week-nav-header-left2025 .ui-datepicker-prev, .week-nav-header-right2025 .ui-datepicker-next{
+            top: -30px !important;
+        }
+ 
+        </style>
+        
+
+      <div class="header-top2025">
+        <div class="header-inner2025" style="background-color: #ffffff!important;">
+          <a href="/ords/pls/dic/site2015.home?idl=1" class="header-logo2025" title="Camera Deputatilor" aria-label="Pagina principala Camera Deputatilor">
+            <img src="/img/stema/stemaCDEP.png" alt="Sigla Camerei Deputatilor" class="logo-img2025"/>
+          </a>
+          <div class="logo-text2025">Camera Deputa&#355;ilor</div>
+          <div class="header-social2025">
+            <ul class="social-list2025" role="list">
+              <li><a href="https://www.facebook.com/pages/Parlamentul-Romaniei-Camera-Deputatilor-Pagina-Oficiala/165253540340098" title="Facebook" target="extern" rel="noopener noreferrer" aria-label="Facebook"><span class="icon-facebook2025"></span></a></li>
+              <li><a href="https://twitter.com/cdep_ro" title="X (Twitter)" target="extern" rel="noopener noreferrer" aria-label="X (Twitter)"><span class="icon-twitter2025"></span></a></li>
+              <li><a href="https://www.youtube.com/user/camdeputatilor" title="YouTube" target="extern" rel="noopener noreferrer" aria-label="YouTube"><span class="icon-youtube2025"></span></a></li>
+              <li><a href="https://instagram.com/cameradeputatilor/" title="Instagram" target="extern" rel="noopener noreferrer" aria-label="Instagram"><span class="icon-instagram2025"></span></a></li>
+            </ul>
+          </div>
+        </div>
+<div class="calendar">
+  <div class="js-date"></div>
+</div>
+
+<script>
+var strDays = "";
+$(document).ready(function(){
+    if($(".js-date").length > 0){
+       $(".js-date").datepicker({
+           onSelect: function() {
+                var data = $.datepicker.formatDate("yymmdd",$(".js-date").datepicker("getDate")); 
+                window.location.href = "/ords/pls/dic/agenda_parlamentara_zi2015?ymd="+data;
+ 
+                requestAnimationFrame(function() {
+                    if (typeof manipulateCalendar2025 === "function") {
+                        manipulateCalendar2025();
+                    }
+                });
+           },
+           onChangeMonthYear: function(year, month, inst) {
+              // Re-apply calendar manipulation after month/year change
+              requestAnimationFrame(function() {
+                  if (typeof manipulateCalendar2025 === "function") {
+                      manipulateCalendar2025();
+                  }
+              });
+           },
+           monthNames: ["Ianuarie","Februarie","Martie","Aprilie","Mai","Iunie","Iulie","August","Septembrie","Octombrie","Noiembrie","Decembrie"],
+           monthNamesShort: ["Ian","Feb","Mar","Apr","Mai","Iun","Iul","Aug","Sep","Oct","Noi","Dec"],
+           dayNames: ["Duminica", "Luni", "Marti", "Miercuri", "Joi", "Vineri", "Sâmbata"],
+           dayNamesShort: ["Dum", "Lun", "Mar", "Mie", "Joi", "Vin", "Sâm"],
+           dayNamesMin: ["Du", "Lu", "Ma", "Mi", "Jo", "Vi", "Sâ"],
+           firstDay: 1,
+           showOtherMonths: true,
+           showMonthAfterYear: false,
+           changeYear: true,
+           dateFormat: "yymmdd",  
+           yearRange: "1990:2026"
+       });
+       if (typeof manipulateCalendar2025 === "function") {
+           manipulateCalendar2025();
+       }
+   }
+});
+</script>
+
+      </div>
+
+      <div class="header-calendar2025">
+      </div>
+      <div class="header-nav2025">
+        <div class="header-inner2025">
+          <nav class="main-nav2025" role="navigation" aria-label="Meniul principal">
+            <button class="mobile-menu-toggle2025" type="button" aria-label="Deschide meniul" aria-expanded="false">
+              <span class="menu-icon2025"></span>
+            </button>
+            <ul class="nav-list2025" role="menubar">
+              <li class="nav-item2025 has-dropdown2025" role="none">
+                <a class="nav-link2025" role="menuitem" aria-haspopup="true" aria-expanded="false">Structuri parlamentare</a>
+                <ul class="dropdown2025" role="menu">
+                  <li role="none"><a href="/ords/pls/parlam/structura2015.ch?idl=1" role="menuitem">Preşedintele Camerei Deputaţilor</a></li>
+                  <li role="none"><a href="/ords/pls/parlam/structura2015.bp?idl=1&poz=1" role="menuitem">Biroul permanent</a></li>
+                  <li role="none"><a href="/ords/pls/parlam/structura2015.cl?idl=1" role="menuitem">Comitetul liderilor grupurilor parlamentare</a></li>
+                  <li role="none"><a href="/ords/pls/parlam/structura2015.gp?idl=1" role="menuitem">Grupurile parlamentare</a></li>
+                  <li role="none"><a href="/ords/pls/parlam/structura2015.co?leg=2024" role="menuitem">Comisiile parlamentare</a></li>
+                  <li class="has-sec-dropdown2025" role="none">
+                    <a role="menuitem" aria-haspopup="true">Deputaţii</a>
+                    <ul class="second-dropdown2025" role="menu">
+                      <li role="none"><a href="/ords/pls/parlam/structura2015.de?idl=1" role="menuitem">În ordine alfabetică</a></li>
+                      <li role="none"><a href="/ords/pls/parlam/structura2015.ce?idl=1" role="menuitem">După circumscripţia electorală</a></li>
+                    </ul>
+                  </li>
+                  <li class="has-sec-dropdown2025" role="none">
+                    <a role="menuitem" aria-haspopup="true">Structurile parlamentare comune</a>
+                    <ul class="second-dropdown2025" role="menu">
+                      <li role="none"><a href="/ords/pls/parlam/structura2015.co?cam=0&tpc=0" role="menuitem">Comisiile parlamentare</a></li>
+                      <li role="none"><a href="/ords/pls/parlam/structura2015.pr" role="menuitem">Grupurile de prietenie</a></li>
+                      <li role="none"><a href="/ords/pls/parlam/structura2015.dp" role="menuitem">Delegaţiile parlamentare</a></li>
+                      <li role="none"><a href="/ords/pls/parlam/structura2015.co?cam=0&tpc=4" role="menuitem">Alte grupuri</a></li>
+                    </ul>
+                  </li>
+                  <li class="has-sec-dropdown2025" role="none">
+                    <a role="menuitem" aria-haspopup="true">Organizarea din alte legislaturi</a>
+                    <ul class="second-dropdown2025" role="menu">
+                      <li role="none"><a href="/ords/pls/parlam/structura2015.home?leg=2020&idl=1" role="menuitem">2020 - 2024</a></li>
+                      <li role="none"><a href="/ords/pls/parlam/structura2015.home?leg=2016&idl=1" role="menuitem">2016 - 2020</a></li>
+                      <li role="none"><a href="/ords/pls/parlam/structura2015.home?leg=2012&idl=1" role="menuitem">2012 - 2016</a></li>
+                      <li role="none"><a href="/ords/pls/parlam/structura2015.home?leg=2008&idl=1" role="menuitem">2008 - 2012</a></li>
+                      <li role="none"><a href="/ords/pls/parlam/structura2015.home?leg=2004&idl=1" role="menuitem">2004 - 2008</a></li>
+                      <li role="none"><a href="/ords/pls/parlam/structura2015.home?leg=2000&idl=1" role="menuitem">2000 - 2004</a></li>
+                      <li role="none"><a href="/ords/pls/parlam/structura2015.home?leg=1996&idl=1" role="menuitem">1996 - 2000</a></li>
+                      <li role="none"><a href="/ords/pls/parlam/structura2015.home?leg=1992&idl=1" role="menuitem">1992 - 1996</a></li>
+                      <li role="none"><a href="/ords/pls/parlam/structura2015.home?leg=1990&idl=1" role="menuitem">1990 - 1992</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item2025 has-dropdown2025" role="none">
+                <a class="nav-link2025" role="menuitem" aria-haspopup="true" aria-expanded="false">Activitate parlamentară</a>
+                <ul class="dropdown2025" role="menu">
+                  <li role="none"><a href="/ords/pls/proiecte/upl_pck2015.home" role="menuitem">Urmărirea procesului legislativ</a></li>
+                  <li class="has-sec-dropdown2025" role="none">
+                    <a role="menuitem" aria-haspopup="true">Controlul parlamentar</a>
+                    <ul class="second-dropdown2025" role="menu">
+                      <li role="none"><a href="/ords/pls/parlam/interpelari2015.home" role="menuitem">Întrebari şi interpelări</a></li>
+                      <li role="none"><a href="/ords/pls/parlam/motiuni2015.home" role="menuitem">Moţiuni simple şi de cenzură</a></li>
+                      <li role="none"><a href="/ords/eu/examinare_pck2015.lista_examinare" role="menuitem">Examinarea documentelor UE</a></li>
+                      <li role="none"><a href="/ords/pls/dic/site2015.page?id=329" role="menuitem">Autorităţi/instituţii publice </a></li>
+                    </ul>
+                  </li>
+                  <li class="has-sec-dropdown2025" role="none">
+                    <a role="menuitem" aria-haspopup="true">Activitate în plen</a>
+                    <ul class="second-dropdown2025" role="menu">
+                      <li role="none"><a href="/ords/pls/caseta/ecaseta2015.OrdineZi" role="menuitem">Ordinea de zi</a></li>
+                      <li role="none"><a href="/ords/pls/steno/steno2015.home" role="menuitem">Stenogramele şedinţelor</a></li>
+                      <li role="none"><a href="/ords/pls/steno/steno2015.video?sursa=1" role="menuitem">Înregistrări audio-video</a></li>
+                      <li role="none"><a href="/ords/pls/steno/evot2015.data" role="menuitem">Votul electronic</a></li>
+                    </ul>
+                  </li>
+                  <li class="has-sec-dropdown2025" role="none">
+                    <a role="menuitem" aria-haspopup="true">Activitate în comisii</a>
+                    <ul class="second-dropdown2025" role="menu">
+                      <li role="none"><a href="/ords/co/sedinte2015.comisii" role="menuitem">Şedinţele comisiilor</a></li>
+                      <li role="none"><a href="/ords/pls/proiecte/upl_com2015.home" role="menuitem">Documente ale comisiilor</a></li>
+                      <li role="none"><a href="/ords/co/sedinte2015.comisii?care=1" role="menuitem">Înregistrări audio-video</a></li>
+                    </ul>
+                  </li><li role="none"><a href="/ords/pls/parlam/sanctiuni_parlam.lista_sanctionati?leg=2024&cam=2" role="menuitem">Sanctiuni aplicate deputatilor</a></li>
+                </ul>
+              </li>
+              <li class="nav-item2025 has-dropdown2025" role="none">
+                <a class="nav-link2025" role="menuitem" aria-haspopup="true" aria-expanded="false">Informaţii publice</a>
+                <ul class="dropdown2025" role="menu">
+                  <li class="has-sec-dropdown2025" role="none">
+                    <a role="menuitem" aria-haspopup="true">Serviciile Camerei Deputaţilor</a>
+                    <ul class="second-dropdown2025" role="menu">
+                      <li role="none"><a href="/ords/pls/dic/site2015.page?den=serviciiA1" role="menuitem">Atribuţii</a></li>
+                      <li role="none"><a href="/ords/pls/dic/servicii2015.conducere?idl=1" role="menuitem">Conducere</a></li>
+                    </ul>
+                  </li>
+                  <li role="none"><a href="/ords/relatii_publice/site2015.home?idl=1" role="menuitem">Relaţii publice</a></li>
+                  <li role="none"><a href="/internship" role="menuitem">  Internship la Camera Deputaţilor</a></li>
+                  <li role="none"><a href="/ords/relatii_publice/site2015.dpetitii?idl=1" role="menuitem">Petiţii şi audienţe</a></li>
+                  <li role="none"><a href="/ords/informatii_publice/achizitii2015.home" role="menuitem">Achiziţii publice</a></li>
+                  <li role="none"><a href="/ords/pls/dic/declaratii2015.home?idl=1" role="menuitem">Declaraţii de avere şi interese</a></li>
+                  <li role="none"><a href="/ords/pls/parlam/informatii_economice2015.home" role="menuitem">Informaţii economice</a></li><li role="none"><a href="/ords/pls/dic/site2015.page?id=1161" role="menuitem">Proiecte finanţate din fonduri europene</a></li><li role="none"><a href="/ords/pls/dic/site2015.page?id=1128" role="menuitem">Integritate instituţională</a></li><li role="none"><a href="/ords/pls/dic/site2015.page?id=1026" role="menuitem">Funcţionarea RA Monitorul Oficial</a></li><li role="none"><a href="/ords/pls/dic/site2015.page?den=decl-salarii" role="menuitem">Transparenţa veniturilor salariale</a></li><li role="none"><a href="/ords/pls/dic/site2015.page?den=decl-bunuri" role="menuitem">Bunuri primite cu titlu gratuit</a></li><li role="none"><a href="/ords/pls/dic/site2015.page?den=rgpd1" role="menuitem">Prelucrarea datelor cu caracter personal</a></li>
+                  <li role="none"><a href="/ords/pls/personal/resurse_umane2015.concursuri?par=1" role="menuitem">Oportunităţi de angajare</a></li>
+                  <li role="none"><a href="/ords/pls/dic/site2015.page?id=477" role="menuitem">Sigla Camerei Deputaţilor</a></li>
+                </ul>
+              </li>
+              <li class="nav-item2025" role="none">
+                <a href="/ords/pls/dic/htp_contact1?idl=1" class="nav-link2025" role="menuitem">Contact</a>
+              </li>
+              <li class="nav-item2025 has-dropdown2025 nav-group-right2025" role="none">
+                <a class="nav-link2025" role="menuitem" aria-haspopup="true" aria-expanded="false">Resurse</a>
+                <ul class="dropdown2025" role="menu">
+                  <li role="none"><a href="/ords/pls/dic/site.home?idl=1" role="menuitem">Pagina veche</a></li>
+                  <li role="none"><a href="/ords/pls/dic/site2015.page?id=794" role="menuitem">Mentiune juridica</a></li>
+                  <li role="none"><a href="/ords/pls/dic/site2015.page?den=istorie1" role="menuitem">Istoric</a></li>
+                </ul>
+              </li>
+              <li class="nav-item2025 nav-ecdep2025" role="none">
+                <!--<a href="https://servicii-electronice.cdep.ro" class="nav-link2025" role="menuitem" target="Servicii online oferite de Camera Deputatilor" rel="noopener noreferrer">#eCdep</a>-->
+                <a href="https://www.cdep.ro/site2015/ecdep-service.html" class="nav-link2025" role="menuitem" target="Servicii online oferite de Camera Deputatilor" rel="noopener noreferrer">#eCdep</a>
+              </li>
+              <li class="nav-item2025 language-selector2025" role="none">
+                <button class="language-btn2025" type="button" aria-label="Selecteaza limba" aria-haspopup="true" aria-expanded="false">RO
+                </button>
+                <ul class="language-dropdown2025" role="menu"><li role="none"><a href="/ords/pls/dic/site2015.home?idl=2" role="menuitem">EN</a></li><li role="none"><a href="/ords/pls/dic/site2015.home?idl=3" role="menuitem">FR</a></li>
+                </ul>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <!-- Header 2025 end -->
+                <!-- Desktop slider start -->
+                <div class="header-slider flexslider clearfix">
+                  <ul class="slides">
+
+                    <li><img src="/site2015/images/plen2025.jpg" alt="Plen" />
+                      <div class="desc-wrapper"><div class="slide-description"><div><h2 title="Ordinea de zi pentru sedintele Camerei Deputatilor din zilele de 21 - 22 decembrie 2026">Ordinea de zi pentru sedintele Camerei Deputatilor din zilele de 21 - 22 decembrie 2026</h2><p style="font-size: 14px;">Ordinea de zi pentru sedinta Camerei Deputatilor</p></div><a class="afla-btn" href="/ords/pls/caseta/ecaseta2015.ordinezi" title="Afla mai multe">Afla mai multe</a></div>
+                      </div>
+                    </li>
+
+                    <li><img src="/site2015/images/cladire_imap.png" alt="Plen Camera Deputatilor" />
+                      <div class="desc-wrapper">
+                      </div>
+                    </li>
+
+                    <li><img src="/site2015/images/coloane_parlament.jpeg" alt="Palatul Parlamentului" />
+                      <div class="desc-wrapper">
+                      </div>
+                    </li>
+
+                    <li><img src="/site2015/images/plen2025-1.jpg" alt="Plenul Camerei Deputatilor" />
+                      <div class="desc-wrapper">
+                      </div>
+                    </li>
+
+                    <li><img src="/site2015/images/parlament100.jpeg" alt="Parlament" />
+                      <div class="desc-wrapper">
+                      </div>
+                    </li>
+
+                  </ul>
+                  <div class="control-wrapper"></div>
+                </div>
+                <!-- Desktop slider end -->
+ 
+<!-- Main content start -->
+<div id="content">
+  <!-- Main content wrapper start -->
+  <div class="content-wrapper clearfix">
+<!-- Left content start1 --><div class="content-left-main">
+
+<!-- Tablet & mobile social buttons start -->
+<div class="content-social-mobile">
+  <ul>
+    <li id="social-fb"><a href="https://www.facebook.com/pages/Parlamentul-Romaniei-Camera-Deputatilor-Pagina-Oficiala/165253540340098" title="Facebook" target="extern"></a></li>
+    <!-- <li id="social-gp"><a href="https://plus.google.com/100451232127794471860/posts" title="Google Plus" target="extern"></a></li> -->
+    <li id="social-yt"><a href="https://www.youtube.com/user/camdeputatilor" title="YouTube" target="extern"></a></li>
+    <li id="social-tw"><a href="https://twitter.com/cdep_ro" title="Twitter" target="extern"></a></li>
+     <li id="social-in"><a href="https://instagram.com/cameradeputatilor/" title="Instagram" target="extern"></a></li>
+  </ul>
+</div>
+<!-- Tablet & mobile social buttons end -->
+</div><!-- Left content end -->
+<!-- Right content start --><div class="content-right">
+<!-- Content top start --><div class="content-top clearfix">
+<div class="mobile-calendar2025">
+
+<div class="calendar" >
+  <div class="js-date"></div>
+</div>
+
+<script>
+var strDays = "";
+$(document).ready(function(){
+    if($(".js-date").length > 0){
+       $(".js-date").datepicker({
+           onSelect: function() {
+                var data = $.datepicker.formatDate("yymmdd",$(".js-date").datepicker("getDate")); 
+                window.location.href = "/ords/pls/dic/agenda_parlamentara_zi2015?ymd="+data;
+ 
+                requestAnimationFrame(function() {
+                    if (typeof manipulateCalendar2025 === "function") {
+                        manipulateCalendar2025();
+                    }
+                });
+           },
+           onChangeMonthYear: function(year, month, inst) {
+              // Re-apply calendar manipulation after month/year change
+              requestAnimationFrame(function() {
+                  if (typeof manipulateCalendar2025 === "function") {
+                      manipulateCalendar2025();
+                  }
+              });
+           },
+           monthNames: ["Ianuarie","Februarie","Martie","Aprilie","Mai","Iunie","Iulie","August","Septembrie","Octombrie","Noiembrie","Decembrie"],
+           monthNamesShort: ["Ian","Feb","Mar","Apr","Mai","Iun","Iul","Aug","Sep","Oct","Noi","Dec"],
+           dayNames: ["Duminica", "Luni", "Marti", "Miercuri", "Joi", "Vineri", "Sâmbata"],
+           dayNamesShort: ["Dum", "Lun", "Mar", "Mie", "Joi", "Vin", "Sâm"],
+           dayNamesMin: ["Du", "Lu", "Ma", "Mi", "Jo", "Vi", "Sâ"],
+           firstDay: 1,
+           showOtherMonths: true,
+           showMonthAfterYear: false,
+           changeYear: true,
+           dateFormat: "yymmdd",  
+           yearRange: "1990:2026"
+       });
+       if (typeof manipulateCalendar2025 === "function") {
+           manipulateCalendar2025();
+       }
+   }
+});
+</script>
+</div>
+<!-- Mobile tabs for boxes -->
+  <div class="mobile-box-tabs">
+    <button class="mobile-tab-btn active" data-tab="actualitate">Actualitate parlamentară</button>
+    <button class="mobile-tab-btn" data-tab="resurse">Resurse parlamentare</button>
+    <button class="mobile-tab-btn" data-tab="stiri-list">Anunţuri</button>
+  </div>
+
+<div class="activitate-parlamentara-box2025 clearfix" data-box="actualitate">
+  <h3>Actualitate parlamentară</h3>
+  <ul>
+<li><a href="/ords/pls/caseta/ecaseta2015.Agenda"><span class="link-text">Program de lucru</span><span class="link-arrow">&rsaquo;</span></a></li>
+<li><a href="/ords/pls/caseta/ecaseta2015.OrdineZi"><span class="link-text">Ordine de zi sedinţe plen</span><span class="link-arrow">&rsaquo;</span></a></li>
+<li><a href="/ords/co/sedinte2015.lista"><span class="link-text">Ordine de zi sedinţe comisii</span><span class="link-arrow">&rsaquo;</span></a></li>
+<li><a href="/ords/pls/dic/htp_direct?idl=1"><span class="link-text">Transmisii în direct</span><span class="link-arrow">&rsaquo;</span></a></li>
+<li><a href="/ords/pls/caseta/ecaseta2015.Informari"><span class="link-text">Note şi informări</span><span class="link-arrow">&rsaquo;</span></a></li>
+    
+  </ul>
+</div>
+<section class="calendar-home-wrapper2025 d-none2025" role="region" aria-label="Calendar activitate parlamentară">
+
+<div class="calendar" >
+  <div class="js-date"></div>
+</div>
+
+<script>
+var strDays = "";
+$(document).ready(function(){
+    if($(".js-date").length > 0){
+       $(".js-date").datepicker({
+           onSelect: function() {
+                var data = $.datepicker.formatDate("yymmdd",$(".js-date").datepicker("getDate")); 
+                window.location.href = "/ords/pls/dic/agenda_parlamentara_zi2015?ymd="+data;
+ 
+                requestAnimationFrame(function() {
+                    if (typeof manipulateCalendar2025 === "function") {
+                        manipulateCalendar2025();
+                    }
+                });
+           },
+           onChangeMonthYear: function(year, month, inst) {
+              // Re-apply calendar manipulation after month/year change
+              requestAnimationFrame(function() {
+                  if (typeof manipulateCalendar2025 === "function") {
+                      manipulateCalendar2025();
+                  }
+              });
+           },
+           monthNames: ["Ianuarie","Februarie","Martie","Aprilie","Mai","Iunie","Iulie","August","Septembrie","Octombrie","Noiembrie","Decembrie"],
+           monthNamesShort: ["Ian","Feb","Mar","Apr","Mai","Iun","Iul","Aug","Sep","Oct","Noi","Dec"],
+           dayNames: ["Duminica", "Luni", "Marti", "Miercuri", "Joi", "Vineri", "Sâmbata"],
+           dayNamesShort: ["Dum", "Lun", "Mar", "Mie", "Joi", "Vin", "Sâm"],
+           dayNamesMin: ["Du", "Lu", "Ma", "Mi", "Jo", "Vi", "Sâ"],
+           firstDay: 1,
+           showOtherMonths: true,
+           showMonthAfterYear: false,
+           changeYear: true,
+           dateFormat: "yymmdd",  
+           yearRange: "1990:2026"
+       });
+       if (typeof manipulateCalendar2025 === "function") {
+           manipulateCalendar2025();
+       }
+   }
+});
+</script>
+</section>
+
+<div class="legislatie-box2025 clearfix" data-box="resurse">
+  <h3>Resurse parlamentare</h3>
+  <ul>
+<li><a href="/ords/pls/dic/site2015.page?id=204&idl=1"><span class="link-text">Cum lucrează Camera Deputaţilor?</span><span class="link-arrow">&rsaquo;</span></a></li>
+<li><a href="/ords/pls/parlam/structura2015.home?idl=1"><span class="link-text">Structurile parlamentare</span><span class="link-arrow">&rsaquo;</span></a></li>
+<li><a href="/ords/pls/proiecte/upl_pck2015.home"><span class="link-text">Urmărirea procesului legislativ</span><span class="link-arrow">&rsaquo;</span></a></li>
+<li><a href="/ords/bp/sedinte2015.calendar?idl=1"><span class="link-text">Sedinţele Biroului permanent</span><span class="link-arrow">&rsaquo;</span></a></li>
+<li><a href="/ords/pls/steno/steno2015.home?idl=1"><span class="link-text">Stenogramele sedinţelor în plen</span><span class="link-arrow">&rsaquo;</span></a></li>
+<li><a href="/ords/pls/steno/steno2015.video?sursa=1&idl=1"><span class="link-text">Înregistrările video ale sedinţelor în plen şi în comisii</span><span class="link-arrow">&rsaquo;</span></a></li>
+<li><a href="/ords/pls/steno/evot2015.data?idl=1"><span class="link-text">Voturile electronice</span><span class="link-arrow">&rsaquo;</span></a></li>
+<li><a href="/ords/eu/examinare_pck2015.lista_examinare"><span class="link-text">Examinarea documentelor Uniunii Europene</span><span class="link-arrow">&rsaquo;</span></a></li>
+    
+  </ul>
+</div>
+</div><!-- Content top end -->
+
+<div class="deputati-box">
+  <div class="box-title"><h3>Deputaţi şi structura parlamentară</h3></div>
+<div class="grupuri-container-wrapper2025" role="region" aria-label="Grupuri parlamentare">
+<div class="leadership-row2025" role="navigation" aria-label="Structuri de conducere">
+<a href="/ords/pls/parlam/structura2015.bp?cam=2&leg=2024&idl=1&poz=1" class="leadership-button2025">
+<div class="leadership-circle2025"><img src="/site2015/img/biroul_permanent_1_1_1.png" alt=""></div>
+<span>Biroul Permanent</span>
+</a>
+<a href="/ords/pls/parlam/structura2015.cl?cam=2&leg=2024&idl=1" class="leadership-button2025">
+<div class="leadership-circle2025"><img src="/site2015/img/comitetul%20liderilor.png" alt="" style="height: 140%!important;"></div>
+<span>Comitetul Liderilor</span>
+</a>
+<a href="/ords/pls/parlam/structura2015.ch?idl=1" class="leadership-button2025 leadership-button-main2025">
+<div class="leadership-circle2025">
+<img src="/parlamentari/l2024/GrindeanuSorinMihai.JPG" alt="Sorin-Mihai Grindeanu">
+</div>
+<span>Preşedintele Camerei Deputaţilor</span>
+</a>
+<a href="/ords/pls/parlam/structura2015.co?cam=2&leg=2024&idl=1" class="leadership-button2025">
+<div class="leadership-circle2025"><img src="/site2015/img/comisii.png" alt=""></div>
+<span>Comisii Parlamentare</span>
+</a>
+<a href="/ords/pls/parlam/structura2015.de?idl=1" class="leadership-button2025">
+<div class="leadership-circle2025"><img class="object-fit-cover2025" src="/site2015/img/imgdeputati.png" alt=""></div>
+<span>Deputaţi</span>
+</a>
+</div>
+<div class="grupuri-grid-container2025">
+<div class="grid-center-image2025">
+<div class="building-wrapper2025">
+<img src="/site2015/img/cameradeputatilor.png" alt="Camera Deputaţilor" class="building-img2025">
+</div>
+<div class="connecting-line-v2025"></div>
+</div>
+<a href="/ords/pls/parlam/structura2015.gp?cam=2&leg=2024&idl=1&idg=1" class="grup-card2025" aria-label="Grupul parlamentar al Partidului Social Democrat - 93 membri">
+<div class="box-title-card2025"></div>
+<div class="grup-card-inner2025">
+<div class="grup-upper2025">
+<div class="grup-logo2025">
+<img src="/camera_deputatilor/grupuri/2016psd.jpg" alt="Logo Grupul parlamentar al Partidului Social Democrat" aria-hidden="false">
+</div>
+<div class="grup-info2025">
+<div class="grup-membri2025">
+<span class="membri-numar2025" aria-label="93 membri">93</span>
+<span class="membri-text2025">Membri</span>
+</div>
+</div>
+</div>
+<div class="grup-upper2025">
+<div class="grup-nume2025">
+<h3>Grupul parlamentar al Partidului Social Democrat</h3>
+</div>
+</div>
+<div class="grup-cta2025">
+<span class="cta-text2025">Detalii grup parlamentar</span>
+</div>
+</div>
+</a>
+<a href="/ords/pls/parlam/structura2015.gp?cam=2&leg=2024&idl=1&idg=2" class="grup-card2025" aria-label="Grupul parlamentar al Alianţei pentru Unirea Românilor (AUR) - 62 membri">
+<div class="box-title-card2025"></div>
+<div class="grup-card-inner2025">
+<div class="grup-upper2025">
+<div class="grup-logo2025">
+<img src="/camera_deputatilor/grupuri/aur2024.png" alt="Logo Grupul parlamentar al Alianţei pentru Unirea Românilor (AUR)" aria-hidden="false">
+</div>
+<div class="grup-info2025">
+<div class="grup-membri2025">
+<span class="membri-numar2025" aria-label="62 membri">62</span>
+<span class="membri-text2025">Membri</span>
+</div>
+</div>
+</div>
+<div class="grup-upper2025">
+<div class="grup-nume2025">
+<h3>Grupul parlamentar al Alianţei pentru Unirea Românilor (AUR)</h3>
+</div>
+</div>
+<div class="grup-cta2025">
+<span class="cta-text2025">Detalii grup parlamentar</span>
+</div>
+</div>
+</a>
+<a href="/ords/pls/parlam/structura2015.gp?cam=2&leg=2024&idl=1&idg=3" class="grup-card2025" aria-label="Grupul parlamentar al Partidului Naţional Liberal - 44 membri">
+<div class="box-title-card2025"></div>
+<div class="grup-card-inner2025">
+<div class="grup-upper2025">
+<div class="grup-logo2025">
+<img src="/camera_deputatilor/grupuri/2016pnl.jpg" alt="Logo Grupul parlamentar al Partidului Naţional Liberal" aria-hidden="false">
+</div>
+<div class="grup-info2025">
+<div class="grup-membri2025">
+<span class="membri-numar2025" aria-label="44 membri">44</span>
+<span class="membri-text2025">Membri</span>
+</div>
+</div>
+</div>
+<div class="grup-upper2025">
+<div class="grup-nume2025">
+<h3>Grupul parlamentar al Partidului Naţional Liberal</h3>
+</div>
+</div>
+<div class="grup-cta2025">
+<span class="cta-text2025">Detalii grup parlamentar</span>
+</div>
+</div>
+</a>
+<a href="/ords/pls/parlam/structura2015.gp?cam=2&leg=2024&idl=1&idg=4" class="grup-card2025" aria-label="Grupul parlamentar al Uniunii Salvaţi România - 40 membri">
+<div class="box-title-card2025"></div>
+<div class="grup-card-inner2025">
+<div class="grup-upper2025">
+<div class="grup-logo2025">
+<img src="/camera_deputatilor/grupuri/logousr.png" alt="Logo Grupul parlamentar al Uniunii Salvaţi România" aria-hidden="false">
+</div>
+<div class="grup-info2025">
+<div class="grup-membri2025">
+<span class="membri-numar2025" aria-label="40 membri">40</span>
+<span class="membri-text2025">Membri</span>
+</div>
+</div>
+</div>
+<div class="grup-upper2025">
+<div class="grup-nume2025">
+<h3>Grupul parlamentar al Uniunii Salvaţi România</h3>
+</div>
+</div>
+<div class="grup-cta2025">
+<span class="cta-text2025">Detalii grup parlamentar</span>
+</div>
+</div>
+</a>
+<a href="/ords/pls/parlam/structura2015.gp?cam=2&leg=2024&idl=1&idg=7" class="grup-card2025" style="grid-column: 1; grid-row: 3;" aria-label="Grupul parlamentar al Uniunii Democrate Maghiare din România - 21 membri">
+<div class="box-title-card2025"></div>
+<div class="grup-card-inner2025">
+<div class="grup-upper2025">
+<div class="grup-logo2025">
+<img src="/camera_deputatilor/grupuri/2016udmr.png" alt="Logo Grupul parlamentar al Uniunii Democrate Maghiare din România" aria-hidden="false">
+</div>
+<div class="grup-info2025">
+<div class="grup-membri2025">
+<span class="membri-numar2025" aria-label="21 membri">21</span>
+<span class="membri-text2025">Membri</span>
+</div>
+</div>
+</div>
+<div class="grup-upper2025">
+<div class="grup-nume2025">
+<h3>Grupul parlamentar al Uniunii Democrate Maghiare din România</h3>
+</div>
+</div>
+<div class="grup-cta2025">
+<span class="cta-text2025">Detalii grup parlamentar</span>
+</div>
+</div>
+</a>
+<a href="/ords/pls/parlam/structura2015.gp?cam=2&leg=2024&idl=1&idg=8" class="grup-card2025" style="grid-column: 2; grid-row: 3;" aria-label="Grupul parlamentar al minorităţilor naţionale - 17 membri">
+<div class="box-title-card2025"></div>
+<div class="grup-card-inner2025">
+<div class="grup-upper2025">
+<div class="grup-logo2025">
+<img src="/camera_deputatilor/grupuri/mino2024.jpeg" alt="Logo Grupul parlamentar al minorităţilor naţionale" aria-hidden="false">
+</div>
+<div class="grup-info2025">
+<div class="grup-membri2025">
+<span class="membri-numar2025" aria-label="17 membri">17</span>
+<span class="membri-text2025">Membri</span>
+</div>
+</div>
+</div>
+<div class="grup-upper2025">
+<div class="grup-nume2025">
+<h3>Grupul parlamentar al minorităţilor naţionale</h3>
+</div>
+</div>
+<div class="grup-cta2025">
+<span class="cta-text2025">Detalii grup parlamentar</span>
+</div>
+</div>
+</a>
+<a href="/ords/pls/parlam/structura2015.gp?cam=2&leg=2024&idl=1&idg=9" class="grup-card2025" style="grid-column: 3; grid-row: 3;" aria-label="Grupul parlamentar Uniţi pentru România - 15 membri">
+<div class="box-title-card2025"></div>
+<div class="grup-card-inner2025">
+<div class="grup-upper2025">
+<div class="grup-logo2025">
+<img src="/camera_deputatilor/grupuri/upr2026.jpg" alt="Logo Grupul parlamentar Uniţi pentru România" aria-hidden="false">
+</div>
+<div class="grup-info2025">
+<div class="grup-membri2025">
+<span class="membri-numar2025" aria-label="15 membri">15</span>
+<span class="membri-text2025">Membri</span>
+</div>
+</div>
+</div>
+<div class="grup-upper2025">
+<div class="grup-nume2025">
+<h3>Grupul parlamentar Uniţi pentru România</h3>
+</div>
+</div>
+<div class="grup-cta2025">
+<span class="cta-text2025">Detalii grup parlamentar</span>
+</div>
+</div>
+</a>
+<a href="/ords/pls/parlam/structura2015.gp?cam=2&leg=2024&idl=1&idg=5" class="grup-card2025" style="grid-column: 4; grid-row: 3;" aria-label="Grupul parlamentar SOS România - 13 membri">
+<div class="box-title-card2025"></div>
+<div class="grup-card-inner2025">
+<div class="grup-upper2025">
+<div class="grup-logo2025">
+<img src="/camera_deputatilor/grupuri/sos2024.jpg" alt="Logo Grupul parlamentar SOS România" aria-hidden="false">
+</div>
+<div class="grup-info2025">
+<div class="grup-membri2025">
+<span class="membri-numar2025" aria-label="13 membri">13</span>
+<span class="membri-text2025">Membri</span>
+</div>
+</div>
+</div>
+<div class="grup-upper2025">
+<div class="grup-nume2025">
+<h3>Grupul parlamentar SOS România</h3>
+</div>
+</div>
+<div class="grup-cta2025">
+<span class="cta-text2025">Detalii grup parlamentar</span>
+</div>
+</div>
+</a>
+<a href="/ords/pls/parlam/structura2015.gp?cam=2&leg=2024&idl=1&idg=0" class="grup-card2025" style="grid-column: 5; grid-row: 3;" aria-label="Deputaţi neafiliaţi - 25 membri">
+<div class="box-title-card2025"></div>
+<div class="grup-card-inner2025">
+<div class="grup-upper2025">
+<div class="grup-logo2025 grup-logo-empty2025" aria-hidden="true"></div>
+<div class="grup-info2025">
+<div class="grup-membri2025">
+<span class="membri-numar2025" aria-label="25 membri">25</span>
+<span class="membri-text2025">Membri</span>
+</div>
+</div>
+</div>
+<div class="grup-upper2025">
+<div class="grup-nume2025">
+<h3>Deputaţi neafiliaţi</h3>
+</div>
+</div>
+<div class="grup-cta2025">
+<span class="cta-text2025">Detalii deputaţi neafiliaţi</span>
+</div>
+</div>
+</a>
+</div>
+</div>
+
+</div>
+<!-- Deputati box start -->
+<div class="deputati-box" style="margin-top: 20px;">
+  <div class="box-title">
+    <h3>Deputaţi în ordine alfabetică</h3>
+  </div>
+  <div class="deputati-list" style="text-align: center">
+<a href="/ords/pls/parlam/structura2015.de?par=AA&idl=1" title="A">A</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AB&idl=1" title="B">B</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AC&idl=1" title="C">C</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AD&idl=1" title="D">D</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AE&idl=1" title="E">E</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AF&idl=1" title="F">F</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AG&idl=1" title="G">G</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AH&idl=1" title="H">H</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AI&idl=1" title="I">I</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AJ&idl=1" title="J">J</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AK&idl=1" title="K">K</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AL&idl=1" title="L">L</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AM&idl=1" title="M">M</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AN&idl=1" title="N">N</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AO&idl=1" title="O">O</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AP&idl=1" title="P">P</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AR&idl=1" title="R">R</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AS&idl=1" title="S">S</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AT&idl=1" title="T">T</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AU&idl=1" title="U">U</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AV&idl=1" title="V">V</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AW&idl=1" title="W">W</a>
+<a href="/ords/pls/parlam/structura2015.de?par=AZ&idl=1" title="Z">Z</a>
+
+  </div>
+</div>
+<!-- Deputati box end -->
+<!-- Legislation group 2025 start --><div class="legislation-group-2025 clearfix">
+  <!-- Mobile tabs for boxes -->
+  <div class="mobile-box-tabs">
+    <button class="mobile-tab-btn active" data-tab="legislatie">Legislaţie</button>
+    <button class="mobile-tab-btn" data-tab="relatii">Relaţii internaţionale</button>
+  </div>
+
+<div class="legislatie-box2025 clearfix active" data-box="legislatie">
+  <h3>Legislaţie</h3>
+  <ul><li><a href="/ords/pls/dic/site2015.page?id=339&idl=1"><span class="link-text">Constituţia României</span><span class="link-arrow">&rsaquo;</span></a></li><li><a href="/ords/pls/dic/site2015.page?den=act4_1&par1=0&idl=1"><span class="link-text">Regulamentul Camerei Deputaţilor</span><span class="link-arrow">&rsaquo;</span></a></li><li><a href="/ords/pls/dic/site2015.page?den=act5_1&par1=0"><span class="link-text">Regulamentul activităţilor comune ale Camerei Deputaţilor şi Senatului</span><span class="link-arrow">&rsaquo;</span></a></li><li><a href="/ords/pls/dic/site2015.page?den=act3_1"><span class="link-text">Statutul deputaţilor şi al senatorilor</span><span class="link-arrow">&rsaquo;</span></a></li><li><a href="/ords/pls/dic/site2015.page?den=act6_1"><span class="link-text">Codul de conduită al deputaţilor şi senatorilor</span><span class="link-arrow">&rsaquo;</span></a></li><li><a href="/ords/pls/dic/legis_acte_parlam2015"><span class="link-text">Acte adoptate de Parlament, Camera Deputaţilor şi Senat</span><span class="link-arrow">&rsaquo;</span></a></li><li><a href="/ords/pls/legis/legis_pck.frame"><span class="link-text">Repertoriul legislativ</span><span class="link-arrow">&rsaquo;</span></a></li><li><a href="/pdfs/tab_acte/HBPR_1_2026_Ghid_RUTI.pdf" target="PDF"><span class="link-text">Hotărâre privind aprobarea Ghidului de utilizare a platformei Registrul Unic al Transparenţei Intereselor (R.U.T.I.)</span><span class="link-arrow">&rsaquo;</span></a></li>
+  </ul>
+</div>
+
+
+<div class="activitate-parlamentara-box2025 clearfix" data-box="relatii">
+  <h3>Relaţii internaţionale</h3>
+  <ul>
+<li><a href="/ords/pls/parlam/relatii_externe2015.bilaterale"><span class="link-text">Cooperare parlamentară bilaterală</span><span class="link-arrow">&rsaquo;</span></a></li>
+<li><a href="/ords/pls/parlam/relatii_externe2015.adunari"><span class="link-text">Adunări şi organizaţii parlamentare internaţionale</span><span class="link-arrow">&rsaquo;</span></a></li>
+
+  </ul>
+</div>
+
+</div><!-- Legislation group 2025 end -->
+
+<!-- Secretariatul General box start (Desktop) -->
+<div class="activitate-parlamentara-box2025 clearfix secretariat-general-desktop">
+ <!-- <h3>Secretariatul general</h3>-->
+  <div class="sg-content-wrapper">
+    <div class="sg-link-left">
+      <a href="/ords/pls/parlam/structura2015.SERVICII_CDEP?idl=1" class="sg-button">
+        Serviciile Camerei Deputaţilor
+      </a>
+    </div>
+    <div class="sg-circle-center">
+      <div class="leadership-button2025">
+        <a href="/ords/pls/dic/servicii2015.conducere?idl=1" class="leadership-circle2025" title="Secretariatul general"><img src="/site2015/img/secretariatul%20general.png" alt="Secretariatul general"></a>
+      </div>
+    </div>
+    <div class="sg-link-right">
+      <a href="/ords/pls/dic/site2015.page?den=serviciiA1" class="sg-button">
+        Atribuţii
+      </a>
+    </div>
+  </div>
+</div>
+<!-- Secretariatul General box end (Desktop) -->
+
+<!-- Secretariatul General box start (Mobile) -->
+<div class="activitate-parlamentara-box2025 clearfix secretariat-general-mobile">
+  <h3>Secretariatul general</h3>
+  <div class="sg-content-wrapper">
+    <div class="sg-link-left">
+      <a href="/ords/pls/parlam/structura2015.SERVICII_CDEP?idl=1" class="sg-button">
+        Serviciile Camerei Deputaţilor
+      </a>
+    </div>
+    <div class="sg-circle-center">
+      <div class="leadership-button2025">
+        <a href="/ords/pls/dic/servicii2015.conducere?idl=1" class="leadership-circle2025" title="Secretariatul general"><img src="/site2015/img/secretariatul%20general.png" alt="Secretariatul general"></a>
+      </div>
+    </div>
+    <div class="sg-link-right">
+      <a href="/ords/pls/dic/site2015.page?den=serviciiA1" class="sg-button">
+        Atribuţii
+      </a>
+    </div>
+  </div>
+</div>
+<!-- Secretariatul General box end (Mobile) -->
+
+<!-- Three boxes row 2025 start --><div class="four-boxes-row-2025 clearfix">
+
+<!-- Galerie box 2025 start -->
+<div class="box-2025 galerie-box-2025">
+  <div class="box-image-wrapper2025">
+    <div class="galerie-slider flexslider">
+      <ul class="slides">
+<li><img src="/ords/relatii_publice/docs?poze/17003.jpg" alt="Fotografia 1 din galerie"/></li>
+<li><img src="/ords/relatii_publice/docs?poze/16995.jpg" alt="Fotografia 2 din galerie"/></li>
+<li><img src="/ords/relatii_publice/docs?poze/16986.jpg" alt="Fotografia 3 din galerie"/></li>
+<li><img src="/ords/relatii_publice/docs?poze/16970.jpg" alt="Fotografia 4 din galerie"/></li>
+      
+      </ul> 
+    </div>
+  </div>
+  <div class="box-title">
+    <h3><a href="/ords/relatii_publice/site2015.galerie_foto?idl=1" title="Galerie Media">Galerie Media</a></h3>
+  </div>
+</div>
+<!-- Galerie box 2025 end -->
+
+<!-- Centru educational 2025 start -->
+<div class="box-2025 centru-educational-box-2025">
+  <div class="box-image-wrapper2025">
+    <img src="/site2015/images/centrul_educational.png" alt="Centrul Educational">
+  </div>
+  <div class="box-title">
+    <h3><a href="/ords/relatii_publice/site2015.pagina?den=presa1-ceduc_ved" title="Centrul educaţional">Centrul Educaţional</a></h3>
+  </div>
+</div>
+<!-- Centru educational 2025 end -->
+
+<!-- Parlamentarii Marii Uniri box 2025 start -->
+<div class="box-2025 parlamentari-uniri-box-2025">
+  <div class="box-image-wrapper2025">
+    <img src="/ords/pls/parlam/dap?p_file=F377364248/220px-Vaida-Voevod.jpg" alt="Parlamentari ai Marii Uniri">
+  </div>
+  <div class="box-title">
+    <h3><a href="/ords/pls/parlam/centenar.home" title="Parlamentari ai Marii Uniri">Parlamentari ai Marii Uniri</a></h3>
+  </div>
+</div>
+<!-- Parlamentarii Marii Uniri box 2025 end -->
+
+<!-- Galerie box 2025 start -->
+<div class="box-2025 galerie-box-2025">
+  <div class="box-image-wrapper2025">
+    <div class="galerie-slider flexslider">
+      <ul class="slides">
+<li><img src="/site2015/img/fosti-presedinti/slider/1-3.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/4-6.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/7-9.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/10-12.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/13-15.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/16-18.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/19-21.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/22-24.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/25-27.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/28-30.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/31-33.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/34-36.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/37-38.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/39-41.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/42-44.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/45-47.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/48-49.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/50-52.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/53-55.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/56-58.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/59-61.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+<li><img src="/site2015/img/fosti-presedinti/slider/62-63.png" alt="Preşedinţii Camerei Deputaţilor"/></li>
+      
+      </ul> 
+    </div>
+  </div>
+  <div class="box-title">
+    <h3><a href="/ords/pls/parlam/structura2015.presedinti_all" title="Preşedinţii Camerei Deputaţilor">Preşedinţii <br>Camerei Deputaţilor</a></h3>
+  </div>
+</div>
+<!-- Galerie box 2025 end -->
+</div><!-- Three boxes row 2025 end -->
+<h2 class="section-title-stiri2025">Ştiri</h2>
+<div class="stiri-flex-wrapper2025">
+<article class="stire2025" role="article" aria-label="DECLARAŢIE DE PRESĂ  ">
+
+    <div class="stire-image2025">
+<a id="lnk32005" href="/ords/pls/parlam/structura2015.mp?idm=47&cam=2&leg=2024" aria-label="DECLARAŢIE DE PRESĂ  "><img id="img32005" src="/parlamentari/l2024/ButuraCristinaIrina.JPG" alt="DECLARAŢIE DE PRESĂ  " class="stire-img2025" /></a>
+
+      <div class="stire-mobile2025">
+          <div class="stire-categorie2025">Comunicat de presa</div>
+          <h3 class="stire-title2025">DECLARAŢIE DE PRESĂ </h3>
+          <div class="stire-date2025">17 decembrie  2026</div>
+      </div>
+    </div>
+    <div class="stire-content2025">
+      <div class="stire-desktop2025">
+        <h3 class="stire-title2025">DECLARAŢIE DE PRESĂ </h3>
+        <!--<div class="stire-date2025">17 decembrie  2026</div>-->
+        <div class="stire-categorie2025">Comunicat de presa - 17 decembrie  2026</div>
+      </div>
+      <div class="stire-text2025">
+        <p><B>Măsurile Guvernului Niculescu pentru 2027 pun presiune pe spitale şi limitează accesul românilor la servicii medicale</b> 
+ 
+<p><p style="text-align:justify;">Deputatul AUR Cristina Butură critică proiectul ordonanţei de urgenţă publicat de Ministerul Finanţelor, care prevede îngheţarea salariilor şi sporurilor din sănătate, restricţionarea angajărilor în spitale şi anularea majorării valorii punctului în ambulatoriul de specialitate.</p>
+      </div>
+      <div class="stire-buttons2025">
+        
+
+        <a href="/ords/relatii_publice/site2015.text_presa?pid=32005" class="citeste-stirea-btn2025" aria-label="Citeste stirea: DECLARAŢIE DE PRESĂ  ">Citeste stirea</a>
+
+  <div class="posteaza-button-wrapper2025">
+          <a href="https://twitter.com/intent/tweet?text=DECLARA%BFIE%20DE%20PRESA%20%0A&url=http://www.cdep.ro/ords/relatii_publice/site2015.comunicate_presa?pid=32005" class="posteaza-btn2025" target="_blank" rel="noopener noreferrer" aria-label="Posteaza pe Twitter: DECLARAŢIE DE PRESĂ  ">
+            Posteaza
+            <span style="display:inline-block;width:3px;"></span>
+            <svg width="19" height="18" viewBox="0 0 19 18" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle;">
+              <path d="M14.4386 0H17.2498L11.1081 7.01958L18.3333 16.5716H12.676L8.24503 10.7784L3.17496 16.5716H0.362027L6.9312 9.06341L0 0H5.80092L9.80616 5.29528L14.4386 0ZM13.4519 14.889H15.0097L4.9545 1.59428H3.28288L13.4519 14.889Z" fill="black"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </article>
+<article class="stire2025" role="article" aria-label="DECLARAŢIE DE PRESĂ  ">
+
+    <div class="stire-image2025">
+<a id="lnk32004" href="/ords/pls/parlam/structura2015.mp?idm=136&cam=2&leg=2024" aria-label="DECLARAŢIE DE PRESĂ  "><img id="img32004" src="/parlamentari/l2024/GurluiSilviuOctavian.JPG" alt="DECLARAŢIE DE PRESĂ  " class="stire-img2025" /></a>
+
+      <div class="stire-mobile2025">
+          <div class="stire-categorie2025">Comunicat de presa</div>
+          <h3 class="stire-title2025">DECLARAŢIE DE PRESĂ </h3>
+          <div class="stire-date2025">17 decembrie  2026</div>
+      </div>
+    </div>
+    <div class="stire-content2025">
+      <div class="stire-desktop2025">
+        <h3 class="stire-title2025">DECLARAŢIE DE PRESĂ </h3>
+        <!--<div class="stire-date2025">17 decembrie  2026</div>-->
+        <div class="stire-categorie2025">Comunicat de presa - 17 decembrie  2026</div>
+      </div>
+      <div class="stire-text2025">
+        <p><B>Europa îşi pregăteşte propriul transport pentru astronauţi. Cine a reprezentat România la Roma şi cu ce mandat?</b> 
+ 
+<p><p style="text-align:justify;">Deputatul AUR Silviu Gurlui cere Guvernului Niculescu să prezinte public componenţa delegaţiei României la Reuniunea Ministerială Intermediară a Agenţiei Spaţiale Europene, desfăşurată la Roma pe 15 decembrie, mandatul acesteia şi beneficiile urmărite pentru cercetătorii şi industria spaţială românească, în contextul deciziei statelor membre de a începe pregătirea unei capacităţi europene autonome pentru transportul astronauţilor.</p>
+      </div>
+      <div class="stire-buttons2025">
+        
+
+        <a href="/ords/relatii_publice/site2015.text_presa?pid=32004" class="citeste-stirea-btn2025" aria-label="Citeste stirea: DECLARAŢIE DE PRESĂ  ">Citeste stirea</a>
+
+  <div class="posteaza-button-wrapper2025">
+          <a href="https://twitter.com/intent/tweet?text=DECLARA%BFIE%20DE%20PRESA%20%0A&url=http://www.cdep.ro/ords/relatii_publice/site2015.comunicate_presa?pid=32004" class="posteaza-btn2025" target="_blank" rel="noopener noreferrer" aria-label="Posteaza pe Twitter: DECLARAŢIE DE PRESĂ  ">
+            Posteaza
+            <span style="display:inline-block;width:3px;"></span>
+            <svg width="19" height="18" viewBox="0 0 19 18" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle;">
+              <path d="M14.4386 0H17.2498L11.1081 7.01958L18.3333 16.5716H12.676L8.24503 10.7784L3.17496 16.5716H0.362027L6.9312 9.06341L0 0H5.80092L9.80616 5.29528L14.4386 0ZM13.4519 14.889H15.0097L4.9545 1.59428H3.28288L13.4519 14.889Z" fill="black"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </article>
+<article class="stire2025" role="article" aria-label="DECLARAŢIE DE PRESĂ  ">
+
+    <div class="stire-image2025">
+<a id="lnk32003" href="/ords/pls/parlam/structura2015.mp?idm=101&cam=2&leg=2024" aria-label="DECLARAŢIE DE PRESĂ  "><img id="img32003" src="/parlamentari/l2024/EnachiRaisa.JPG" alt="DECLARAŢIE DE PRESĂ  " class="stire-img2025" /></a>
+
+      <div class="stire-mobile2025">
+          <div class="stire-categorie2025">Comunicat de presa</div>
+          <h3 class="stire-title2025">DECLARAŢIE DE PRESĂ </h3>
+          <div class="stire-date2025">17 decembrie  2026</div>
+      </div>
+    </div>
+    <div class="stire-content2025">
+      <div class="stire-desktop2025">
+        <h3 class="stire-title2025">DECLARAŢIE DE PRESĂ </h3>
+        <!--<div class="stire-date2025">17 decembrie  2026</div>-->
+        <div class="stire-categorie2025">Comunicat de presa - 17 decembrie  2026</div>
+      </div>
+      <div class="stire-text2025">
+        <p><B>Guvernul anunţă majorarea salariului minim şi îi reduce efectul asupra venitului net</b> 
+ 
+<p><p style="text-align:justify;">Guvernul anunţă că salariul minim brut ar putea creşte cu 275 de lei, de la 4.325 la 4.600 de lei, şi propune, în aceeaşi formulă, să reducă de la 200 la 100 de lei suma exceptată de la impozit şi contribuţii.</p>
+      </div>
+      <div class="stire-buttons2025">
+        
+
+        <a href="/ords/relatii_publice/site2015.text_presa?pid=32003" class="citeste-stirea-btn2025" aria-label="Citeste stirea: DECLARAŢIE DE PRESĂ  ">Citeste stirea</a>
+
+  <div class="posteaza-button-wrapper2025">
+          <a href="https://twitter.com/intent/tweet?text=DECLARA%BFIE%20DE%20PRESA%20%0A&url=http://www.cdep.ro/ords/relatii_publice/site2015.comunicate_presa?pid=32003" class="posteaza-btn2025" target="_blank" rel="noopener noreferrer" aria-label="Posteaza pe Twitter: DECLARAŢIE DE PRESĂ  ">
+            Posteaza
+            <span style="display:inline-block;width:3px;"></span>
+            <svg width="19" height="18" viewBox="0 0 19 18" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle;">
+              <path d="M14.4386 0H17.2498L11.1081 7.01958L18.3333 16.5716H12.676L8.24503 10.7784L3.17496 16.5716H0.362027L6.9312 9.06341L0 0H5.80092L9.80616 5.29528L14.4386 0ZM13.4519 14.889H15.0097L4.9545 1.59428H3.28288L13.4519 14.889Z" fill="black"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </article>
+<article class="stire2025" role="article" aria-label="DECLARAŢIE DE PRESĂ  ">
+
+    <div class="stire-image2025">
+<a id="lnk32002" href="/ords/pls/parlam/structura2015.mp?idm=256&cam=2&leg=2024" aria-label="DECLARAŢIE DE PRESĂ  "><img id="img32002" src="/parlamentari/l2024/PopoviciFlorinCornel.JPG" alt="DECLARAŢIE DE PRESĂ  " class="stire-img2025" /></a>
+
+      <div class="stire-mobile2025">
+          <div class="stire-categorie2025">Comunicat de presa</div>
+          <h3 class="stire-title2025">DECLARAŢIE DE PRESĂ </h3>
+          <div class="stire-date2025">17 decembrie  2026</div>
+      </div>
+    </div>
+    <div class="stire-content2025">
+      <div class="stire-desktop2025">
+        <h3 class="stire-title2025">DECLARAŢIE DE PRESĂ </h3>
+        <!--<div class="stire-date2025">17 decembrie  2026</div>-->
+        <div class="stire-categorie2025">Comunicat de presa - 17 decembrie  2026</div>
+      </div>
+      <div class="stire-text2025">
+        <p><B>Domnul Grindeanu nu poate vinde drept reparaţie ceea ce PSD a îngheţat timp de doi ani</b> 
+ 
+<p><p style="text-align:justify;">Deputatul AUR Florin-Cornel Popovici, membru al Comisiei pentru buget, finanţe şi bănci, răspunde anunţului făcut astăzi de preşedintele PSD, Sorin Grindeanu, care se prezintă, cu o aroganţă şi un orgoliu care la domnia sa nu cunosc limite, drept omul care indexează, elimină, majorează şi repară, deşi în toate guvernările pe care le arată acum cu degetul miniştrii PSD au stat la aceeaşi masă şi au semnat aceleaşi decizii.</p>
+      </div>
+      <div class="stire-buttons2025">
+        
+
+        <a href="/ords/relatii_publice/site2015.text_presa?pid=32002" class="citeste-stirea-btn2025" aria-label="Citeste stirea: DECLARAŢIE DE PRESĂ  ">Citeste stirea</a>
+
+  <div class="posteaza-button-wrapper2025">
+          <a href="https://twitter.com/intent/tweet?text=DECLARA%BFIE%20DE%20PRESA%20%0A&url=http://www.cdep.ro/ords/relatii_publice/site2015.comunicate_presa?pid=32002" class="posteaza-btn2025" target="_blank" rel="noopener noreferrer" aria-label="Posteaza pe Twitter: DECLARAŢIE DE PRESĂ  ">
+            Posteaza
+            <span style="display:inline-block;width:3px;"></span>
+            <svg width="19" height="18" viewBox="0 0 19 18" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle;">
+              <path d="M14.4386 0H17.2498L11.1081 7.01958L18.3333 16.5716H12.676L8.24503 10.7784L3.17496 16.5716H0.362027L6.9312 9.06341L0 0H5.80092L9.80616 5.29528L14.4386 0ZM13.4519 14.889H15.0097L4.9545 1.59428H3.28288L13.4519 14.889Z" fill="black"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </article>
+</div>
+<div class="vezi-mai-multe-wrapper2025">
+<a href="/ords/relatii_publice/site2015.comunicate_presa" class="vezi-mai-multe-cta2025" title="Vezi mai multe ştiri">
+<span class="vezi-mai-multe-text2025">Vezi mai multe ştiri</span>
+</a>
+</div>
+
+<!-- Centru International de Conferinte 2025 start -->
+<div class="cic-banner-2025">
+  <div class="cic-image-wrapper2025">
+    <img src="/site2015/images/cic-fundal.jpg" alt="Centru Internaţional de Conferinţe">
+  </div>
+  <div class="cic-banner-content2025">
+    <!--<h3><span class="cic-full-title2025">Centru Internaţional de Conferinţe</span><span class="cic-mobile-title2025">Centru educaţional</span></h3>-->
+    <a class="cic-btn-2025" href="http://cic.cdep.ro" title="Descoperiţi Centrul Internaţional de Conferinţe" target="_blank">
+      Vezi site
+      <svg width="8" height="16" viewBox="0 0 8 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.200839 15.7803C-0.0669465 15.4874 -0.0669465 15.0126 0.200839 14.7197L6.34452 7.99999L0.200839 1.28028C-0.0669472 0.987377 -0.0669472 0.512576 0.200839 0.219675C0.468625 -0.073225 0.902802 -0.0732251 1.17059 0.219675L7.79915 7.46969C8.06695 7.76259 8.06695 8.23739 7.79915 8.53029L1.17059 15.7803C0.902802 16.0732 0.468625 16.0732 0.200839 15.7803Z" fill="black"/>
+      </svg>
+    </a>
+  </div>
+</div>
+<!-- Centru International de Conferinte 2025 end -->
+</div><!-- Right content end -->
+
+  </div>
+  <!-- Main content wrapper end -->
+</div>
+<!-- Main content end -->
+
+<!-- Footer start -->
+<div id="footer">
+
+  <!-- Footer top start -->
+  <div class="footer-top2025">
+    <div class="footer-inner2025">
+      <!-- Footer content start -->
+      <div class="footer-content2025 clearfix">
+          
+        <div class="footer-linkuri2025">
+          <h4>Contact</h4>
+          <ul>          
+            <li><a href="https://www.presidency.ro/" title="Preşedintele României" target="extern">Preşedintele României</a></li>
+            <li><a href="https://www.senat.ro" title="Senatul României" target="extern">Senatul României</a></li>
+            <li><a href="https://www.gov.ro" title="Guvernul României" target="extern">Guvernul României</a></li>
+            <li><a href="https://ruti.gov.ro/login" title="Guvernul României - R.U.T.I." target="extern">Guvernul României - R.U.T.I.</a></li>
+            <li><a href="https://www.ccr.ro" title="Curtea Constituţională" target="extern">Curtea Constituţională</a></li>
+            <li><a href="http://www.clr.ro" title="Consiliul Legislativ" target="extern">Consiliul Legislativ</a></li>
+            <li><a href="https://www.monitoruloficial.ro/" title="Monitorul Oficial" target="extern">Monitorul Oficial</a></li>
+          </ul>
+          
+          
+        </div>
+        <div class="footer-adresa2025">
+          <h4>Adresa poştală</h4>
+          <p>Palatul Parlamentului, str.Izvor nr.2-4, sect.5, Bucuresti</p>
+          
+<p style="float: right; font-size: 10px; color: #999999; font-family: Verdana, Arial, Helvetica, sans-serif;">
+<a href="https://www.cdep.ro/ords/pls/dic/site2015.home"><img src="/site2015/img/decrypted.png" alt="HTTPS access" /></a>
+
+          <div class="footer-tel2025">
+          <!--
+            <span>(021)316.03.00</span>
+            <span>(021)414.11.11</span>
+          -->
+        </div>
+          <!--
+          <a class="footer-mail2025" href="mailto:webmaster@cdep.ro">webmaster@cdep.ro</a>
+          -->
+          <div class="footer-social-icons2025">
+            <a href="https://www.facebook.com/pages/Parlamentul-Romaniei-Camera-Deputatilor-Pagina-Oficiala/165253540340098" aria-label="Vizitează pagina noastră de Facebook" target="_blank" rel="noopener noreferrer" class="footer-social-link2025">
+              <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g clip-path="url(#clip0_fb)"><path d="M12 0C5.37264 0 0 5.37264 0 12C0 17.6275 3.87456 22.3498 9.10128 23.6467V15.6672H6.62688V12H9.10128V10.4198C9.10128 6.33552 10.9498 4.4424 14.9597 4.4424C15.72 4.4424 17.0318 4.59168 17.5685 4.74048V8.06448C17.2853 8.03472 16.7933 8.01984 16.1822 8.01984C14.2147 8.01984 13.4544 8.76528 13.4544 10.703V12H17.3741L16.7006 15.6672H13.4544V23.9122C19.3963 23.1946 24.0005 18.1354 24.0005 12C24 5.37264 18.6274 0 12 0Z" fill="white"/></g>
+                <defs><clipPath id="clip0_fb"><rect width="24" height="24" fill="white"/></clipPath></defs>
+              </svg>
+            </a>
+            <a href="https://twitter.com/cdep_ro" aria-label="Vizitează contul nostru de Twitter" target="_blank" rel="noopener noreferrer" class="footer-social-link2025">
+              <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M18.3263 1.9043H21.6998L14.3297 10.3278L23 21.7903H16.2112L10.894 14.8383L4.80995 21.7903H1.43443L9.31744 12.7804L1 1.9043H7.96111L12.7674 8.25863L18.3263 1.9043ZM17.1423 19.7711H19.0116L6.9454 3.81743H4.93946L17.1423 19.7711Z" fill="white"/>
+              </svg>
+            </a>
+            <a href="https://www.youtube.com/user/camdeputatilor" aria-label="Vizitează canalul nostru de YouTube" target="_blank" rel="noopener noreferrer" class="footer-social-link2025">
+              <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M23.7609 7.1998C23.7609 7.1998 23.5266 5.54512 22.8047 4.81855C21.8906 3.8623 20.8688 3.85762 20.4 3.80137C17.0438 3.55762 12.0047 3.55762 12.0047 3.55762H11.9953C11.9953 3.55762 6.95625 3.55762 3.6 3.80137C3.13125 3.85762 2.10938 3.8623 1.19531 4.81855C0.473438 5.54512 0.24375 7.1998 0.24375 7.1998C0.24375 7.1998 0 9.14512 0 11.0857V12.9045C0 14.8451 0.239062 16.7904 0.239062 16.7904C0.239062 16.7904 0.473437 18.4451 1.19062 19.1717C2.10469 20.1279 3.30469 20.0951 3.83906 20.1982C5.76094 20.3811 12 20.4373 12 20.4373C12 20.4373 17.0438 20.4279 20.4 20.1889C20.8688 20.1326 21.8906 20.1279 22.8047 19.1717C23.5266 18.4451 23.7609 16.7904 23.7609 16.7904C23.7609 16.7904 24 14.8498 24 12.9045V11.0857C24 9.14512 23.7609 7.1998 23.7609 7.1998ZM9.52031 15.1123V8.36699L16.0031 11.7514L9.52031 15.1123Z" fill="white"/>
+              </svg>
+            </a>
+            <a href="https://instagram.com/cameradeputatilor/" aria-label="Vizitează contul nostru de Instagram" target="_blank" rel="noopener noreferrer" class="footer-social-link2025">
+              <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g clip-path="url(#clip0_24_3505)">
+                  <path d="M12 2.16094C15.2063 2.16094 15.5859 2.175 16.8469 2.23125C18.0188 2.28281 18.6516 2.47969 19.0734 2.64375C19.6313 2.85938 20.0344 3.12188 20.4516 3.53906C20.8734 3.96094 21.1313 4.35938 21.3469 4.91719C21.5109 5.33906 21.7078 5.97656 21.7594 7.14375C21.8156 8.40937 21.8297 8.78906 21.8297 11.9906C21.8297 15.1969 21.8156 15.5766 21.7594 16.8375C21.7078 18.0094 21.5109 18.6422 21.3469 19.0641C21.1313 19.6219 20.8688 20.025 20.4516 20.4422C20.0297 20.8641 19.6313 21.1219 19.0734 21.3375C18.6516 21.5016 18.0141 21.6984 16.8469 21.75C15.5813 21.8063 15.2016 21.8203 12 21.8203C8.79375 21.8203 8.41406 21.8063 7.15313 21.75C5.98125 21.6984 5.34844 21.5016 4.92656 21.3375C4.36875 21.1219 3.96563 20.8594 3.54844 20.4422C3.12656 20.0203 2.86875 19.6219 2.65313 19.0641C2.48906 18.6422 2.29219 18.0047 2.24063 16.8375C2.18438 15.5719 2.17031 15.1922 2.17031 11.9906C2.17031 8.78438 2.18438 8.40469 2.24063 7.14375C2.29219 5.97187 2.48906 5.33906 2.65313 4.91719C2.86875 4.35938 3.13125 3.95625 3.54844 3.53906C3.97031 3.11719 4.36875 2.85938 4.92656 2.64375C5.34844 2.47969 5.98594 2.28281 7.15313 2.23125C8.41406 2.175 8.79375 2.16094 12 2.16094ZM12 0C8.74219 0 8.33438 0.0140625 7.05469 0.0703125C5.77969 0.126563 4.90313 0.332812 4.14375 0.628125C3.35156 0.9375 2.68125 1.34531 2.01563 2.01562C1.34531 2.68125 0.9375 3.35156 0.628125 4.13906C0.332812 4.90313 0.126563 5.775 0.0703125 7.05C0.0140625 8.33437 0 8.74219 0 12C0 15.2578 0.0140625 15.6656 0.0703125 16.9453C0.126563 18.2203 0.332812 19.0969 0.628125 19.8563C0.9375 20.6484 1.34531 21.3188 2.01563 21.9844C2.68125 22.65 3.35156 23.0625 4.13906 23.3672C4.90313 23.6625 5.775 23.8687 7.05 23.925C8.32969 23.9812 8.7375 23.9953 11.9953 23.9953C15.2531 23.9953 15.6609 23.9812 16.9406 23.925C18.2156 23.8687 19.0922 23.6625 19.8516 23.3672C20.6391 23.0625 21.3094 22.65 21.975 21.9844C22.6406 21.3188 23.0531 20.6484 23.3578 19.8609C23.6531 19.0969 23.8594 18.225 23.9156 16.95C23.9719 15.6703 23.9859 15.2625 23.9859 12.0047C23.9859 8.74688 23.9719 8.33906 23.9156 7.05938C23.8594 5.78438 23.6531 4.90781 23.3578 4.14844C23.0625 3.35156 22.6547 2.68125 21.9844 2.01562C21.3188 1.35 20.6484 0.9375 19.8609 0.632812C19.0969 0.3375 18.225 0.13125 16.95 0.075C15.6656 0.0140625 15.2578 0 12 0Z" fill="white"/>
+                  <path d="M12 5.83594C8.59688 5.83594 5.83594 8.59688 5.83594 12C5.83594 15.4031 8.59688 18.1641 12 18.1641C15.4031 18.1641 18.1641 15.4031 18.1641 12C18.1641 8.59688 15.4031 5.83594 12 5.83594ZM12 15.9984C9.79219 15.9984 8.00156 14.2078 8.00156 12C8.00156 9.79219 9.79219 8.00156 12 8.00156C14.2078 8.00156 15.9984 9.79219 15.9984 12C15.9984 14.2078 14.2078 15.9984 12 15.9984Z" fill="white"/>
+                  <path d="M19.8469 5.59238C19.8469 6.38926 19.2 7.03145 18.4078 7.03145C17.6109 7.03145 16.9688 6.38457 16.9688 5.59238C16.9688 4.79551 17.6156 4.15332 18.4078 4.15332C19.2 4.15332 19.8469 4.8002 19.8469 5.59238Z" fill="white"/>
+                </g>
+                <defs><clipPath id="clip0_24_3505"><rect width="24" height="24" fill="white"/></clipPath></defs>
+              </svg>
+            </a>
+          </div>
+        </div>
+                  
+      </div>
+      <!-- Footer content end -->
+
+    </div>
+    
+  </div>
+  <!-- Footer top end -->
+  
+  <!-- Footer bottom start -->
+  <div class="footer-bottom2025">
+    <div class="footer-inner2025 clearfix">
+      <!-- Footer menu start -->
+      <div class="footer-menu2025">
+        <ul>
+          <li class="first"><a href="/ords/pls/dic/site2015.map?idl=1" title="Hartă site">Hartă site</a></li>
+          <li><a href="/ords/pls/parlam/structura2015.home?idl=1" title="Structuri parlamentare">Structuri parlamentare</a></li>
+          <li><a href="/ords/pls/dic/site2015.page?den=legislativ1" title="Activitate parlamentară">Activitate parlamentară</a></li>
+          <li><a href="/ords/relatii_publice/site2015.home" title="Informaţii publice">Informaţii publice</a></li>
+          <li><a href="/ords/pls/dic/arhiva_anunturi?idl=1" title="Arhivă">Arhivă</a></li>
+          
+        </ul>
+      </div>
+      <!-- Footer menu end -->
+      <div class="copyright2025">
+        <p>Copyright &copy; Camera Deputaţilor</p>
+      </div>
+    </div>
+  </div>
+  <!-- Footer bottom end -->
+  
+</div>
+<!-- Footer end -->
+
+    </div>
+
+<link rel="stylesheet" type="text/css" href="/js/cookies/cookieconsent.min.css" />
+<script src="/js/cookies/cookieconsent.min.js"></script>
+<script>
+window.addEventListener("load", function(){
+window.cookieconsent.initialise({
+  "palette": {
+    "popup": {
+      "background": "#551043",
+      "text": "#ffdddd"
+    },
+    "button": {
+      "background": "#370a2b"
+    }
+  },
+  "theme": "classic",
+  "type": "opt-out1",
+  onInitialise: function (status) {
+  var type = this.options.type;
+  var didConsent = this.hasConsented();
+  if (type == 'opt-in' && didConsent) {
+    // enable cookies
+    alert('1');
+  }
+  if (type == 'opt-out' && !didConsent) {
+    // disable cookies
+    var anchors = document.getElementsByTagName("a");
+    for (var i = 0; i < anchors.length; i++) {
+        anchors[i].onclick = function() {return false;};
+    }
+    document.cookie = 'cookieconsent_status' + '=; expires=Thu, 01 Jan 1970 00:00:01 GMT;';
+    alert('2');
+  }
+},
+ 
+onStatusChange: function(status, chosenBefore) {
+  var type = this.options.type;
+  var didConsent = this.hasConsented();
+  if (type == 'opt-in' && didConsent) {
+    // enable cookies
+    alert('3');
+  }
+  if (type == 'opt-out' && !didConsent) {
+    // disable cookies
+    var anchors = document.getElementsByTagName("a");
+    for (var i = 0; i < anchors.length; i++) {
+        anchors[i].onclick = function() {return false;};
+    }
+    document.cookie = 'cookieconsent_status' + '=; expires=Thu, 01 Jan 1970 00:00:01 GMT;';
+    alert('4');
+  }
+},
+ 
+onRevokeChoice: function() {
+  var type = this.options.type;
+  if (type == 'opt-in') {
+    // disable cookies
+    alert('5');
+  }
+  if (type == 'opt-out') {
+    // enable cookies
+    alert('6');
+  }
+},
+  "position": "bottom",
+  "content": {
+    "message": "Acest site foloseste cookie-uri funcţionale pentru a asista utilizatorul în completarea unor formulare. Navigând în continuare vă exprimaţi acordul asupra folosirii acestora.",
+    "dismiss": "Sunt de acord",
+    "link": "Mai multe detalii privind prelucrarea datelor cu caracter personal pe site-ul Camerei Deputaţilor",
+    "href": "/ords/pls/dic/site2015.page?den=rgpd-site1"
+  }
+})});
+
+</script>
+
+
+<script>
+// Mobile tabs for parliamentary boxes
+document.addEventListener("DOMContentLoaded", function() {
+  var allBoxGroups = document.querySelectorAll(".content-top, .legislation-group-2025");
+  
+  allBoxGroups.forEach(function(group) {
+    var tabBtns = group.querySelectorAll(".mobile-tab-btn");
+    var boxes = group.querySelectorAll("[data-box]");
+    
+    if (tabBtns.length > 0 && boxes.length > 0) {
+      // Set initial active box - first visible tab
+      var firstTab = group.querySelector(".mobile-tab-btn");
+      if (firstTab) {
+        var firstTabName = firstTab.getAttribute("data-tab");
+        var firstBox = group.querySelector("[data-box='" + firstTabName + "']");
+        if (firstBox) firstBox.classList.add("active");
+      }
+      
+      // Add click handlers - only within this group
+      tabBtns.forEach(function(btn) {
+        btn.addEventListener("click", function() {
+          var tabName = this.getAttribute("data-tab");
+          
+          // Remove active from tabs in THIS group only
+          tabBtns.forEach(function(b) { b.classList.remove("active"); });
+          
+          // Add active to clicked tab
+          this.classList.add("active");
+          
+          // Hide boxes in THIS group only
+          boxes.forEach(function(box) { box.classList.remove("active"); });
+          
+          // Show selected box in THIS group
+          var activeBox = group.querySelector("[data-box='" + tabName + "']");
+          if (activeBox) activeBox.classList.add("active");
+        });
+      });
+    }
+  });
+});
+</script>
+
+
+  </body>
+</html>

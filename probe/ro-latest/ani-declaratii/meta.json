@@ -1,0 +1,24 @@
+{
+  "id": "ani-declaratii",
+  "url": "https://declaratii.integritate.eu",
+  "method": "GET",
+  "status": 200,
+  "final_url": "https://declaratii.integritate.eu",
+  "headers": {
+    "date": "Fri, 18 Dec 2026 00:39:18 GMT",
+    "content-type": "text/html",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "cloudflare",
+    "last-modified": "Wed, 19 Feb 2025 14:34:04 GMT",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Cb7QYxPra%2FI1fFvA3CxubcJM1inkkrppDGcVnaoV3C6T5lmMdiHbwSSntt6IWnBaX2WWwpcMGLjGoB2wLyWr%2BHlxYMJ9B6o4r%2BMMf1dhiJ9ofkeBFehb2opN6AOOBiwT6Hx0nKqEN%2BnIby0d\"}]}",
+    "strict-transport-security": "max-age=15724800; includeSubDomains",
+    "cf-cache-status": "DYNAMIC",
+    "content-encoding": "gzip",
+    "cf-ray": "a6ba1c1578280563-OTP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "bytes": 64909,
+  "sha256": "26a21c3ea07e7f2c818b48c4d732e363aea03a0717536440f2ac018c862ee04b"
+}

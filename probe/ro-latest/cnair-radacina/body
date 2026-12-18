@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="profile" href="http://gmpg.org/xfn/11">
+<title>Cloud Network Applications Integration Router &#8211; Build integrations with ease, no coding required!</title>
+<meta name='robots' content='max-image-preview:large' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel="alternate" type="application/rss+xml" title="Cloud Network Applications Integration Router &raquo; Feed" href="https://cnair.ro/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Cloud Network Applications Integration Router &raquo; Comments Feed" href="https://cnair.ro/comments/feed/" />
+<script type="text/javascript">
+/* <![CDATA[ */
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/14.0.0\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/14.0.0\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/cnair.ro\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.4.15"}};
+/*! This file is auto-generated */
+!function(i,n){var o,s,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),r=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===r[t]})}function u(e,t,n){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\uddfa\ud83c\uddf3","\ud83c\uddfa\u200b\ud83c\uddf3")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!n(e,"\ud83e\udef1\ud83c\udffb\u200d\ud83e\udef2\ud83c\udfff","\ud83e\udef1\ud83c\udffb\u200b\ud83e\udef2\ud83c\udfff")}return!1}function f(e,t,n){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):i.createElement("canvas"),a=r.getContext("2d",{willReadFrequently:!0}),o=(a.textBaseline="top",a.font="600 32px Arial",{});return e.forEach(function(e){o[e]=t(a,e,n)}),o}function t(e){var t=i.createElement("script");t.src=e,t.defer=!0,i.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",s=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){i.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"}),a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=function(e){c(n=e.data),a.terminate(),t(n)})}catch(e){}c(n=f(s,u,p))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+/* ]]> */
+</script>
+<style id='wp-emoji-styles-inline-css' type='text/css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://cnair.ro/wp-includes/css/dist/block-library/style.min.css?ver=6.4.15' type='text/css' media='all' />
+<style id='wp-block-library-theme-inline-css' type='text/css'>
+.wp-block-audio figcaption{color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-audio figcaption{color:hsla(0,0%,100%,.65)}.wp-block-audio{margin:0 0 1em}.wp-block-code{border:1px solid #ccc;border-radius:4px;font-family:Menlo,Consolas,monaco,monospace;padding:.8em 1em}.wp-block-embed figcaption{color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-embed figcaption{color:hsla(0,0%,100%,.65)}.wp-block-embed{margin:0 0 1em}.blocks-gallery-caption{color:#555;font-size:13px;text-align:center}.is-dark-theme .blocks-gallery-caption{color:hsla(0,0%,100%,.65)}.wp-block-image figcaption{color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-image figcaption{color:hsla(0,0%,100%,.65)}.wp-block-image{margin:0 0 1em}.wp-block-pullquote{border-bottom:4px solid;border-top:4px solid;color:currentColor;margin-bottom:1.75em}.wp-block-pullquote cite,.wp-block-pullquote footer,.wp-block-pullquote__citation{color:currentColor;font-size:.8125em;font-style:normal;text-transform:uppercase}.wp-block-quote{border-left:.25em solid;margin:0 0 1.75em;padding-left:1em}.wp-block-quote cite,.wp-block-quote footer{color:currentColor;font-size:.8125em;font-style:normal;position:relative}.wp-block-quote.has-text-align-right{border-left:none;border-right:.25em solid;padding-left:0;padding-right:1em}.wp-block-quote.has-text-align-center{border:none;padding-left:0}.wp-block-quote.is-large,.wp-block-quote.is-style-large,.wp-block-quote.is-style-plain{border:none}.wp-block-search .wp-block-search__label{font-weight:700}.wp-block-search__button{border:1px solid #ccc;padding:.375em .625em}:where(.wp-block-group.has-background){padding:1.25em 2.375em}.wp-block-separator.has-css-opacity{opacity:.4}.wp-block-separator{border:none;border-bottom:2px solid;margin-left:auto;margin-right:auto}.wp-block-separator.has-alpha-channel-opacity{opacity:1}.wp-block-separator:not(.is-style-wide):not(.is-style-dots){width:100px}.wp-block-separator.has-background:not(.is-style-dots){border-bottom:none;height:1px}.wp-block-separator.has-background:not(.is-style-wide):not(.is-style-dots){height:2px}.wp-block-table{margin:0 0 1em}.wp-block-table td,.wp-block-table th{word-break:normal}.wp-block-table figcaption{color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-table figcaption{color:hsla(0,0%,100%,.65)}.wp-block-video figcaption{color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-video figcaption{color:hsla(0,0%,100%,.65)}.wp-block-video{margin:0 0 1em}.wp-block-template-part.has-background{margin-bottom:0;margin-top:0;padding:1.25em 2.375em}
+</style>
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id='global-styles-inline-css' type='text/css'>
+body{--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}body .is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}body .is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}body .is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}body .is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}body .is-layout-flex{flex-wrap: wrap;align-items: center;}body .is-layout-flex > *{margin: 0;}body .is-layout-grid{display: grid;}body .is-layout-grid > *{margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+.wp-block-navigation a:where(:not(.wp-element-button)){color: inherit;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+.wp-block-pullquote{font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel='stylesheet' id='onepress-fonts-css' href='https://fonts.googleapis.com/css?family=Raleway%3A400%2C500%2C600%2C700%2C300%2C100%2C800%2C900%7COpen+Sans%3A400%2C300%2C300italic%2C400italic%2C600%2C600italic%2C700%2C700italic&#038;subset=latin%2Clatin-ext&#038;display=swap&#038;ver=2.3.6' type='text/css' media='all' />
+<link rel='stylesheet' id='onepress-animate-css' href='https://cnair.ro/wp-content/themes/onepress/assets/css/animate.min.css?ver=2.3.6' type='text/css' media='all' />
+<link rel='stylesheet' id='onepress-fa-css' href='https://cnair.ro/wp-content/themes/onepress/assets/fontawesome-v6/css/all.min.css?ver=6.5.1' type='text/css' media='all' />
+<link rel='stylesheet' id='onepress-fa-shims-css' href='https://cnair.ro/wp-content/themes/onepress/assets/fontawesome-v6/css/v4-shims.min.css?ver=6.5.1' type='text/css' media='all' />
+<link rel='stylesheet' id='onepress-bootstrap-css' href='https://cnair.ro/wp-content/themes/onepress/assets/css/bootstrap.min.css?ver=2.3.6' type='text/css' media='all' />
+<link rel='stylesheet' id='onepress-style-css' href='https://cnair.ro/wp-content/themes/onepress/style.css?ver=6.4.15' type='text/css' media='all' />
+<style id='onepress-style-inline-css' type='text/css'>
+#main .video-section section.hero-slideshow-wrapper{background:transparent}.hero-slideshow-wrapper:after{position:absolute;top:0px;left:0px;width:100%;height:100%;background-color:rgba(0,0,0,0.3);display:block;content:""}#parallax-hero .jarallax-container .parallax-bg:before{background-color:rgba(0,0,0,0.3)}.body-desktop .parallax-hero .hero-slideshow-wrapper:after{display:none!important}#parallax-hero>.parallax-bg::before{background-color:rgba(0,0,0,0.3);opacity:1}.body-desktop .parallax-hero .hero-slideshow-wrapper:after{display:none!important}.site-footer .site-info{color:#0a0a0a}.site-footer .btt a,.site-footer .site-info a{color:#0a0a0a}#footer-widgets{}.gallery-carousel .g-item{padding:0px 1px}.gallery-carousel-wrap{margin-left:-1px;margin-right:-1px}.gallery-grid .g-item,.gallery-masonry .g-item .inner{padding:1px}.gallery-grid-wrap,.gallery-masonry-wrap{margin-left:-1px;margin-right:-1px}.gallery-justified-wrap{margin-left:-2px;margin-right:-2px}
+</style>
+<link rel='stylesheet' id='onepress-gallery-lightgallery-css' href='https://cnair.ro/wp-content/themes/onepress/assets/css/lightgallery.css?ver=6.4.15' type='text/css' media='all' />
+<script type="text/javascript" src="https://cnair.ro/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://cnair.ro/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<script type="text/javascript" id="pirate-forms-custom-spam-js-extra">
+/* <![CDATA[ */
+var pf = {"spam":{"label":"I'm human!","value":"495a290798"}};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://cnair.ro/wp-content/plugins/pirate-forms/public/js/custom-spam.js?ver=6.4.15" id="pirate-forms-custom-spam-js"></script>
+<link rel="https://api.w.org/" href="https://cnair.ro/wp-json/" /><link rel="alternate" type="application/json" href="https://cnair.ro/wp-json/wp/v2/pages/1341" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://cnair.ro/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.4.15" />
+<link rel="canonical" href="https://cnair.ro/" />
+<link rel='shortlink' href='https://cnair.ro/' />
+<link rel="alternate" type="application/json+oembed" href="https://cnair.ro/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcnair.ro%2F" />
+<link rel="alternate" type="text/xml+oembed" href="https://cnair.ro/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcnair.ro%2F&#038;format=xml" />
+<style type="text/css">.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style></head>
+
+<body class="home page-template page-template-template-frontpage page-template-template-frontpage-php page page-id-1341 wp-custom-logo">
+<div id="page" class="hfeed site">
+	<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+	<div id="header-section" class="h-on-top no-transparent">		<header id="masthead" class="site-header header-contained is-sticky no-scroll no-t h-on-top" role="banner">
+			<div class="container">
+				<div class="site-branding">
+				<div class="site-brand-inner has-logo-img no-desc"><div class="site-logo-div"><a href="https://cnair.ro/" class="custom-logo-link  no-t-logo" rel="home" itemprop="url"><img width="138" height="36" src="https://cnair.ro/wp-content/uploads/2018/09/horizontal-logo.png" class="custom-logo" alt="Cloud Network Applications Integration Router" itemprop="logo" decoding="async" /></a></div></div>				</div>
+				<div class="header-right-wrapper">
+					<a href="#0" id="nav-toggle">Menu<span></span></a>
+					<nav id="site-navigation" class="main-navigation" role="navigation">
+						<ul class="onepress-menu">
+							<li id="menu-item-1344" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-1344"><a href="https://cnair.ro/#features" aria-current="page">Features</a></li>
+<li id="menu-item-28" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-28"><a href="https://cnair.ro/#services" aria-current="page">Prices</a></li>
+<li id="menu-item-31" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-31"><a href="https://cnair.ro/#news" aria-current="page">News</a></li>
+<li id="menu-item-32" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home menu-item-32"><a href="https://cnair.ro/#contact" aria-current="page">Contact</a></li>
+						</ul>
+					</nav>
+					
+				</div>
+			</div>
+		</header>
+			<section  id="hero"  data-images="[&quot;https:\/\/cnair.ro\/wp-content\/uploads\/2018\/09\/cloud-background.png&quot;,&quot;https:\/\/cnair.ro\/wp-content\/uploads\/2018\/09\/about.jpg&quot;]"			 class="hero-slideshow-wrapper hero-slideshow-normal">
+
+					<div class="slider-spinner">
+				<div class="double-bounce1"></div>
+				<div class="double-bounce2"></div>
+			</div>
+		
+						<div class="container" style="padding-top: 10%; padding-bottom: 10%;">
+					<div class="hero__content hero-content-style1">
+						<h2 class="hero-large-text">Cloud Network
+<span class="js-rotating">Applications | API </span>
+Integration Router</h2>						<div class="hero-small-text"><p>Build integrations with ease, <strong>no coding required!</strong> You can connect your cloud applications with a few clicks.<br />
+<br />
+We already integrate with 1000+ apps, you just need to map the data into your own workflows.</p>
+</div>						<a  href="https://cnair.ro/#services" class="btn btn-theme-primary btn-lg">Our Services</a>						<a  href="https://cnair.ro/#contact" class="btn btn-secondary-outline btn-lg">Get Started</a>					</div>
+				</div>
+					</section>
+</div>
+	<div id="content" class="site-content">
+		<main id="main" class="site-main" role="main">
+            <section id="features"          class="section-features section-padding section-meta onepage-section">
+        <div class="container">
+                <div class="section-title-area">
+            <h5 class="section-subtitle">HIGHLIGHT</h5>            <h2 class="section-title">Features</h2>                    </div>
+                <div class="section-content">
+            <div class="row">
+                            <div class="feature-item col-lg-3 col-sm-6 wow slideInUp">
+                    <div class="feature-media">
+                                                <span class="fa-stack fa-5x"><i class="fa fa-circle fa-stack-2x icon-background-default"></i> <i class="feature-icon fa fa fa-cloud fa-stack-1x"></i></span>                                            </div>
+                    <h4>Connect Any* App</h4>
+                    <div class="feature-item-content"><p>We can integrate with over 1000+ apps</p>
+</div>
+                </div>
+                            <div class="feature-item col-lg-3 col-sm-6 wow slideInUp">
+                    <div class="feature-media">
+                                                <span class="fa-stack fa-5x"><i class="fa fa-circle fa-stack-2x icon-background-default"></i> <i class="feature-icon fa fa fa-database fa-stack-1x"></i></span>                                            </div>
+                    <h4>Data Centric Flow</h4>
+                    <div class="feature-item-content"><p>Map data from source to multiple destinations</p>
+</div>
+                </div>
+                            <div class="feature-item col-lg-3 col-sm-6 wow slideInUp">
+                    <div class="feature-media">
+                                                <span class="fa-stack fa-5x"><i class="fa fa-circle fa-stack-2x icon-background-default"></i> <i class="feature-icon fa fa fa-repeat fa-stack-1x"></i></span>                                            </div>
+                    <h4>Define Once, Run Forever</h4>
+                    <div class="feature-item-content"><p>Define your data flow once, we&#8217;ll take care of the rest</p>
+</div>
+                </div>
+                            <div class="feature-item col-lg-3 col-sm-6 wow slideInUp">
+                    <div class="feature-media">
+                                                <span class="fa-stack fa-5x"><i class="fa fa-circle fa-stack-2x icon-background-default"></i> <i class="feature-icon fa fa fa-smile-o fa-stack-1x"></i></span>                                            </div>
+                    <h4>User Experience</h4>
+                    <div class="feature-item-content"><p>No coding is required, you do everything from a nice UI</p>
+</div>
+                </div>
+                        </div>
+        </div>
+    </div>
+    
+</section>
+						<section id="services"  class="section-services section-padding section-meta onepage-section">						<div class="container">
+								<div class="section-title-area">
+										<h2 class="section-title">Pricing &amp; Plans</h2>					<div class="section-desc"><p>Whether you are a startup or fortune 500 enterprise, we offer packages for businesses of all sizes</p>
+</div>				</div>
+								<div class="row">
+												<div class="col-sm-6 col-lg-6 wow slideInUp">
+								<div class="service-item ">
+																											<div class="service-image"><i class="fa fa fa-play fa-5x"></i></div>									<div class="service-content">
+										<h4 class="service-title">Startup</h4>
+										<p>5 Defined flows</p>
+<p>1000 flow executions / month</p>
+<p><strong>5$ / month</strong></p>
+									</div>
+								</div>
+							</div>
+														<div class="col-sm-6 col-lg-6 wow slideInUp">
+								<div class="service-item ">
+																											<div class="service-image"><i class="fa fa fa-balance-scale fa-5x"></i></div>									<div class="service-content">
+										<h4 class="service-title">Small/Medium Business</h4>
+										<p>20 Defined Flows</p>
+<p>10.000 Flow Executions / month</p>
+<p><strong>20$ / month</strong></p>
+
+
+<p></p>
+									</div>
+								</div>
+							</div>
+														<div class="col-sm-6 col-lg-6 clearleft wow slideInUp">
+								<div class="service-item ">
+																											<div class="service-image"><i class="fa fa fa-building-o fa-5x"></i></div>									<div class="service-content">
+										<h4 class="service-title">Enterprise</h4>
+										<p>100 Defined Flows</p>
+<p>100.000 Flow Executions / month</p>
+<p><strong>100$ / month</strong></p>
+									</div>
+								</div>
+							</div>
+														<div class="col-sm-6 col-lg-6 wow slideInUp">
+								<div class="service-item ">
+																											<div class="service-image"><i class="fa fa fa-rocket fa-5x"></i></div>									<div class="service-content">
+										<h4 class="service-title">Rocket</h4>
+										<p>? Defined Flows</p>
+<p>? Flow Executions / month</p>
+<p><strong>Let&#8217;s discuss</strong></p>
+									</div>
+								</div>
+							</div>
+											</div>
+			</div>
+							</section>
+			<div class="section-parallax jarallax"> <div class="parallax-bg jarallax-img"><img src="" alt=""></div></div>					<section id="counter" 				 class="section-counter section-padding onepage-section">
+								<div class="container">
+								<div class="section-title-area">
+					<h5 class="section-subtitle">Facts and numbers</h5>														</div>
+								<div class="row">
+											<div class="col-sm-6 col-md-6">
+							<div class="counter_item">
+								<div class="counter__number">
+																		<span class="n counter">1000</span>
+																			<span class="n-a">+</span>
+																	</div>
+								<div class="counter_title">Connected Apps</div>
+							</div>
+						</div>
+												<div class="col-sm-6 col-md-6">
+							<div class="counter_item">
+								<div class="counter__number">
+																		<span class="n counter">8</span>
+																			<span class="n-a">h</span>
+																	</div>
+								<div class="counter_title">Setup Time</div>
+							</div>
+						</div>
+										</div>
+			</div>
+							</section>
+			    			<section id="news"  class="section-news section-padding onepage-section">
+						<div class="container">
+							<div class="section-title-area">
+										<h2 class="section-title">Latest News</h2>									</div>
+						<div class="section-content">
+				<div class="row">
+					<div class="col-sm-12">
+						<div class="blog-entry wow slideInUp">
+														
+																									<article id="post-37" class="list-article clearfix post-37 post type-post status-publish format-standard has-post-thumbnail hentry category-apps tag-export">
+		<div class="list-article-thumb">
+		<a href="https://cnair.ro/2016/02/12/availability/">
+			<img width="300" height="150" src="https://cnair.ro/wp-content/uploads/2016/02/blog2-300x150.jpg" class="attachment-onepress-blog-small size-onepress-blog-small wp-post-image" alt="" decoding="async" />		</a>
+	</div>
+	
+	<div class="list-article-content">
+					<div class="list-article-meta">
+				<a href="https://cnair.ro/category/apps/" rel="category tag">Apps</a>			</div>
+						<header class="entry-header">
+			<h2 class="entry-title"><a href="https://cnair.ro/2016/02/12/availability/" rel="bookmark">Services availability</a></h2>		</header>
+						<div class="entry-excerpt">
+			<p>Current status We&#8217;re building these great features for your company, into a SaaS platform that will be available starting from 2nd quarter of 2019. Until then, if you are willing &#8230;</p>
+		</div>
+					</div>
+
+</article>
+
+															
+						</div>
+					</div>
+				</div>
+
+			</div>
+		</div>
+						</section>
+							<section id="contact"  class="section-contact section-padding  section-meta onepage-section">
+									<div class="container">
+									<div class="section-title-area">
+						<h5 class="section-subtitle">Contact Us</h5>						<h2 class="section-title">Get in touch</h2>											</div>
+								<div class="row">
+																		<div class="contact-form col-sm-6 wow slideInUp">
+								<div class="wpforms-container wpforms-container-full" id="wpforms-1395"><form id="wpforms-form-1395" class="wpforms-validate wpforms-form" data-formid="1395" method="post" enctype="multipart/form-data" action="/" data-token="49339b2f785b0d2118347a923cf9177b"><noscript class="wpforms-error-noscript">Please enable JavaScript in your browser to complete this form.</noscript><div class="wpforms-field-container"><div id="wpforms-1395-field_0-container" class="wpforms-field wpforms-field-name" data-field-id="0"><label class="wpforms-field-label" for="wpforms-1395-field_0">Name <span class="wpforms-required-label">*</span></label><div class="wpforms-field-row wpforms-field-medium"><div class="wpforms-field-row-block wpforms-first wpforms-one-half"><input type="text" id="wpforms-1395-field_0" class="wpforms-field-name-first wpforms-field-required" name="wpforms[fields][0][first]" required><label for="wpforms-1395-field_0" class="wpforms-field-sublabel after ">First</label></div><div class="wpforms-field-row-block wpforms-one-half"><input type="text" id="wpforms-1395-field_0-last" class="wpforms-field-name-last wpforms-field-required" name="wpforms[fields][0][last]" required><label for="wpforms-1395-field_0-last" class="wpforms-field-sublabel after ">Last</label></div></div></div><div id="wpforms-1395-field_1-container" class="wpforms-field wpforms-field-email" data-field-id="1"><label class="wpforms-field-label" for="wpforms-1395-field_1">Email <span class="wpforms-required-label">*</span></label><input type="email" id="wpforms-1395-field_1" class="wpforms-field-medium wpforms-field-required" name="wpforms[fields][1]" spellcheck="false" required></div><div id="wpforms-1395-field_2-container" class="wpforms-field wpforms-field-textarea" data-field-id="2"><label class="wpforms-field-label" for="wpforms-1395-field_2">Comment or Message <span class="wpforms-required-label">*</span></label><textarea id="wpforms-1395-field_2" class="wpforms-field-medium wpforms-field-required" name="wpforms[fields][2]" required></textarea></div></div><!-- .wpforms-field-container --><div class="wpforms-field wpforms-field-hp"><label for="wpforms-1395-field-hp" class="wpforms-field-label">Message</label><input type="text" name="wpforms[hp]" id="wpforms-1395-field-hp" class="wpforms-field-medium"></div><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="1395"><input type="hidden" name="wpforms[author]" value="2"><input type="hidden" name="wpforms[post_id]" value="1341"><button type="submit" name="wpforms[submit]" id="wpforms-submit-1395" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button></div></form></div>  <!-- .wpforms-container -->							</div>
+											
+					<div class="col-sm-6 wow slideInUp">
+						<h4>DROP US A LINE ABOUT YOUR NEEDS.</h4>
+<p>Have questions? Just tell us what apps you want to connect.</p>
+<h4>WE ARE ACCEPTING NEW INTEGRATIONS REQUESTS.</h4>
+<p>If your application is not yet on our list or is not cloud enabled yet, we can also try helping you.</p>
+						<br><br>
+						<div class="address-box">
+
+							<h3></h3>
+
+							
+							
+																<div class="address-contact">
+										<span class="fa-stack"><i class="fa fa-circle fa-stack-2x"></i><i class="fa fa-envelope-o fa-stack-1x fa-inverse"></i></span>
+										<div class="address-content"><a href="mailto:co&#110;t&#97;&#99;&#116;&#64;&#99;&#110;a&#105;r.&#114;o">c&#111;n&#116;a&#99;t&#64;&#99;&#110;ai&#114;.ro</a></div>
+									</div>
+							
+													</div>
+					</div>
+				</div>
+			</div>
+									</section>
+				</main>
+	</div>
+
+	<footer id="colophon" class="site-footer" role="contentinfo">
+				
+		<div class="site-info">
+			<div class="container">
+									<div class="btt">
+						<a class="back-to-top" href="#page" title="Back To Top"><i class="fa fa-angle-double-up wow flash" data-wow-duration="2s"></i></a>
+					</div>
+										Copyright &copy; 2026 Cloud Network Applications Integration Router		<span class="sep"> &ndash; </span>
+		<a href="https://www.famethemes.com/themes/onepress">OnePress</a> theme by FameThemes					</div>
+		</div>
+
+	</footer>
+	</div>
+
+
+<link rel='stylesheet' id='wpforms-classic-full-css' href='https://cnair.ro/wp-content/plugins/wpforms-lite/assets/css/frontend/classic/wpforms-full.min.css?ver=1.8.6.4' type='text/css' media='all' />
+<script type="text/javascript" id="onepress-theme-js-extra">
+/* <![CDATA[ */
+var onepress_js_settings = {"onepress_disable_animation":"","onepress_disable_sticky_header":"","onepress_vertical_align_menu":"","hero_animation":"flipInX","hero_speed":"5000","hero_fade":"750","submenu_width":"0","hero_duration":"5000","hero_disable_preload":"","disabled_google_font":"","is_home":"","gallery_enable":"","is_rtl":"","parallax_speed":"0.5"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://cnair.ro/wp-content/themes/onepress/assets/js/theme-all.min.js?ver=2.3.6" id="onepress-theme-js"></script>
+<script type="text/javascript" src="https://cnair.ro/wp-content/plugins/wpforms-lite/assets/lib/jquery.validate.min.js?ver=1.19.5" id="wpforms-validation-js"></script>
+<script type="text/javascript" src="https://cnair.ro/wp-content/plugins/wpforms-lite/assets/lib/mailcheck.min.js?ver=1.1.2" id="wpforms-mailcheck-js"></script>
+<script type="text/javascript" src="https://cnair.ro/wp-content/plugins/wpforms-lite/assets/lib/punycode.min.js?ver=1.0.0" id="wpforms-punycode-js"></script>
+<script type="text/javascript" src="https://cnair.ro/wp-content/plugins/wpforms-lite/assets/js/utils.min.js?ver=1.8.6.4" id="wpforms-generic-utils-js"></script>
+<script type="text/javascript" src="https://cnair.ro/wp-content/plugins/wpforms-lite/assets/js/wpforms.min.js?ver=1.8.6.4" id="wpforms-js"></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var wpforms_settings = {"val_required":"This field is required.","val_email":"Please enter a valid email address.","val_email_suggestion":"Did you mean {suggestion}?","val_email_suggestion_title":"Click to accept this suggestion.","val_email_restricted":"This email address is not allowed.","val_number":"Please enter a valid number.","val_number_positive":"Please enter a valid positive number.","val_minimum_price":"Amount entered is less than the required minimum.","val_confirm":"Field values do not match.","val_checklimit":"You have exceeded the number of allowed selections: {#}.","val_limit_characters":"{count} of {limit} max characters.","val_limit_words":"{count} of {limit} max words.","val_recaptcha_fail_msg":"Google reCAPTCHA verification failed, please try again later.","val_turnstile_fail_msg":"Cloudflare Turnstile verification failed, please try again later.","val_inputmask_incomplete":"Please fill out the field in required format.","uuid_cookie":"","locale":"en","wpforms_plugin_url":"https:\/\/cnair.ro\/wp-content\/plugins\/wpforms-lite\/","gdpr":"","ajaxurl":"https:\/\/cnair.ro\/wp-admin\/admin-ajax.php","mailcheck_enabled":"1","mailcheck_domains":[],"mailcheck_toplevel_domains":["dev"],"is_ssl":"1","page_title":"Home","page_id":"1341","currency_code":"USD","currency_thousands":",","currency_decimals":"2","currency_decimal":".","currency_symbol":"$","currency_symbol_pos":"left","val_requiredpayment":"Payment is required.","val_creditcard":"Please enter a valid credit card number."}
+/* ]]> */
+</script>
+
+</body>
+</html>

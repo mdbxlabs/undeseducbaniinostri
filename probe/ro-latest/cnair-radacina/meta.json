@@ -1,0 +1,20 @@
+{
+  "id": "cnair-radacina",
+  "url": "https://www.cnair.ro/",
+  "method": "GET",
+  "status": 200,
+  "final_url": "https://cnair.ro/",
+  "headers": {
+    "date": "Fri, 18 Dec 2026 00:39:25 GMT",
+    "server": "Apache",
+    "link": "<https://cnair.ro/wp-json/>; rel=\"https://api.w.org/\", <https://cnair.ro/wp-json/wp/v2/pages/1341>; rel=\"alternate\"; type=\"application/json\", <https://cnair.ro/>; rel=shortlink",
+    "content-encoding": "gzip",
+    "vary": "Accept-Encoding",
+    "keep-alive": "timeout=2, max=100",
+    "connection": "Keep-Alive",
+    "transfer-encoding": "chunked",
+    "content-type": "text/html; charset=UTF-8"
+  },
+  "bytes": 40302,
+  "sha256": "6698011b410d52494dd8f7c797428b01bec55cb5ab008c6c003942475c8b77d4"
+}

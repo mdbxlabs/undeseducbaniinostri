@@ -1,0 +1,31 @@
+{
+  "id": "rezultatevot",
+  "url": "https://rezultatevot.ro",
+  "method": "GET",
+  "status": 200,
+  "final_url": "https://rezultatevot.ro/alegeri/alegeri-prima-general-bucuresti-2025/rezultate",
+  "headers": {
+    "date": "Fri, 18 Dec 2026 00:39:18 GMT",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "vary": "Accept-Encoding",
+    "cache-control": "max-age=0, must-revalidate, no-cache, no-store, private",
+    "pragma": "no-cache",
+    "expires": "Fri, 01 Jan 1990 00:00:00 GMT",
+    "set-cookie": "XSRF-TOKEN=eyJpdiI6IjllMnVHV3RTTm11VHFNaHpvNHdtbnc9PSIsInZhbHVlIjoiQUJ3SDViN3l6TDVmVkVvZFZCeVBaVTVZcXBIM3NWN1RVYVkycENQZlRRMVlHOUIvUFhmMG1wSmRDV1dWVlJUNDFwc1B5WUtibEk4YXJHVVkvSk9tVnRXZnJHWXY0M3VNeU5ad0hjbUpmekZOdnhibTJ6UHpqTkFDWURzV2pLeGsiLCJtYWMiOiJkNjg3ZjBiMjE2MGZlY2M3ZjI1YTI4NTlkOTA5YmQ0M2Y5ZDZkNzZmYTc4YWQwNjQ4ZTcyZjNmN2VkODk0NWZlIiwidGFnIjoiIn0%3D; expires=Fri, 18 Dec 2026 02:39:18 GMT; Max-Age=7200; path=/; secure; samesite=lax, rezultatevot_session=eyJpdiI6Im9QNGdKS1VlQjN0d3VXOTNDYU80N3c9PSIsInZhbHVlIjoiVmlXZkNDNXVBRGkxUnd1NXVWRjlTd2ZQUTF0bEIvZTdKUUNVcy8wY0ljOFQzYlltcXAwN2srWFdaV2I5TTBkN2IwemU3WGRLcGhQTUc3dFM1NEg2UENkMlhNVGd5bTdjU3NPUnFheFp5cmZ3WGlzVTFBU0ZNdXNvaTF4RkxRZjUiLCJtYWMiOiJkN2NjYTY2YjliMzlkMjc2YmQ1ZGQ3ODEzODdlMTE4MjA1MTFlMjNiZjFjNzVhNzU4OTE2YWRmZTlkZjI0NWJhIiwidGFnIjoiIn0%3D; expires=Fri, 18 Dec 2026 02:39:18 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax",
+    "x-frame-options": "SAMEORIGIN",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3AvIS6vQlLzLWz7EVQY3NfOWQoIadjyLEdHajnn1Eqp35E2t0qdTnQgLrrYSJtI%2BbNyJQSpGv3UmY0zMETu5SUBThKjyUqdyIBgKVAk5W2hg96X%2F%2B%2Fwc0b%2B9vO7ULCKlRUb%2B8%3D\"}]}",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "cf-ray": "a6ba1c10cf03e456-OTP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "bytes": 158581,
+  "sha256": "e4c2e301be44df6e8d4eee0fa5e175c4137462f5de24c7bfd8d0e55dd5646b93"
+}

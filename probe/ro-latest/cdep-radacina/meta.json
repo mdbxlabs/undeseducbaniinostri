@@ -1,0 +1,24 @@
+{
+  "id": "cdep-radacina",
+  "url": "https://www.cdep.ro/",
+  "method": "GET",
+  "status": 200,
+  "final_url": "https://www.cdep.ro/ords/pls/dic/site2015.home?idl=1",
+  "headers": {
+    "date": "Fri, 18 Dec 2026 00:39:19 GMT",
+    "referrer-policy": "origin",
+    "x-content-type-options": "nosniff",
+    "strict-transport-security": "max-age=63072000; preload; includeSubDomains",
+    "x-oracle-dms-ecid": "006Ohqx30NnBx0GqywV^6G00Dk3_00CenU",
+    "x-oracle-dms-rid": "0:1",
+    "x-ords_debug": "false",
+    "x-xss-protection": "1; mode=block",
+    "x-frame-options": "SAMEORIGIN",
+    "keep-alive": "timeout=5, max=97",
+    "connection": "Keep-Alive",
+    "content-type": "text/html; charset=UTF-8",
+    "content-length": "71840"
+  },
+  "bytes": 71840,
+  "sha256": "2e19c98aacf1fcc8173a8caa33fb263593050b010a40633d3db5a6cf3587a0d3"
+}

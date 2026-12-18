@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<!-- rel=dynamic-content indicates an element that is replaced with the contents produced by the specified href. 
+	 dyn-cs:* URIs are resolved using the WP DynamicContentSpotMappings resource environment provider. These values can
+	 also be set using theme metadata if a theme is specified in the URI (e.g. @tl:oid:theme_unique_name). -->
+<link rel="stylesheet" href="/anaf/contenthandler/!ut/p/digest!cd4pjwNgCKL9YPmgaOL2Aw/sp/mashup:ra:collection?soffset=0&amp;eoffset=6&amp;themeID=ZJ_G8H019S0J0U6A0A8B7II5L3003&amp;locale=ro&amp;mime-type=text%2Fcss&amp;entry=wp_one_ui_30__0.0%3Ahead_css&amp;entry=wp_one_ui_dijit_30__0.0%3Ahead_css&amp;entry=wp_theme_portal_80__0.0%3Ahead_css&amp;entry=wp_portlet_css__0.0%3Ahead_css&amp;entry=wp_preview__0.0%3Ahead_css&amp;entry=wp_legacy_layouts__0.0%3Ahead_css&amp;entry=wp_project_menu__0.0%3Ahead_css&amp;entry=expandableMenu__0.0%3Ahead_css&amp;entry=wp_status_bar__0.0%3Ahead_css" type="text/css"/><link rel="stylesheet" href="/anaf/contenthandler/!ut/p/digest!cd4pjwNgCKL9YPmgaOL2Aw/sp/mashup:ra:collection?soffset=6&amp;eoffset=16&amp;themeID=ZJ_G8H019S0J0U6A0A8B7II5L3003&amp;locale=ro&amp;mime-type=text%2Fcss&amp;entry=wp_one_ui_30__0.0%3Ahead_css&amp;entry=wp_one_ui_dijit_30__0.0%3Ahead_css&amp;entry=wp_theme_portal_80__0.0%3Ahead_css&amp;entry=wp_portlet_css__0.0%3Ahead_css&amp;entry=wp_preview__0.0%3Ahead_css&amp;entry=wp_legacy_layouts__0.0%3Ahead_css&amp;entry=wp_project_menu__0.0%3Ahead_css&amp;entry=expandableMenu__0.0%3Ahead_css&amp;entry=wp_status_bar__0.0%3Ahead_css" type="text/css"/><script type="text/javascript" src="/anaf/contenthandler/!ut/p/digest!gsJv5rHqPSfDh9bVlzpTAg/mashup/ra:collection?themeID=ZJ_G8H019S0J0U6A0A8B7II5L3003&amp;locale=ro&amp;mime-type=text%2Fplain&amp;entry=wp_client_main__0.0%3Ahead_js&amp;entry=wp_client_ext__0.0%3Ahead_js&amp;entry=wp_theme_portal_80__0.0%3Ahead_js&amp;entry=jQuery__0.0%3Ahead_js&amp;entry=dynamicBanner__0.0%3Ahead_js&amp;entry=wp_analytics_aggregator__0.0%3Ahead_js"></script><!--[if IE 7]>
+<script type="text/javascript">document.getElementsByTagName("html")[0].className+=" lotusui_ie lotusui_ie7";</script>
+<![endif]--> 
+<!--[if IE 8]>
+<script type="text/javascript">document.getElementsByTagName("html")[0].className+=" lotusui_ie8";</script>
+<![endif]-->
+<!--[if IE 9]>
+<script type="text/javascript">document.getElementsByTagName("html")[0].className+=" lotusui_ie9";</script>
+<![endif]-->
+<style id="layout-wstate-styles"></style>
+<title>Informații utile</title>
+
+<link id="com.ibm.lotus.NavStateUrl" rel="alternate" href="/anaf/extranet/EXECUTIEBUGETARA/info_utile/!ut/p/a1/04_Sj9CPykssy0xPLMnMz0vMAfGjzOLdLTwMDC2DDbwMLEMsDBwDAo0DXY3CDA3cTYEKIoEKDHAARwNC-sP1o9CUmPmDlBg4eZj5eRsZuBtBFeCxoiA3wiDTUVERABJry3Y!/dl5/d5/L2dJQSEvUUt3QS80SmlFL1o2X0c4SDAxOVMwSjA5VDgwQVBRM1FFMlYxMEc1/" />
+
+<link rel="bookmark" title='Informații utile' href='/anaf/extranet/EXECUTIEBUGETARA/info_utile/!ut/p/a1/04_Sj9CPykssy0xPLMnMz0vMAfGjzOLdLTwMDC2DDbwMLEMsDBwDAo0DXY3CDA3cTYEKIoEKDHAARwNC-sP1o9CUmPmDlBg4eZj5eRsZuBtBFeCxoiA3wiDTUVERABJry3Y!/dl5/d5/L2dJQSEvUUt3QS80SmlFL1o2X0c4SDAxOVMwSjA5VDgwQVBRM1FFMlYxMEc1/' hreflang="ro"/>
+
+<link href="/anaf/contenthandler/!ut/p/digest!gsJv5rHqPSfDh9bVlzpTAg/war/WP8StaticAnaf.ro/themes/ANAF.ro/images/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+
+<!-- rendering is delegated to the specified href for each locale -->
+<!-- Template Extranet Productie ro -->
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<style>
+@media print {
+	header[role=banner] {
+		display: none;
+	}
+	footer[role=contentinfo] {
+		display: none;
+	}
+	@page {
+		size: auto; /* auto is the current printer page size */
+		margin-left: 0mm;
+		/* this affects the margin in the printer settings */
+	}
+}
+</style>
+
+</head>
+
+<body class="wpthemeSplitView lotusui30dojo tundra locale_ro">
+
+	<div class="wpthemeFrame">
+		<header role="banner">
+			<div class="wpthemeHeader">
+				<div class="wpthemeInner">
+					<div class="wpthemeLogo wpthemeLeft">
+						<span class="wpthemeAltText">IBM WebSphere Portal</span>
+						<div class="anafBannerShortcuts">
+							
+
+<div style="display:none">
+<!-- add these lines -->
+<a id="anf_locale_link_en" href="/anaf/extranet/EXECUTIEBUGETARA/info_utile/!ut/p/a1/04_Sj9CPykssy0xPLMnMz0vMAfGjzOLdLTwMDC2DDbwMLEMsDBwDAo0DXY3CDA3cTYEKIoEKDHAARwNC-sP1o9CUmPmDlBg4eZj5eRsZuBtBFeCxoiA3wiDTUVERABJry3Y!/dl5/d5/L0lDUmlTUSEhL3dHa0FKRnNBLzRKVXBDQSEhL2Vu/">English</a>
+<a id="anf_locale_link_ro" href="/anaf/extranet/EXECUTIEBUGETARA/info_utile/!ut/p/a1/04_Sj9CPykssy0xPLMnMz0vMAfGjzOLdLTwMDC2DDbwMLEMsDBwDAo0DXY3CDA3cTYEKIoEKDHAARwNC-sP1o9CUmPmDlBg4eZj5eRsZuBtBFeCxoiA3wiDTUVERABJry3Y!/dl5/d5/L0lDUmlTUSEhL3dHa0FKRnNBLzRKVXBDQSEhL3Jv/">Romana</a>
+</div>	 
+ <div style="display:none"> 
+<!-- portal logout link -->
+	<a id="anf_logout_link" href="/anaf/extranet/EXECUTIEBUGETARA/info_utile/!ut/p/a1/04_Sj9CPykssy0xPLMnMz0vMAfGjzOLdLTwMDC2DDbwMLEMsDBwDAo0DXY3CDA3cTYEKIoEKDHAARwNC-sP1o9CUmPmDlBg4eZj5eRsZuBtBFeCxoiA3wiDTUVERABJry3Y!/dl5/d5/L3dDb1ZJQSEhL3dPb0JKTnNBLzRQeWhDQlVZV0JFIS8wLzQwNzMwL2xv/">Logout</a> 
+</div>
+ 
+
+<div id="anf_crumbtrail" class=" wpthemeLeft" style="display:none">
+	
+					<span lang="ro" dir="ltr">EXECUTIEBUGETARA</span>
+				
+				<span class="wpthemeCrumbTrailSeparator">&gt;</span>
+			
+					<strong><span class="wpthemeSelected" lang="ro" dir="ltr">Informații utile</span></strong>
+				
+</div>
+<div style="float: right; margin-right: 130px;">
+								<div class="login" id="conectare">
+									<a class="anf_auth_btn" href="" alt="Autentificare">Autentificare</a>
+								</div>
+								<div class="login" id="deconectare">
+									<a id="logout_link_real" class="anf_auth_btn" alt="Deconectare" href="/exit">Deconectare</a>
+								</div>
+							</div>
+						</div>
+						<!-- end of class .anafBannerShortcuts  -->
+					</div>
+					<div class="wpthemeRight"></div>
+				</div>
+			</div>
+			<!-- end header -->
+
+			<!-- inserts the universal toolbar -->
+			<div class="wpthemeBanner">
+				<div class="wpthemeBannerInner">
+					<div class="wpthemeInner anafPrimaryNav">
+						
+					<div class="wpthemeNavContainer1">
+						<nav class="wpthemePrimaryNav wpthemeLeft">
+							<ul class="wpthemeNavList">
+				
+				<li class="wpthemeNavListItem wpthemeLeft wpthemeSelected"><a
+					href="?uri=nm:oid:Z6_G8H019S0J09T80APQ3QE2V10G5" class="wpthemeLeft wpthemeFirst"
+					><span
+						lang="ro" dir="ltr">Informații utile
+								<span class="wpthemeAccess"> selectată curent</span>
+							</span></a> </li>
+				
+				<li class="wpthemeNavListItem wpthemeLeft"><a
+					href="?uri=nm:oid:Z6_G8H019S0J06O80AP0BH6NK2080" class="wpthemeLeft"
+					><span
+						lang="ro" dir="ltr">Rapoarte Entități Publice</span></a> </li>
+				
+				<li class="wpthemeNavListItem wpthemeLeft"><a
+					href="?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006" class="wpthemeLeft"
+					><span
+						lang="ro" dir="ltr">Alte Rapoarte</span></a> </li>
+				
+				<li class="wpthemeNavListItem wpthemeLeft"><a
+					href="?uri=nm:oid:Z6_G8H019S0J8HP80Q7TST6UV2006" class="wpthemeLeft"
+					><span
+						lang="ro" dir="ltr">Rapoarte Întreprinderi Publice</span></a> </li>
+				
+			</ul>
+			</nav>
+			<div class="wpthemeClear"></div>
+			</div>
+		<div class="wpthemeClear"></div>
+					</div>
+				</div>
+			</div>
+			<!--end main banner-->
+		</header>
+
+		
+
+<div style="display:none">
+<!-- add these lines -->
+<a id="anf_locale_link_en" href="/anaf/extranet/EXECUTIEBUGETARA/info_utile/!ut/p/a1/04_Sj9CPykssy0xPLMnMz0vMAfGjzOLdLTwMDC2DDbwMLEMsDBwDAo0DXY3CDA3cTYEKIoEKDHAARwNC-sP1o9CUmPmDlBg4eZj5eRsZuBtBFeCxoiA3wiDTUVERABJry3Y!/dl5/d5/L0lDUmlTUSEhL3dHa0FKRnNBLzRKVXBDQSEhL2Vu/">English</a>
+<a id="anf_locale_link_ro" href="/anaf/extranet/EXECUTIEBUGETARA/info_utile/!ut/p/a1/04_Sj9CPykssy0xPLMnMz0vMAfGjzOLdLTwMDC2DDbwMLEMsDBwDAo0DXY3CDA3cTYEKIoEKDHAARwNC-sP1o9CUmPmDlBg4eZj5eRsZuBtBFeCxoiA3wiDTUVERABJry3Y!/dl5/d5/L0lDUmlTUSEhL3dHa0FKRnNBLzRKVXBDQSEhL3Jv/">Romana</a>
+</div>	 
+ <div style="display:none"> 
+<!-- portal logout link -->
+	<a id="anf_logout_link" href="/anaf/extranet/EXECUTIEBUGETARA/info_utile/!ut/p/a1/04_Sj9CPykssy0xPLMnMz0vMAfGjzOLdLTwMDC2DDbwMLEMsDBwDAo0DXY3CDA3cTYEKIoEKDHAARwNC-sP1o9CUmPmDlBg4eZj5eRsZuBtBFeCxoiA3wiDTUVERABJry3Y!/dl5/d5/L3dDb1ZJQSEhL3dPb0JKTnNBLzRQeWhDQlVZV0JFIS8wLzQwNzMxL2xv/">Logout</a> 
+</div>
+ 
+
+<div id="anf_crumbtrail" class=" wpthemeLeft" style="display:none">
+	
+					<span lang="ro" dir="ltr">EXECUTIEBUGETARA</span>
+				
+				<span class="wpthemeCrumbTrailSeparator">&gt;</span>
+			
+					<strong><span class="wpthemeSelected" lang="ro" dir="ltr">Informații utile</span></strong>
+				
+</div>
+<div class="wpthemeMainContent" role="main">
+			<div class="wpthemeInner">
+
+				
+<div class="wpthemeInner">
+	<div id="wpthemeStatusBarContainer" class="lotusui30">
+		
+		<noscript>
+			<div class="lotusMessage2" role="alert" wairole="alert">
+				<img class="lotusIcon lotusIconMsgError" src="icons/blank.gif" alt="Error" />
+				<span class="lotusAltText">Error:</span>
+				<div class="lotusMessageBody">Javascript este dezactivat în acest browser. Această pagină necesită Javascript. Modificaţi setările browser-ului dumneavoastră pentru a permite executarea Javascript-ului. Consultaţi documentaţia browser-ului dumneavoastră pentru instrucţiuni specifice.</div>
+			</div>
+		</noscript>
+	</div>
+</div><div class="wpthemeClear"></div>
+
+				<div class="wpthemeSideNavigation wpthemeLeft" role="navigation">
+					</div>
+
+				<!-- required - do not remove -->
+				<div style="display:none" id="portletState">{}</div><div id="layoutContainers" class="wpthemeLayoutContainers wpthemeLayoutContainersHidden wpthemeLeft">
+					<div class="hiddenWidgetsDiv">
+	<!-- widgets in this container are hidden in the UI by default -->
+	<div class='component-container ibmDndRow hiddenWidgetsContainer id-Z7_G8H019S0J09T80APQ3QE2V1080' name='ibmHiddenWidgets' ></div><div style="clear:both"></div>
+</div>
+<!-- this layout has one main container -->
+<div class="wptheme1Col">
+	<div class='component-container wpthemeCol wpthemePrimary wpthemeLeft ibmDndColumn id-Z7_G8H019S0J09T80APQ3QE2V1084' name='ibmMainContainer' ><div class='component-control id-Z7_G8H019S0J0NA90AP68I6JE0082' ><span id="Z7_G8H019S0J0NA90AP68I6JE0082"></span><section class="ibmPortalControl wpthemeControl wpthemeStandard a11yRegionTarget" role="region" >
+	
+	
+	<!-- start header markup -->
+	<header class="wpthemeControlHeader dojoDndHandle">
+		<div class="wpthemeInner">
+			<h2>
+				<!-- lm-dynamic-title node marks location for dynamic title support -->
+				<span class="lm-dynamic-title asa.portlet.title a11yRegionLabel">Informatii utile</span>
+			</h2>
+			<!--  <a aria-haspopup="true" href="javascript:;" class="wpthemeIcon wpthemeActionDisabled wpthemeMenuFocus" tabindex="0"
+				onclick="javascript:if (typeof wptheme != 'undefined') wptheme.contextMenu.init(this, 'skinAction', {'navID':ibmCfg.portalConfig.currentPageOID,'windowID':wptheme.getWindowIDFromSkin(this)});"
+				onmousemove="javascript:if (typeof i$ != 'undefined' && typeof wptheme != 'undefined') { i$.removeClass(this,'wpthemeActionDisabled'); this.onmousemove = null; }">
+				<span title="Display menu"><img aria-label="Display menu" alt="" src="/wps/themeModules/themes/html/dynamicSpots/icons/blank.gif"></span>
+				<span class="wpthemeAltText">Actions</span>
+				<span class="wpthemeMenuRight">
+					<div class="wpthemeMenuBorder">
+						<div class="wpthemeMenuNotchBorder"></div>
+						
+						<ul class="wpthemeMenuDropDown wpthemeTemplateMenu" role="menu">
+							<li class="${css-class}" role="menuitem" tabindex="-1"><span class="wpthemeMenuText">${title}</span></li>
+						</ul>
+					</div>
+					
+					<div class="wpthemeMenuLoading wpthemeTemplateLoading">Loading...</div>
+					
+					<div class="wpthemeAnchorSubmenu wpthemeTemplateSubmenu">
+						<div class="wpthemeMenuBorder wpthemeMenuSubmenu">
+							<ul id="${submenu-id}" class="wpthemeMenuDropDown" role="menu"><li role="menuitem" tabindex="-1"></li></ul>
+						</div>
+					</div>
+				</span>
+			</a>-->
+		</div>
+	</header>
+	
+	<div class="wpthemeControlBody wpthemeOverflowAuto wpthemeClear"> <!-- lm:control dynamic spot injects markup of layout control -->
+	<!-- asa.overlay marks the node that the AsaOverlayWidget will be placed in -->
+		<div style="position:relative">
+			<div class="analytics.overlay"></div>
+		</div>
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		    
+		
+	
+	
+	
+	       		           
+    
+			     	
+    
+    
+
+
+    
+    
+	
+	
+		
+		
+			
+				
+					
+					 
+					   
+				        
+				            <br><a href="/anaf/wcm/connect/0a9fcce3-5b6e-4c13-9e11-cd34190bae9d/Instructiuni+de+utilizare+a+portalului+de+afisare+a+rapoartelor+2019.pdf?MOD=AJPERES&amp;CACHEID=0a9fcce3-5b6e-4c13-9e11-cd34190bae9d" target="_blank">Instructiuni utilizare portal afisare rapoarte entitati publice</a><hr><a href="/anaf/wcm/connect/1812b0ee-275f-4d52-98df-fe44ef589519/prezentare_structura_rapoartelor_executie_bugetara_agregat_osc_08.05.2024.pdf?MOD=AJPERES&amp;CACHEID=1812b0ee-275f-4d52-98df-fe44ef589519" target="_blank">Prezentare: Structura rapoartelor de executie bugetara agregata la nivel de ordonator secundar, publicate pe site-ul MF, actualizat in data de 09.05.2024</a><hr><a href="/anaf/wcm/connect/7305a22d-e414-43de-9167-f6761e2ca919/prezentare_structura_rapoartelor_executie_bugetara_agregat_opc_08.05.2024.pdf?MOD=AJPERES&amp;CACHEID=7305a22d-e414-43de-9167-f6761e2ca919" target="_blank">Prezentare: Structura rapoartelor de executie bugetara agregata la nivel de ordonator principal, publicate pe site-ul MF, actualizat in data de 09.05.2024</a><hr><a href="/anaf/wcm/connect/ff1ec2dd-1766-4fce-9e52-0f8be59a96ff/prezentare_structura_rapoartelor_executie_bugetara_08.05.2024.pdf?MOD=AJPERES&amp;CACHEID=ff1ec2dd-1766-4fce-9e52-0f8be59a96ff" target="_blank">Prezentare: Structura rapoartelor de executie bugetara publicate pe site-ul MF - actualizat in data de 09.05.2024</a><hr><a href="/anaf/wcm/connect/94bf8016-c351-4794-abd8-7ca5a4987429/prezentare_structura_rapoartelor_executie_angajamente_bugetare_06.04.2023.pdf?MOD=AJPERES&amp;CACHEID=94bf8016-c351-4794-abd8-7ca5a4987429" target="_blank">Prezentare: Structura rapoartelor de executie angajamente bugetare publicate pe site-ul MF, actualizat in data de 06.04.2023</a><hr><a href="/anaf/wcm/connect/79b51458-cc2f-4ead-a677-c3d5bacb3311/Structura+fisier+XML+raport+FXB-901.pdf?MOD=AJPERES&amp;CACHEID=79b51458-cc2f-4ead-a677-c3d5bacb3311" target="_blank">Structura fisier XML rapoarte executie bugetara COFOG3 - agregat la nivel de ordonator principal de credite</a><hr><a href="/anaf/wcm/connect/2abcbb5d-b0b2-4b63-9deb-d623f84d7416/Structura+fisier+XML+raport+FXB-905.pdf?MOD=AJPERES&amp;CACHEID=2abcbb5d-b0b2-4b63-9deb-d623f84d7416" target="_blank">Structura fisier XML rapoarte executie bugetara COFOG3 - agregat la nivel de ordonator secundar de credite</a><hr><a href="/anaf/wcm/connect/dd57bcbd-3b79-4d40-a1a9-e54c824898b9/Structura+fisier+XML+raport+FXB-900.pdf?MOD=AJPERES&amp;CACHEID=dd57bcbd-3b79-4d40-a1a9-e54c824898b9" target="_blank">Structura fisier XML rapoarte executie bugetara COFOG3 - la nivel de entitate publica</a><hr><a href="/anaf/wcm/connect/394afe49-ff15-46fa-9202-4629a555a30b/Structura+fisier+XML+raport+FXB-903.pdf?MOD=AJPERES&amp;CACHEID=394afe49-ff15-46fa-9202-4629a555a30b" target="_blank">Structura fisier XML raport executie angajamente bugetare - agregat la nivel de ordonator principal de credite</a><hr><a href="/anaf/wcm/connect/030755f4-d76f-4fee-ba0c-0efa150e14b3/Structura+fisier+XML+raport+FXB-902.pdf?MOD=AJPERES&amp;CACHEID=030755f4-d76f-4fee-ba0c-0efa150e14b3" target="_blank">Structura fisier XML raport executie angajamente bugetare - la nivel de entitate publica</a>
+				        
+				    		  
+				
+				
+			
+		
+	
+
+    
+    	
+
+
+
+
+
+    	
+
+
+
+
+
+
+    	
+    
+<div class="wpthemeClear"></div>
+	</div>
+</section> 
+</div></div></div><div class="wpthemeClear"></div>
+				</div>
+
+				<div class="wpthemeClear"></div>
+			</div>
+		</div>
+		<!--end main content-->
+
+		<footer class="wpthemeFooter" role="contentinfo" style="background-color: #3B3A88; color: #FFF;">
+			<div class="wpthemeInner">
+				<table width="1100" cellspacing="0" cellpadding="0" border="0" align="center">
+					<tbody>
+						<tr>
+							<td align="center" class="wpsNavUnSelectedNode" colspan="2" style="padding: 10px;">&copy; Agen&#355;ia Na&#355;ional&#259; de Administrare Fiscal&#259; - CNIF<br>
+								Con&#355;inutul acestui site este proprietatea Agen&#355;iei Na&#355;ionale de Administrare Fiscal&#259;. Modificarea neautorizat&#259; a acestui site web
+								constituie infrac&#355;iune &#351;i se pedepse&#351;te conform prevederilor Legii nr. 8/1996 &#351;i ale Legii nr. 161/2003 Titlul 3
+							</td>
+						</tr>
+					</tbody>
+				</table>
+				<div class="wpthemeClear"></div>
+			</div>
+		</footer>
+		<!-- page footer -->
+
+	</div>
+	<!-- end frame -->
+
+	<!-- This is responsible for bootstrapping the configuration for the javascript framework. 
+        This is located here instead of the head section to improve client performance. -->
+	<div class="wpthemeComplementaryContent" id="wpthemeComplementaryContent" role="region" aria-labelledby="wpthemeComplementaryContentText">
+		<span class="wpthemeAltText" id="wpthemeComplementaryContentText">Complementary Content</span> <script type="text/javascript" src="/anaf/contenthandler/!ut/p/digest!JjzuSyVxcwq1p_yYc235eA/mashup/ra:collection?themeID=ZJ_G8H019S0J0U6A0A8B7II5L3003&amp;locale=ro&amp;mime-type=text%2Fplain&amp;entry=wp_portal__0.0%3Aconfig_config_static"></script><script type="text/javascript">i$.merge({"ibmCfg":{"themeConfig":{"themeUniqueName":"ibm.portal.ANAF.ro","themeRootURI":"/anaf/contenthandler/!ut/p/digest!XMYO3DlFPsrU1jxNk3jqyg/war/WP8StaticAnaf.ro/themes/ANAF.ro","themeWebAppBaseURI":"/WP8DynamicAnaf.ro/themes/html/dynamicSpots","themeWebDAVBaseURI":"war:WP8StaticAnaf.ro/themes/ANAF.ro/","modulesWebAppBaseURI":"/anaf/themeModules","commonResourcesRootURI":"/anaf/contenthandler/!ut/p/digest!cd4pjwNgCKL9YPmgaOL2Aw/dav/fs-type1/common-resources","isRTL":false,"isPageRenderModeCSA":false,"portletOverridePageTitle":"Informații utile","currentContentNodeOID":"Z6_G8H019S0J09T80APQ3QE2V10G5","loadingImage":"css/images/loading.gif","dndSourceDefinitions":[{"id":"ibmDndColumn","object":"com.ibm.pb.dnd.layout.LayoutColumnSource","orientation":"vertical"},{"id":"ibmDndRow","object":"com.ibm.pb.dnd.layout.LayoutRowSource","orientation":"horizontal"}],"categorySources":[],"styleSources":[],"layoutSources":[]},"portalConfig":{"locale":"ro","portalURI":"/anaf/extranet","contentHandlerURI":"/anaf/contenthandler/!ut/p/digest!o2SZ_BZ2kzVemhHEQF6NZQ/","isVirtualPortal":false,"canImpersonate":false,"themeRootURI":"/WP8DynamicAnaf.ro/themes/html/dynamicSpots","parentPageID":"Z6_G8H019S0J06O80AP0BH6NK20G2","currentPageOID":"Z6_G8H019S0J09T80APQ3QE2V10G5","bootstrapState":"&lt;?xml version=&#034;1.0&#034; encoding=&#034;UTF-8&#034;?&gt;&lt;root xmlns=&#034;http://www.ibm.com/xmlns/prod/websphere/portal/v6.1/portal-state&#034;&gt;&lt;state type=&#034;navigational&#034;&gt;&lt;selection selection-node=&#034;Z6_G8H019S0J09T80APQ3QE2V10G5&#034;&gt;&lt;mapping src=&#034;Z6_000000000000000000000000A0&#034; dst=&#034;Z6_G8H019S0J09T80APQ3QE2V10G5&#034;/&gt;&lt;/selection&gt;&lt;expansions&gt;&lt;node id=&#034;Z6_G8H019S0J06O80AP0BH6NK20G2&#034;/&gt;&lt;node id=&#034;Z6_000000000000000000000000A0&#034;/&gt;&lt;/expansions&gt;&lt;/state&gt;&lt;/root&gt;","isUserLoggedIn":false,"currentUser":"anonymous portal user","currentUserOID":"","aggregatedStyle":null,"wcmPageMetadata":{"contentRoot":null,"sharingScope":null}},"userName":""},"com_ibm_theme_capabilities":{"analytics_aggregator":"8.0","oneUI":"3.0.1"}});ibmCfg.portalConfig.bootstrapState=(ibmCfg.portalConfig.bootstrapState||"").replace(/&lt;/gm, '<').replace(/&gt;/gm, '>').replace(/&amp;/gm, '&').replace(/&#039;/gm, "'").replace(/&#034;/gm, '"');
+(function(){ibmToolbarConfig = {projectUUID: "",toolbarMode: "closed",inManagedPages: "true"==="true",isPrivilegedUser: "false"==="true",hasEditSharedPermission: "false"==="true",dialogJavascriptURL: "/anaf/contenthandler/!ut/p/digest!XMYO3DlFPsrU1jxNk3jqyg/dialog/dialogModal.js",dialogUtilsJavascriptURL: "/anaf/contenthandler/!ut/p/digest!XMYO3DlFPsrU1jxNk3jqyg/dialog/dialogModalUtils.js",draftPageUUID: ""
+	}})();</script><script type="text/javascript" src="/anaf/contenthandler/!ut/p/digest!gsJv5rHqPSfDh9bVlzpTAg/mashup/ra:collection?themeID=ZJ_G8H019S0J0U6A0A8B7II5L3003&amp;locale=ro&amp;mime-type=text%2Fplain&amp;entry=wp_one_ui_30__0.0%3Aconfig_js&amp;entry=wp_theme_menus__0.0%3Aconfig_js&amp;entry=wp_theme_skin_region__0.0%3Aconfig_js&amp;entry=wp_project_menu__0.0%3Aconfig_js&amp;entry=wp_theme_high_contrast__0.0%3Aconfig_js&amp;entry=wp_theme_edit__0.0%3Aconfig_js&amp;entry=wp_status_bar__0.0%3Aconfig_js"></script><script type="text/javascript">
+	$(document).ready(function(){
+		//change banner
+		dynamicBanner.init()
+	});
+</script><script type="text/javascript">
+$(document).ready(function(){
+	$("div.wpthemeSideNavigation>ul.wpthemeNavList").addClass('expandMenu');
+	//$(".wpthemeSplitView .wpthemeLayoutContainers").css("width", "auto");
+	$("div.wpthemeSideNavigation>ul.wpthemeNavList ul").each(function(i, e){
+		$(e).parent().mouseover(function(){
+			$(e).css('left', '145px');
+			$(e).css('display', 'block');
+		});
+		//$(e).parent().mouseout(function(){				
+		//	$(e).css('display', 'none');
+		//});
+		$(e).parent().mouseleave(function(){				
+			$(e).css('display', 'none');
+		});
+	});
+			
+	//if there is no level 3 menu then increase page width
+	var sideMenu = $('div.wpthemeSideNavigation[role="navigation"]').children();
+	if(sideMenu.length == 0){
+		$('.wpthemeSplitView #layoutContainers .layoutRow .layoutColumn .component-control').css('width', 'auto');
+		$("#layoutContainers").css("width", "1100px");
+		$('div.wpthemeSideNavigation').css('width', '0px');
+		$(".wpthemeSplitView .wpthemeLayoutContainers").css("width", "1100px");
+	} else {
+		$("#layoutContainers").css("width", "950px");
+		$(".wpthemeSplitView .wpthemeLayoutContainers").css("width", "950px");
+		$('.wpthemeSplitView #layoutContainers .layoutRow .layoutColumn .component-control').css('width', 'auto');
+	}
+
+	// is exists an empty portlet remove his space layout
+	$("#layoutContainers > table > tbody > tr > td > table").each(function(){ if ($(this).html().length <= 10) { $(this).parent().remove();}})
+	
+	//maximize table layout to 100%
+	$('#layoutContainers > table').css('width', '100%')
+	
+	// maximize site layout 
+	if($("#layoutContainers > table > tbody > tr > td > table").length == 2 ) {
+		$("#layoutContainers > table > tbody > tr > td:first > table > tbody > tr > td > div > section").css('margin', "0 10px 20px 0");
+		$("#layoutContainers > table > tbody > tr > td:last > table > tbody > tr > td > div > section").css('margin', "0 0 20px 10px");
+	} else {
+		$("#layoutContainers > table > tbody > tr > td:first > table > tbody > tr > td > div > section").css('margin', "0 10px 20px 0");
+		$("#layoutContainers > table > tbody > tr > td:last > table > tbody > tr > td > div > section").css('margin', "0 0 20px 10px");
+	}
+	// remove help menu
+	$("#wpthemeComplementaryContent > div > span.wpthemeMenuRight > div.wpthemeMenuBorder > ul > li:nth-child(3) span.wpthemeMenuText").parent().remove();
+});
+</script></div>
+	<script>
+		$(document)
+				.ready(
+						function() {
+							if (document.URL.toLowerCase().indexOf("myextranet") > 1 || document.URL.toLowerCase().indexOf("/anaf/extranet/aplicatii/spatiu_privat") > 1) {
+								$("#conectare").css("display", "none");
+							} else {
+								$("#deconectare").css("display", "none");
+								// Extranet
+								if (document.URL.toLowerCase().indexOf("/anaf/extranet/extranet") > 1) {
+									$("#conectare").html('<a class="anf_auth_btn" href="https://loginuidext.fiscnet.ro/status.html" alt="Autentificare username">Autentificare username</a>');
+								}
+								// Forexebug
+								if (document.URL.toLowerCase().indexOf("https://extranet.anaf.mfinante.gov.ro/anaf/extranet/aplicatii") == 0) {
+									$("#conectare").html('<a class="anf_auth_btn" href="https://extranet.anaf.mfinante.gov.ro/auth_status.html" alt="Autentificare">Autentificare</a>');
+								}
+								// ARB - financiar
+								if (document.URL.toLowerCase().indexOf("https://financiar.anaf.ro/anaf/extranet/arb") == 0) {
+									$("#conectare").html('<a class="anf_auth_btn" href="https://financiarl.anaf.ro/auth_status.html" alt="Autentificare">Autentificare</a>');
+								}
+								// ARB
+								if (document.URL.toLowerCase().indexOf("https://extranet.fiscnet.ro/anaf/extranet/arb") == 0) {
+									$("#conectare").html('<a class="anf_auth_btn" href="https://logincertext.fiscnet.ro/auth_status_ARB.html" alt="Autentificare">Autentificare</a>');
+								}
+								//Servicii
+								if (document.URL.toLowerCase().indexOf("https://extranet.fiscnet.ro/anaf/extranet/servicii") == 0) {
+									$("#conectare")
+									.html(
+										'<a class="anf_auth_btn" href="https://logincertext.fiscnet.ro/auth_status_ext_servicii.html" alt="Autentificare">Autentificare</a>');
+								}
+								// EXECUTIEBUGETARA
+								if (document.URL.toLowerCase().indexOf("/anaf/extranet/executiebugetara") > 1) {
+									// $("#conectare").remove();
+									$("#conectare").html('<span class="anf_auth_btn">Autentificare</span>').remove();
+									$('td.wpsNavUnSelectedNode').html('<br><a href="https://static.anaf.ro/static/copyright/copyright.html" style="color: #918FE9; text-decoration: none;">&copy; Ministerul Finan&#355;elor Publice - Agen&#355;ia Na&#355;ional&#259; de Administrare Fiscal&#259; - CNIF</a><br>Con&#355;inutul acestui site este proprietatea Agen&#355;iei Na&#355;ionale de Administrare Fiscal&#259;. Modificarea neautorizat&#259; a acestui site web constituie infrac&#355;iune &#351;i se pedepse&#351;te conform prevederilor Legii nr. 8/1996 &#351;i ale Legii nr. 161/2003 Titlul 3');
+								}
+								// MDX - schimba masiv date
+								if (document.URL.toLowerCase().indexOf("https://extranet.fiscnet.ro/anaf/extranet/mdx") == 0) {
+									$("#conectare").html('<a class="anf_auth_btn" href="https://logincertext.fiscnet.ro/auth_status_MDX.html" alt="Autentificare">Autentificare</a>');
+								}
+								if (document.URL.toLowerCase().indexOf("https://extranet.anaf.mfinante.gov.ro/anaf/extranet/mdx") == 0) {
+									$('#conectare').html('<a class="anf_auth_btn" href="https://extranet.anaf.mfinante.gov.ro/auth_status_MDX.html" alt="Autentificare">Autentificare</a>');
+								}
+							}
+							// link pe buton deconectare		
+							$("#logout_link_real").attr("href", $("#anf_logout_link").attr("href"));
+							// if no left sidebar, maximize application window
+							if (!$('.wpthemeSideNavigation.wpthemeLeft ul').length) {
+								$('.wpthemeSplitView .wptheme1Col .wpthemeCol').css("width", "1091px");
+							}
+							// remove portlet mode menu
+							$('header.wpthemeControlHeader.dojoDndHandle a').remove();
+
+							// remove help - think not needed
+							$('span.wpthemeMenuText').each(function() {
+								if ($(this).html() == 'Help') {
+									$(this).remove();
+								}
+							});
+						});
+	</script>
+	<script>
+	$(document)
+				.ready(
+						function() {
+	
+	if(document.URL.indexOf("https://extranet.anaf.mfinante.gov.ro/anaf/extranet/Aplicatii/schimb_masiv_date") == 0  ){						
+	                   				$("#conectare").hide();
+					   				$("#deconectare").show();
+								}					
+													
+								
+								});
+	
+	</script>
+	<!-- <script>
+	  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+	  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+	  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+	  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+	
+	  ga('create', 'UA-136716339-1', 'auto');
+	  ga('send', 'pageview');
+	</script> -->
+</body>
+</html><HTML>
+<BODY onfocus="document.cookie='IV_JCT=%2Fanaf%2Fextranet; path=/'">
+</BODY>
+</HTML>

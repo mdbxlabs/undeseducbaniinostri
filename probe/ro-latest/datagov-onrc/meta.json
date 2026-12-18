@@ -1,0 +1,24 @@
+{
+  "id": "datagov-onrc",
+  "url": "https://data.gov.ro/api/3/action/package_search?q=onrc&rows=20",
+  "method": "GET",
+  "status": 200,
+  "final_url": "https://data.gov.ro/api/3/action/package_search?q=onrc&rows=20",
+  "headers": {
+    "server": "nginx",
+    "date": "Fri, 18 Dec 2026 00:39:19 GMT",
+    "content-type": "application/json;charset=utf-8",
+    "content-length": "164773",
+    "connection": "keep-alive",
+    "pragma": "no-cache",
+    "cache-control": "no-cache",
+    "strict-transport-security": "max-age=31536000; includeSubdomains;, max-age=0",
+    "x-content-type-options": "nosniff",
+    "x-xss-protection": "1; mode=block",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET, POST, OPTIONS",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type"
+  },
+  "bytes": 164773,
+  "sha256": "e7d5c1e4dfe3d6b6d817ddc49589c6ed554999bb021acab5f31e9f4586926292"
+}
