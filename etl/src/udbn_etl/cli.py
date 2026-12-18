@@ -885,7 +885,18 @@ _REPRODUCIBILE: dict[str, tuple[str, Callable[[Path, dict], list[str]]]] = {
     ),
     "ue-buletin-petrolier": ("carburanti.json", lambda o, s: ["carburanti", "--web", str(o)]),
     "presa-rss": ("stiri.json", lambda o, s: ["stiri", "--web", str(o)]),
-    "anap-sicap": ("sicap.json", lambda o, s: ["sicap", "--since", s["since"], "--web", str(o)]),
+    "anap-sicap": (
+        "sicap.json",
+        lambda o, s: [
+            "sicap",
+            "--years",
+            f"{s['since'][:4]}-{date.today().year}",
+            "--since",
+            s["since"],
+            "--web",
+            str(o),
+        ],
+    ),
     "senat-legis": (
         "senat-legi.json",
         lambda o, s: [
