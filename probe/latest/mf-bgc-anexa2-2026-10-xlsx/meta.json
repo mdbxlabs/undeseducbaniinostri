@@ -5,13 +5,13 @@
   "status": 200,
   "final_url": "https://mfinante.gov.ro/static/10/Mfp/buletin/executii/Anexa2_bgc31102026.xlsx",
   "headers": {
-    "date": "Fri, 18 Dec 2026 15:27:24 GMT",
+    "date": "Fri, 18 Dec 2026 15:36:14 GMT",
     "content-type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
     "last-modified": "Tue, 24 Nov 2026 15:22:40 GMT",
     "connection": "keep-alive",
     "etag": "\"6b05abc0-5b104\"",
     "accept-ranges": "bytes",
-    "set-cookie": "TS017cfbf2=01a05af4ae43885212b30d834226729422f988b0c10041057e6297b9662b91334df18df42a0ba634300249818104af8403082f54c7; Path=/; Domain=.mfinante.gov.ro",
+    "set-cookie": "TS017cfbf2=01a05af4ae10285f17172fd72e8a6b15ea5b9b415e71bf6165e3a925972531046a646a4427ddbf90da7061310fc67387a6457b2a8d; Path=/; Domain=.mfinante.gov.ro",
     "transfer-encoding": "chunked"
   },
   "bytes": 372996,
