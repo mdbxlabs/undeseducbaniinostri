@@ -45,6 +45,7 @@ def run(probe_files: list[Path], out: Path) -> int:
                         p["url"],
                         json=body_json,
                         data=p.get("form"),
+                        content=p.get("content"),
                         headers=p.get("headers"),
                     ) as r:
                         body = b""
