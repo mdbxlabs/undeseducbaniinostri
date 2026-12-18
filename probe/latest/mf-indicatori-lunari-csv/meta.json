@@ -6,11 +6,11 @@
   "final_url": "https://mfinante.gov.ro/documents/35673/326738/indicatori+lunari.csv",
   "headers": {
     "cache-control": "private",
-    "set-cookie": "JSESSIONID=OsllhnnJcIYibv558fq4WkmF7i_934m5j-6SpnQ9.IN2159; path=/; HttpOnly, TS017cfbf2=01a05af4aeb1e498303c1a54172ff2b6d434c691c171bf6165e3a925972531046a646a44275b0410a443a25510ec0c7c42cc91112cf60c3f96bfab1a4c7ba8608e840a8899; Path=/; Domain=.mfinante.gov.ro",
+    "set-cookie": "JSESSIONID=1xEQKM_tvXaCUmm0NRq8G7suPRPPd1V8UgM0n1sv.IN2145; path=/; HttpOnly, TS017cfbf2=01a05af4aea3651ca33c48cd3ee22eba842304b6801f92a1a2382ba9b3f05c0997975cdb588611e11da770dc27c1f0f9722ba116f9227e9903580abec9b5cf1fb098edc8ab; Path=/; Domain=.mfinante.gov.ro",
     "x-xss-protection": "1",
     "x-frame-options": "SAMEORIGIN",
     "content-disposition": "attachment; filename=\"indicatori lunari.csv\"",
-    "date": "Fri, 18 Dec 2026 15:35:20 GMT",
+    "date": "Fri, 18 Dec 2026 17:13:36 GMT",
     "connection": "keep-alive",
     "last-modified": "Thu, 19 Nov 2020 09:01:54 GMT",
     "x-content-type-options": "nosniff",
