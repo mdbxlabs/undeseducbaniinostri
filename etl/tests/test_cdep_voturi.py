@@ -25,6 +25,19 @@ def _pagina(idv, titlu="Miercuri, 16 decembrie  2026, ora 10:09", randuri=(), an
     )
 
 
+def _pagina_cu_roluri(idv, randuri, antet):
+    """Ca `_pagina`, dar cu coloana „senator” / „deputat” din ședințele comune."""
+    base = _pagina(idv, randuri=[r[:4] for r in randuri], antet=antet)
+    for idm, nume, _g, _cod, rol in randuri:
+        cam = 1 if rol == "senator" else 2
+        leg = "/ords/pls/parlam/structura2015.mp?idm={}&cam={}&leg=2024"
+        vechi = f'<a href="{leg.format(idm, 2)}">{nume}</a></td>'
+        nou = f'<a href="{leg.format(idm, cam)}">{nume}</a></td><td align="center">{rol}</td>'
+        assert vechi in base
+        base = base.replace(vechi, nou, 1)
+    return base
+
+
 RANDURI = [
     ("1", "Test Unu", "AAA", "DA"),
     ("2", "Test Doi", "AAA(afiliat)", "NU"),
@@ -106,3 +119,101 @@ def test_ultimul_id_din_pagina_zilei():
     )
     assert v.ultimul_id(html) == 9
     assert v.ultimul_id("<p>nimic</p>") is None
+
+
+def test_sedinta_comuna_citeste_senatorii_dar_nu_ii_pune_la_deputati():
+    # Date sintetice: coloana „senator” / „deputat” apare doar în ședințele comune.
+    randuri = [
+        ("1", "Sen Unu", "AAA", "DA", "senator"),
+        ("1", "Dep Unu", "AAA", "DA", "deputat"),
+        ("2", "Dep Doi", "BBB", "NU", "deputat"),
+    ]
+    antet = {"present": 3, "da": 2, "nu": 1, "ab": 0, "nevot": 0}
+    x = v.citeste_vot(_pagina_cu_roluri(20, randuri, antet), 20)
+    assert x is not None
+    assert x["joint"] is True
+    assert x["present"] == 3  # antetul numără și senatorii
+    assert x["deputiesPresent"] == 2
+    assert [d[0] for d in x["_deputies"]] == ["1", "2"]
+    assert x["groups"]["AAA"]["da"] == 2
+
+
+def test_votul_dintr_o_singura_camera_nu_e_comun():
+    x = v.citeste_vot(_pagina(21, randuri=RANDURI, antet=ANTET), 21)
+    assert x is not None
+    assert x["joint"] is False
+    assert x["deputiesPresent"] == 4
+
+
+def test_verificarea_prezentei_nu_e_vot():
+    html = (
+        "<h1>Miercuri, 16 decembrie  2026, ora 10:09</h1>"
+        "<table><tr><td>Subiect vot:</td>"
+        "<td><b>\nPrezenţă\n- Verificare prezenta\n</b></td></tr></table>"
+        '<tr><td nowrap>- Prezenti:</td><td align="center"><b>423</td></tr>'
+    )
+    assert v.citeste_vot(html, 22) is None
+
+
+def test_evenimentul_de_prezenta_de_tip_test_nu_e_vot():
+    html = (
+        "<h1>Miercuri, 7 octombrie  2026, ora 11:49</h1>"
+        "<table><tr><td>Subiect vot:</td>"
+        "<td><b>\nPrezenţă\n- Vot test 1\n</b></td></tr></table>"
+        '<tr><td nowrap>- Prezenti:</td><td align="center"><b>194</td></tr>'
+    )
+    assert v.citeste_vot(html, 25) is None
+
+
+def test_antet_incomplet_care_nu_e_verificare_de_prezenta_ramane_eroare():
+    html = (
+        "<h1>Miercuri, 16 decembrie  2026, ora 10:09</h1>"
+        "<table><tr><td>Subiect vot:</td><td><b>Proiect de lege</b></td></tr></table>"
+        '<tr><td nowrap>- Prezenti:</td><td align="center"><b>423</td></tr>'
+    )
+    with pytest.raises(v.VotFormatError, match="lipsește"):
+        v.citeste_vot(html, 23)
+
+
+def test_invariantul_numara_doar_deputatii_din_sedintele_comune():
+    randuri = [
+        ("1", "Sen Unu", "AAA", "DA", "senator"),
+        ("1", "Dep Unu", "AAA", "DA", "deputat"),
+    ]
+    antet = {"present": 2, "da": 2, "nu": 0, "ab": 0, "nevot": 0}
+    x = v.citeste_vot(_pagina_cu_roluri(24, randuri, antet), 24)
+    assert x is not None
+    deputati: dict[str, dict] = {}
+    v.adauga_in_totaluri(deputati, x)
+    snap = v.instantaneu(
+        [x],
+        deputati,
+        fetched_at="2026-01-01T00:00:00+00:00",
+        since="2024-12-20",
+        sarite=[],
+        respinse=[],
+    )
+    assert snap["votes"][0]["deputiesPresent"] == 1
+    assert deputati["1"]["listed"] == 1
+
+
+def test_reincercarile_trec_peste_o_eroare_trecatoare():
+    raspunsuri = iter([(None, "500"), (None, "500"), (b"pagina", "")])
+    pauze, mesaje = [], []
+    out = v.cu_reincercari(
+        lambda: next(raspunsuri), pauza=2.0, dormi=pauze.append, scrie=mesaje.append
+    )
+    assert out == b"pagina"
+    assert pauze == [2.0, 4.0]  # pauza crește cu fiecare încercare
+    assert len(mesaje) == 2
+
+
+def test_reincercarile_se_opresc_dupa_trei_incercari():
+    apeluri = []
+
+    def mereu_500():
+        apeluri.append(1)
+        return None, "500"
+
+    assert v.cu_reincercari(mereu_500, dormi=lambda _: None, scrie=lambda _: None) is None
+    assert len(apeluri) == 3

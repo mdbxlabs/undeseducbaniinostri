@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import html as htmllib
 import re
+import time
 from datetime import datetime
 
 SOURCE_ID = "cdep-voturi"
@@ -46,6 +47,8 @@ _DATA = re.compile(
 _SUBIECT = re.compile(r"Subiect vot:</td>\s*<td>(.*?)</td>", re.S)
 _RAND = re.compile(
     r'<tr[^>]*>\s*<td[^>]*>\d+\.</td>\s*<td><a href="[^"]*idm=(\d+)[^"]*">([^<]*)</a></td>\s*'
+    # În ședințele comune (Camera și Senatul) tabelul are o coloană în plus: „senator” / „deputat”.
+    r"(?:<td[^>]*>\s*(senator|deputat)\s*</td>\s*)?"
     r"<td[^>]*>([^<]*)</td>\s*<td[^>]*>\s*(DA|NU|AB|-)\s*</td>",
 )
 _ANTET = {
@@ -72,6 +75,22 @@ def grup(eticheta: str) -> str:
     return re.sub(r"\(.*?\)", "", _text(eticheta)).strip()
 
 
+def cu_reincercari(descarca, *, incercari=3, pauza=5.0, dormi=time.sleep, scrie=print):
+    """Descarcă o pagină cu mai multe încercări (erorile de server ale cdep.ro sunt trecătoare).
+
+    `descarca()` întoarce (conținut sau None, eroare). Pauza dintre încercări crește cu
+    numărul încercării.
+    """
+    for nr in range(1, incercari + 1):
+        continut, eroare = descarca()
+        if continut is not None:
+            return continut
+        scrie(f"încercarea {nr}/{incercari}: {eroare}")
+        if nr < incercari:
+            dormi(pauza * nr)
+    return None
+
+
 def ultimul_id(html_zi: str) -> int | None:
     ids = [int(x) for x in _LINK_VOT.findall(html_zi)]
     return max(ids) if ids else None
@@ -89,19 +108,28 @@ def citeste_vot(html: str, idv: int) -> dict | None:
     subiect = _SUBIECT.search(html)
     randuri = _RAND.findall(html)
     antet = {k: _ANTET[k].search(html) for k in _ANTET}
+    if (
+        subiect is not None
+        and antet["present"] is not None
+        and all(antet[k] is None for k in OPTIUNI)
+        and re.match(r"prezen", _text(subiect.group(1)), re.I)
+    ):
+        return None  # eveniment de prezență („Prezență - Verificare prezenta”): nu are DA/NU
     if subiect is None or any(v is None for v in antet.values()):
         raise VotFormatError(f"vot {idv}: lipsește subiectul sau antetul cu totaluri")
     oficial = {k: int(v.group(1)) for k, v in antet.items() if v is not None}
     grupuri: dict[str, dict[str, int]] = {}
     deputati: list[tuple[str, str, str, str]] = []
     total = {o: 0 for o in OPTIUNI}
-    for idm, nume, g, cod in randuri:
+    comun = any(rol for _, _, rol, _, _ in randuri)
+    for idm, nume, rol, g, cod in randuri:
         opt = COD[cod]
         total[opt] += 1
         cheie = grup(g)
         gr = grupuri.setdefault(cheie, {o: 0 for o in OPTIUNI})
         gr[opt] += 1
-        deputati.append((idm, _text(nume), cheie, opt))
+        if rol != "senator":  # numerele senatorilor se suprapun cu ale deputaților: nu se amestecă
+            deputati.append((idm, _text(nume), cheie, opt))
     nominal = {"present": len(randuri), **total}
     if nominal != oficial:
         raise VotFormatError(f"vot {idv}: lista nominală {nominal} ≠ antet {oficial}")
@@ -110,6 +138,8 @@ def citeste_vot(html: str, idv: int) -> dict | None:
         "at": la.isoformat(timespec="minutes"),
         "subject": _text(subiect.group(1)),
         **oficial,
+        "joint": comun,
+        "deputiesPresent": len(deputati),
         "groups": dict(sorted(grupuri.items())),
         "_deputies": deputati,
     }
@@ -134,13 +164,17 @@ def instantaneu(
     sarite: list[int],
     respinse: list[dict],
 ) -> dict:
-    """Instantaneul pentru site. Invariant: prezențele nominale = prezențele din antete."""
+    """Instantaneul pentru site. Invariant: prezențele deputaților = rândurile lor din liste.
+
+    În ședințele comune antetul numără și senatorii: acolo se compară totalurile antetului cu
+    lista întreagă, iar la deputat se adună doar rândurile marcate „deputat”.
+    """
     curate = [{k: v for k, v in x.items() if not k.startswith("_")} for x in voturi]
     suma_deputati = sum(d["listed"] for d in deputati.values())
-    suma_voturi = sum(x["present"] for x in curate)
+    suma_voturi = sum(x["deputiesPresent"] for x in curate)
     if suma_deputati != suma_voturi:
         raise VotFormatError(
-            f"prezențe nominale {suma_deputati} ≠ prezențe în antete {suma_voturi}"
+            f"prezențe nominale {suma_deputati} ≠ prezențe ale deputaților {suma_voturi}"
         )
     return {
         "sourceId": SOURCE_ID,
