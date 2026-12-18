@@ -42,6 +42,8 @@ Cifrele rămân „Previzualizare” până la verificarea surselor de către un
 - TED: fiecare anunț de atribuire are chitanța descărcării (`fetch_id`) în instantaneu.
 - Verificare automată cu punctaj (verde, gri, roșu): COFOG, datorie, indicatori și date recente
   sunt active, cu cifre identice cu Eurostat; chitanțele verificării se publică pe ramura `date`.
+- Pagina `/contracte`: contractele din SEAP pe trimestre, autoritățile și câștigătorii cu cele mai mari
+  contracte, cele mai mari contracte și valorile improbabile, excluse din totaluri.
 - ETL SICAP (`udbn-etl sicap`): contractele atribuite prin SEAP, inclusiv sub pragurile UE, din
   setul ADR de pe data.gov.ro. Contractele republicate și asocierile se numără o dată; contractele,
   contractele subsecvente și acordurile-cadru rămân măsuri separate.
