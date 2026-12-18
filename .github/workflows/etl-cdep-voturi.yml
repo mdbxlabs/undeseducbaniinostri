@@ -32,7 +32,7 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p data
-          uv run udbn-etl cdep-voturi --web ../apps/web/src/data/cdep-voturi.json 2>&1 | tee data/run.log | tee -a "$GITHUB_STEP_SUMMARY"
+          uv run udbn-etl cdep-voturi --web ../apps/web/src/data/cdep-voturi.json --max-noi 1200 2>&1 | tee data/run.log | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Publică chitanțele pe ramura date
         if: always()
         working-directory: .
