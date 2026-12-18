@@ -204,3 +204,11 @@ def test_cofog_foloseste_dimensiunea_cofog99_din_api():
     q = parse_qs(urlsplit(url or "").query)
     assert motiv is None and q["cofog99"] == ["GF07"] and "cofog" not in q
     assert q["geo"] == ["RO"] and q["time"] == ["2024"] and q["sector"] == ["S13"]
+
+
+def test_presa_nu_cere_domeniu_oficial():
+    r = _raport(["identic"] * 10, url="https://www.realitatea.net/rss")
+    assert puncteaza(r).nivel == "gri"
+    r = _raport(["identic"] * 10, url="https://www.realitatea.net/rss")
+    r.editor_propriu = True
+    assert puncteaza(r).nivel == "verde"
