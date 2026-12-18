@@ -255,3 +255,25 @@ def test_macheta_veche_din_2024():
     assert s["contracts"] == 1
     assert s["authorities"][0]["contract"]["valoare"] == "1234.5"
     assert s["winners"][0]["cui"] == "222"
+
+
+def test_valoarea_improbabila_iese_din_totaluri_dar_ramane_vizibila():
+    a = Agregat()
+    citeste(
+        _xlsx(
+            [
+                _rand("111", "CAN6", 1, "1", "Fara acord cadru", 125930000000, "201"),
+                _rand("111", "CAN7", 1, "2", "Fara acord cadru", 1000, "201"),
+            ]
+        ),
+        a,
+    )
+    s = instantaneu(a, [], "x", "2026-01-01")
+    assert s["authorities"][0]["contract"]["valoare"] == "1000"
+    assert [x["valoare"] for x in s["implausible"]] == ["125930000000"]
+    assert all(x["valoare"] != "125930000000" for x in s["largest"])
+
+
+def test_fisier_trunchiat_e_semnalat():
+    s = instantaneu(Agregat(), [{"an": 2024, "trimestru": 1, "rows": 64999}], "x", "2025-01-01")
+    assert s["truncatedFiles"] == [{"an": 2024, "trimestru": 1, "rows": 64999}]

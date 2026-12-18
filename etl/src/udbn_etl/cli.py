@@ -1170,8 +1170,9 @@ def main(argv: list[str] | None = None) -> int:
     st.add_argument("--web", required=True)
     st.set_defaults(func=_cmd_stiri)
     sic = sub.add_parser("sicap", help="SEAP/SICAP: contractele atribuite (data.gov.ro, ADR)")
-    sic.add_argument("--years", default=f"2024-{date.today().year}", help="ex. 2024-2026")
-    sic.add_argument("--since", default="2024-01-01", help="doar contractele de la această dată")
+    sic.add_argument("--years", default=f"2025-{date.today().year}", help="ex. 2025-2026")
+    # 2024 pe data.gov.ro e trunchiat la 64.999 de rânduri pe trimestru (limita exportului xls).
+    sic.add_argument("--since", default="2025-01-01", help="doar contractele de la această dată")
     sic.add_argument("--web", required=True)
     sic.set_defaults(func=_cmd_sicap)
     fon = sub.add_parser("fonduri", help="Fonduri UE de coeziune 2014-2020 (date deschise CE)")
