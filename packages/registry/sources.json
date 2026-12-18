@@ -210,7 +210,7 @@
       "id": "ted-ro",
       "domain": "achizitii",
       "phase": 1,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Oficiul pentru Publicații al UE",
       "name": {
         "ro": "Anunțuri TED pentru România",
@@ -229,7 +229,8 @@
       "format": ["json", "xml"],
       "license": "reutilizare liberă cu atribuire",
       "frequency": "zilnic",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
     },
     {
       "id": "ted-csv",

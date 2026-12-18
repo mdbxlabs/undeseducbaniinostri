@@ -278,8 +278,9 @@
     }
   ],
   "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
-  "nivel": "gri",
+  "editor_propriu": false,
+  "nivel": "verde",
   "motive": [
-    "4 celule revizuite de sursă după instantaneu: de reîmprospătat datele"
+    "26 celule identice cu sursa oficială; 4 actualizate de sursă după instantaneu"
   ]
 }
