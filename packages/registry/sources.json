@@ -437,7 +437,7 @@
       "id": "rezultatevot",
       "domain": "parlament",
       "phase": 3,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Code for Romania (rezultate oficiale AEP)",
       "name": {
         "ro": "Rezultatele alegerilor (Rezultate Vot)",
@@ -456,7 +456,8 @@
       "format": ["json"],
       "license": "de verificat",
       "frequency": "anual",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
     },
     {
       "id": "cdep-voturi",

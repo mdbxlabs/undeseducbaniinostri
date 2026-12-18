@@ -7,280 +7,1387 @@
   "instantaneu_fetched_at": "2026-12-10T21:20:39+00:00",
   "probe": [
     {
-      "eticheta": "$.elections[id=93].uats.85074.present",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "1347",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "national.eligible",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national",
+      "pe_site": "18702819",
+      "oficial": "18702819",
+      "stare": "identic",
+      "fetch_sha256": "49fe98d99e8022ed74d08308fede427879eea6f762b8cb4688ab2c3f912f5a7f",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=93].uats.102160.votes[#3]",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "1856",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "national.present",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national",
+      "pe_site": "8679169",
+      "oficial": "8679169",
+      "stare": "identic",
+      "fetch_sha256": "49fe98d99e8022ed74d08308fede427879eea6f762b8cb4688ab2c3f912f5a7f",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=94].uats.154790.votes[#4]",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "65",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "national.valid",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national",
+      "pe_site": "8490713",
+      "oficial": "8490713",
+      "stare": "identic",
+      "fetch_sha256": "49fe98d99e8022ed74d08308fede427879eea6f762b8cb4688ab2c3f912f5a7f",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=93].uats.38321.votes[#9]",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "31",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "national.null",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national",
+      "pe_site": "145140",
+      "oficial": "145140",
+      "stare": "identic",
+      "fetch_sha256": "49fe98d99e8022ed74d08308fede427879eea6f762b8cb4688ab2c3f912f5a7f",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=93].uats.42101.null",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "24",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "national.other",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national",
+      "pe_site": "282756",
+      "oficial": "282756",
+      "stare": "identic",
+      "fetch_sha256": "49fe98d99e8022ed74d08308fede427879eea6f762b8cb4688ab2c3f912f5a7f",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=93].uats.108632.votes[#11]",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "11",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "national.votes[0]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national",
+      "pe_site": "2041730",
+      "oficial": "2041730",
+      "stare": "identic",
+      "fetch_sha256": "49fe98d99e8022ed74d08308fede427879eea6f762b8cb4688ab2c3f912f5a7f",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=94].uats.76969.votes[#10]",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "17",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "national.votes[1]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national",
+      "pe_site": "1496838",
+      "oficial": "1496838",
+      "stare": "identic",
+      "fetch_sha256": "49fe98d99e8022ed74d08308fede427879eea6f762b8cb4688ab2c3f912f5a7f",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=93].uats.45101.votes[#9]",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "63",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "national.votes[2]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national",
+      "pe_site": "1264771",
+      "oficial": "1264771",
+      "stare": "identic",
+      "fetch_sha256": "49fe98d99e8022ed74d08308fede427879eea6f762b8cb4688ab2c3f912f5a7f",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=94].uats.106559.votes[#3]",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "1017",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "national.votes[3]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national",
+      "pe_site": "965482",
+      "oficial": "965482",
+      "stare": "identic",
+      "fetch_sha256": "49fe98d99e8022ed74d08308fede427879eea6f762b8cb4688ab2c3f912f5a7f",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=94].uats.25861.votes[#7]",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "35",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "national.votes[4]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national",
+      "pe_site": "594027",
+      "oficial": "594027",
+      "stare": "identic",
+      "fetch_sha256": "49fe98d99e8022ed74d08308fede427879eea6f762b8cb4688ab2c3f912f5a7f",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=94].uats.115183.other",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "34",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "national.votes[5]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national",
+      "pe_site": "579576",
+      "oficial": "579576",
+      "stare": "identic",
+      "fetch_sha256": "49fe98d99e8022ed74d08308fede427879eea6f762b8cb4688ab2c3f912f5a7f",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=94].uats.38633.votes[#1]",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "193",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "national.votes[6]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national",
+      "pe_site": "487281",
+      "oficial": "487281",
+      "stare": "identic",
+      "fetch_sha256": "49fe98d99e8022ed74d08308fede427879eea6f762b8cb4688ab2c3f912f5a7f",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=93].uats.152948.votes[#7]",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "10",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "national.votes[7]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national",
+      "pe_site": "234261",
+      "oficial": "234261",
+      "stare": "identic",
+      "fetch_sha256": "49fe98d99e8022ed74d08308fede427879eea6f762b8cb4688ab2c3f912f5a7f",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=93].uats.32768.votes[#2]",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "83",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "national.votes[8]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national",
+      "pe_site": "173703",
+      "oficial": "173703",
+      "stare": "identic",
+      "fetch_sha256": "49fe98d99e8022ed74d08308fede427879eea6f762b8cb4688ab2c3f912f5a7f",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=93].uats.86438.valid",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "1291",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "national.votes[9]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national",
+      "pe_site": "161734",
+      "oficial": "161734",
+      "stare": "identic",
+      "fetch_sha256": "49fe98d99e8022ed74d08308fede427879eea6f762b8cb4688ab2c3f912f5a7f",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=94].uats.122249.votes[#6]",
-      "url": "https://rezultatevot.ro/",
+      "eticheta": "national.votes[10]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national",
+      "pe_site": "111455",
+      "oficial": "111455",
+      "stare": "identic",
+      "fetch_sha256": "49fe98d99e8022ed74d08308fede427879eea6f762b8cb4688ab2c3f912f5a7f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "national.votes[11]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national",
+      "pe_site": "97099",
+      "oficial": "97099",
+      "stare": "identic",
+      "fetch_sha256": "49fe98d99e8022ed74d08308fede427879eea6f762b8cb4688ab2c3f912f5a7f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Iasi].eligible",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/225",
+      "pe_site": "835094",
+      "oficial": "835094",
+      "stare": "identic",
+      "fetch_sha256": "1031a93459bb539e1023df76af40320529e6c1204fa7ef968b2195ecb93fb5a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Iasi].present",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/225",
+      "pe_site": "329770",
+      "oficial": "329770",
+      "stare": "identic",
+      "fetch_sha256": "1031a93459bb539e1023df76af40320529e6c1204fa7ef968b2195ecb93fb5a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Iasi].valid",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/225",
+      "pe_site": "323454",
+      "oficial": "323454",
+      "stare": "identic",
+      "fetch_sha256": "1031a93459bb539e1023df76af40320529e6c1204fa7ef968b2195ecb93fb5a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Iasi].null",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/225",
+      "pe_site": "4719",
+      "oficial": "4719",
+      "stare": "identic",
+      "fetch_sha256": "1031a93459bb539e1023df76af40320529e6c1204fa7ef968b2195ecb93fb5a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Iasi].other",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/225",
+      "pe_site": "10647",
+      "oficial": "10647",
+      "stare": "identic",
+      "fetch_sha256": "1031a93459bb539e1023df76af40320529e6c1204fa7ef968b2195ecb93fb5a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Iasi].votes[0]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/225",
+      "pe_site": "73002",
+      "oficial": "73002",
+      "stare": "identic",
+      "fetch_sha256": "1031a93459bb539e1023df76af40320529e6c1204fa7ef968b2195ecb93fb5a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Iasi].votes[1]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/225",
+      "pe_site": "56087",
+      "oficial": "56087",
+      "stare": "identic",
+      "fetch_sha256": "1031a93459bb539e1023df76af40320529e6c1204fa7ef968b2195ecb93fb5a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Iasi].votes[2]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/225",
+      "pe_site": "47616",
+      "oficial": "47616",
+      "stare": "identic",
+      "fetch_sha256": "1031a93459bb539e1023df76af40320529e6c1204fa7ef968b2195ecb93fb5a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Iasi].votes[3]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/225",
+      "pe_site": "48525",
+      "oficial": "48525",
+      "stare": "identic",
+      "fetch_sha256": "1031a93459bb539e1023df76af40320529e6c1204fa7ef968b2195ecb93fb5a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Iasi].votes[4]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/225",
+      "pe_site": "25555",
+      "oficial": "25555",
+      "stare": "identic",
+      "fetch_sha256": "1031a93459bb539e1023df76af40320529e6c1204fa7ef968b2195ecb93fb5a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Iasi].votes[5]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/225",
+      "pe_site": "1150",
+      "oficial": "1150",
+      "stare": "identic",
+      "fetch_sha256": "1031a93459bb539e1023df76af40320529e6c1204fa7ef968b2195ecb93fb5a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Iasi].votes[6]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/225",
+      "pe_site": "19704",
+      "oficial": "19704",
+      "stare": "identic",
+      "fetch_sha256": "1031a93459bb539e1023df76af40320529e6c1204fa7ef968b2195ecb93fb5a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Iasi].votes[7]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/225",
+      "pe_site": "15072",
+      "oficial": "15072",
+      "stare": "identic",
+      "fetch_sha256": "1031a93459bb539e1023df76af40320529e6c1204fa7ef968b2195ecb93fb5a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Iasi].votes[8]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/225",
+      "pe_site": "7873",
+      "oficial": "7873",
+      "stare": "identic",
+      "fetch_sha256": "1031a93459bb539e1023df76af40320529e6c1204fa7ef968b2195ecb93fb5a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Iasi].votes[9]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/225",
+      "pe_site": "5958",
+      "oficial": "5958",
+      "stare": "identic",
+      "fetch_sha256": "1031a93459bb539e1023df76af40320529e6c1204fa7ef968b2195ecb93fb5a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Iasi].votes[10]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/225",
+      "pe_site": "6770",
+      "oficial": "6770",
+      "stare": "identic",
+      "fetch_sha256": "1031a93459bb539e1023df76af40320529e6c1204fa7ef968b2195ecb93fb5a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Iasi].votes[11]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/225",
+      "pe_site": "5495",
+      "oficial": "5495",
+      "stare": "identic",
+      "fetch_sha256": "1031a93459bb539e1023df76af40320529e6c1204fa7ef968b2195ecb93fb5a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Alba].eligible",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/10",
+      "pe_site": "316957",
+      "oficial": "316957",
+      "stare": "identic",
+      "fetch_sha256": "664efe9d72d4af9aba8d2ed2ebb6b0d557ee2a8150dbf781234540ea5cc395de",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Alba].present",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/10",
+      "pe_site": "159770",
+      "oficial": "159770",
+      "stare": "identic",
+      "fetch_sha256": "664efe9d72d4af9aba8d2ed2ebb6b0d557ee2a8150dbf781234540ea5cc395de",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Alba].valid",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/10",
+      "pe_site": "157059",
+      "oficial": "157059",
+      "stare": "identic",
+      "fetch_sha256": "664efe9d72d4af9aba8d2ed2ebb6b0d557ee2a8150dbf781234540ea5cc395de",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Alba].null",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/10",
+      "pe_site": "1923",
+      "oficial": "1923",
+      "stare": "identic",
+      "fetch_sha256": "664efe9d72d4af9aba8d2ed2ebb6b0d557ee2a8150dbf781234540ea5cc395de",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Alba].other",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/10",
+      "pe_site": "6066",
+      "oficial": "6066",
+      "stare": "identic",
+      "fetch_sha256": "664efe9d72d4af9aba8d2ed2ebb6b0d557ee2a8150dbf781234540ea5cc395de",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Alba].votes[0]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/10",
+      "pe_site": "28722",
+      "oficial": "28722",
+      "stare": "identic",
+      "fetch_sha256": "664efe9d72d4af9aba8d2ed2ebb6b0d557ee2a8150dbf781234540ea5cc395de",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Alba].votes[1]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/10",
+      "pe_site": "30599",
+      "oficial": "30599",
+      "stare": "identic",
+      "fetch_sha256": "664efe9d72d4af9aba8d2ed2ebb6b0d557ee2a8150dbf781234540ea5cc395de",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Alba].votes[2]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/10",
+      "pe_site": "37821",
+      "oficial": "37821",
+      "stare": "identic",
+      "fetch_sha256": "664efe9d72d4af9aba8d2ed2ebb6b0d557ee2a8150dbf781234540ea5cc395de",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Alba].votes[3]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/10",
+      "pe_site": "15108",
+      "oficial": "15108",
+      "stare": "identic",
+      "fetch_sha256": "664efe9d72d4af9aba8d2ed2ebb6b0d557ee2a8150dbf781234540ea5cc395de",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Alba].votes[4]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/10",
+      "pe_site": "8589",
+      "oficial": "8589",
+      "stare": "identic",
+      "fetch_sha256": "664efe9d72d4af9aba8d2ed2ebb6b0d557ee2a8150dbf781234540ea5cc395de",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Alba].votes[5]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/10",
+      "pe_site": "5933",
+      "oficial": "5933",
+      "stare": "identic",
+      "fetch_sha256": "664efe9d72d4af9aba8d2ed2ebb6b0d557ee2a8150dbf781234540ea5cc395de",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Alba].votes[6]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/10",
+      "pe_site": "15731",
+      "oficial": "15731",
+      "stare": "identic",
+      "fetch_sha256": "664efe9d72d4af9aba8d2ed2ebb6b0d557ee2a8150dbf781234540ea5cc395de",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Alba].votes[7]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/10",
       "pe_site": "0",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "664efe9d72d4af9aba8d2ed2ebb6b0d557ee2a8150dbf781234540ea5cc395de",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=93].uats.97465.eligible",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "2042",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "judet[Alba].votes[8]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/10",
+      "pe_site": "2120",
+      "oficial": "2120",
+      "stare": "identic",
+      "fetch_sha256": "664efe9d72d4af9aba8d2ed2ebb6b0d557ee2a8150dbf781234540ea5cc395de",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=94].uats.68529.votes[#9]",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "34",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "judet[Alba].votes[9]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/10",
+      "pe_site": "2136",
+      "oficial": "2136",
+      "stare": "identic",
+      "fetch_sha256": "664efe9d72d4af9aba8d2ed2ebb6b0d557ee2a8150dbf781234540ea5cc395de",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=93].uats.17209.other",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "109",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "judet[Alba].votes[10]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/10",
+      "pe_site": "2405",
+      "oficial": "2405",
+      "stare": "identic",
+      "fetch_sha256": "664efe9d72d4af9aba8d2ed2ebb6b0d557ee2a8150dbf781234540ea5cc395de",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=94].uats.91330.votes[#8]",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "32",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "judet[Alba].votes[11]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/10",
+      "pe_site": "1829",
+      "oficial": "1829",
+      "stare": "identic",
+      "fetch_sha256": "664efe9d72d4af9aba8d2ed2ebb6b0d557ee2a8150dbf781234540ea5cc395de",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=94].uats.140583.votes[#5]",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "324",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "judet[Teleorman].eligible",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341",
+      "pe_site": "299671",
+      "oficial": "299671",
+      "stare": "identic",
+      "fetch_sha256": "4dfd35e3ec98aa4b418f28c0162354be741274ed555e342d5bd1f5bf90d56117",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=93].uats.102945.null",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "80",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "judet[Teleorman].present",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341",
+      "pe_site": "137512",
+      "oficial": "137512",
+      "stare": "identic",
+      "fetch_sha256": "4dfd35e3ec98aa4b418f28c0162354be741274ed555e342d5bd1f5bf90d56117",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=93].uats.145220.votes[#6]",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "84",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "judet[Teleorman].valid",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341",
+      "pe_site": "132912",
+      "oficial": "132912",
+      "stare": "identic",
+      "fetch_sha256": "4dfd35e3ec98aa4b418f28c0162354be741274ed555e342d5bd1f5bf90d56117",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=93].uats.44202.votes[#9]",
-      "url": "https://rezultatevot.ro/",
+      "eticheta": "judet[Teleorman].null",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341",
+      "pe_site": "3716",
+      "oficial": "3716",
+      "stare": "identic",
+      "fetch_sha256": "4dfd35e3ec98aa4b418f28c0162354be741274ed555e342d5bd1f5bf90d56117",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Teleorman].other",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341",
+      "pe_site": "5134",
+      "oficial": "5134",
+      "stare": "identic",
+      "fetch_sha256": "4dfd35e3ec98aa4b418f28c0162354be741274ed555e342d5bd1f5bf90d56117",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Teleorman].votes[0]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341",
+      "pe_site": "55294",
+      "oficial": "55294",
+      "stare": "identic",
+      "fetch_sha256": "4dfd35e3ec98aa4b418f28c0162354be741274ed555e342d5bd1f5bf90d56117",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Teleorman].votes[1]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341",
+      "pe_site": "25382",
+      "oficial": "25382",
+      "stare": "identic",
+      "fetch_sha256": "4dfd35e3ec98aa4b418f28c0162354be741274ed555e342d5bd1f5bf90d56117",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Teleorman].votes[2]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341",
+      "pe_site": "19421",
+      "oficial": "19421",
+      "stare": "identic",
+      "fetch_sha256": "4dfd35e3ec98aa4b418f28c0162354be741274ed555e342d5bd1f5bf90d56117",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Teleorman].votes[3]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341",
+      "pe_site": "7200",
+      "oficial": "7200",
+      "stare": "identic",
+      "fetch_sha256": "4dfd35e3ec98aa4b418f28c0162354be741274ed555e342d5bd1f5bf90d56117",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Teleorman].votes[4]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341",
+      "pe_site": "8925",
+      "oficial": "8925",
+      "stare": "identic",
+      "fetch_sha256": "4dfd35e3ec98aa4b418f28c0162354be741274ed555e342d5bd1f5bf90d56117",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Teleorman].votes[5]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341",
+      "pe_site": "231",
+      "oficial": "231",
+      "stare": "identic",
+      "fetch_sha256": "4dfd35e3ec98aa4b418f28c0162354be741274ed555e342d5bd1f5bf90d56117",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Teleorman].votes[6]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "4dfd35e3ec98aa4b418f28c0162354be741274ed555e342d5bd1f5bf90d56117",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Teleorman].votes[7]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341",
+      "pe_site": "2312",
+      "oficial": "2312",
+      "stare": "identic",
+      "fetch_sha256": "4dfd35e3ec98aa4b418f28c0162354be741274ed555e342d5bd1f5bf90d56117",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Teleorman].votes[8]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341",
+      "pe_site": "2713",
+      "oficial": "2713",
+      "stare": "identic",
+      "fetch_sha256": "4dfd35e3ec98aa4b418f28c0162354be741274ed555e342d5bd1f5bf90d56117",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Teleorman].votes[9]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341",
+      "pe_site": "4805",
+      "oficial": "4805",
+      "stare": "identic",
+      "fetch_sha256": "4dfd35e3ec98aa4b418f28c0162354be741274ed555e342d5bd1f5bf90d56117",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Teleorman].votes[10]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341",
+      "pe_site": "541",
+      "oficial": "541",
+      "stare": "identic",
+      "fetch_sha256": "4dfd35e3ec98aa4b418f28c0162354be741274ed555e342d5bd1f5bf90d56117",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Teleorman].votes[11]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341",
+      "pe_site": "954",
+      "oficial": "954",
+      "stare": "identic",
+      "fetch_sha256": "4dfd35e3ec98aa4b418f28c0162354be741274ed555e342d5bd1f5bf90d56117",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Dolj].eligible",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/163",
+      "pe_site": "588559",
+      "oficial": "588559",
+      "stare": "identic",
+      "fetch_sha256": "25d08b6f146ed16379253b874e2da7c71eb6d5c0fb65b68ed9e5014bebffbb6e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Dolj].present",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/163",
+      "pe_site": "281066",
+      "oficial": "281066",
+      "stare": "identic",
+      "fetch_sha256": "25d08b6f146ed16379253b874e2da7c71eb6d5c0fb65b68ed9e5014bebffbb6e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Dolj].valid",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/163",
+      "pe_site": "276486",
+      "oficial": "276486",
+      "stare": "identic",
+      "fetch_sha256": "25d08b6f146ed16379253b874e2da7c71eb6d5c0fb65b68ed9e5014bebffbb6e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Dolj].null",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/163",
+      "pe_site": "2680",
+      "oficial": "2680",
+      "stare": "identic",
+      "fetch_sha256": "25d08b6f146ed16379253b874e2da7c71eb6d5c0fb65b68ed9e5014bebffbb6e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Dolj].other",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/163",
+      "pe_site": "7669",
+      "oficial": "7669",
+      "stare": "identic",
+      "fetch_sha256": "25d08b6f146ed16379253b874e2da7c71eb6d5c0fb65b68ed9e5014bebffbb6e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Dolj].votes[0]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/163",
+      "pe_site": "114596",
+      "oficial": "114596",
+      "stare": "identic",
+      "fetch_sha256": "25d08b6f146ed16379253b874e2da7c71eb6d5c0fb65b68ed9e5014bebffbb6e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Dolj].votes[1]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/163",
+      "pe_site": "49607",
+      "oficial": "49607",
+      "stare": "identic",
+      "fetch_sha256": "25d08b6f146ed16379253b874e2da7c71eb6d5c0fb65b68ed9e5014bebffbb6e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Dolj].votes[2]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/163",
+      "pe_site": "32830",
+      "oficial": "32830",
+      "stare": "identic",
+      "fetch_sha256": "25d08b6f146ed16379253b874e2da7c71eb6d5c0fb65b68ed9e5014bebffbb6e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Dolj].votes[3]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/163",
+      "pe_site": "25418",
+      "oficial": "25418",
+      "stare": "identic",
+      "fetch_sha256": "25d08b6f146ed16379253b874e2da7c71eb6d5c0fb65b68ed9e5014bebffbb6e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Dolj].votes[4]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/163",
+      "pe_site": "12676",
+      "oficial": "12676",
+      "stare": "identic",
+      "fetch_sha256": "25d08b6f146ed16379253b874e2da7c71eb6d5c0fb65b68ed9e5014bebffbb6e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Dolj].votes[5]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/163",
+      "pe_site": "1194",
+      "oficial": "1194",
+      "stare": "identic",
+      "fetch_sha256": "25d08b6f146ed16379253b874e2da7c71eb6d5c0fb65b68ed9e5014bebffbb6e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Dolj].votes[6]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/163",
+      "pe_site": "17404",
+      "oficial": "17404",
+      "stare": "identic",
+      "fetch_sha256": "25d08b6f146ed16379253b874e2da7c71eb6d5c0fb65b68ed9e5014bebffbb6e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Dolj].votes[7]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/163",
+      "pe_site": "6687",
+      "oficial": "6687",
+      "stare": "identic",
+      "fetch_sha256": "25d08b6f146ed16379253b874e2da7c71eb6d5c0fb65b68ed9e5014bebffbb6e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Dolj].votes[8]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/163",
+      "pe_site": "3952",
+      "oficial": "3952",
+      "stare": "identic",
+      "fetch_sha256": "25d08b6f146ed16379253b874e2da7c71eb6d5c0fb65b68ed9e5014bebffbb6e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Dolj].votes[9]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/163",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "25d08b6f146ed16379253b874e2da7c71eb6d5c0fb65b68ed9e5014bebffbb6e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Dolj].votes[10]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/163",
+      "pe_site": "2402",
+      "oficial": "2402",
+      "stare": "identic",
+      "fetch_sha256": "25d08b6f146ed16379253b874e2da7c71eb6d5c0fb65b68ed9e5014bebffbb6e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "judet[Dolj].votes[11]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/163",
+      "pe_site": "2051",
+      "oficial": "2051",
+      "stare": "identic",
+      "fetch_sha256": "25d08b6f146ed16379253b874e2da7c71eb6d5c0fb65b68ed9e5014bebffbb6e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[154166].eligible",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341/154166",
+      "pe_site": "975",
+      "oficial": "975",
+      "stare": "identic",
+      "fetch_sha256": "2299c888307e35791f3a17085c4de217ebcdaddbf8eddb960f24ca2a99762b73",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[154166].present",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341/154166",
+      "pe_site": "539",
+      "oficial": "539",
+      "stare": "identic",
+      "fetch_sha256": "2299c888307e35791f3a17085c4de217ebcdaddbf8eddb960f24ca2a99762b73",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[154166].valid",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341/154166",
+      "pe_site": "526",
+      "oficial": "526",
+      "stare": "identic",
+      "fetch_sha256": "2299c888307e35791f3a17085c4de217ebcdaddbf8eddb960f24ca2a99762b73",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[154166].null",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341/154166",
+      "pe_site": "10",
+      "oficial": "10",
+      "stare": "identic",
+      "fetch_sha256": "2299c888307e35791f3a17085c4de217ebcdaddbf8eddb960f24ca2a99762b73",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[154166].other",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341/154166",
       "pe_site": "13",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "oficial": "13",
+      "stare": "identic",
+      "fetch_sha256": "2299c888307e35791f3a17085c4de217ebcdaddbf8eddb960f24ca2a99762b73",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=93].uats.50479.votes[#2]",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "101",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "uat[154166].votes[0]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341/154166",
+      "pe_site": "356",
+      "oficial": "356",
+      "stare": "identic",
+      "fetch_sha256": "2299c888307e35791f3a17085c4de217ebcdaddbf8eddb960f24ca2a99762b73",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=93].uats.160564.votes[#4]",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "4",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "uat[154166].votes[1]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341/154166",
+      "pe_site": "52",
+      "oficial": "52",
+      "stare": "identic",
+      "fetch_sha256": "2299c888307e35791f3a17085c4de217ebcdaddbf8eddb960f24ca2a99762b73",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=93].uats.51305.votes[#5]",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "26",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "uat[154166].votes[2]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341/154166",
+      "pe_site": "15",
+      "oficial": "15",
+      "stare": "identic",
+      "fetch_sha256": "2299c888307e35791f3a17085c4de217ebcdaddbf8eddb960f24ca2a99762b73",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=93].uats.94125.votes[#1]",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "198",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "uat[154166].votes[3]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341/154166",
+      "pe_site": "19",
+      "oficial": "19",
+      "stare": "identic",
+      "fetch_sha256": "2299c888307e35791f3a17085c4de217ebcdaddbf8eddb960f24ca2a99762b73",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=93].uats.35429.votes[#1]",
-      "url": "https://rezultatevot.ro/",
-      "pe_site": "171",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "eticheta": "uat[154166].votes[4]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341/154166",
+      "pe_site": "36",
+      "oficial": "36",
+      "stare": "identic",
+      "fetch_sha256": "2299c888307e35791f3a17085c4de217ebcdaddbf8eddb960f24ca2a99762b73",
+      "detaliu": null
     },
     {
-      "eticheta": "$.elections[id=94].uats.113518.null",
-      "url": "https://rezultatevot.ro/",
+      "eticheta": "uat[154166].votes[5]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341/154166",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "2299c888307e35791f3a17085c4de217ebcdaddbf8eddb960f24ca2a99762b73",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[154166].votes[6]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341/154166",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2299c888307e35791f3a17085c4de217ebcdaddbf8eddb960f24ca2a99762b73",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[154166].votes[7]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341/154166",
+      "pe_site": "3",
+      "oficial": "3",
+      "stare": "identic",
+      "fetch_sha256": "2299c888307e35791f3a17085c4de217ebcdaddbf8eddb960f24ca2a99762b73",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[154166].votes[8]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341/154166",
       "pe_site": "9",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "oficial": "9",
+      "stare": "identic",
+      "fetch_sha256": "2299c888307e35791f3a17085c4de217ebcdaddbf8eddb960f24ca2a99762b73",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[154166].votes[9]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341/154166",
+      "pe_site": "20",
+      "oficial": "20",
+      "stare": "identic",
+      "fetch_sha256": "2299c888307e35791f3a17085c4de217ebcdaddbf8eddb960f24ca2a99762b73",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[154166].votes[10]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341/154166",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "2299c888307e35791f3a17085c4de217ebcdaddbf8eddb960f24ca2a99762b73",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[154166].votes[11]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/341/154166",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "2299c888307e35791f3a17085c4de217ebcdaddbf8eddb960f24ca2a99762b73",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[105348].eligible",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/528/105348",
+      "pe_site": "1678",
+      "oficial": "1678",
+      "stare": "identic",
+      "fetch_sha256": "7d8038375723ad1116191cd587ad2ebcd86e06e900c2165f9f53878a1e091591",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[105348].present",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/528/105348",
+      "pe_site": "1013",
+      "oficial": "1013",
+      "stare": "identic",
+      "fetch_sha256": "7d8038375723ad1116191cd587ad2ebcd86e06e900c2165f9f53878a1e091591",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[105348].valid",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/528/105348",
+      "pe_site": "980",
+      "oficial": "980",
+      "stare": "identic",
+      "fetch_sha256": "7d8038375723ad1116191cd587ad2ebcd86e06e900c2165f9f53878a1e091591",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[105348].null",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/528/105348",
+      "pe_site": "23",
+      "oficial": "23",
+      "stare": "identic",
+      "fetch_sha256": "7d8038375723ad1116191cd587ad2ebcd86e06e900c2165f9f53878a1e091591",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[105348].other",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/528/105348",
+      "pe_site": "21",
+      "oficial": "21",
+      "stare": "identic",
+      "fetch_sha256": "7d8038375723ad1116191cd587ad2ebcd86e06e900c2165f9f53878a1e091591",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[105348].votes[0]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/528/105348",
+      "pe_site": "137",
+      "oficial": "137",
+      "stare": "identic",
+      "fetch_sha256": "7d8038375723ad1116191cd587ad2ebcd86e06e900c2165f9f53878a1e091591",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[105348].votes[1]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/528/105348",
+      "pe_site": "179",
+      "oficial": "179",
+      "stare": "identic",
+      "fetch_sha256": "7d8038375723ad1116191cd587ad2ebcd86e06e900c2165f9f53878a1e091591",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[105348].votes[2]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/528/105348",
+      "pe_site": "552",
+      "oficial": "552",
+      "stare": "identic",
+      "fetch_sha256": "7d8038375723ad1116191cd587ad2ebcd86e06e900c2165f9f53878a1e091591",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[105348].votes[3]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/528/105348",
+      "pe_site": "19",
+      "oficial": "19",
+      "stare": "identic",
+      "fetch_sha256": "7d8038375723ad1116191cd587ad2ebcd86e06e900c2165f9f53878a1e091591",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[105348].votes[4]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/528/105348",
+      "pe_site": "37",
+      "oficial": "37",
+      "stare": "identic",
+      "fetch_sha256": "7d8038375723ad1116191cd587ad2ebcd86e06e900c2165f9f53878a1e091591",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[105348].votes[5]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/528/105348",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "7d8038375723ad1116191cd587ad2ebcd86e06e900c2165f9f53878a1e091591",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[105348].votes[6]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/528/105348",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "7d8038375723ad1116191cd587ad2ebcd86e06e900c2165f9f53878a1e091591",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[105348].votes[7]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/528/105348",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "7d8038375723ad1116191cd587ad2ebcd86e06e900c2165f9f53878a1e091591",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[105348].votes[8]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/528/105348",
+      "pe_site": "7",
+      "oficial": "7",
+      "stare": "identic",
+      "fetch_sha256": "7d8038375723ad1116191cd587ad2ebcd86e06e900c2165f9f53878a1e091591",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[105348].votes[9]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/528/105348",
+      "pe_site": "18",
+      "oficial": "18",
+      "stare": "identic",
+      "fetch_sha256": "7d8038375723ad1116191cd587ad2ebcd86e06e900c2165f9f53878a1e091591",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[105348].votes[10]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/528/105348",
+      "pe_site": "3",
+      "oficial": "3",
+      "stare": "identic",
+      "fetch_sha256": "7d8038375723ad1116191cd587ad2ebcd86e06e900c2165f9f53878a1e091591",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[105348].votes[11]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/528/105348",
+      "pe_site": "7",
+      "oficial": "7",
+      "stare": "identic",
+      "fetch_sha256": "7d8038375723ad1116191cd587ad2ebcd86e06e900c2165f9f53878a1e091591",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[155314].eligible",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/350/155314",
+      "pe_site": "22317",
+      "oficial": "22317",
+      "stare": "identic",
+      "fetch_sha256": "cdc178f13a6cab617e165d56e843167dc4cc69f1f625d7bb4897064a16efae00",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[155314].present",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/350/155314",
+      "pe_site": "13087",
+      "oficial": "13087",
+      "stare": "identic",
+      "fetch_sha256": "cdc178f13a6cab617e165d56e843167dc4cc69f1f625d7bb4897064a16efae00",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[155314].valid",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/350/155314",
+      "pe_site": "12975",
+      "oficial": "12975",
+      "stare": "identic",
+      "fetch_sha256": "cdc178f13a6cab617e165d56e843167dc4cc69f1f625d7bb4897064a16efae00",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[155314].null",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/350/155314",
+      "pe_site": "105",
+      "oficial": "105",
+      "stare": "identic",
+      "fetch_sha256": "cdc178f13a6cab617e165d56e843167dc4cc69f1f625d7bb4897064a16efae00",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[155314].other",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/350/155314",
+      "pe_site": "416",
+      "oficial": "416",
+      "stare": "identic",
+      "fetch_sha256": "cdc178f13a6cab617e165d56e843167dc4cc69f1f625d7bb4897064a16efae00",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[155314].votes[0]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/350/155314",
+      "pe_site": "1754",
+      "oficial": "1754",
+      "stare": "identic",
+      "fetch_sha256": "cdc178f13a6cab617e165d56e843167dc4cc69f1f625d7bb4897064a16efae00",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[155314].votes[1]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/350/155314",
+      "pe_site": "1886",
+      "oficial": "1886",
+      "stare": "identic",
+      "fetch_sha256": "cdc178f13a6cab617e165d56e843167dc4cc69f1f625d7bb4897064a16efae00",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[155314].votes[2]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/350/155314",
+      "pe_site": "2101",
+      "oficial": "2101",
+      "stare": "identic",
+      "fetch_sha256": "cdc178f13a6cab617e165d56e843167dc4cc69f1f625d7bb4897064a16efae00",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[155314].votes[3]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/350/155314",
+      "pe_site": "3772",
+      "oficial": "3772",
+      "stare": "identic",
+      "fetch_sha256": "cdc178f13a6cab617e165d56e843167dc4cc69f1f625d7bb4897064a16efae00",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[155314].votes[4]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/350/155314",
+      "pe_site": "638",
+      "oficial": "638",
+      "stare": "identic",
+      "fetch_sha256": "cdc178f13a6cab617e165d56e843167dc4cc69f1f625d7bb4897064a16efae00",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[155314].votes[5]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/350/155314",
+      "pe_site": "266",
+      "oficial": "266",
+      "stare": "identic",
+      "fetch_sha256": "cdc178f13a6cab617e165d56e843167dc4cc69f1f625d7bb4897064a16efae00",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[155314].votes[6]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/350/155314",
+      "pe_site": "838",
+      "oficial": "838",
+      "stare": "identic",
+      "fetch_sha256": "cdc178f13a6cab617e165d56e843167dc4cc69f1f625d7bb4897064a16efae00",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[155314].votes[7]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/350/155314",
+      "pe_site": "473",
+      "oficial": "473",
+      "stare": "identic",
+      "fetch_sha256": "cdc178f13a6cab617e165d56e843167dc4cc69f1f625d7bb4897064a16efae00",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[155314].votes[8]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/350/155314",
+      "pe_site": "302",
+      "oficial": "302",
+      "stare": "identic",
+      "fetch_sha256": "cdc178f13a6cab617e165d56e843167dc4cc69f1f625d7bb4897064a16efae00",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[155314].votes[9]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/350/155314",
+      "pe_site": "91",
+      "oficial": "91",
+      "stare": "identic",
+      "fetch_sha256": "cdc178f13a6cab617e165d56e843167dc4cc69f1f625d7bb4897064a16efae00",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[155314].votes[10]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/350/155314",
+      "pe_site": "256",
+      "oficial": "256",
+      "stare": "identic",
+      "fetch_sha256": "cdc178f13a6cab617e165d56e843167dc4cc69f1f625d7bb4897064a16efae00",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[155314].votes[11]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/350/155314",
+      "pe_site": "182",
+      "oficial": "182",
+      "stare": "identic",
+      "fetch_sha256": "cdc178f13a6cab617e165d56e843167dc4cc69f1f625d7bb4897064a16efae00",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[27935].eligible",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/56/27935",
+      "pe_site": "1870",
+      "oficial": "1870",
+      "stare": "identic",
+      "fetch_sha256": "696a7bed9aadf612c88d7c75171d658312e172fc5497dab35ba741ed44b9f6e6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[27935].present",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/56/27935",
+      "pe_site": "1149",
+      "oficial": "1149",
+      "stare": "identic",
+      "fetch_sha256": "696a7bed9aadf612c88d7c75171d658312e172fc5497dab35ba741ed44b9f6e6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[27935].valid",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/56/27935",
+      "pe_site": "1129",
+      "oficial": "1129",
+      "stare": "identic",
+      "fetch_sha256": "696a7bed9aadf612c88d7c75171d658312e172fc5497dab35ba741ed44b9f6e6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[27935].null",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/56/27935",
+      "pe_site": "15",
+      "oficial": "15",
+      "stare": "identic",
+      "fetch_sha256": "696a7bed9aadf612c88d7c75171d658312e172fc5497dab35ba741ed44b9f6e6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[27935].other",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/56/27935",
+      "pe_site": "20",
+      "oficial": "20",
+      "stare": "identic",
+      "fetch_sha256": "696a7bed9aadf612c88d7c75171d658312e172fc5497dab35ba741ed44b9f6e6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[27935].votes[0]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/56/27935",
+      "pe_site": "136",
+      "oficial": "136",
+      "stare": "identic",
+      "fetch_sha256": "696a7bed9aadf612c88d7c75171d658312e172fc5497dab35ba741ed44b9f6e6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[27935].votes[1]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/56/27935",
+      "pe_site": "206",
+      "oficial": "206",
+      "stare": "identic",
+      "fetch_sha256": "696a7bed9aadf612c88d7c75171d658312e172fc5497dab35ba741ed44b9f6e6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[27935].votes[2]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/56/27935",
+      "pe_site": "528",
+      "oficial": "528",
+      "stare": "identic",
+      "fetch_sha256": "696a7bed9aadf612c88d7c75171d658312e172fc5497dab35ba741ed44b9f6e6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[27935].votes[3]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/56/27935",
+      "pe_site": "52",
+      "oficial": "52",
+      "stare": "identic",
+      "fetch_sha256": "696a7bed9aadf612c88d7c75171d658312e172fc5497dab35ba741ed44b9f6e6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[27935].votes[4]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/56/27935",
+      "pe_site": "60",
+      "oficial": "60",
+      "stare": "identic",
+      "fetch_sha256": "696a7bed9aadf612c88d7c75171d658312e172fc5497dab35ba741ed44b9f6e6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[27935].votes[5]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/56/27935",
+      "pe_site": "6",
+      "oficial": "6",
+      "stare": "identic",
+      "fetch_sha256": "696a7bed9aadf612c88d7c75171d658312e172fc5497dab35ba741ed44b9f6e6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[27935].votes[6]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/56/27935",
+      "pe_site": "59",
+      "oficial": "59",
+      "stare": "identic",
+      "fetch_sha256": "696a7bed9aadf612c88d7c75171d658312e172fc5497dab35ba741ed44b9f6e6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[27935].votes[7]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/56/27935",
+      "pe_site": "15",
+      "oficial": "15",
+      "stare": "identic",
+      "fetch_sha256": "696a7bed9aadf612c88d7c75171d658312e172fc5497dab35ba741ed44b9f6e6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[27935].votes[8]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/56/27935",
+      "pe_site": "4",
+      "oficial": "4",
+      "stare": "identic",
+      "fetch_sha256": "696a7bed9aadf612c88d7c75171d658312e172fc5497dab35ba741ed44b9f6e6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[27935].votes[9]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/56/27935",
+      "pe_site": "42",
+      "oficial": "42",
+      "stare": "identic",
+      "fetch_sha256": "696a7bed9aadf612c88d7c75171d658312e172fc5497dab35ba741ed44b9f6e6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[27935].votes[10]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/56/27935",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "696a7bed9aadf612c88d7c75171d658312e172fc5497dab35ba741ed44b9f6e6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "uat[27935].votes[11]",
+      "url": "https://rezultatevot.ro/api/v1/94/result/national/56/27935",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "696a7bed9aadf612c88d7c75171d658312e172fc5497dab35ba741ed44b9f6e6",
+      "detaliu": null
     }
   ],
   "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-  "nivel": "gri",
+  "editor_propriu": false,
+  "nivel": "verde",
   "motive": [
-    "30 celule nu au putut fi descărcate",
-    "doar 0 celule identice (minim 10)"
+    "153 celule identice cu sursa oficială"
   ]
 }
