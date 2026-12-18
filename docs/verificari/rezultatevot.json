@@ -1,0 +1,286 @@
+{
+  "source_id": "rezultatevot",
+  "licenta": "de verificat",
+  "url_sursa": "https://rezultatevot.ro/",
+  "samanta": 20261218,
+  "instantaneu_sha256": null,
+  "instantaneu_fetched_at": "2026-12-10T21:20:39+00:00",
+  "probe": [
+    {
+      "eticheta": "$.elections[id=93].uats.85074.present",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "1347",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=93].uats.102160.votes[#3]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "1856",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=94].uats.154790.votes[#4]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "65",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=93].uats.38321.votes[#9]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "31",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=93].uats.42101.null",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "24",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=93].uats.108632.votes[#11]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "11",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=94].uats.76969.votes[#10]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "17",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=93].uats.45101.votes[#9]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "63",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=94].uats.106559.votes[#3]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "1017",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=94].uats.25861.votes[#7]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "35",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=94].uats.115183.other",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "34",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=94].uats.38633.votes[#1]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "193",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=93].uats.152948.votes[#7]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "10",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=93].uats.32768.votes[#2]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "83",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=93].uats.86438.valid",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "1291",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=94].uats.122249.votes[#6]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "0",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=93].uats.97465.eligible",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "2042",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=94].uats.68529.votes[#9]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "34",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=93].uats.17209.other",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "109",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=94].uats.91330.votes[#8]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "32",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=94].uats.140583.votes[#5]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "324",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=93].uats.102945.null",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "80",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=93].uats.145220.votes[#6]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "84",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=93].uats.44202.votes[#9]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "13",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=93].uats.50479.votes[#2]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "101",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=93].uats.160564.votes[#4]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "4",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=93].uats.51305.votes[#5]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "26",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=93].uats.94125.votes[#1]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "198",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=93].uats.35429.votes[#1]",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "171",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.elections[id=94].uats.113518.null",
+      "url": "https://rezultatevot.ro/",
+      "pe_site": "9",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    }
+  ],
+  "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+  "nivel": "gri",
+  "motive": [
+    "30 celule nu au putut fi descărcate",
+    "doar 0 celule identice (minim 10)"
+  ]
+}

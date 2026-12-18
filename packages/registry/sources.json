@@ -30,7 +30,7 @@
       "id": "mf-executie-bgc",
       "domain": "buget",
       "phase": 0,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Ministerul Finanțelor",
       "name": {
         "ro": "Execuția bugetului general consolidat",
@@ -49,13 +49,14 @@
       "format": ["xlsx"],
       "license": "de verificat",
       "frequency": "lunar",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
     },
     {
       "id": "mf-lista-entitati-publice",
       "domain": "buget",
       "phase": 1,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Ministerul Finanțelor",
       "name": {
         "ro": "Lista entităților publice",
@@ -74,7 +75,8 @@
       "format": ["xlsx"],
       "license": "de verificat",
       "frequency": "lunar",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
     },
     {
       "id": "mdlpa-populatie-uat",
@@ -105,7 +107,7 @@
       "id": "mdlpa-bugete-locale-uat",
       "domain": "buget",
       "phase": 1,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Ministerul Dezvoltării, Lucrărilor Publice și Administrației (DPFBL)",
       "name": {
         "ro": "Veniturile și cheltuielile bugetelor locale pe UAT",
@@ -124,7 +126,8 @@
       "format": ["xlsx"],
       "license": "Legea 179/2022 (de verificat)",
       "frequency": "anual",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
     },
     {
       "id": "eurostat-cofog",
@@ -149,7 +152,7 @@
       "format": ["json-stat", "sdmx"],
       "license": "CC BY 4.0",
       "frequency": "anual",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-18",
       "verifiedBy": "automat"
     },
     {
@@ -175,7 +178,7 @@
       "format": ["json"],
       "license": "CC BY 4.0 (Eurostat)",
       "frequency": "anual",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-18",
       "verifiedBy": "automat"
     },
     {
@@ -232,7 +235,7 @@
       "id": "ted-csv",
       "domain": "achizitii",
       "phase": 1,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Oficiul pentru Publicații al UE",
       "name": {
         "ro": "Anunțuri de atribuire TED (set CSV anual)",
@@ -251,13 +254,14 @@
       "format": ["csv"],
       "license": "de verificat",
       "frequency": "anual",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
     },
     {
       "id": "ue-buletin-petrolier",
       "domain": "statistici",
       "phase": 1,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Comisia Europeană (DG Energie)",
       "name": {
         "ro": "Buletinul petrolier săptămânal",
@@ -276,7 +280,8 @@
       "format": ["xlsx"],
       "license": "de verificat",
       "frequency": "săptămânal",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
     },
     {
       "id": "onrc-firme",
@@ -576,14 +581,14 @@
       "format": ["json"],
       "license": "CC BY 4.0 (Eurostat)",
       "frequency": "anual",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-18",
       "verifiedBy": "automat"
     },
     {
       "id": "ue-coeziune",
       "domain": "fonduri",
       "phase": 0,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Comisia Europeană",
       "name": {
         "ro": "Fonduri de coeziune 2014-2020, pe țară și fond",
@@ -602,7 +607,8 @@
       "format": ["json"],
       "license": "CC0 1.0 (domeniu public, Comisia Europeană)",
       "frequency": "anual",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
     },
     {
       "id": "eurostat-recente",
@@ -627,7 +633,7 @@
       "format": ["json"],
       "license": "CC BY 4.0 (Eurostat)",
       "frequency": "lunar",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-18",
       "verifiedBy": "automat"
     },
     {
