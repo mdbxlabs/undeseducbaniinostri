@@ -79,18 +79,26 @@ jobs:
         run: |
           git config user.name "udbn-bot"
           git config user.email "udbn-bot@users.noreply.github.com"
-          git add packages/registry/sources.json docs/verificari
-          if git diff --cached --quiet; then
-            echo "Nicio schimbare de publicat." >> "$GITHUB_STEP_SUMMARY"
-            exit 0
-          fi
-          schimbari=$(jq -r '[.[] | select(.schimbare) | .schimbare] | join("; ")' docs/verificari/sumar.json)
-          git commit -q -m "Verificare: ${schimbari:-rapoarte noi} (rularea ${RUN_ID})"
-          for i in 1 2 3; do
-            if git pull -q --rebase origin main && git push -q origin HEAD:main; then exit 0; fi
+          rez="$RUNNER_TEMP/rezultate"
+          mkdir -p "$rez" && cp docs/verificari/*.json "$rez/"
+          # Fiecare încercare pornește de la main-ul curent și reaplică rezultatele acestei rulări:
+          # alte rulări (ETL, verificări) pot fi publicat între timp.
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            find "$rez" -name '*.json' ! -name sumar.json -exec cp {} docs/verificari/ \;
+            schimbari=$(cd etl && uv run --locked udbn-etl aplica-verificare \
+              --sumar "$rez/sumar.json" --out ../docs/verificari)
+            git add packages/registry/sources.json docs/verificari
+            if git diff --cached --quiet; then
+              echo "Nicio schimbare de publicat." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            git commit -q -m "Verificare: ${schimbari} (rularea ${RUN_ID})"
+            if git push -q origin HEAD:main; then exit 0; fi
             sleep $((i * 10))
           done
-          echo "Nu am putut publica pe main după 3 încercări." >&2
+          echo "Nu am putut publica pe main după 5 încercări." >&2
           exit 1
 
       - name: Probleme pentru gri și roșu
@@ -101,7 +109,7 @@ jobs:
         run: |
           gh label create de-verificat-om --color fbca04 --description "Verificare automată în zona gri: decide un om" 2>/dev/null || true
           gh label create date-gresite --color b60205 --description "Verificare automată: cifre diferite de sursa oficială" 2>/dev/null || true
-          jq -c '.[] | select(.nivel != "verde")' docs/verificari/sumar.json | while read -r r; do
+          jq -c '.[] | select(.nivel != "verde")' "$RUNNER_TEMP/rezultate/sumar.json" | while read -r r; do
             sursa=$(jq -r .sursa <<<"$r")
             nivel=$(jq -r .nivel <<<"$r")
             if [ "$nivel" = "rosu" ]; then eticheta=date-gresite; titlu="Cifre diferite de sursa oficială: $sursa"

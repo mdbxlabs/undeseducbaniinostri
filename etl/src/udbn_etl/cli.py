@@ -1009,6 +1009,29 @@ def _salveaza(registru: str, sumar: list[dict], out: Path, aplica_: bool) -> Non
     (out / "sumar.json").write_text(json.dumps(sumar, ensure_ascii=False, indent=2) + "\n", "utf-8")
 
 
+def _cmd_aplica_verificare(args: argparse.Namespace) -> int:
+    """Reaplică rezultatele unei rulări pe registrul curent de pe main și unește `sumar.json`.
+
+    Publicarea nu face rebase pe fișiere comune: pornește de la main-ul de acum și reaplică doar
+    schimbările de stare ale surselor verificate în această rulare.
+    """
+    from .verificare.registru import aplica
+
+    noi = json.loads(Path(args.sumar).read_text("utf-8"))
+    registru = _REGISTRY.read_text("utf-8")
+    azi = date.today()
+    for x in noi:
+        registru, x["schimbare"] = aplica(registru, x["sursa"], x["nivel"], azi)
+    _REGISTRY.write_text(registru, "utf-8")
+    dest = Path(args.out) / "sumar.json"
+    vechi = json.loads(dest.read_text("utf-8")) if dest.exists() else []
+    ids = {x["sursa"] for x in noi}
+    unit = [v for v in vechi if v["sursa"] not in ids] + noi
+    dest.write_text(json.dumps(unit, ensure_ascii=False, indent=2) + "\n", "utf-8")
+    print("; ".join(x["schimbare"] for x in noi if x.get("schimbare")) or "rapoarte noi")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="udbn-etl")
     parser.add_argument("--data-dir", default=str(DEFAULT_DATA_DIR))
@@ -1120,6 +1143,11 @@ def main(argv: list[str] | None = None) -> int:
     v.add_argument("--out", required=True, help="dosarul rapoartelor")
     v.add_argument("--aplica", action="store_true", help="scrie verde/roșu în registru")
     v.set_defaults(func=_cmd_verifica)
+
+    av = sub.add_parser("aplica-verificare", help="reaplică rezultatele unei verificări pe main")
+    av.add_argument("--sumar", required=True, help="sumar.json al rulării")
+    av.add_argument("--out", required=True, help="dosarul rapoartelor din depozit")
+    av.set_defaults(func=_cmd_aplica_verificare)
 
     args = parser.parse_args(argv)
     return int(args.func(args))

@@ -41,6 +41,8 @@ def test_rosu_are_intaietate_si_revizia_e_gri():
     assert puncteaza(_raport(["identic"] * 11 + ["diferit"])).nivel == "rosu"
     assert puncteaza(_raport(["identic"] * 11 + ["lipsa-oficial"])).nivel == "rosu"
     r = puncteaza(_raport(["identic"] * 11 + ["revizuit"]))
+    assert r.nivel == "verde" and "actualizate de sursă" in r.motive[0]
+    r = puncteaza(_raport(["identic"] * 11 + ["revizuit"] * 4))
     assert r.nivel == "gri" and "reîmprospătat" in r.motive[0]
     assert puncteaza(_raport(["identic"] * 11 + ["indisponibil"])).nivel == "gri"
 
@@ -129,7 +131,9 @@ def test_verifica_cap_la_cap_verde_si_rosu():
     r3 = ve.verifica(
         "eurostat-datorie", snap, revizuit, licenta="CC BY 4.0", url_sursa=URL, n=12, samanta=7
     )
-    assert r3.nivel == "gri"
+    # O singură celulă revizuită de sursă din 12: sub prag, sursa rămâne verde, cu nota.
+    assert r3.nivel == "verde"
+    assert any(p.stare == "revizuit" for p in r3.probe)
 
 
 def test_descarcarea_esuata_e_indisponibila_nu_zero():
