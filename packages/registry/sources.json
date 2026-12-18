@@ -641,7 +641,7 @@
       "id": "presa-rss",
       "domain": "presa",
       "phase": 1,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Publicații de presă din România",
       "name": {
         "ro": "Titlurile presei (fluxuri RSS)",
@@ -660,7 +660,8 @@
       "format": ["xml"],
       "license": "titluri și legături, fără text; drepturile rămân ale publicațiilor",
       "frequency": "zilnic",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-18",
+      "verifiedBy": "automat"
     }
   ]
 }
