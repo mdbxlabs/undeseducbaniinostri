@@ -46,6 +46,13 @@ poziție, și le compară ca `Decimal`.
 - Valoare diferită, cu fișier oficial schimbat sau fără amprentă: revizie a sursei, gri; ETL-ul
   reîmprospătează datele.
 
+Titlurile presei (`presa-rss`) se verifică la fel: titlul și legătura publicate trebuie să apară
+identic în fluxul actual al publicației. Sursa primară e chiar publicația, deci regula domeniului
+oficial nu se aplică (`editor_propriu`).
+
+Rezultatele alegerilor (`rezultatevot`) se verifică pe eșantion (`verificare/alegeri.py`):
+rezultatul național, 4 județe și 4 UAT-uri, fiecare număr comparat cu `rezultatevot.ro`.
+
 Limita: reproducerea folosește parserul ETL-ului, deci confirmă că site-ul arată ce conține azi
 fișierul oficial, nu că parserul e corect. Erorile de citire le prind testele ETL, clasificarea de
 risc la publicare și agenții de verificare (`docs/AUTOMATIZARE.md`).

@@ -825,6 +825,7 @@ _REPRODUCIBILE: dict[str, tuple[str, Callable[[Path, dict], list[str]]]] = {
         lambda o, s: ["ted", "--start", _luni_recente(s), "--web", str(o)],
     ),
     "ue-buletin-petrolier": ("carburanti.json", lambda o, s: ["carburanti", "--web", str(o)]),
+    "presa-rss": ("stiri.json", lambda o, s: ["stiri", "--web", str(o)]),
     "senat-legis": (
         "senat-legi.json",
         lambda o, s: [
@@ -878,6 +879,7 @@ def _reproduce(sid: str, sursa: Any, data_dir: str, samanta: int) -> Any:
         instantaneu_sha256=publicat.get("sha256"),
         instantaneu_fetched_at=publicat.get("fetchedAt"),
     )
+    raport.editor_propriu = getattr(sursa, "domain", None) == "presa"
     if reprodus is None:
         print(f"{sid}: reproducerea a eșuat ({cod})\n{eroare[-2000:]}", file=sys.stderr)
     return rep.compara(publicat, reprodus, raport, samanta=samanta, url_proba=str(sursa.url))
