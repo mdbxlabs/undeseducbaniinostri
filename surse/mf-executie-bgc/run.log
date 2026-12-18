@@ -1,5 +1,5 @@
 EROARE format 2024-01-31: nu am găsit perioada („Realizari 01.01 - ...”)
-{"source_id": "mf-executie-bgc", "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara", "status": "ok", "license": "de verificat", "parser_version": "0.1.0", "fetched_at": "2026-12-18T08:36:15.752768+00:00", "http_status": 200, "sha256": "ac0f1b85c75324d8c18b271037bf72b71458b4ec6479d670a811ceae6b72f85f", "bytes": 667829, "content_type": "text/html;charset=UTF-8", "storage_path": "raw/mf-executie-bgc/ac0f1b85c75324d8c18b271037bf72b71458b4ec6479d670a811ceae6b72f85f.html", "error": null, "request_body": null}
+{"source_id": "mf-executie-bgc", "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara", "status": "ok", "license": "de verificat", "parser_version": "0.1.0", "fetched_at": "2026-12-18T08:41:40.783773+00:00", "http_status": 200, "sha256": "61b7fd0545e8b15d280950fccd9e15530f6eb215215d63ed3c9ed74ca5d7cbda", "bytes": 667829, "content_type": "text/html;charset=UTF-8", "storage_path": "raw/mf-executie-bgc/61b7fd0545e8b15d280950fccd9e15530f6eb215215d63ed3c9ed74ca5d7cbda.html", "error": null, "request_body": null}
 34 fișiere lunare de la 2024-01-01
 33 luni citite, 1 erori
 instantaneu scris în ../apps/web/src/data/bgc.json
