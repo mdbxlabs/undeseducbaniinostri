@@ -2,12 +2,11 @@
   "id": "sicap-contracte-tiii-2026-fisier",
   "url": "https://data.gov.ro/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564/download/raport-contracte-tiii.xlsx",
   "method": "GET",
-  "truncated": true,
   "status": 200,
   "final_url": "https://data.gov.ro/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564/download/raport-contracte-tiii.xlsx",
   "headers": {
     "server": "nginx",
-    "date": "Fri, 18 Dec 2026 13:05:14 GMT",
+    "date": "Fri, 18 Dec 2026 13:09:44 GMT",
     "content-type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
     "transfer-encoding": "chunked",
     "connection": "keep-alive",
@@ -24,6 +23,6 @@
     "access-control-allow-methods": "GET, POST, OPTIONS",
     "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type"
   },
-  "bytes": 4001199,
-  "sha256": "3107d1575ed4224143de7b8cdb3a4693900f23ab6db90635c48c7165afdff027"
+  "bytes": 22202917,
+  "sha256": "b4c553c02eab9b0d0f000bfae5d94a51626e6f9478a8937103cfe82ab6c9e923"
 }

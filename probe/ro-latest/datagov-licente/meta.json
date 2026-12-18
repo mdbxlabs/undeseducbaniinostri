@@ -6,9 +6,9 @@
   "final_url": "https://data.gov.ro/api/3/action/license_list",
   "headers": {
     "server": "nginx",
-    "date": "Fri, 18 Dec 2026 13:05:13 GMT",
+    "date": "Fri, 18 Dec 2026 13:09:39 GMT",
     "content-type": "application/json;charset=utf-8",
-    "content-length": "6147",
+    "content-length": "6144",
     "connection": "keep-alive",
     "pragma": "no-cache",
     "cache-control": "no-cache",
@@ -19,6 +19,6 @@
     "access-control-allow-methods": "GET, POST, OPTIONS",
     "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type"
   },
-  "bytes": 6147,
-  "sha256": "67675503435b030c271de8a2ef1dfb07aa06f96fd3a3d701b92b9052a744b780"
+  "bytes": 6144,
+  "sha256": "18d16ddc3ff203ac39339d138f692598ce7f8a0753b906c6a7aa264af1402068"
 }

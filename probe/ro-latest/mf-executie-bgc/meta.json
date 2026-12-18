@@ -7,11 +7,11 @@
   "headers": {
     "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
     "cache-control": "private, no-cache, no-store, must-revalidate",
-    "set-cookie": "COOKIE_SUPPORT=true; path=/; HttpOnly; Max-Age=31536000; Expires=Sat, 18-Dec-2027 13:05:09 GMT, JSESSIONID=EarBRe2Z_mlgMpI5ZS4Y-kpaQ-JUcIfKAojFOrkW.IN3159; path=/; HttpOnly, TS017cfbf2=01a05af4ae82647127e712f5a99060b8117013228205a7f1986fe8141d4d27ef7b50601b5844f467a3a06221246760167b0dc32e880a7cf062c7d6508dd987f928c64a215cd0b317080b1f97ae806d035cbbc1b512; Path=/; Domain=.mfinante.gov.ro",
+    "set-cookie": "COOKIE_SUPPORT=true; path=/; HttpOnly; Max-Age=31536000; Expires=Sat, 18-Dec-2027 13:09:35 GMT, JSESSIONID=E_UTqkrbsxSe1m_jR3eW9OIO5DDlkOCvlxMMbZNk.IN3159; path=/; HttpOnly, TS017cfbf2=01a05af4ae41dd2caeac3308629627e238cf12b97bc9536466ec34648310bece7450b217a4764fc5843312875dd24665c70380d2e4620546f39c5a7832d1ba7077c632cbaacbf03c171d44ebe14bc0a2a1cba3a086; Path=/; Domain=.mfinante.gov.ro",
     "x-xss-protection": "1",
     "pragma": "no-cache",
     "x-frame-options": "SAMEORIGIN",
-    "date": "Fri, 18 Dec 2026 13:05:09 GMT",
+    "date": "Fri, 18 Dec 2026 13:09:35 GMT",
     "connection": "keep-alive",
     "x-content-type-options": "nosniff",
     "content-type": "text/html;charset=UTF-8",
@@ -19,5 +19,5 @@
     "transfer-encoding": "chunked"
   },
   "bytes": 667829,
-  "sha256": "e37f06290aee9620cdcc2548240c86df07bacf618fef9f3f1ad7345696b5d462"
+  "sha256": "b90868da904d0a3b5a96869eaefe5c219bfffeb2ab4abbb2e554001b4cfc60e4"
 }
