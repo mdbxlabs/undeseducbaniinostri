@@ -1,10 +1,10 @@
+EROARE libertatea: HTTPStatusError("Client error '429 Too Many Requests' for url 'https://www.libertatea.ro/rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429")
 realitatea: 48 articole, 7 pe temele site-ului
-digi24: 316 articole, 65 pe temele site-ului
-hotnews: 20 articole, 5 pe temele site-ului
-g4media: 30 articole, 11 pe temele site-ului
-zf: 16 articole, 2 pe temele site-ului
-economica: 10 articole, 3 pe temele site-ului
+digi24: 322 articole, 62 pe temele site-ului
+hotnews: 20 articole, 4 pe temele site-ului
+g4media: 30 articole, 7 pe temele site-ului
+zf: 20 articole, 3 pe temele site-ului
+economica: 10 articole, 2 pe temele site-ului
 profit: 10 articole, 1 pe temele site-ului
-libertatea: 111 articole, 29 pe temele site-ului
 recorder: 10 articole, 0 pe temele site-ului
-123 titluri păstrate; ../apps/web/src/data/stiri.json
+86 titluri păstrate; ../apps/web/src/data/stiri.json
