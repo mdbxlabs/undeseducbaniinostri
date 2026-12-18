@@ -9,7 +9,7 @@ async function handle(request: Request, nume: string): Promise<Response> {
   const verified = d.sourceId === 'registru' || isVerified(d.sourceId)
   if (!verified && !PREVIEW) {
     return Response.json(
-      { eroare: 'Sursa nu a fost încă verificată de un om; datele nu sunt publicate.' },
+      { eroare: 'Sursa nu a fost încă verificată; datele nu sunt publicate.' },
       { status: 403 },
     )
   }

@@ -14,7 +14,7 @@ const NOTE =
 
 const unverified = (what: string) => ({
   disponibil: false,
-  motiv: `Sursa pentru ${what} nu a fost încă verificată de un om, deci nu o folosim în răspunsuri.`,
+  motiv: `Sursa pentru ${what} nu a fost încă verificată, deci nu o folosim în răspunsuri.`,
 })
 
 export const cautaLocalitate = createTool({

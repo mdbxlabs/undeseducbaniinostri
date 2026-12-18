@@ -8,8 +8,10 @@ import json
 import os
 import sys
 import time
+from collections.abc import Callable
 from datetime import UTC, date, datetime
 from pathlib import Path
+from typing import Any
 
 from .eurostat import cofog
 from .ledger import DEFAULT_DATA_DIR, USER_AGENT, FetchReceipt, Ledger
@@ -786,7 +788,126 @@ _VERIFICABILE = {
     "eurostat-recente": "recente.json",
 }
 _WEB_DATA = Path(__file__).resolve().parents[3] / "apps" / "web" / "src" / "data"
+
+
+def _ultimul_an(snap: dict) -> str:
+    ani = sorted(str(a) for a in (snap.get("years") or {}))
+    an = ani[-1] if ani else str(date.today().year - 1)
+    return f"{an}-{an}"
+
+
+def _luni_recente(_snap: dict) -> str:
+    azi = date.today().replace(day=1)
+    luna = azi.month - 2
+    an = azi.year + (luna - 1) // 12
+    return f"{an}-{(luna - 1) % 12 + 1:02d}"
+
+
+# Sursele verificate prin reproducere: instantaneul publicat și comanda ETL care îl reface
+# (descărcare nouă) într-un fișier temporar. O fereastră mai scurtă decât cea publicată e
+# suficientă: se compară doar valorile prezente în ambele.
+_REPRODUCIBILE: dict[str, tuple[str, Callable[[Path, dict], list[str]]]] = {
+    "mf-executie-bgc": (
+        "bgc.json",
+        lambda o, s: ["bgc", "--since", f"{date.today().year - 1}-01-01", "--web", str(o)],
+    ),
+    "mf-lista-entitati-publice": ("entitati.json", lambda o, s: ["entitati", "--web", str(o)]),
+    "mdlpa-bugete-locale-uat": (
+        "bugete-locale.json",
+        lambda o, s: ["bugete-locale", "--years", _ultimul_an(s), "--web", str(o)],
+    ),
+    "ue-coeziune": ("fonduri.json", lambda o, s: ["fonduri", "--web", str(o)]),
+    "ted-csv": ("drumuri-ted.json", lambda o, s: ["drumuri-ted", "--web", str(o)]),
+    "ted-ro": (
+        "achizitii-ted.json",
+        lambda o, s: ["ted", "--start", _luni_recente(s), "--web", str(o)],
+    ),
+    "ue-buletin-petrolier": ("carburanti.json", lambda o, s: ["carburanti", "--web", str(o)]),
+    "senat-legis": (
+        "senat-legi.json",
+        lambda o, s: [
+            "senat",
+            "--years",
+            f"{date.today().year}-{date.today().year}",
+            "--web",
+            str(o),
+        ],
+    ),
+    "rezultatevot": (
+        "alegeri.json",
+        lambda o, s: [
+            "alegeri",
+            "--ids",
+            ",".join(str(e["id"]) for e in s.get("elections", [])) or "93,94",
+            "--bugete",
+            str(_WEB_DATA / "bugete-locale.json"),
+            "--web",
+            str(o),
+        ],
+    ),
+}
 _REGISTRY = Path(__file__).resolve().parents[3] / "packages" / "registry" / "sources.json"
+
+
+def _reproduce(sid: str, sursa: Any, data_dir: str, samanta: int) -> Any:
+    """Reface instantaneul cu ETL-ul, din descărcare nouă, și îl compară cu cel publicat."""
+    import subprocess
+    import tempfile
+
+    from .verificare import Raport
+    from .verificare import reproducere as rep
+
+    fisier, comanda = _REPRODUCIBILE[sid]
+    publicat = json.loads((_WEB_DATA / fisier).read_text("utf-8"))
+    with tempfile.TemporaryDirectory() as tmp:
+        iesire = Path(tmp) / fisier
+        argv = ["--data-dir", data_dir, *comanda(iesire, publicat)]
+        rulare = subprocess.run(
+            [
+                sys.executable,
+                "-c",
+                "from udbn_etl.cli import main; raise SystemExit(main())",
+                *argv,
+            ],
+            capture_output=True,
+            text=True,
+            timeout=3600,
+            check=False,
+        )
+        reprodus = rep.citeste(iesire) if rulare.returncode == 0 else None
+    raport = Raport(
+        source_id=sid,
+        licenta=sursa.license,
+        url_sursa=str(sursa.url),
+        samanta=samanta,
+        instantaneu_sha256=publicat.get("sha256"),
+        instantaneu_fetched_at=publicat.get("fetchedAt"),
+    )
+    if reprodus is None:
+        raport.motive.append(f"reproducerea a eșuat (cod {rulare.returncode})")
+        print(rulare.stderr[-2000:], file=sys.stderr)
+    return rep.compara(publicat, reprodus, raport, samanta=samanta, url_proba=str(sursa.url))
+
+
+def _inregistreaza(
+    raport: Any, out: Path, registru: str, aplica_: bool, azi: date
+) -> tuple[str, dict]:
+    from .verificare.registru import aplica
+
+    (out / f"{raport.source_id}.json").write_text(
+        json.dumps(raport.to_dict(), ensure_ascii=False, indent=2) + "\n", "utf-8"
+    )
+    schimbare = None
+    if aplica_:
+        registru, schimbare = aplica(registru, raport.source_id, raport.nivel, azi)
+    print(f"{raport.nivel:6} {raport.source_id}: {'; '.join(raport.motive)}")
+    return registru, {
+        "sursa": raport.source_id,
+        "nivel": raport.nivel,
+        "motive": raport.motive,
+        "temei": raport.temei,
+        "schimbare": schimbare,
+    }
 
 
 def _cmd_verifica(args: argparse.Namespace) -> int:
@@ -800,15 +921,20 @@ def _cmd_verifica(args: argparse.Namespace) -> int:
     samanta = args.samanta if args.samanta is not None else int(azi.strftime("%Y%m%d"))
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
-    surse = args.sursa or sorted(_VERIFICABILE)
+    surse = args.sursa or sorted({*_VERIFICABILE, *_REPRODUCIBILE})
     registru = _REGISTRY.read_text("utf-8")
     sumar: list[dict] = []
 
     for sid in surse:
-        if sid not in _VERIFICABILE:
+        if sid not in _VERIFICABILE and sid not in _REPRODUCIBILE:
             print(f"{sid}: nu are încă un verificator automat", file=sys.stderr)
             return 2
         sursa = reg.get(sid)
+        if sid in _REPRODUCIBILE:
+            raport = _reproduce(sid, sursa, args.data_dir, samanta)
+            registru, sumar_sursa = _inregistreaza(raport, out, registru, args.aplica, azi)
+            sumar.append(sumar_sursa)
+            continue
         snap = json.loads((_WEB_DATA / _VERIFICABILE[sid]).read_text("utf-8"))
 
         def fetch(url: str, sid: str = sid) -> tuple[bytes | None, str | None]:
@@ -831,7 +957,13 @@ def _cmd_verifica(args: argparse.Namespace) -> int:
         if args.aplica:
             registru, schimbare = aplica(registru, sid, raport.nivel, azi)
         sumar.append(
-            {"sursa": sid, "nivel": raport.nivel, "motive": raport.motive, "schimbare": schimbare}
+            {
+                "sursa": sid,
+                "nivel": raport.nivel,
+                "motive": raport.motive,
+                "temei": raport.temei,
+                "schimbare": schimbare,
+            }
         )
         print(f"{raport.nivel:6} {sid}: {'; '.join(raport.motive)}")
 

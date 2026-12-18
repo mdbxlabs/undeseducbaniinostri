@@ -21,12 +21,20 @@ def _raport(stari: list[str], licenta: str = "CC BY 4.0", url: str = URL) -> Rap
     return r
 
 
-def test_verde_cere_destule_celule_identice_licenta_si_domeniu():
+def test_verde_cere_destule_celule_identice_si_domeniu_oficial():
     assert puncteaza(_raport(["identic"] * 10)).nivel == "verde"
     assert puncteaza(_raport(["identic"] * 9)).nivel == "gri"
-    assert puncteaza(_raport(["identic"] * 10, licenta="de verificat")).nivel == "gri"
-    assert puncteaza(_raport(["identic"] * 10, licenta="CC BY 4.0 (de verificat)")).nivel == "gri"
     assert puncteaza(_raport(["identic"] * 10, url="https://exemplu.com/x")).nivel == "gri"
+
+
+def test_licenta_nu_e_poarta_ci_temei_notat():
+    r = puncteaza(_raport(["identic"] * 10, licenta="de verificat", url="https://www.senat.ro/x"))
+    assert r.nivel == "verde"
+    assert r.temei.startswith("Legea 179/2022")
+    r = puncteaza(_raport(["identic"] * 10, licenta="CC BY 4.0"))
+    assert r.temei == "CC BY 4.0"
+    r = puncteaza(_raport(["identic"] * 10, licenta="de verificat"))
+    assert r.temei.startswith("Decizia 2011/833/UE")
 
 
 def test_rosu_are_intaietate_si_revizia_e_gri():
