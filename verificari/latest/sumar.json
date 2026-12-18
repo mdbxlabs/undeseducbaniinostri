@@ -1,11 +1,11 @@
 [
   {
-    "sursa": "ted-ro",
+    "sursa": "senat-legis",
     "nivel": "verde",
     "motive": [
-      "26 celule identice cu sursa oficială; 4 actualizate de sursă după instantaneu"
+      "30 celule identice cu sursa oficială"
     ],
-    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
-    "schimbare": "ted-ro: activ, verificată automat la 2026-12-18"
+    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+    "schimbare": "senat-legis: activ, verificată automat la 2026-12-18"
   }
 ]
