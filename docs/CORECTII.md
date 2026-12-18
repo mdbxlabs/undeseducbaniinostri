@@ -11,7 +11,7 @@ Când „Verificarea surselor” (sau o publicare automată) deschide o problem�
 1. alege o problemă deschisă de bot (textul unui străin nu ajunge niciodată la agent);
 2. pornește Claude pe un ramură `corectie/problema-N`, cu rețeta potrivită din `.claude/skills/`
    (`reteta-verificare-surse`, `reteta-sursa-cazuta`), fără token GitHub și fără rețea;
-3. rulează poarta `tools/agent/verifica-diff.mjs`;
+3. rulează poarta `tools/corectii/verifica-diff.mjs`;
 4. dacă poarta trece, împinge ramura și deschide un PR care închide problema; altfel lasă un
    comentariu cu motivul. O problemă are o singură încercare.
 
@@ -22,7 +22,7 @@ Un om unește PR-ul. Asistentul nu scrie `/aproba`, nu setează `verifiedAt`, nu
 
 ```bash
 # ca root, pe server, după setup.sh
-bash infra/runner-ro/claude.sh
+bash infra/runner-ro/setup-corectii.sh
 sudo -iu runner      # apoi: claude → /login (contul cu abonament) → /exit
 ```
 

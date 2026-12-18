@@ -1,10 +1,10 @@
 name: Corecții automate
 
-# Pregătește corecții pentru problemele de date deschise de sistem (docs/AGENT.md), pe serverul
+# Pregătește corecții pentru problemele de date deschise de sistem (docs/CORECTII.md), pe serverul
 # din România, fără chei API în GitHub.
 #   1. Alege o problemă `de-verificat-om`, `date-gresite` sau `date-automat`, deschisă de bot.
 #   2. Un asistent de cod lucrează pe o ramură locală, urmând rețeta din .claude/skills/, FĂRĂ token GitHub.
-#   3. tools/agent/verifica-diff.mjs refuză orice atinge verifiedAt, /aproba, workflow-uri sau infra.
+#   3. tools/corectii/verifica-diff.mjs refuză orice atinge verifiedAt, /aproba, workflow-uri sau infra.
 #   4. Doar apoi workflow-ul împinge ramura și deschide un PR. Omul îl unește.
 on:
   workflow_run:
@@ -137,7 +137,7 @@ jobs:
           if [ "$(git rev-list --count origin/main..HEAD)" -eq 0 ]; then
             echo "schimbat=false" >> "$GITHUB_OUTPUT"; exit 0
           fi
-          node tools/agent/verifica-diff.mjs origin/main
+          node tools/corectii/verifica-diff.mjs origin/main
           echo "schimbat=true" >> "$GITHUB_OUTPUT"
 
       - name: Deschide PR sau lasă un comentariu
@@ -164,7 +164,7 @@ jobs:
             cat "$rezultat"; echo
             echo "Închide #$PROBLEMA."; echo
             echo "## Dovezi"; echo
-            echo "- [x] Diferența a trecut poarta \`tools/agent/verifica-diff.mjs\` (fără \`verifiedAt\`, \`/aproba\`, workflow-uri sau infrastructură)."
+            echo "- [x] Diferența a trecut poarta \`tools/corectii/verifica-diff.mjs\` (fără \`verifiedAt\`, \`/aproba\`, workflow-uri sau infrastructură)."
             echo "- [x] Rularea: $run_url"
             echo "- [ ] CI pornit explicit pe ramură; se confirmă înainte de îmbinare."
             echo "- [x] Nu am setat \`verifiedAt\` de mână."; echo

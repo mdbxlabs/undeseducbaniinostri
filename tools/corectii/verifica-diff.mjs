@@ -1,7 +1,7 @@
 // Poarta de siguranță dintre agentul Claude și GitHub.
 // Primește lista fișierelor schimbate și corecția (patch), și refuză tot ce ține de decizii umane:
 // verificarea surselor, /aproba, workflow-uri, infrastructură, instrucțiunile agenților.
-// Folosire: node tools/agent/verifica-diff.mjs <baza>   (compară HEAD cu <baza>)
+// Folosire: node tools/corectii/verifica-diff.mjs <baza>   (compară HEAD cu <baza>)
 import { execFileSync } from 'node:child_process'
 import { pathToFileURL } from 'node:url'
 
