@@ -37,7 +37,7 @@ API = "https://data.gov.ro/api/3/action/package_show?id=achizitii-publice-{an}"
 # Antetul machetei „Contracte”. „Data publicare” apare de două ori, deci coloanele se iau
 # după poziția numelui unic, nu după toate numele.
 COLOANE: dict[str, tuple[str, ...]] = {
-    # Prima variantă: macheta din 2024 T4 încolo; a doua: macheta din 2024 T1–T3
+    # Prima variantă: macheta din 2024 T4 încolo; a doua: macheta din 2024 T1-T3
     # (cu greșeala „incheiar prin” din original).
     "autoritate": ("autoritate contractanta",),
     "cui_autoritate": ("cui autoritate contractanta", "cui"),
