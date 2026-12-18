@@ -7,6 +7,10 @@ const port = Number(process.env.E2E_PORT ?? 3210)
 export default defineConfig({
   testDir: './e2e',
   timeout: 60_000,
+  // Testele sunt independente (doar citiri), deci rulează în paralel, chiar și dintr-un singur fișier.
+  // Runner-ul public are 4 vCPU; serverul de test e un singur proces Node, fără stare comună.
+  fullyParallel: true,
+  workers: process.env.CI ? 4 : undefined,
   retries: process.env.CI ? 1 : 0,
   reporter: process.env.CI ? 'github' : 'list',
   use: {
