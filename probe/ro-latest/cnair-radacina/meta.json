@@ -5,7 +5,7 @@
   "status": 200,
   "final_url": "https://cnair.ro/",
   "headers": {
-    "date": "Fri, 18 Dec 2026 13:01:52 GMT",
+    "date": "Fri, 18 Dec 2026 13:05:13 GMT",
     "server": "Apache",
     "link": "<https://cnair.ro/wp-json/>; rel=\"https://api.w.org/\", <https://cnair.ro/wp-json/wp/v2/pages/1341>; rel=\"alternate\"; type=\"application/json\", <https://cnair.ro/>; rel=shortlink",
     "content-encoding": "gzip",
@@ -15,6 +15,6 @@
     "transfer-encoding": "chunked",
     "content-type": "text/html; charset=UTF-8"
   },
-  "bytes": 40293,
-  "sha256": "2a98901bc3a5e948828f07e18b48ec28a2175edd559b04c3d0cc47134aa10c30"
+  "bytes": 40292,
+  "sha256": "261e8efe542e2b1cbba3e23aa1d19e8f9badcf8febaeaabb9b66b14eeffdb743"
 }

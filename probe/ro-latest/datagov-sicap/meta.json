@@ -6,7 +6,7 @@
   "final_url": "https://data.gov.ro/api/3/action/package_search?q=sicap&rows=20",
   "headers": {
     "server": "nginx",
-    "date": "Fri, 18 Dec 2026 13:01:50 GMT",
+    "date": "Fri, 18 Dec 2026 13:05:12 GMT",
     "content-type": "application/json;charset=utf-8",
     "content-length": "211",
     "connection": "keep-alive",

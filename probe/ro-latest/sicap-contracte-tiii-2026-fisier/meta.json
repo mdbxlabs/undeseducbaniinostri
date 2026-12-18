@@ -1,0 +1,29 @@
+{
+  "id": "sicap-contracte-tiii-2026-fisier",
+  "url": "https://data.gov.ro/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564/download/raport-contracte-tiii.xlsx",
+  "method": "GET",
+  "truncated": true,
+  "status": 200,
+  "final_url": "https://data.gov.ro/dataset/e8d22de4-f8ce-4b42-8561-98d2481ddef9/resource/a71cec4f-eb69-4e25-9a96-8a85be7d0564/download/raport-contracte-tiii.xlsx",
+  "headers": {
+    "server": "nginx",
+    "date": "Fri, 18 Dec 2026 13:05:14 GMT",
+    "content-type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "pragma": "no-cache",
+    "cache-control": "no-cache",
+    "accept-ranges": "bytes",
+    "last-modified": "Tue, 06 Oct 2026 07:42:07 GMT",
+    "content-range": "bytes 0-22202916/22202917",
+    "etag": "\"1791272527.12-22202917\"",
+    "strict-transport-security": "max-age=31536000; includeSubdomains;, max-age=0",
+    "x-content-type-options": "nosniff",
+    "x-xss-protection": "1; mode=block",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET, POST, OPTIONS",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type"
+  },
+  "bytes": 4001199,
+  "sha256": "3107d1575ed4224143de7b8cdb3a4693900f23ab6db90635c48c7165afdff027"
+}

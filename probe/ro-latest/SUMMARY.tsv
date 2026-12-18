@@ -1,12 +1,12 @@
 just-home	200	89676	text/html; charset=utf-8	
 just-ws-info	200	17044	text/html	
-just-wsdl	200	3516	text/xml; charset=UTF-8	
+just-wsdl	500	3425	text/html; charset=utf-8	
 cdep-home	404	196	text/html; charset=iso-8859-1	
 cdep-voturi	404	196	text/html; charset=iso-8859-1	
 datagov-siruta	200	65830	application/json;charset=utf-8	
 datagov-achizitii	200	1102650	application/json;charset=utf-8	
 ccr-home	200	1387450	text/html; charset=UTF-8	
-just-ws-gettoken	404	0		
+just-ws-gettoken	500	0		
 just-ws-wsdl-http	500	3425	text/html; charset=utf-8	
 just-ws-gettoken-http	500	0		
 mf-transparenta-bugetara	200	28446	text/html; charset=UTF-8	
@@ -23,9 +23,10 @@ cdep-voturi	200	71347	text/html; charset=UTF-8
 ani-declaratii	200	64909	text/html	
 datagov-sicap	200	211	application/json;charset=utf-8	
 datagov-onrc	200	164773	application/json;charset=utf-8	
-datagov-licente	200	6133	application/json;charset=utf-8	
+datagov-licente	200	6147	application/json;charset=utf-8	
 cdep-radacina	200	71347	text/html; charset=UTF-8	
-cnair-radacina	200	40293	text/html; charset=UTF-8	
+cnair-radacina	200	40292	text/html; charset=UTF-8	
 sicap-resursa-contracte	200	2375	application/json;charset=utf-8	
 sicap-pachet-2026	200	54841	application/json;charset=utf-8	
 sicap-contracte-tiii-2026	200	28000	text/html; charset=utf-8	
+sicap-contracte-tiii-2026-fisier	200	4001199	application/vnd.openxmlformats-officedocument.spreadsheetml.sheet	

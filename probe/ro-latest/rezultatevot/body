@@ -1798,7 +1798,7 @@
 </div>
 
         <main id="content" class="flex-1 px-4 py-10 sm:px-6 lg:px-8">
-            <div wire:snapshot="{&quot;data&quot;:{&quot;election&quot;:[null,{&quot;class&quot;:&quot;election&quot;,&quot;key&quot;:98,&quot;s&quot;:&quot;mdl&quot;}],&quot;level&quot;:[&quot;N&quot;,{&quot;class&quot;:&quot;App\\Enums\\DataLevel&quot;,&quot;s&quot;:&quot;enm&quot;}],&quot;country&quot;:null,&quot;county&quot;:403,&quot;locality&quot;:null,&quot;componentFileAttachments&quot;:[[],{&quot;s&quot;:&quot;arr&quot;}],&quot;areFormStateUpdateHooksDisabledForTesting&quot;:false,&quot;mountedFormComponentActions&quot;:[[],{&quot;s&quot;:&quot;arr&quot;}],&quot;mountedFormComponentActionsArguments&quot;:[[],{&quot;s&quot;:&quot;arr&quot;}],&quot;mountedFormComponentActionsData&quot;:[[],{&quot;s&quot;:&quot;arr&quot;}],&quot;mountedFormComponentActionsComponents&quot;:[[],{&quot;s&quot;:&quot;arr&quot;}]},&quot;memo&quot;:{&quot;id&quot;:&quot;23hHAlrj4aDL6VOUFrrO&quot;,&quot;name&quot;:&quot;pages.election-results&quot;,&quot;path&quot;:&quot;alegeri\/alegeri-prima-general-bucuresti-2025\/rezultate&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;release&quot;:&quot;a-a-a&quot;,&quot;children&quot;:{&quot;f384b878c423b7e938be45d83272cbfd&quot;:[&quot;div&quot;,&quot;WNa2nD2n91Hs0vx025Lo&quot;],&quot;4b3704493c54cc2c286ddfa4d9673118&quot;:[&quot;div&quot;,&quot;AUP0TeVQ9SeGDp885fO9&quot;],&quot;lw-2388838347-1&quot;:[&quot;section&quot;,&quot;KmNP97trH7p85E0hvIF2&quot;]},&quot;scripts&quot;:[],&quot;assets&quot;:[],&quot;errors&quot;:[],&quot;locale&quot;:&quot;ro&quot;},&quot;checksum&quot;:&quot;0fb4e3d7c2609bb775bd4c8bebf325f0e3b1a6fa53884ef9716463ae6375540c&quot;}" wire:effects="{&quot;url&quot;:{&quot;level&quot;:{&quot;as&quot;:&quot;nivel&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:&quot;T&quot;},&quot;country&quot;:{&quot;as&quot;:&quot;tara&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null},&quot;county&quot;:{&quot;as&quot;:&quot;judet&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null},&quot;locality&quot;:{&quot;as&quot;:&quot;localitate&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null}},&quot;listeners&quot;:[&quot;map:click&quot;]}" wire:id="23hHAlrj4aDL6VOUFrrO" class="grid gap-8">
+            <div wire:snapshot="{&quot;data&quot;:{&quot;election&quot;:[null,{&quot;class&quot;:&quot;election&quot;,&quot;key&quot;:98,&quot;s&quot;:&quot;mdl&quot;}],&quot;level&quot;:[&quot;N&quot;,{&quot;class&quot;:&quot;App\\Enums\\DataLevel&quot;,&quot;s&quot;:&quot;enm&quot;}],&quot;country&quot;:null,&quot;county&quot;:403,&quot;locality&quot;:null,&quot;componentFileAttachments&quot;:[[],{&quot;s&quot;:&quot;arr&quot;}],&quot;areFormStateUpdateHooksDisabledForTesting&quot;:false,&quot;mountedFormComponentActions&quot;:[[],{&quot;s&quot;:&quot;arr&quot;}],&quot;mountedFormComponentActionsArguments&quot;:[[],{&quot;s&quot;:&quot;arr&quot;}],&quot;mountedFormComponentActionsData&quot;:[[],{&quot;s&quot;:&quot;arr&quot;}],&quot;mountedFormComponentActionsComponents&quot;:[[],{&quot;s&quot;:&quot;arr&quot;}]},&quot;memo&quot;:{&quot;id&quot;:&quot;Aacqx6QJ1TeMpbNKw4Fj&quot;,&quot;name&quot;:&quot;pages.election-results&quot;,&quot;path&quot;:&quot;alegeri\/alegeri-prima-general-bucuresti-2025\/rezultate&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;release&quot;:&quot;a-a-a&quot;,&quot;children&quot;:{&quot;f384b878c423b7e938be45d83272cbfd&quot;:[&quot;div&quot;,&quot;7Q7QnbKHRo5Qt2fBtcnF&quot;],&quot;4b3704493c54cc2c286ddfa4d9673118&quot;:[&quot;div&quot;,&quot;Ik15r6R0pCVitW1PzbCm&quot;],&quot;lw-2388838347-1&quot;:[&quot;section&quot;,&quot;t1m9qk25lOCJqrwwh1xc&quot;]},&quot;scripts&quot;:[],&quot;assets&quot;:[],&quot;errors&quot;:[],&quot;locale&quot;:&quot;ro&quot;},&quot;checksum&quot;:&quot;c008c3b99560d2ade6b8aa530f19598e51d84bfc71d75a4631af2099a859b8b8&quot;}" wire:effects="{&quot;url&quot;:{&quot;level&quot;:{&quot;as&quot;:&quot;nivel&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:&quot;T&quot;},&quot;country&quot;:{&quot;as&quot;:&quot;tara&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null},&quot;county&quot;:{&quot;as&quot;:&quot;judet&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null},&quot;locality&quot;:{&quot;as&quot;:&quot;localitate&quot;,&quot;use&quot;:&quot;push&quot;,&quot;alwaysShow&quot;:false,&quot;except&quot;:null}},&quot;listeners&quot;:[&quot;map:click&quot;]}" wire:id="Aacqx6QJ1TeMpbNKw4Fj" class="grid gap-8">
     <header>
     <h1 class="text-4xl font-semibold tracking-tight text-gray-900 text-pretty sm:text-5xl">
         Alegeri locale 2025
@@ -1822,7 +1822,7 @@
 </header>
 
     <div
-    style="--cols-default: repeat(1, minmax(0, 1fr));" class="grid grid-cols-[--cols-default] fi-fo-component-ctn gap-6" x-data="{}" x-on:form-validation-error.window="if ($event.detail.livewireId !== &#039;23hHAlrj4aDL6VOUFrrO&#039;) {
+    style="--cols-default: repeat(1, minmax(0, 1fr));" class="grid grid-cols-[--cols-default] fi-fo-component-ctn gap-6" x-data="{}" x-on:form-validation-error.window="if ($event.detail.livewireId !== &#039;Aacqx6QJ1TeMpbNKw4Fj&#039;) {
                 return
             }
 
@@ -1864,7 +1864,7 @@
 >
     <!--[if BLOCK]><![endif]-->        
         <div
-    style="--col-span-default: span 1 / span 1;" class="col-[--col-span-default]" wire:key="23hHAlrj4aDL6VOUFrrO.level.Filament\Forms\Components\Select"
+    style="--col-span-default: span 1 / span 1;" class="col-[--col-span-default]" wire:key="Aacqx6QJ1TeMpbNKw4Fj.level.Filament\Forms\Components\Select"
 >
     <!--[if BLOCK]><![endif]-->                <div
     data-field-wrapper
@@ -1926,7 +1926,7 @@
                             isAutofocused: false,
                             isMultiple: false,
                             isSearchable: false,
-                            livewireId: '23hHAlrj4aDL6VOUFrrO',
+                            livewireId: 'Aacqx6QJ1TeMpbNKw4Fj',
                             hasDynamicOptions: false,
                             hasDynamicSearchResults: false,
                             loadingMessage: 'Se \u00eencarc\u0103...',
@@ -1945,7 +1945,7 @@
                             statePath: 'level',
                         })"
                 wire:ignore
-                wire:key="23hHAlrj4aDL6VOUFrrO.level.Filament\Forms\Components\Select.a8cf63fecab3eb3edf6760bc02f258a6"
+                wire:key="Aacqx6QJ1TeMpbNKw4Fj.level.Filament\Forms\Components\Select.a8cf63fecab3eb3edf6760bc02f258a6"
                 x-on:keydown.esc="select.dropdown.isActive && $event.stopPropagation()"
                 x-on:set-select-property="$event.detail.isDisabled ? select.disable() : select.enable()"
                 class=""
@@ -1969,13 +1969,13 @@
 </div>
             
         <div
-    style="--col-span-default: span 1 / span 1;" class="hidden" wire:key="23hHAlrj4aDL6VOUFrrO.country.Filament\Forms\Components\Select"
+    style="--col-span-default: span 1 / span 1;" class="hidden" wire:key="Aacqx6QJ1TeMpbNKw4Fj.country.Filament\Forms\Components\Select"
 >
     <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
 </div>
             
         <div
-    style="--col-span-default: span 1 / span 1;" class="col-[--col-span-default]" wire:key="23hHAlrj4aDL6VOUFrrO.county.Filament\Forms\Components\Select"
+    style="--col-span-default: span 1 / span 1;" class="col-[--col-span-default]" wire:key="Aacqx6QJ1TeMpbNKw4Fj.county.Filament\Forms\Components\Select"
 >
     <!--[if BLOCK]><![endif]-->                <div
     data-field-wrapper
@@ -2037,7 +2037,7 @@
                             isAutofocused: false,
                             isMultiple: false,
                             isSearchable: true,
-                            livewireId: '23hHAlrj4aDL6VOUFrrO',
+                            livewireId: 'Aacqx6QJ1TeMpbNKw4Fj',
                             hasDynamicOptions: true,
                             hasDynamicSearchResults: false,
                             loadingMessage: 'Se \u00eencarc\u0103...',
@@ -2056,7 +2056,7 @@
                             statePath: 'county',
                         })"
                 wire:ignore
-                wire:key="23hHAlrj4aDL6VOUFrrO.county.Filament\Forms\Components\Select.a8cf63fecab3eb3edf6760bc02f258a6"
+                wire:key="Aacqx6QJ1TeMpbNKw4Fj.county.Filament\Forms\Components\Select.a8cf63fecab3eb3edf6760bc02f258a6"
                 x-on:keydown.esc="select.dropdown.isActive && $event.stopPropagation()"
                 x-on:set-select-property="$event.detail.isDisabled ? select.disable() : select.enable()"
                 class=""
@@ -2080,7 +2080,7 @@
 </div>
             
         <div
-    style="--col-span-default: span 1 / span 1;" class="col-[--col-span-default]" wire:key="23hHAlrj4aDL6VOUFrrO.locality.Filament\Forms\Components\Select"
+    style="--col-span-default: span 1 / span 1;" class="col-[--col-span-default]" wire:key="Aacqx6QJ1TeMpbNKw4Fj.locality.Filament\Forms\Components\Select"
 >
     <!--[if BLOCK]><![endif]-->                <div
     data-field-wrapper
@@ -2142,7 +2142,7 @@
                             isAutofocused: false,
                             isMultiple: false,
                             isSearchable: true,
-                            livewireId: '23hHAlrj4aDL6VOUFrrO',
+                            livewireId: 'Aacqx6QJ1TeMpbNKw4Fj',
                             hasDynamicOptions: true,
                             hasDynamicSearchResults: false,
                             loadingMessage: 'Se \u00eencarc\u0103...',
@@ -2161,7 +2161,7 @@
                             statePath: 'locality',
                         })"
                 wire:ignore
-                wire:key="23hHAlrj4aDL6VOUFrrO.locality.Filament\Forms\Components\Select.a8cf63fecab3eb3edf6760bc02f258a6"
+                wire:key="Aacqx6QJ1TeMpbNKw4Fj.locality.Filament\Forms\Components\Select.a8cf63fecab3eb3edf6760bc02f258a6"
                 x-on:keydown.esc="select.dropdown.isActive && $event.stopPropagation()"
                 x-on:set-select-property="$event.detail.isDisabled ? select.disable() : select.enable()"
                 class=""
@@ -2221,7 +2221,7 @@
             <!--[if ENDBLOCK]><![endif]-->        </h2>
     </div>
 
-    <!--[if BLOCK]><![endif]-->        <div wire:snapshot="{&quot;data&quot;:{&quot;url&quot;:&quot;https:\/\/rezultatevot.ro\/embed\/rezultate\/alegeri-prima-general-bucuresti-2025?nivel=N&amp;judet=403&quot;},&quot;memo&quot;:{&quot;id&quot;:&quot;WNa2nD2n91Hs0vx025Lo&quot;,&quot;name&quot;:&quot;embed-button&quot;,&quot;path&quot;:&quot;alegeri\/alegeri-prima-general-bucuresti-2025\/rezultate&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;release&quot;:&quot;a-a-a&quot;,&quot;children&quot;:[],&quot;scripts&quot;:[],&quot;assets&quot;:[],&quot;errors&quot;:[],&quot;locale&quot;:&quot;ro&quot;},&quot;checksum&quot;:&quot;3d10cdd6bdff4b5b8a37ed1fa11c1753f5b0efcb1a58ed982147bd96c0d7d845&quot;}" wire:effects="[]" wire:id="WNa2nD2n91Hs0vx025Lo" x-data="embed">
+    <!--[if BLOCK]><![endif]-->        <div wire:snapshot="{&quot;data&quot;:{&quot;url&quot;:&quot;https:\/\/rezultatevot.ro\/embed\/rezultate\/alegeri-prima-general-bucuresti-2025?nivel=N&amp;judet=403&quot;},&quot;memo&quot;:{&quot;id&quot;:&quot;7Q7QnbKHRo5Qt2fBtcnF&quot;,&quot;name&quot;:&quot;embed-button&quot;,&quot;path&quot;:&quot;alegeri\/alegeri-prima-general-bucuresti-2025\/rezultate&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;release&quot;:&quot;a-a-a&quot;,&quot;children&quot;:[],&quot;scripts&quot;:[],&quot;assets&quot;:[],&quot;errors&quot;:[],&quot;locale&quot;:&quot;ro&quot;},&quot;checksum&quot;:&quot;6ac562fc8f84ecef026c6ae0a0dd07c9fe2ffe3fefb236ee99d8277ee37e6376&quot;}" wire:effects="[]" wire:id="7Q7QnbKHRo5Qt2fBtcnF" x-data="embed">
     <button
         type="button"
         class="p-2 text-sm border rounded-md drop-shadow-sm bg-gray-50"
@@ -2338,7 +2338,7 @@
         <!--[if ENDBLOCK]><![endif]-->    </ul>
 </div>
         <!--[if ENDBLOCK]><![endif]-->
-        <div wire:snapshot="{&quot;data&quot;:{&quot;level&quot;:[&quot;N&quot;,{&quot;class&quot;:&quot;App\\Enums\\DataLevel&quot;,&quot;s&quot;:&quot;enm&quot;}],&quot;country&quot;:null,&quot;county&quot;:&quot;403&quot;,&quot;data&quot;:[{&quot;179196&quot;:[{&quot;value&quot;:&quot;50,64\u00a0%&quot;,&quot;color&quot;:&quot;#f8dd1c&quot;,&quot;label&quot;:&quot;CIUCU  CIPRIAN-PARTIDUL NA\u021aIONAL LIBERAL&quot;},{&quot;s&quot;:&quot;arr&quot;}],&quot;179169&quot;:[{&quot;value&quot;:&quot;32,50\u00a0%&quot;,&quot;color&quot;:&quot;#f8dd1c&quot;,&quot;label&quot;:&quot;CIUCU  CIPRIAN-PARTIDUL NA\u021aIONAL LIBERAL&quot;},{&quot;s&quot;:&quot;arr&quot;}],&quot;179150&quot;:[{&quot;value&quot;:&quot;33,29\u00a0%&quot;,&quot;color&quot;:&quot;#f8dd1c&quot;,&quot;label&quot;:&quot;CIUCU  CIPRIAN-PARTIDUL NA\u021aIONAL LIBERAL&quot;},{&quot;s&quot;:&quot;arr&quot;}],&quot;179141&quot;:[{&quot;value&quot;:&quot;40,29\u00a0%&quot;,&quot;color&quot;:&quot;#f8dd1c&quot;,&quot;label&quot;:&quot;CIUCU  CIPRIAN-PARTIDUL NA\u021aIONAL LIBERAL&quot;},{&quot;s&quot;:&quot;arr&quot;}],&quot;179178&quot;:[{&quot;value&quot;:&quot;27,60\u00a0%&quot;,&quot;color&quot;:&quot;#f71702&quot;,&quot;label&quot;:&quot;B\u0102LU\u021a\u0102  DANIEL-PARTIDUL SOCIAL DEMOCRAT&quot;},{&quot;s&quot;:&quot;arr&quot;}],&quot;179187&quot;:[{&quot;value&quot;:&quot;28,96\u00a0%&quot;,&quot;color&quot;:&quot;#f8dd1c&quot;,&quot;label&quot;:&quot;CIUCU  CIPRIAN-PARTIDUL NA\u021aIONAL LIBERAL&quot;},{&quot;s&quot;:&quot;arr&quot;}]},{&quot;s&quot;:&quot;arr&quot;}],&quot;legend&quot;:null,&quot;embed&quot;:false,&quot;totalValue&quot;:null,&quot;totalValueFormatted&quot;:null,&quot;totalLabel&quot;:null},&quot;memo&quot;:{&quot;id&quot;:&quot;AUP0TeVQ9SeGDp885fO9&quot;,&quot;name&quot;:&quot;map&quot;,&quot;path&quot;:&quot;alegeri\/alegeri-prima-general-bucuresti-2025\/rezultate&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;release&quot;:&quot;a-a-a&quot;,&quot;children&quot;:[],&quot;scripts&quot;:[],&quot;assets&quot;:[],&quot;errors&quot;:[],&quot;locale&quot;:&quot;ro&quot;},&quot;checksum&quot;:&quot;cbffa31630b49b289a5b4f58fd69e539e3da38585ec4bdb0f5cf588c76c24d6a&quot;}" wire:effects="[]" wire:id="AUP0TeVQ9SeGDp885fO9" class="relative">
+        <div wire:snapshot="{&quot;data&quot;:{&quot;level&quot;:[&quot;N&quot;,{&quot;class&quot;:&quot;App\\Enums\\DataLevel&quot;,&quot;s&quot;:&quot;enm&quot;}],&quot;country&quot;:null,&quot;county&quot;:&quot;403&quot;,&quot;data&quot;:[{&quot;179196&quot;:[{&quot;value&quot;:&quot;50,64\u00a0%&quot;,&quot;color&quot;:&quot;#f8dd1c&quot;,&quot;label&quot;:&quot;CIUCU  CIPRIAN-PARTIDUL NA\u021aIONAL LIBERAL&quot;},{&quot;s&quot;:&quot;arr&quot;}],&quot;179169&quot;:[{&quot;value&quot;:&quot;32,50\u00a0%&quot;,&quot;color&quot;:&quot;#f8dd1c&quot;,&quot;label&quot;:&quot;CIUCU  CIPRIAN-PARTIDUL NA\u021aIONAL LIBERAL&quot;},{&quot;s&quot;:&quot;arr&quot;}],&quot;179150&quot;:[{&quot;value&quot;:&quot;33,29\u00a0%&quot;,&quot;color&quot;:&quot;#f8dd1c&quot;,&quot;label&quot;:&quot;CIUCU  CIPRIAN-PARTIDUL NA\u021aIONAL LIBERAL&quot;},{&quot;s&quot;:&quot;arr&quot;}],&quot;179141&quot;:[{&quot;value&quot;:&quot;40,29\u00a0%&quot;,&quot;color&quot;:&quot;#f8dd1c&quot;,&quot;label&quot;:&quot;CIUCU  CIPRIAN-PARTIDUL NA\u021aIONAL LIBERAL&quot;},{&quot;s&quot;:&quot;arr&quot;}],&quot;179178&quot;:[{&quot;value&quot;:&quot;27,60\u00a0%&quot;,&quot;color&quot;:&quot;#f71702&quot;,&quot;label&quot;:&quot;B\u0102LU\u021a\u0102  DANIEL-PARTIDUL SOCIAL DEMOCRAT&quot;},{&quot;s&quot;:&quot;arr&quot;}],&quot;179187&quot;:[{&quot;value&quot;:&quot;28,96\u00a0%&quot;,&quot;color&quot;:&quot;#f8dd1c&quot;,&quot;label&quot;:&quot;CIUCU  CIPRIAN-PARTIDUL NA\u021aIONAL LIBERAL&quot;},{&quot;s&quot;:&quot;arr&quot;}]},{&quot;s&quot;:&quot;arr&quot;}],&quot;legend&quot;:null,&quot;embed&quot;:false,&quot;totalValue&quot;:null,&quot;totalValueFormatted&quot;:null,&quot;totalLabel&quot;:null},&quot;memo&quot;:{&quot;id&quot;:&quot;Ik15r6R0pCVitW1PzbCm&quot;,&quot;name&quot;:&quot;map&quot;,&quot;path&quot;:&quot;alegeri\/alegeri-prima-general-bucuresti-2025\/rezultate&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;release&quot;:&quot;a-a-a&quot;,&quot;children&quot;:[],&quot;scripts&quot;:[],&quot;assets&quot;:[],&quot;errors&quot;:[],&quot;locale&quot;:&quot;ro&quot;},&quot;checksum&quot;:&quot;a90d1811d384e07bff4eb7f1bd02f038ce0b83465f7661e552031ad0616cd386&quot;}" wire:effects="[]" wire:id="Ik15r6R0pCVitW1PzbCm" class="relative">
     <div
         class="block h-[600px] outline-none z-[1]"
         data-url="https://rezultatevot.ro/build/assets/403-DXfuKMPN.geojson"
@@ -2895,7 +2895,7 @@
     </div>
 </div>
 
-        <section wire:snapshot="{&quot;data&quot;:{&quot;election&quot;:[null,{&quot;class&quot;:&quot;election&quot;,&quot;key&quot;:98,&quot;s&quot;:&quot;mdl&quot;}],&quot;paginators&quot;:[[],{&quot;s&quot;:&quot;arr&quot;}]},&quot;memo&quot;:{&quot;id&quot;:&quot;KmNP97trH7p85E0hvIF2&quot;,&quot;name&quot;:&quot;news-feed&quot;,&quot;path&quot;:&quot;alegeri\/alegeri-prima-general-bucuresti-2025\/rezultate&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;release&quot;:&quot;a-a-a&quot;,&quot;children&quot;:[],&quot;scripts&quot;:[],&quot;assets&quot;:[],&quot;errors&quot;:[],&quot;locale&quot;:&quot;ro&quot;},&quot;checksum&quot;:&quot;d84c3b127a5e2dbbdfecbf4f78310ce3cc709bd5caf25fd7489102b91964babb&quot;}" wire:effects="{&quot;listeners&quot;:[&quot;reload&quot;]}" wire:id="KmNP97trH7p85E0hvIF2" id="newsfeed">
+        <section wire:snapshot="{&quot;data&quot;:{&quot;election&quot;:[null,{&quot;class&quot;:&quot;election&quot;,&quot;key&quot;:98,&quot;s&quot;:&quot;mdl&quot;}],&quot;paginators&quot;:[[],{&quot;s&quot;:&quot;arr&quot;}]},&quot;memo&quot;:{&quot;id&quot;:&quot;t1m9qk25lOCJqrwwh1xc&quot;,&quot;name&quot;:&quot;news-feed&quot;,&quot;path&quot;:&quot;alegeri\/alegeri-prima-general-bucuresti-2025\/rezultate&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;release&quot;:&quot;a-a-a&quot;,&quot;children&quot;:[],&quot;scripts&quot;:[],&quot;assets&quot;:[],&quot;errors&quot;:[],&quot;locale&quot;:&quot;ro&quot;},&quot;checksum&quot;:&quot;15086ec3d195b9b305a725fe5b31d15703e6abf8ba24e1bc421891bb95ee536c&quot;}" wire:effects="{&quot;listeners&quot;:[&quot;reload&quot;]}" wire:id="t1m9qk25lOCJqrwwh1xc" id="newsfeed">
     <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></section>
 
     </section>
@@ -2949,7 +2949,7 @@
     </div>
 
     
-    <script data-navigate-once="true">window.livewireScriptConfig = {"csrf":"AjQTShllDKrXKBgIdng6Br4SoxTb6cKCfrqu0d3U","uri":"\/livewire\/update","progressBar":"","nonce":""};</script>
+    <script data-navigate-once="true">window.livewireScriptConfig = {"csrf":"iqXYuxPQlzrKxyV98UwtFA3rbOuULvnBCC9kYxXv","uri":"\/livewire\/update","progressBar":"","nonce":""};</script>
     <script>
         window.filamentData = []    </script>
 
@@ -2980,6 +2980,6 @@
     :root {
             }
 </style>
-    <link rel="modulepreload" as="script" href="https://rezultatevot.ro/build/assets/app-DqHgJTn2.js" /><script type="module" src="https://rezultatevot.ro/build/assets/app-DqHgJTn2.js" data-navigate-track="reload"></script>    <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6be5bbbf834645c',t:'MTc5NzU5ODkwOA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6be5bbbf834645c',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+    <link rel="modulepreload" as="script" href="https://rezultatevot.ro/build/assets/app-DqHgJTn2.js" /><script type="module" src="https://rezultatevot.ro/build/assets/app-DqHgJTn2.js" data-navigate-track="reload"></script>    <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6be60b0da96053b',t:'MTc5NzU5OTExMQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6be60b0da96053b',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 
 </html>

@@ -2,11 +2,11 @@
   "id": "just-ws-gettoken",
   "url": "https://legislatie.just.ro/apiws/FreeWebService.svc",
   "method": "POST",
-  "status": 404,
+  "status": 500,
   "final_url": "https://legislatie.just.ro/apiws/FreeWebService.svc",
   "headers": {
     "server": "nginx/1.24.0 (Ubuntu)",
-    "date": "Fri, 18 Dec 2026 13:01:44 GMT",
+    "date": "Fri, 18 Dec 2026 13:05:09 GMT",
     "content-length": "0",
     "connection": "keep-alive",
     "x-ip": "150.241.128.252",

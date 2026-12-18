@@ -1,1 +1,80 @@
-<?xml version="1.0" encoding="utf-8"?><wsdl:definitions name="FreeWebService" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:tns="http://tempuri.org/" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata"><wsdl:types><xsd:schema targetNamespace="http://tempuri.org/Imports"><xsd:import schemaLocation="http://legislatie.just.ro/apiws/FreeWebService.svc?xsd=xsd0" namespace="http://tempuri.org/"/><xsd:import schemaLocation="http://legislatie.just.ro/apiws/FreeWebService.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/"/><xsd:import schemaLocation="http://legislatie.just.ro/apiws/FreeWebService.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/FreeWebService"/></xsd:schema></wsdl:types><wsdl:message name="IFreeWebService_GetToken_InputMessage"><wsdl:part name="parameters" element="tns:GetToken"/></wsdl:message><wsdl:message name="IFreeWebService_GetToken_OutputMessage"><wsdl:part name="parameters" element="tns:GetTokenResponse"/></wsdl:message><wsdl:message name="IFreeWebService_Search_InputMessage"><wsdl:part name="parameters" element="tns:Search"/></wsdl:message><wsdl:message name="IFreeWebService_Search_OutputMessage"><wsdl:part name="parameters" element="tns:SearchResponse"/></wsdl:message><wsdl:portType name="IFreeWebService"><wsdl:operation name="GetToken"><wsdl:input wsaw:Action="http://tempuri.org/IFreeWebService/GetToken" message="tns:IFreeWebService_GetToken_InputMessage"/><wsdl:output wsaw:Action="http://tempuri.org/IFreeWebService/GetTokenResponse" message="tns:IFreeWebService_GetToken_OutputMessage"/></wsdl:operation><wsdl:operation name="Search"><wsdl:input wsaw:Action="http://tempuri.org/IFreeWebService/Search" message="tns:IFreeWebService_Search_InputMessage"/><wsdl:output wsaw:Action="http://tempuri.org/IFreeWebService/SearchResponse" message="tns:IFreeWebService_Search_OutputMessage"/></wsdl:operation></wsdl:portType><wsdl:binding name="SoapEndPoint" type="tns:IFreeWebService"><soap:binding transport="http://schemas.xmlsoap.org/soap/http"/><wsdl:operation name="GetToken"><soap:operation soapAction="http://tempuri.org/IFreeWebService/GetToken" style="document"/><wsdl:input><soap:body use="literal"/></wsdl:input><wsdl:output><soap:body use="literal"/></wsdl:output></wsdl:operation><wsdl:operation name="Search"><soap:operation soapAction="http://tempuri.org/IFreeWebService/Search" style="document"/><wsdl:input><soap:body use="literal"/></wsdl:input><wsdl:output><soap:body use="literal"/></wsdl:output></wsdl:operation></wsdl:binding><wsdl:service name="FreeWebService"><wsdl:port name="SoapEndPoint" binding="tns:SoapEndPoint"><soap:address location="http://legislatie.just.ro/apiws/FreeWebService.svc/SOAP"/></wsdl:port></wsdl:service></wsdl:definitions>
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Runtime Error</title>
+        <meta name="viewport" content="width=device-width" />
+        <style>
+         body {font-family:"Verdana";font-weight:normal;font-size: .7em;color:black;} 
+         p {font-family:"Verdana";font-weight:normal;color:black;margin-top: -5px}
+         b {font-family:"Verdana";font-weight:bold;color:black;margin-top: -5px}
+         H1 { font-family:"Verdana";font-weight:normal;font-size:18pt;color:red }
+         H2 { font-family:"Verdana";font-weight:normal;font-size:14pt;color:maroon }
+         pre {font-family:"Consolas","Lucida Console",Monospace;font-size:11pt;margin:0;padding:0.5em;line-height:14pt}
+         .marker {font-weight: bold; color: black;text-decoration: none;}
+         .version {color: gray;}
+         .error {margin-bottom: 10px;}
+         .expandable { text-decoration:underline; font-weight:bold; color:navy; cursor:hand; }
+         @media screen and (max-width: 639px) {
+          pre { width: 440px; overflow: auto; white-space: pre-wrap; word-wrap: break-word; }
+         }
+         @media screen and (max-width: 479px) {
+          pre { width: 280px; }
+         }
+        </style>
+    </head>
+
+    <body bgcolor="white">
+
+            <span><H1>Server Error in '/apiws' Application.<hr width=100% size=1 color=silver></H1>
+
+            <h2> <i>Runtime Error</i> </h2></span>
+
+            <font face="Arial, Helvetica, Geneva, SunSans-Regular, sans-serif ">
+
+            <b> Description: </b>An application error occurred on the server. The current custom error settings for this application prevent the details of the application error from being viewed remotely (for security reasons). It could, however, be viewed by browsers running on the local server machine.
+            <br><br>
+
+            <b>Details:</b> To enable the details of this specific error message to be viewable on remote machines, please create a &lt;customErrors&gt; tag within a &quot;web.config&quot; configuration file located in the root directory of the current web application. This &lt;customErrors&gt; tag should then have its &quot;mode&quot; attribute set to &quot;Off&quot;.<br><br>
+
+            <table width=100% bgcolor="#ffffcc">
+               <tr>
+                  <td>
+                      <code><pre>
+
+&lt;!-- Web.Config Configuration File --&gt;
+
+&lt;configuration&gt;
+    &lt;system.web&gt;
+        &lt;customErrors mode=&quot;Off&quot;/&gt;
+    &lt;/system.web&gt;
+&lt;/configuration&gt;</pre></code>
+
+                  </td>
+               </tr>
+            </table>
+
+            <br>
+
+            <b>Notes:</b> The current error page you are seeing can be replaced by a custom error page by modifying the &quot;defaultRedirect&quot; attribute of the application&#39;s &lt;customErrors&gt; configuration tag to point to a custom error page URL.<br><br>
+
+            <table width=100% bgcolor="#ffffcc">
+               <tr>
+                  <td>
+                      <code><pre>
+
+&lt;!-- Web.Config Configuration File --&gt;
+
+&lt;configuration&gt;
+    &lt;system.web&gt;
+        &lt;customErrors mode=&quot;RemoteOnly&quot; defaultRedirect=&quot;mycustompage.htm&quot;/&gt;
+    &lt;/system.web&gt;
+&lt;/configuration&gt;</pre></code>
+
+                  </td>
+               </tr>
+            </table>
+
+            <br>
+
+    </body>
+</html>

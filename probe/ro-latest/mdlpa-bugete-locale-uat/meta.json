@@ -5,7 +5,7 @@
   "status": 200,
   "final_url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
   "headers": {
-    "date": "Fri, 18 Dec 2026 15:43:01 GMT",
+    "date": "Fri, 18 Dec 2026 15:46:24 GMT",
     "server": "Apache/2.4.29 (Ubuntu)",
     "last-modified": "Thu, 27 Aug 2026 09:44:26 GMT",
     "etag": "\"78f9-65a042e80a46a-gzip\"",
@@ -16,7 +16,7 @@
     "keep-alive": "timeout=5, max=100",
     "connection": "Keep-Alive",
     "content-type": "text/html",
-    "set-cookie": "cookiesession1=678B286BFCFFA3566349758E0D978656;Expires=Sat, 18 Dec 2027 12:05:00 GMT;Path=/;HttpOnly"
+    "set-cookie": "cookiesession1=678B286B07F9B96A805971651E1DE0F7;Expires=Sat, 18 Dec 2027 12:08:24 GMT;Path=/;HttpOnly"
   },
   "bytes": 30969,
   "sha256": "a4c2753e55fc6424e756d6dd4dbdc08bf01e214241a03f99979642311ccddd41",

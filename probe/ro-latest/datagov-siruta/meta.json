@@ -6,7 +6,7 @@
   "final_url": "https://data.gov.ro/api/3/action/package_search?q=siruta&rows=10",
   "headers": {
     "server": "nginx",
-    "date": "Fri, 18 Dec 2026 13:01:42 GMT",
+    "date": "Fri, 18 Dec 2026 13:05:06 GMT",
     "content-type": "application/json;charset=utf-8",
     "content-length": "65830",
     "connection": "keep-alive",
@@ -18,7 +18,7 @@
     "access-control-allow-origin": "*",
     "access-control-allow-methods": "GET, POST, OPTIONS",
     "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type",
-    "set-cookie": "cookiesession1=678B28779B16A3262E721BB608C4DFEF;Expires=Sat, 18 Dec 2027 13:01:42 GMT;Path=/;HttpOnly"
+    "set-cookie": "cookiesession1=678B2877369996DB3ACB9E164B511D3E;Expires=Sat, 18 Dec 2027 13:05:06 GMT;Path=/;HttpOnly"
   },
   "bytes": 65830,
   "sha256": "2b4ff1a91aec18bcc1e0b583bf0ff2dbf6393f07d1e889bd830aded13e3dc725"

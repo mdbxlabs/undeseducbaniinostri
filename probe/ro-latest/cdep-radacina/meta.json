@@ -5,11 +5,11 @@
   "status": 200,
   "final_url": "https://www.cdep.ro/ords/pls/dic/site2015.home?idl=1",
   "headers": {
-    "date": "Fri, 18 Dec 2026 13:01:51 GMT",
+    "date": "Fri, 18 Dec 2026 13:05:13 GMT",
     "referrer-policy": "origin",
     "x-content-type-options": "nosniff",
     "strict-transport-security": "max-age=63072000; preload; includeSubDomains",
-    "x-oracle-dms-ecid": "006OiWSZWd6Bx0GqywYfMG00DXLM00C9x_",
+    "x-oracle-dms-ecid": "006OiWc_udQBx0GqywYfMG00BnPC00Amia",
     "x-oracle-dms-rid": "0:1",
     "x-ords_debug": "false",
     "x-xss-protection": "1; mode=block",
