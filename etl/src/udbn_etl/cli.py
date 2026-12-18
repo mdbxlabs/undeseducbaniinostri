@@ -835,19 +835,6 @@ _REPRODUCIBILE: dict[str, tuple[str, Callable[[Path, dict], list[str]]]] = {
             str(o),
         ],
     ),
-    "rezultatevot": (
-        "alegeri.json",
-        lambda o, s: [
-            "alegeri",
-            "--ids",
-            # Rezultatele finale nu se schimbă; o singură tornată ține reproducerea sub limită.
-            str(s["elections"][-1]["id"]) if s.get("elections") else "94",
-            "--bugete",
-            str(_WEB_DATA / "bugete-locale.json"),
-            "--web",
-            str(o),
-        ],
-    ),
 }
 _REGISTRY = Path(__file__).resolve().parents[3] / "packages" / "registry" / "sources.json"
 
@@ -929,16 +916,45 @@ def _cmd_verifica(args: argparse.Namespace) -> int:
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     # Celulele Eurostat întâi, reproducerile ușoare apoi, cele lungi la final.
-    lungi = ("mdlpa-bugete-locale-uat", "senat-legis", "rezultatevot")
+    lungi = ("mdlpa-bugete-locale-uat", "senat-legis")
     surse = args.sursa or [
         *sorted(_VERIFICABILE),
         *sorted(x for x in _REPRODUCIBILE if x not in lungi),
         *[x for x in lungi if x in _REPRODUCIBILE],
+        "rezultatevot",
     ]
     registru = _REGISTRY.read_text("utf-8")
     sumar: list[dict] = []
 
     for sid in surse:
+        if sid == "rezultatevot":
+            from .verificare import alegeri as ver_alegeri
+
+            sursa = reg.get(sid)
+            bugete = json.loads((_WEB_DATA / "bugete-locale.json").read_text("utf-8"))
+            county_of = {
+                e["siruta"]: e["county"]
+                for e in bugete["entities"]
+                if e.get("siruta") and e["kind"] != "judet"
+            }
+
+            def fetch_rv(url: str) -> tuple[bytes | None, str | None]:
+                time.sleep(1.0)
+                receipt, content = ledger.fetch("rezultatevot", url, suffix=".json")
+                return (content if receipt.status != "eroare" else None), receipt.sha256
+
+            raport = ver_alegeri.verifica(
+                json.loads((_WEB_DATA / "alegeri.json").read_text("utf-8")),
+                fetch_rv,
+                licenta=sursa.license,
+                url_sursa=str(sursa.url),
+                samanta=samanta,
+                county_of=county_of,
+            )
+            registru, sumar_sursa = _inregistreaza(raport, out, registru, args.aplica, azi)
+            sumar.append(sumar_sursa)
+            _salveaza(registru, sumar, out, args.aplica)
+            continue
         if sid not in _VERIFICABILE and sid not in _REPRODUCIBILE:
             print(f"{sid}: nu are încă un verificator automat", file=sys.stderr)
             return 2

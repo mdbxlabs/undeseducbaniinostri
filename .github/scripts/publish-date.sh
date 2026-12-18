@@ -17,6 +17,15 @@ fi
 rm -rf "${work:?}/$dest"
 mkdir -p "$work/$dest"
 cp -R "$src"/. "$work/$dest/"
+# GitHub refuză fișierele peste 100 MB. Fișierele brute mari rămân identificate prin SHA-256 în
+# chitanța lor și se pot descărca din nou de la sursa oficială; aici se notează doar lista lor.
+mari="$(find "$work/$dest" -type f -size +50M)"
+if [ -n "$mari" ]; then
+  while IFS= read -r f; do
+    echo "${f#"$work/$dest/"}	$(stat -c %s "$f")	$(sha256sum "$f" | cut -d' ' -f1)"
+    rm -f "$f"
+  done <<<"$mari" > "$work/$dest/FISIERE-MARI-NEPUBLICATE.tsv"
+fi
 git -C "$work" add -A
 if git -C "$work" diff --cached --quiet; then
   echo "Nicio schimbare."
