@@ -7,16 +7,16 @@ revizie), fiecare descărcare are chitanța ei, publicarea trece prin clasificar
 
 ## Piese
 
-| Piesă                 | Ce face                                                                  | Unde                             |
-| --------------------- | ------------------------------------------------------------------------ | -------------------------------- |
-| ETL (`etl/`, Python)  | descarcă, verifică, scrie instantaneul și chitanța                       | un runner GitHub Actions         |
-| Fluxurile `etl-*.yml` | programul, jurnalul, publicarea cu risc                                  | GitHub Actions                   |
-| `paznic-date.yml`     | o problemă deschisă cât timp un ETL nu mai reușește                      | GitHub Actions                   |
-| CI (`ci.yml`)         | lint, tipuri, teste, build, browser, Docker                              | GitHub Actions                   |
-| Imaginea site-ului    | build Docker din `main`, publicată în GitHub Container Registry          | GitHub Actions (`imagine.yml`)   |
-| Site                  | descarcă imaginea și o pornește                                          | Dokploy pe serverul RO           |
-| Ban (asistentul)      | răspunsuri din date, cu Mastra                                           | în site, pe Dokploy              |
-| Agenți de verificare  | citesc problemele, compară cu PDF-urile oficiale, propun corecturi în PR | Claude pe serverul RO sau pe Mac |
+| Piesă                 | Ce face                                                                          | Unde                           |
+| --------------------- | -------------------------------------------------------------------------------- | ------------------------------ |
+| ETL (`etl/`, Python)  | descarcă, verifică, scrie instantaneul și chitanța                               | un runner GitHub Actions       |
+| Fluxurile `etl-*.yml` | programul, jurnalul, publicarea cu risc                                          | GitHub Actions                 |
+| `paznic-date.yml`     | o problemă deschisă cât timp un ETL nu mai reușește                              | GitHub Actions                 |
+| CI (`ci.yml`)         | lint, tipuri, teste, build, browser, Docker                                      | GitHub Actions                 |
+| Imaginea site-ului    | build Docker din `main`, publicată în GitHub Container Registry                  | GitHub Actions (`imagine.yml`) |
+| Site                  | descarcă imaginea și o pornește                                                  | Dokploy pe serverul RO         |
+| Ban (asistentul)      | răspunsuri din date, cu Mastra                                                   | în site, pe Dokploy            |
+| Agenți de verificare  | citesc problemele deschise de sistem, caută cauza în cod, propun corecturi în PR | serverul RO (`agenti.yml`)     |
 
 ## Unde rulează joburile: o singură variabilă
 
@@ -49,6 +49,30 @@ programate ale surselor care răspund numai din România.
    („Schedules”) care rulează ETL-ul într-un container și împinge instantaneul pe GitHub cu un
    token cu drepturi minime. Pierdem jurnalul și chitanțele din Actions și ținem un token pe
    server; de aceea nu e varianta preferată.
+
+## Agenți de verificare
+
+Workflow-ul `agenti.yml` (Agenți de verificare) rulează pe serverul din România și tratează problemele
+`de-verificat-om`, `date-gresite` și `date-automat`, deschise de sistem. Nu există cheie API în GitHub:
+autentificarea agentului rămâne pe server, în contul `runner`, făcută o singură dată de mentenant.
+
+1. Alege o problemă deschisă de `github-actions[bot]`; textul unui străin nu ajunge niciodată la agent.
+2. Pornește agentul pe ramura `agent/problema-N`, cu rețeta din `.claude/skills/`
+   (`reteta-verificare-surse`, `reteta-sursa-cazuta`), fără token GitHub și fără rețea.
+3. Rulează poarta `tools/agenti/verifica-diff.mjs`: refuză `verifiedAt`, `verifiedBy`, `/aproba`,
+   trecerea unei surse în `activ` și orice modificare în `.github/`, `infra/`, `.claude/`,
+   `docs/verificari/`.
+4. Dacă poarta trece, workflow-ul împinge ramura și deschide un PR care închide problema; altfel lasă
+   un comentariu cu motivul. O problemă are o singură încercare. PR-ul îl unește un om.
+
+Instalare, o singură dată, ca root pe server: `bash infra/runner-ro/setup-agenti.sh`, apoi
+`sudo -iu runner`, `claude`, `/login`, `/exit`. Fără autentificare, workflow-ul comentează pe problemă și
+se oprește fără eroare.
+
+Limite: agentul citește și editează fișiere și rulează `git` local, `uv run pytest` și `uv run ruff`;
+nu are `curl`, `wget`, acces web, `gh` sau `git push`. Construirea site-ului (`pnpm verify`) rămâne în
+CI-ul GitHub, fiindcă serverul găzduiește și site-ul. Un PR deschis cu `GITHUB_TOKEN` nu pornește CI
+singur, deci workflow-ul îl pornește explicit pe ramură.
 
 ## Ce nu folosim pentru date
 

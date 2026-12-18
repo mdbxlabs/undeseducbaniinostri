@@ -5,7 +5,7 @@ name: ETL Eurostat COFOG
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 4 * * 1" # luni, 04:17 UTC
+    - cron: "17 4 3 * *" # a 3-a zi a lunii, 04:17 UTC (date anuale)
 
 permissions:
   contents: write
