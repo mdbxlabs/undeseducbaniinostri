@@ -492,25 +492,25 @@
       "id": "cdep-voturi",
       "domain": "parlament",
       "phase": 3,
-      "status": "planificat",
+      "status": "in-lucru",
       "institution": "Camera Deputaților",
       "name": {
-        "ro": "Proiecte și voturi nominale",
-        "en": "Bills and roll-call votes"
+        "ro": "Voturile electronice ale deputaților",
+        "en": "Electronic votes of deputies"
       },
-      "url": "https://www.cdep.ro",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.data?idl=1",
       "measures": {
-        "ro": "Parcursul proiectelor de lege și voturile nominale ale deputaților.",
-        "en": "Progress of bills and roll-call votes of deputies."
+        "ro": "Fiecare vot electronic din legislatura 2024: subiectul, prezenții și voturile pentru, contra, abținerile și cei care nu au votat, pe grupuri, plus totalurile cumulate ale fiecărui deputat.",
+        "en": "Each electronic vote of the 2024 term: subject, deputies present and votes for, against, abstentions and non-votes, by group, plus each deputy's cumulative totals."
       },
       "notMeasured": {
-        "ro": "Absența de la vot nu înseamnă absența de la muncă.",
-        "en": "Not voting does not mean not working."
+        "ro": "Un deputat care lipsește din lista unui vot nu este declarat absent: doar nu figurează ca prezent. Absența de la vot nu înseamnă absența de la muncă. Votul fiecărui deputat la fiecare vot nu este stocat, doar totalurile.",
+        "en": "A deputy missing from a vote's list is not declared absent: they simply do not appear as present. Not voting does not mean not working. Each deputy's vote on each ballot is not stored, only totals."
       },
       "access": "scrape",
       "format": ["html"],
       "license": "de verificat",
-      "frequency": "zilnic",
+      "frequency": "săptămânal",
       "verifiedAt": null
     },
     {
