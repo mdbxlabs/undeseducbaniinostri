@@ -13,13 +13,13 @@ Când apar alți mentenanți, se adaugă aici și în `.github/CODEOWNERS`.
 
 ## Reguli care nu se negociază
 
-Sunt în [docs/PRINCIPII.md](docs/PRINCIPII.md) și în [AGENTS.md](AGENTS.md): nicio cifră fără sursă
+Sunt în [docs/PRINCIPII.md](PRINCIPII.md) și în [AGENTS.md](../AGENTS.md): nicio cifră fără sursă
 și dată; nu inventăm date; `NULL` nu e `0`; măsuri diferite nu se adună; un semnal nu e o vină.
 
 ## Cine poate declara o sursă „activă”
 
 O sursă trece în `activ` doar cu `verifiedAt`, scris în două feluri (decizia 1,
-[docs/VERIFICARE.md](docs/VERIFICARE.md)): de workflow-ul „Verificarea surselor”, când cifrele
+[docs/VERIFICARE.md](VERIFICARE.md)): de workflow-ul „Verificarea surselor”, când cifrele
 reproduse din fișierul oficial sunt identice (nivelul verde), sau de mentenant, după o comparație
 făcută de mână. Niciun agent și niciun contributor nu setează `verifiedAt` și nu scrie `/aproba`.
 Până la verificare, cifrele apar doar în versiunea de previzualizare.
@@ -29,14 +29,14 @@ Până la verificare, cifrele apar doar în versiunea de previzualizare.
 Pentru schimbări mici și reversibile ajunge o cerere de modificare, concentrată pe o singură
 problemă. Pentru surse noi, pagini noi sau schimbări mari se pornește de la o problemă sau de la o
 cerere în lucru care descrie nevoia, perimetrul și riscurile. Deciziile deschise sunt în
-[docs/DECIZII.md](docs/DECIZII.md). Nu votăm și nu avem comitete: se bazează pe surse, teste și
+[docs/DECIZII.md](DECIZII.md). Nu votăm și nu avem comitete: se bazează pe surse, teste și
 comportament observabil. La dezacord se alege varianta cea mai mică și mai ușor de anulat; fără
 dovezi, rămâne ce există.
 
 ## Cereri de modificare
 
 Fiecare cerere pleacă de la `main` actual, are un singur scop, explică ce nu a fost verificat și
-trece verificările din [CONTRIBUTING.md](CONTRIBUTING.md). Integrarea se face cu „squash”, doar cu
+trece verificările din [CONTRIBUTING.md](../.github/CONTRIBUTING.md). Integrarea se face cu „squash”, doar cu
 verificările automate verzi. Verificările verzi sunt necesare, dar nu dovedesc că datele sau
 interfața sunt corecte: se verifică și ce se vede pe site.
 

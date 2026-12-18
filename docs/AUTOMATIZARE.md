@@ -54,6 +54,16 @@ Agentul citește și editează fișiere și rulează `git` local, `uv run pytest
 are acces web, `gh` sau `git push`. Construirea site-ului rămâne în CI-ul GitHub, fiindcă serverul
 găzduiește și site-ul.
 
+## Prerevizia datelor
+
+Fiecare instantaneu nou trece prin regulile automate din `tools/revizie/revizie-date.mjs`, fără
+modele, rulate și în CI: valori imposibile (procente peste 100, sume negative, suma UE peste planul
+total), salturi neobișnuite, valori dispărute, serii rămase în urmă, schimbări față de `main`.
+
+Agentul local `revizor-date` (`.claude/agents/revizor-date.md`) verifică ce regulile nu pot
+(unități, măsuri amestecate, `null` devenit 0, texte care afirmă mai mult decât datele) și scrie
+un raport în `docs/revizii/`. Raportul e un ajutor, nu un verdict: nu compară cu sursa oficială.
+
 ## Ce nu folosim pentru date
 
 - Un agent AI pentru descărcarea și transformarea datelor: fiecare cifră ar depinde de un model

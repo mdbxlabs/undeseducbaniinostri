@@ -23,5 +23,5 @@ testele din browser.
 
 ## Cum se face o versiune
 
-1. Se actualizează `CHANGELOG.md` și `version` din `package.json`, într-un PR unit cu CI verde.
+1. Se actualizează [CHANGELOG.md](CHANGELOG.md) și `version` din `package.json`, într-un PR unit cu CI verde.
 2. Se creează eticheta și release-ul pe GitHub, marcat „pre-release” pentru beta și rc.
