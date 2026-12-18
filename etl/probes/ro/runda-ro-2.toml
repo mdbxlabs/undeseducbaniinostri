@@ -7,3 +7,16 @@ url = "https://legislatie.just.ro/apiws/FreeWebService.svc"
 method = "POST"
 headers = { "content-type" = "text/xml; charset=utf-8", "soapaction" = "http://tempuri.org/IFreeWebService/GetToken" }
 content = """<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/"><s:Body><GetToken xmlns="http://tempuri.org/" /></s:Body></s:Envelope>"""
+
+# Adresa din documentație este http://legislatie.just.ro/apiws; varianta https a dat 500 (eroare internă IIS).
+
+[[probe]]
+id = "just-ws-wsdl-http"
+url = "http://legislatie.just.ro/apiws/FreeWebService.svc?wsdl"
+
+[[probe]]
+id = "just-ws-gettoken-http"
+url = "http://legislatie.just.ro/apiws/FreeWebService.svc"
+method = "POST"
+headers = { "content-type" = "text/xml; charset=utf-8", "soapaction" = "http://tempuri.org/IFreeWebService/GetToken" }
+content = """<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/"><s:Body><GetToken xmlns="http://tempuri.org/" /></s:Body></s:Envelope>"""
