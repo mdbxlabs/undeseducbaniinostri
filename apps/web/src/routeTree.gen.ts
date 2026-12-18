@@ -48,6 +48,7 @@ import { Route as StiriRouteImport } from './routes/stiri'
 import { Route as SurseRouteImport } from './routes/surse'
 import { Route as SustineRouteImport } from './routes/sustine'
 import { Route as TermeniRouteImport } from './routes/termeni'
+import { Route as VoturiRouteImport } from './routes/voturi'
 import { Route as ApiAsistentRouteImport } from './routes/api/asistent'
 import { Route as ApiHealthRouteImport } from './routes/api/health'
 import { Route as ApiMcpRouteImport } from './routes/api/mcp'
@@ -255,6 +256,11 @@ const TermeniRoute = TermeniRouteImport.update({
   path: '/termeni',
   getParentRoute: () => rootRouteImport,
 } as any)
+const VoturiRoute = VoturiRouteImport.update({
+  id: '/voturi',
+  path: '/voturi',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiAsistentRoute = ApiAsistentRouteImport.update({
   id: '/api/asistent',
   path: '/api/asistent',
@@ -351,6 +357,7 @@ export interface FileRoutesByFullPath {
   '/surse': typeof SurseRoute
   '/sustine': typeof SustineRoute
   '/termeni': typeof TermeniRoute
+  '/voturi': typeof VoturiRoute
   '/api/asistent': typeof ApiAsistentRoute
   '/api/health': typeof ApiHealthRoute
   '/api/mcp': typeof ApiMcpRoute
@@ -403,6 +410,7 @@ export interface FileRoutesByTo {
   '/surse': typeof SurseRoute
   '/sustine': typeof SustineRoute
   '/termeni': typeof TermeniRoute
+  '/voturi': typeof VoturiRoute
   '/api/asistent': typeof ApiAsistentRoute
   '/api/health': typeof ApiHealthRoute
   '/api/mcp': typeof ApiMcpRoute
@@ -456,6 +464,7 @@ export interface FileRoutesById {
   '/surse': typeof SurseRoute
   '/sustine': typeof SustineRoute
   '/termeni': typeof TermeniRoute
+  '/voturi': typeof VoturiRoute
   '/api/asistent': typeof ApiAsistentRoute
   '/api/health': typeof ApiHealthRoute
   '/api/mcp': typeof ApiMcpRoute
@@ -510,6 +519,7 @@ export interface FileRouteTypes {
     | '/surse'
     | '/sustine'
     | '/termeni'
+    | '/voturi'
     | '/api/asistent'
     | '/api/health'
     | '/api/mcp'
@@ -562,6 +572,7 @@ export interface FileRouteTypes {
     | '/surse'
     | '/sustine'
     | '/termeni'
+    | '/voturi'
     | '/api/asistent'
     | '/api/health'
     | '/api/mcp'
@@ -614,6 +625,7 @@ export interface FileRouteTypes {
     | '/surse'
     | '/sustine'
     | '/termeni'
+    | '/voturi'
     | '/api/asistent'
     | '/api/health'
     | '/api/mcp'
@@ -667,6 +679,7 @@ export interface RootRouteChildren {
   SurseRoute: typeof SurseRoute
   SustineRoute: typeof SustineRoute
   TermeniRoute: typeof TermeniRoute
+  VoturiRoute: typeof VoturiRoute
   ApiAsistentRoute: typeof ApiAsistentRoute
   ApiHealthRoute: typeof ApiHealthRoute
   ApiMcpRoute: typeof ApiMcpRoute
@@ -955,6 +968,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TermeniRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/voturi': {
+      id: '/voturi'
+      path: '/voturi'
+      fullPath: '/voturi'
+      preLoaderRoute: typeof VoturiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/asistent': {
       id: '/api/asistent'
       path: '/api/asistent'
@@ -1075,6 +1095,7 @@ const rootRouteChildren: RootRouteChildren = {
   SurseRoute: SurseRoute,
   SustineRoute: SustineRoute,
   TermeniRoute: TermeniRoute,
+  VoturiRoute: VoturiRoute,
   ApiAsistentRoute: ApiAsistentRoute,
   ApiHealthRoute: ApiHealthRoute,
   ApiMcpRoute: ApiMcpRoute,
