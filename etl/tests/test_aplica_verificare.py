@@ -25,3 +25,23 @@ def test_reaplica_si_uneste_sumarul(tmp_path, monkeypatch):
     assert '"status": "activ"' in text.split('"id": "y"')[0]
     unit = json.loads((out / "sumar.json").read_text("utf-8"))
     assert {x["sursa"] for x in unit} == {"x", "y"}
+
+
+def test_verifica_fara_surse_scrie_sumar_gol(tmp_path):
+    """`--sursa` și `--fara` pe aceeași sursă: nimic de verificat, dar sumarul vechi nu rămâne."""
+    out = tmp_path / "rapoarte"
+    cod = cli.main(
+        [
+            "--data-dir",
+            str(tmp_path / "ledger"),
+            "verifica",
+            "--sursa",
+            "anap-sicap",
+            "--fara",
+            "anap-sicap",
+            "--out",
+            str(out),
+        ]
+    )
+    assert cod == 0
+    assert (out / "sumar.json").read_text("utf-8").strip() == "[]"
