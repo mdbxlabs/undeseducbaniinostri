@@ -159,7 +159,7 @@ este o vină.
 - **Română:** previzualizare
 - **Definiție:** cifre dintr-o sursă neverificată, afișate doar în versiunea de test (`VITE_PREVIEW=1`), cu banda „Previzualizare”; în versiunea publică nu apar.
 - **Nu spune:** „date oficiale” sau „cifre finale”; nu spune „publicat” pentru o previzualizare.
-- **Sursă:** `docs/RELEASE.md`; `docs/HOSTING.md`; `ro.json` `budget_preview_banner`.
+- **Sursă:** `docs/RELEASE.md`; `docs/HOSTING.md` (opțiuni de build); `ro.json` `budget_preview_banner`.
 
 ## Semnale și achiziții
 

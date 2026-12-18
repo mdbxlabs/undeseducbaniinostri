@@ -3,7 +3,7 @@
 ## 1.0.0-pre (17.12.2026): pre-lansare, cod public
 
 Depozit nou, `undeseducbaniinostri`, cu numele corect, și domeniul `undeseducbaniinostri.ro`.
-Cifrele rămân „Previzualizare” până la verificarea surselor de către un om.
+Cifrele rămân „Previzualizare” până la verificarea surselor.
 
 ### Pagini și date noi
 
@@ -53,6 +53,18 @@ Cifrele rămân „Previzualizare” până la verificarea surselor de către un
 - Agenți de verificare pe serverul din România (`docs/AUTOMATIZARE.md`): rezolvă problemele de date deschise de
   sistem prin PR-uri, cu rețete în `.claude/skills/` și o poartă care interzice `verifiedAt`,
   `/aproba`, workflow-uri și infrastructură. COFOG se actualizează lunar, nu săptămânal.
+
+### 18.12.2026
+
+- Voturile electronice ale Camerei Deputaților: pagina `/voturi`, cu totalurile pe grupuri și pe
+  deputați și ultimele voturi, cu legătura oficială. Instantaneul are 2.228 de voturi
+  (22.12.2024–16.12.2026), inclusiv ședințele comune; verificările de prezență nu sunt voturi.
+- Performanță: cache de răspunsuri în memorie, comprimat brotli sau gzip, cu încălzire la pornire;
+  paginile Drumuri, Mobilitate, Societate și temele trimit doar datele afișate.
+- Toate cele 17 surse active sunt verificate automat, cu cifre identice cu fișierele oficiale.
+- Postgres și Drizzle, nefolosite în producție, au fost eliminate; site-ul citește instantanee JSON.
+- Documentația a fost revizuită: planurile și propunerile depășite au fost scoase, serverul din
+  România și opțiunile de build sunt descrise în `docs/HOSTING.md`.
 
 ## 0.9.0-beta.1 (11.12.2026): prima versiune pre-stabilă
 

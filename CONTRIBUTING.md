@@ -10,7 +10,7 @@ Site-ul e **doar în română**: textele, mesajele de commit și discuțiile sun
 - **Propui o sursă nouă.** Folosește formularul „Sursă nouă de date”: instituția, adresa oficială,
   licența, formatul, frecvența, identificatorii și **ce nu măsoară**. Apoi se adaugă în
   `packages/registry/sources.json` cu `status: "planificat"`.
-- **Verifici o sursă.** E cea mai valoroasă contribuție: vezi [docs/VERIFICARE.md](docs/VERIFICARE.md).
+- **Verifici o sursă din zona gri.** Compari cifrele cu documentul oficial după [docs/VERIFICARE.md](docs/VERIFICARE.md) și scrii rezultatul în problema deschisă.
 - **Corectezi cod sau text.** Începe cu o problemă deschisă sau cu una marcată `bun-prim-contribuție`.
 
 ## Cod
@@ -24,13 +24,14 @@ pnpm verify                    # lint (Biome) + tipuri + teste + build, ca în C
 cd etl && uv sync && uv run pytest && uv run ruff check . && uv run ruff format --check .
 ```
 
-- Text nou în interfață? Doar prin Paraglide (`m.cheie()`), cheia în `apps/web/messages/ro.json`.
+- Text nou în interfață? Doar prin Paraglide (`m.cheie()`), cheia în `apps/web/messages/ro.json`. Cuvintele: [docs/VOCABULAR.md](docs/VOCABULAR.md).
+- Pagină nouă? Pașii sunt în [docs/ARHITECTURA.md](docs/ARHITECTURA.md#navigarea).
 - Stil: Biome (2 spații, ghilimele simple, fără `;`), TypeScript strict.
 - Identitate vizuală: hârtie de registru, cerneală `ink`; tricolorul doar în marcă; datele într-o singură nuanță `stamp`; fără carduri cu umbre și fără etichete cu litere mari.
 
 ## Reguli pentru date
 
-- Bani: `numeric` în SQL, `Decimal` în Python, șir în TypeScript. Niciodată float.
+- Bani: `Decimal` în Python, `DECIMAL` în SQL și Parquet, șir în JSON și TypeScript. Niciodată float.
 - `NULL` nu e `0`. Măsuri diferite (coloana `measure`) nu se adună.
 - Orice fapt are `fetch_id`. O sursă căzută produce o chitanță `eroare`, nu zero.
 - Fixture-urile sunt sintetice, construite în teste și marcate ca atare. Nu inventăm date.
