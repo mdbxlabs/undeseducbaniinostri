@@ -1,8 +1,5 @@
-voturi-nominal-37564	200	68801	text/html; charset=UTF-8	
-voturi-xml-zi	200	5946	text/xml; charset=UTF-8	
-voturi-zi-dat	500	452710	text/html	
-voturi-zi-veche	500	452710	text/html	
-voturi-nominal-30000	200	92222	text/html; charset=UTF-8	
-voturi-nominal-33000	200	119019	text/html; charset=UTF-8	
-voturi-nominal-35000	200	34068	text/html; charset=UTF-8	
-voturi-nominal-36000	200	105461	text/html; charset=UTF-8	
+dg-achizitii-directe-cautare	200	1344476	application/json;charset=utf-8	
+dg-achizitii-publice-2026	200	54841	application/json;charset=utf-8	
+dg-onrc-cautare	200	164773	application/json;charset=utf-8	
+dg-firme-cautare	200	224305	application/json;charset=utf-8	
+dg-organizatii	200	6751	application/json;charset=utf-8	

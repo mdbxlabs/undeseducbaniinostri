@@ -1,0 +1,25 @@
+{
+  "id": "dg-achizitii-directe-cautare",
+  "url": "https://data.gov.ro/api/3/action/package_search?q=achizitii+directe&rows=20",
+  "method": "GET",
+  "status": 200,
+  "final_url": "https://data.gov.ro/api/3/action/package_search?q=achizitii+directe&rows=20",
+  "headers": {
+    "server": "nginx",
+    "date": "Fri, 18 Dec 2026 16:53:23 GMT",
+    "content-type": "application/json;charset=utf-8",
+    "content-length": "1344476",
+    "connection": "keep-alive",
+    "pragma": "no-cache",
+    "cache-control": "no-cache",
+    "strict-transport-security": "max-age=31536000; includeSubdomains;, max-age=0",
+    "x-content-type-options": "nosniff",
+    "x-xss-protection": "1; mode=block",
+    "access-control-allow-origin": "*",
+    "access-control-allow-methods": "GET, POST, OPTIONS",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type",
+    "set-cookie": "cookiesession1=678B2877356AE8CBE5CB56E245653CBD;Expires=Sat, 18 Dec 2027 16:53:23 GMT;Path=/;HttpOnly"
+  },
+  "bytes": 1344476,
+  "sha256": "0504b5767eed196ee05359131049301675d6d0e3982456b8217ded625df8ee7a"
+}
