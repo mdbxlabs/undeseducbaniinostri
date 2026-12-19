@@ -1343,6 +1343,7 @@ def _cmd_autostrazi(args: argparse.Namespace) -> int:
     out = Path(args.output)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(a.summary(result))
     t = result["totals"]
     print(
         f"{len(result['roads'])} drumuri, {result['ways']} căi; autostrăzi în exploatare "

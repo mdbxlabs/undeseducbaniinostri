@@ -35,6 +35,9 @@ jobs:
           set -o pipefail
           mkdir -p data
           uv run udbn-etl autostrazi --output data/out/autostrazi.json 2>&1 | tee data/run.log | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: TEMPORAR – copia instantaneului în jurnal (doar pe ramura de lucru)
+        if: github.ref != 'refs/heads/main'
+        run: gzip -9c data/out/autostrazi.json | base64 -w0 | sed 's/^/INSTANTANEU:/'
       - name: Arhivează fișierele originale (dacă stocarea e configurată)
         if: always()
         continue-on-error: true

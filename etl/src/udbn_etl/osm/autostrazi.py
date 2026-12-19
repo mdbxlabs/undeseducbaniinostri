@@ -279,3 +279,19 @@ def geometry_of(lines: list[dict[str, Any]]) -> dict[str, Any]:
             for ln in lines
         ],
     }
+
+
+def summary(result: dict[str, Any]) -> str:
+    """Tabelul pe drumuri, pentru jurnalul rulării."""
+    rows = [f"{'drum':7} {'tip':12} {'exploatare':>10} {'constructie':>11} {'planificat':>10}"]
+    for r in result["roads"]:
+        k = r["km"]
+        rows.append(
+            f"{r['ref']:7} {r['kind']:12} {k['exploatare']:>10} {k['constructie']:>11} "
+            f"{k['planificat']:>10}"
+        )
+    u = result["unnamedKm"]
+    rows.append(
+        f"{'(fără)':7} {'':12} {u['exploatare']:>10} {u['constructie']:>11} {u['planificat']:>10}"
+    )
+    return "\n".join(rows)
