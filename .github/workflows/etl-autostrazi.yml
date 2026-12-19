@@ -7,9 +7,6 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "23 3 * * 1" # luni, 03:23 UTC
-  push:
-    branches: [feat/autostrazi] # TEMPORAR: prima rulare reală, fără publicare
-    paths: [".github/workflows/etl-autostrazi.yml", "etl/src/udbn_etl/osm/**"]
 
 permissions:
   contents: write
@@ -17,7 +14,7 @@ permissions:
   issues: write
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: ${{ github.workflow }}
   cancel-in-progress: false
 
 jobs:
@@ -35,9 +32,6 @@ jobs:
           set -o pipefail
           mkdir -p data
           uv run udbn-etl autostrazi --output data/out/autostrazi.json 2>&1 | tee data/run.log | tee -a "$GITHUB_STEP_SUMMARY"
-      - name: TEMPORAR – copia instantaneului în jurnal (doar pe ramura de lucru)
-        if: github.ref != 'refs/heads/main'
-        run: gzip -9c data/out/autostrazi.json | base64 -w0 | sed 's/^/INSTANTANEU:/'
       - name: Arhivează fișierele originale (dacă stocarea e configurată)
         if: always()
         continue-on-error: true
@@ -49,16 +43,14 @@ jobs:
           ARHIVA_S3_SECRET: ${{ secrets.ARHIVA_S3_SECRET }}
         run: uv run udbn-etl arhiva --originale
       - name: Publică chitanțele pe ramura date (fișierele sub 50 MB)
-        if: always() && github.ref == 'refs/heads/main'
+        if: always()
         working-directory: .
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: bash .github/scripts/publish-date.sh etl/data "surse/osm-autostrazi" "Autostrăzi OSM ${{ github.run_id }}"
       - name: Copiază instantaneul pentru site
-        if: github.ref == 'refs/heads/main'
         run: cp data/out/autostrazi.json ../apps/web/src/data/autostrazi.json
       - name: Publică instantaneul (clasificare de risc)
-        if: github.ref == 'refs/heads/main'
         uses: ./.github/actions/publica-instantaneu
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -15,7 +15,6 @@ import { isSourceActive } from './preview'
 export const STATUSES = ['exploatare', 'constructie', 'planificat'] as const
 export type Status = (typeof STATUSES)[number]
 export const KINDS = ['autostrada', 'drum_expres'] as const
-export type Kind = (typeof KINDS)[number]
 
 const km = z.string().regex(/^\d+\.\d$/)
 const kmByStatus = z.object({ exploatare: km, constructie: km, planificat: km })

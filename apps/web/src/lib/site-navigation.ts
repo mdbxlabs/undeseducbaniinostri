@@ -35,6 +35,7 @@ export const NAV: readonly NavSection[] = [
       { href: '/executie', label: m.nav_execution, note: m.navn_execution, question: m.q_executie },
       { href: '/datorie', label: m.nav_debt, note: m.navn_debt, question: m.q_datorie },
       { href: '/fonduri', label: m.funds_title, note: m.navn_funds, question: m.q_fonduri },
+      { href: '/autostrazi', label: m.mw_title, note: m.mw_nav_note, question: m.q_autostrazi },
       { href: '/drumuri', label: m.roads_title, note: m.roads_nav_note, question: m.q_drumuri },
       { href: '/localitati', label: m.nav_local, note: m.navn_local, question: m.q_localitati },
     ],
