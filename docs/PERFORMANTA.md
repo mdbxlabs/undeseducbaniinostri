@@ -44,7 +44,8 @@ au istoric, se revizuiesc într-un PR și se verifică automat. Costul crește �
    produce instantaneele. Măsurătoare din 18.12.2026, pe 630.000 de rânduri reale (avizele TED
    2024–2026 și voturile Camerei): Parquet ZSTD 9 ocupă 2,7 MB, Postgres 62,1 MB cu indexuri,
    CSV 21,3 MB; numărarea câștigătorilor distincți pe CPV durează 49 ms față de 733 ms; sumele sunt
-   identice la ban în ambele.
+   identice la ban în ambele. Comanda `udbn-etl parquet` produce deja tabelele din instantanee:
+   28 MB de JSON devin 5,4 MB de Parquet (1,14 milioane de rânduri, 21 de tabele).
 2. **Manifest în depozit pentru fiecare set din bază**: număr de rânduri, sumă de control,
    `fetch_id` și data; verificatorul automat compară manifestul cu sursa oficială.
 3. **Publicare fără rebuild** pentru datele din bază: imaginea nu se mai reface la fiecare

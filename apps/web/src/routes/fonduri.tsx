@@ -1,8 +1,17 @@
 import { useSuspenseQuery } from '@tanstack/react-query'
 import { createFileRoute } from '@tanstack/react-router'
 import { PreviewBanner, Shell, Unverified } from '../components/theme-page'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '../components/ui/table'
 import { formatDecimal, formatPercent } from '../lib/decimal'
 import { euTotal, FUND_ORDER, fundsQuery, rowOf, shareOfTotal } from '../lib/funds'
+import { PREVIEW } from '../lib/preview'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
 
@@ -11,8 +20,6 @@ export const Route = createFileRoute('/fonduri')({
   head: () => ({ meta: [{ title: `${m.funds_title()} | ${m.site_name()}` }] }),
   component: FundsPage,
 })
-
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 
 const fundName: Record<(typeof FUND_ORDER)[number], () => string> = {
   ERDF: m.funds_ERDF,
@@ -48,42 +55,30 @@ function FundsPage() {
             </h2>
             <p className="mt-1 max-w-prose text-sm text-ink-soft">{m.funds_ro_note()}</p>
             <div className="mt-4 overflow-x-auto">
-              <table className="w-full min-w-[46rem] border-collapse text-left tabular-nums">
-                <thead>
-                  <tr className="border-b-2 border-ink">
-                    <th scope="col" className="py-2 pr-4">
-                      {m.funds_col_fund()}
-                    </th>
-                    <th scope="col" className="py-2 pr-4 text-right">
-                      {m.funds_col_eu()}
-                    </th>
-                    <th scope="col" className="py-2 pr-4 text-right">
-                      {m.funds_col_plan()}
-                    </th>
-                    <th scope="col" className="py-2 pr-4 text-right">
-                      {m.funds_col_spent()}
-                    </th>
-                    <th scope="col" className="py-2 text-right">
-                      {m.funds_col_date()}
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
+              <Table className="min-w-[46rem]">
+                <TableHeader>
+                  <TableRow className="border-b-2 border-ink">
+                    <TableHead>{m.funds_col_fund()}</TableHead>
+                    <TableHead align="right">{m.funds_col_eu()}</TableHead>
+                    <TableHead align="right">{m.funds_col_plan()}</TableHead>
+                    <TableHead align="right">{m.funds_col_spent()}</TableHead>
+                    <TableHead align="right">{m.funds_col_date()}</TableHead>
+                  </TableRow>
+                </TableHeader>
+                <TableBody>
                   {ro.map(({ fund, row }) => (
-                    <tr key={fund} className="border-b border-rule">
-                      <th scope="row" className="py-2 pr-4 font-normal">
+                    <TableRow key={fund} className="border-b border-rule">
+                      <TableHead scope="row" className="font-normal">
                         {fundName[fund]()}
-                      </th>
-                      <td className="py-2 pr-4 text-right">{eur(row.eu_amount)}</td>
-                      <td className="py-2 pr-4 text-right">{eur(row.total_amount)}</td>
-                      <td className="py-2 pr-4 text-right">
-                        {eur(row.total_eligible_expenditure)}
-                      </td>
-                      <td className="py-2 text-right">{row.referenceDate ?? m.budget_missing()}</td>
-                    </tr>
+                      </TableHead>
+                      <TableCell align="right">{eur(row.eu_amount)}</TableCell>
+                      <TableCell align="right">{eur(row.total_amount)}</TableCell>
+                      <TableCell align="right">{eur(row.total_eligible_expenditure)}</TableCell>
+                      <TableCell align="right">{row.referenceDate ?? m.budget_missing()}</TableCell>
+                    </TableRow>
                   ))}
-                </tbody>
-              </table>
+                </TableBody>
+              </Table>
             </div>
             <p className="mt-3 max-w-prose text-sm text-ink-soft">{m.funds_ref()}</p>
           </section>

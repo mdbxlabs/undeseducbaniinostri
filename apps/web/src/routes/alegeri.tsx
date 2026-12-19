@@ -3,9 +3,18 @@ import { createFileRoute, Link, useNavigate } from '@tanstack/react-router'
 import type { FeatureCollection, Geometry } from 'geojson'
 import { ChoroplethMap } from '../components/charts/choropleth-map'
 import { SelectField } from '../components/ui/select'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '../components/ui/table'
 import counties from '../data/judete.geo.json'
 import { formatPercent } from '../lib/decimal'
 import { electionsInput, electionsQuery } from '../lib/elections'
+import { PREVIEW } from '../lib/preview'
 import { type UatProps, uatShapesQuery } from '../lib/uat-map'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
@@ -17,8 +26,6 @@ export const Route = createFileRoute('/alegeri')({
   head: () => ({ meta: [{ title: `${m.el_title()} | ${m.site_name()}` }] }),
   component: ElectionsPage,
 })
-
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 
 function ElectionsPage() {
   const search = Route.useSearch()
@@ -160,36 +167,30 @@ function ElectionsPage() {
         <h2 id="judete-vot" className="text-xl font-bold">
           {m.el_counties_title()}
         </h2>
-        <table className="mt-4 w-full max-w-3xl border-collapse text-left tabular-nums">
-          <thead>
-            <tr className="border-b-2 border-ink text-sm">
-              <th scope="col" className="py-2 pr-4">
-                {m.inst_county_label()}
-              </th>
-              <th scope="col" className="py-2 pr-4">
-                {m.el_leader()}
-              </th>
-              <th scope="col" className="py-2 text-right">
-                {data.party}
-              </th>
-            </tr>
-          </thead>
-          <tbody>
+        <Table className="mt-4 max-w-3xl">
+          <TableHeader>
+            <TableRow className="border-b-2 border-ink text-sm">
+              <TableHead>{m.inst_county_label()}</TableHead>
+              <TableHead>{m.el_leader()}</TableHead>
+              <TableHead align="right">{data.party}</TableHead>
+            </TableRow>
+          </TableHeader>
+          <TableBody>
             {Object.keys(data.byCounty)
               .sort((a, b) => a.localeCompare(b, 'ro'))
               .map((c) => (
-                <tr key={c} className="border-b border-rule">
-                  <th scope="row" className="py-2 pr-4 font-normal">
+                <TableRow key={c} className="border-b border-rule">
+                  <TableHead scope="row" className="font-normal">
                     <Link to="/alegeri" search={(x) => ({ ...x, judet: c })}>
                       {c}
                     </Link>
-                  </th>
-                  <td className="py-2 pr-4">{data.leaders[c] ?? '–'}</td>
-                  <td className="py-2 text-right">{pct(data.byCounty[c] ?? null)}</td>
-                </tr>
+                  </TableHead>
+                  <TableCell>{data.leaders[c] ?? '–'}</TableCell>
+                  <TableCell align="right">{pct(data.byCounty[c] ?? null)}</TableCell>
+                </TableRow>
               ))}
-          </tbody>
-        </table>
+          </TableBody>
+        </Table>
       </section>
 
       <aside className="mt-16 grid gap-8 border-t-2 border-ink pt-6 md:grid-cols-2">

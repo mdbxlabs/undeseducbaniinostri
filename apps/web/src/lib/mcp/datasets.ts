@@ -1,4 +1,5 @@
 import { sources } from '@udbn/registry'
+import { isSourceActive } from '../preview'
 
 /** Un set de date expus prin MCP: rânduri plate, coloane descrise, sursă verificabilă. */
 export type Dataset = {
@@ -15,8 +16,7 @@ type Vote = { date: string; chamber: string; for: number; against: number; absta
 export const PREVIEW = process.env.NODE_ENV !== 'production' || process.env.MCP_PREVIEW === '1'
 
 export function isVerified(sourceId: string): boolean {
-  const s = sources.find((x) => x.id === sourceId)
-  return s?.status === 'activ' && s.verifiedAt !== null
+  return isSourceActive(sourceId)
 }
 
 export const DATASETS: Dataset[] = [

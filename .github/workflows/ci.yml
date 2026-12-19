@@ -26,6 +26,8 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
+      - name: Cod și dependențe nefolosite (knip)
+        run: pnpm unused
       - run: pnpm typecheck
       - run: pnpm test
       - run: pnpm build

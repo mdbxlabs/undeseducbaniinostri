@@ -1,7 +1,9 @@
 import { eq, like, useLiveQuery } from '@tanstack/react-db'
+import { Link } from '@tanstack/react-router'
 import { useMemo, useState } from 'react'
 import { createDeputiesCollection, type DeputyRow, normalize } from '../lib/db/deputies'
 import { m } from '../paraglide/messages.js'
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from './ui/table'
 
 /** Căutare live (nume sau județ, fără diacritice) și filtru pe grup, peste toți deputații. */
 export function DeputiesExplorer({
@@ -63,32 +65,28 @@ export function DeputiesExplorer({
         {m.cdep_search_count({ count: nf.format(shown.length), total: nf.format(rows.length) })}
       </p>
       <div className="mt-2 overflow-x-auto">
-        <table className="w-full min-w-[34rem] border-collapse text-left">
-          <thead>
-            <tr className="border-b-2 border-ink">
-              <th scope="col" className="py-2 pr-4">
-                {m.cdep_col_name()}
-              </th>
-              <th scope="col" className="py-2 pr-4">
-                {m.cdep_col_group()}
-              </th>
-              <th scope="col" className="py-2">
-                {m.cdep_col_circ()}
-              </th>
-            </tr>
-          </thead>
-          <tbody>
+        <Table className="min-w-[34rem]">
+          <TableHeader>
+            <TableRow className="border-b-2 border-ink">
+              <TableHead>{m.cdep_col_name()}</TableHead>
+              <TableHead>{m.cdep_col_group()}</TableHead>
+              <TableHead>{m.cdep_col_circ()}</TableHead>
+            </TableRow>
+          </TableHeader>
+          <TableBody>
             {shown.slice(0, 60).map((d) => (
-              <tr key={d.id} className="border-b border-rule">
-                <th scope="row" className="py-1 pr-4 font-normal">
-                  {d.name}
-                </th>
-                <td className="py-1 pr-4">{groupName[d.groupId] ?? d.groupId}</td>
-                <td className="py-1">{d.circumscription ?? m.cdep_minorities()}</td>
-              </tr>
+              <TableRow key={d.id} className="border-b border-rule">
+                <TableHead scope="row" className="py-1 font-normal">
+                  <Link to="/deputati/$id" params={{ id: d.id }}>
+                    {d.name}
+                  </Link>
+                </TableHead>
+                <TableCell className="py-1">{groupName[d.groupId] ?? d.groupId}</TableCell>
+                <TableCell className="py-1">{d.circumscription ?? m.cdep_minorities()}</TableCell>
+              </TableRow>
             ))}
-          </tbody>
-        </table>
+          </TableBody>
+        </Table>
       </div>
       {shown.length > 60 ? (
         <p className="mt-2 text-sm text-ink-soft">

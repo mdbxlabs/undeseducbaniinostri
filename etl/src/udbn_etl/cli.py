@@ -1255,6 +1255,45 @@ def _cmd_aplica_verificare(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_parquet(args: argparse.Namespace) -> int:
+    from .parquet import ParquetError, build
+
+    try:
+        manifest = build(Path(args.date), Path(args.out), args.set or None)
+    except ParquetError as e:
+        print(f"conversia a fost oprită: {e}", file=sys.stderr)
+        return 1
+    tables = [t for d in manifest["datasets"] for t in d["tables"]]
+    rows = sum(t["rows"] for t in tables)
+    size = sum(t["bytes"] for t in tables)
+    print(f"{len(tables)} tabele, {rows} rânduri, {size / 1_000_000:.1f} MB în {args.out}")
+    return 0
+
+
+def _cmd_arhiva(args: argparse.Namespace) -> int:
+    from .arhiva import ArchiveError, S3Store, archive_originals, archive_parquet, config_from_env
+
+    cfg = config_from_env()
+    if cfg is None:
+        print("Arhiva nu e configurată (ARHIVA_S3_*); nu s-a încărcat nimic.")
+        return 0
+    store = S3Store(cfg)
+    try:
+        if args.originale:
+            rep = archive_originals(Path(args.data_dir) / "raw", store)
+            print(
+                f"originale: {rep.uploaded} încărcate ({rep.bytes} octeți), {rep.present} existau"
+            )
+        if args.parquet:
+            stamp = args.eticheta or datetime.now(UTC).strftime("%Y-%m-%dT%H%M%SZ")
+            rep = archive_parquet(Path(args.parquet), store, stamp)
+            print(f"parquet/{stamp}: {rep.uploaded} încărcate, {rep.present} existau")
+    except ArchiveError as e:
+        print(f"arhivarea a fost oprită: {e}", file=sys.stderr)
+        return 1
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="udbn-etl")
     parser.add_argument("--data-dir", default=str(DEFAULT_DATA_DIR))
@@ -1388,6 +1427,20 @@ def main(argv: list[str] | None = None) -> int:
     av.add_argument("--sumar", required=True, help="sumar.json al rulării")
     av.add_argument("--out", required=True, help="dosarul rapoartelor din depozit")
     av.set_defaults(func=_cmd_aplica_verificare)
+
+    pq = sub.add_parser("parquet", help="instantaneele site-ului ca tabele Parquet, cu manifest")
+    pq.add_argument(
+        "--date", default=str(Path(__file__).resolve().parents[3] / "apps/web/src/data")
+    )
+    pq.add_argument("--out", required=True, help="dosarul tabelelor Parquet")
+    pq.add_argument("--set", action="append", help="doar acest instantaneu (de ex. cofog.json)")
+    pq.set_defaults(func=_cmd_parquet)
+
+    ar = sub.add_parser("arhiva", help="copia originalelor și a tabelelor Parquet în stocarea S3")
+    ar.add_argument("--originale", action="store_true", help="fișierele din <data-dir>/raw")
+    ar.add_argument("--parquet", help="dosarul produs de `udbn-etl parquet`")
+    ar.add_argument("--eticheta", help="subdosarul versiunii Parquet (implicit: ora UTC)")
+    ar.set_defaults(func=_cmd_arhiva)
 
     args = parser.parse_args(argv)
     return int(args.func(args))

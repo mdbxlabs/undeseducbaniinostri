@@ -1,8 +1,8 @@
 import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
-import { sources } from '@udbn/registry'
 import { z } from 'zod'
 import { compareDecimal, toBani } from './money'
+import { isSourceActive } from './preview'
 import { fold } from './text'
 
 /**
@@ -90,11 +90,6 @@ function load(): Promise<Loaded> {
     }
   })
   return cache
-}
-
-function isVerified() {
-  const s = sources.find((x) => x.id === 'ted-ro')
-  return s?.status === 'activ' && s.verifiedAt !== null
 }
 
 function fromBani(b: bigint): string {
@@ -202,7 +197,7 @@ export const getProcurement = createServerFn({ method: 'GET' })
       view,
       summary,
       page,
-      verified: isVerified(),
+      verified: isSourceActive('ted-ro'),
       months: Object.keys(l.snap.months).filter((k) => k.startsWith(year)).length,
       missingMonths: l.snap.missingMonths.filter((k) => k.startsWith(year)),
       fetchedAt: l.snap.fetchedAt,
@@ -376,10 +371,39 @@ export const getWinner = createServerFn({ method: 'GET' })
         .sort((a, b) => b[1].localeCompare(a[1]))
         .slice(0, 20)
         .map((n) => noticeOut(l, n)),
-      verified: isVerified(),
+      verified: isSourceActive('ted-ro'),
       fetchedAt: l.snap.fetchedAt,
     }
   })
+
+/**
+ * Câștigătorii TED cu CUI care se potrivesc textului (nume sau cod fiscal), pentru căutarea
+ * din antet. Cei fără CUI nu au fișă, deci nu apar. Sursa neverificată nu se caută în producție.
+ */
+export async function findWinners(q: string, limit: number, preview = false) {
+  if (!isSourceActive('ted-ro') && !preview) return []
+  const l = await load()
+  const tokens = fold(q).split(' ').filter(Boolean)
+  if (tokens.length === 0) return []
+  const exact = q.trim()
+  const hits: { cui: string; name: string; won: number }[] = []
+  const won = new Map<number, number>()
+  for (let i = 0; i < l.winnerText.length; i++) {
+    const w = l.snap.winners[i] as RawParty
+    if (!w[0] || !tokens.every((t) => (l.winnerText[i] as string).includes(t))) continue
+    won.set(i, 0)
+  }
+  if (won.size === 0) return []
+  for (const n of l.snap.notices)
+    for (const i of n[5]) if (won.has(i)) won.set(i, (won.get(i) ?? 0) + 1)
+  for (const [i, count] of won) {
+    const [cui, name] = l.snap.winners[i] as RawParty
+    hits.push({ cui: cui as string, name: name ?? cui ?? '', won: count })
+  }
+  return hits
+    .sort((a, b) => Number(b.cui === exact) - Number(a.cui === exact) || b.won - a.won)
+    .slice(0, limit)
+}
 
 export const winnerQuery = (cui: string) =>
   queryOptions({ queryKey: ['winner', cui], queryFn: () => getWinner({ data: { cui } }) })

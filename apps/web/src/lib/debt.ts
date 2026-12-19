@@ -1,7 +1,7 @@
 import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
-import { sources } from '@udbn/registry'
 import { z } from 'zod'
+import { isSourceActive } from './preview'
 
 const cell = z.tuple([
   z
@@ -25,8 +25,7 @@ export type DebtData = z.infer<typeof snapshotSchema> & { verified: boolean }
 
 export async function loadDebt(): Promise<DebtData> {
   const snap = snapshotSchema.parse((await import('../data/datorie.json')).default)
-  const s = sources.find((x) => x.id === 'eurostat-datorie')
-  return { ...snap, verified: s?.status === 'activ' && s.verifiedAt !== null }
+  return { ...snap, verified: isSourceActive('eurostat-datorie') }
 }
 
 export const getDebt = createServerFn({ method: 'GET' }).handler(() => loadDebt())

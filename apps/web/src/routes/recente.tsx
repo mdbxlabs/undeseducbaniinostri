@@ -4,8 +4,17 @@ import { TrendLine } from '../components/charts/trend-line'
 import { CountryPicker, shownCountries, useCompareCountries } from '../components/country-picker'
 import { PreviewBanner, Shell, Unverified } from '../components/theme-page'
 import { Collapsible } from '../components/ui/collapsible'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '../components/ui/table'
 import { availableMembers, compareSeries } from '../lib/countries'
 import { formatPercent } from '../lib/decimal'
+import { PREVIEW } from '../lib/preview'
 import {
   monthsBetween,
   periodLabel,
@@ -21,8 +30,6 @@ export const Route = createFileRoute('/recente')({
   head: () => ({ meta: [{ title: `${m.rec_title()} | ${m.site_name()}` }] }),
   component: RecentPage,
 })
-
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 
 const title: Record<string, () => string> = {
   inflatie_lunara: m.rec_inflatie_lunara_title,
@@ -137,43 +144,37 @@ function Section({ s, compare }: { s: RecentSeries; compare: ReturnType<typeof c
       />
       <Collapsible title={m.soc_table_toggle()} className="mt-4">
         <div className="mt-4 overflow-x-auto">
-          <table className="w-full min-w-[34rem] border-collapse text-left text-sm tabular-nums">
-            <thead>
-              <tr className="border-b-2 border-ink">
-                <th scope="col" className="py-2 pr-4">
-                  {m.rec_col_period()}
-                </th>
-                <th scope="col" className="py-2 pr-4 text-right">
-                  {m.budget_legend_ro()}
-                </th>
+          <Table className="min-w-[34rem] text-sm">
+            <TableHeader>
+              <TableRow className="border-b-2 border-ink">
+                <TableHead>{m.rec_col_period()}</TableHead>
+                <TableHead align="right">{m.budget_legend_ro()}</TableHead>
                 {compare.map((c) => (
-                  <th key={c.geo} scope="col" className="py-2 pr-4 text-right">
+                  <TableHead key={c.geo} align="right">
                     {c.label()}
-                  </th>
+                  </TableHead>
                 ))}
-              </tr>
-            </thead>
-            <tbody>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
               {[...s.periods].reverse().map((p) => (
-                <tr key={p} className="border-b border-rule">
-                  <th scope="row" className="py-2 pr-4">
-                    {periodLabel(p)}
-                  </th>
-                  <td className="py-2 pr-4 text-right">
+                <TableRow key={p} className="border-b border-rule">
+                  <TableHead scope="row">{periodLabel(p)}</TableHead>
+                  <TableCell align="right">
                     {recentValue(s, 'RO', p) ? pct(recentValue(s, 'RO', p) as string) : '–'}
-                  </td>
+                  </TableCell>
                   {compare.map((c) => {
                     const v = recentValue(s, c.geo, p)
                     return (
-                      <td key={c.geo} className="py-2 pr-4 text-right">
+                      <TableCell key={c.geo} align="right">
                         {v ? pct(v) : '–'}
-                      </td>
+                      </TableCell>
                     )
                   })}
-                </tr>
+                </TableRow>
               ))}
-            </tbody>
-          </table>
+            </TableBody>
+          </Table>
         </div>
       </Collapsible>
     </section>

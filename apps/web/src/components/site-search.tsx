@@ -6,7 +6,12 @@ import { searchSite } from '../lib/search'
 import { NAV } from '../lib/site-navigation'
 import { m } from '../paraglide/messages.js'
 
-type Hit = { kind: 'loc' | 'inst' | 'page'; id: string; label: string; sub: string }
+type Hit = {
+  kind: 'loc' | 'inst' | 'firm' | 'dep' | 'bill' | 'page'
+  id: string
+  label: string
+  sub: string
+}
 
 const plain = (s: string) =>
   s
@@ -25,7 +30,7 @@ function findPages(q: string): Hit[] {
 }
 type Group = { value: string; items: Hit[] }
 
-/** Căutare unică în antet: localități (după nume) și instituții (nume sau cod fiscal). */
+/** Căutare unică în antet: localități, instituții, firme, deputați, inițiative și pagini. */
 export function SiteSearch() {
   const navigate = useNavigate()
   const id = useId()
@@ -65,6 +70,33 @@ export function SiteSearch() {
               sub: `${e.county} · ${e.cui}`,
             })),
           },
+          {
+            value: m.search_firms(),
+            items: (data?.firms ?? []).map((f) => ({
+              kind: 'firm' as const,
+              id: f.cui,
+              label: f.name,
+              sub: `${f.cui} · ${m.search_firm_won({ count: f.won })}`,
+            })),
+          },
+          {
+            value: m.search_deputies(),
+            items: (data?.deputies ?? []).map((d) => ({
+              kind: 'dep' as const,
+              id: d.id,
+              label: d.name,
+              sub: d.circumscription ? `${d.group} · ${d.circumscription}` : d.group,
+            })),
+          },
+          {
+            value: m.search_bills(),
+            items: (data?.bills ?? []).map((b) => ({
+              kind: 'bill' as const,
+              id: b.id,
+              label: b.title.length > 110 ? `${b.title.slice(0, 107)}…` : b.title,
+              sub: b.registered ? `${b.id} · ${b.registered}` : b.id,
+            })),
+          },
         ].filter((g) => g.items.length > 0)
       : []
 
@@ -80,6 +112,9 @@ export function SiteSearch() {
         setText('')
         if (h.kind === 'page') navigate({ to: h.id as never })
         else if (h.kind === 'loc') navigate({ to: '/localitati/$id', params: { id: h.id } })
+        else if (h.kind === 'firm') navigate({ to: '/firme/$cui', params: { cui: h.id } })
+        else if (h.kind === 'dep') navigate({ to: '/deputati/$id', params: { id: h.id } })
+        else if (h.kind === 'bill') navigate({ to: '/legislativ', search: { q: h.id } })
         else navigate({ to: '/institutii/$cui', params: { cui: h.id } })
       }}
     >

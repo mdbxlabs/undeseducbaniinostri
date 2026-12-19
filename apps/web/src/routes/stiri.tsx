@@ -6,6 +6,7 @@ import { Button } from '../components/ui/button'
 import { TextField } from '../components/ui/input'
 import { SelectField } from '../components/ui/select'
 import { filterNews, newsQuery, TOPIC_PAGE, TOPICS, type Topic } from '../lib/news'
+import { PREVIEW } from '../lib/preview'
 import { m } from '../paraglide/messages.js'
 
 export const Route = createFileRoute('/stiri')({
@@ -14,7 +15,6 @@ export const Route = createFileRoute('/stiri')({
   component: NewsPage,
 })
 
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 const PAGE = 40
 
 const topicLabel: Record<Topic, () => string> = {

@@ -6,11 +6,20 @@ import { ChoroplethMap } from '../../components/charts/choropleth-map'
 import { Button } from '../../components/ui/button'
 import { TextField } from '../../components/ui/input'
 import { SelectField } from '../../components/ui/select'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '../../components/ui/table'
 import counties from '../../data/judete.geo.json'
 import regions from '../../data/regiuni.geo.json'
 import { formatDecimal, formatPercent } from '../../lib/decimal'
 import { INDICATORS, LIST_PAGE, listInput, localitiesQuery } from '../../lib/local-budgets'
 import { indicatorLabel, kindLabel } from '../../lib/locality-labels'
+import { PREVIEW } from '../../lib/preview'
 import { allUatShapesQuery, type UatProps, uatShapesQuery } from '../../lib/uat-map'
 import { m } from '../../paraglide/messages.js'
 import { getLocale } from '../../paraglide/runtime.js'
@@ -32,7 +41,6 @@ export const Route = createFileRoute('/localitati/')({
   component: LocalitiesPage,
 })
 
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 const KINDS = ['municipiu', 'oras', 'comuna', 'sector'] as const
 const LEVELS = ['regiuni', 'judete', 'localitati'] as const
 type Level = (typeof LEVELS)[number]
@@ -283,21 +291,16 @@ function LocalitiesPage() {
       <p className="mt-3 text-sm text-ink-soft" aria-live="polite">
         {m.loc_results({ count: nf.format(data.total) })}
       </p>
-      <table className={`mt-3 w-full border-collapse text-left ${isFetching ? 'opacity-60' : ''}`}>
-        <thead>
-          <tr className="border-b-2 border-ink text-sm">
-            <th scope="col" className="py-2 pr-4">
-              {m.loc_col_name()}
-            </th>
-            <th scope="col" className="py-2 pr-4 max-sm:hidden">
-              {m.loc_col_county()}
-            </th>
-            <th scope="col" className="py-2 pr-4 text-right max-sm:hidden">
+      <Table className={`mt-3 w-full border-collapse text-left ${isFetching ? 'opacity-60' : ''}`}>
+        <TableHeader>
+          <TableRow className="border-b-2 border-ink text-sm">
+            <TableHead>{m.loc_col_name()}</TableHead>
+            <TableHead className="max-sm:hidden">{m.loc_col_county()}</TableHead>
+            <TableHead className="max-sm:hidden" align="right">
               {m.loc_col_pop()}
-            </th>
-            <th
-              scope="col"
-              className="py-2 text-right"
+            </TableHead>
+            <TableHead
+              align="right"
               aria-sort={search.ordine === 'asc' ? 'ascending' : 'descending'}
             >
               <Button
@@ -309,13 +312,13 @@ function LocalitiesPage() {
                 {indicatorLabel[data.indicator]()}
                 <span aria-hidden="true">{search.ordine === 'asc' ? ' ▲' : ' ▼'}</span>
               </Button>
-            </th>
-          </tr>
-        </thead>
-        <tbody>
+            </TableHead>
+          </TableRow>
+        </TableHeader>
+        <TableBody>
           {data.rows.map((r) => (
-            <tr key={r.id} className="border-b border-rule">
-              <th scope="row" className="py-2 pr-4 font-normal">
+            <TableRow key={r.id} className="border-b border-rule">
+              <TableHead scope="row" className="font-normal">
                 <Link
                   to="/localitati/$id"
                   params={{ id: r.id }}
@@ -328,12 +331,12 @@ function LocalitiesPage() {
                   {kindLabel[r.kind]()}
                   <span className="sm:hidden">, {r.county}</span>
                 </span>
-              </th>
-              <td className="py-2 pr-4 max-sm:hidden">{r.county}</td>
-              <td className="py-2 pr-4 text-right tabular-nums max-sm:hidden">
+              </TableHead>
+              <TableCell className="max-sm:hidden">{r.county}</TableCell>
+              <TableCell className="tabular-nums max-sm:hidden" align="right">
                 {r.population ? nf.format(r.population) : m.loc_missing_pop()}
-              </td>
-              <td className="py-2 text-right tabular-nums">
+              </TableCell>
+              <TableCell className="tabular-nums" align="right">
                 {r.value === null ? (
                   <span className="text-ink-soft">{m.budget_missing()}</span>
                 ) : (
@@ -348,11 +351,11 @@ function LocalitiesPage() {
                     <span className="w-28 font-bold">{fmt(r.value)}</span>
                   </span>
                 )}
-              </td>
-            </tr>
+              </TableCell>
+            </TableRow>
           ))}
-        </tbody>
-      </table>
+        </TableBody>
+      </Table>
       {pages > 1 ? (
         <nav
           className="mt-6 flex gap-6"

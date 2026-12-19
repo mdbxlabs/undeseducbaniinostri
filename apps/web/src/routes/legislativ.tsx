@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react'
 import { TextField } from '../components/ui/input'
 import { SelectField } from '../components/ui/select'
 import { LEG_PAGE, legislativeInput, legislativeQuery, OUTCOMES } from '../lib/legislative'
+import { PREVIEW } from '../lib/preview'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
 
@@ -21,7 +22,6 @@ export const Route = createFileRoute('/legislativ')({
   component: LegislativePage,
 })
 
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 const outcomeLabel = {
   lege: m.leg_outcome_law,
   oprita: m.leg_outcome_stopped,

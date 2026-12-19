@@ -1,7 +1,16 @@
 import { useSuspenseQuery } from '@tanstack/react-query'
 import { createFileRoute } from '@tanstack/react-router'
 import { PreviewBanner, Shell, Unverified } from '../components/theme-page'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '../components/ui/table'
 import { formatDecimal, shiftDecimal } from '../lib/decimal'
+import { PREVIEW } from '../lib/preview'
 import { committed, type Masura, sicapQuery, type Total } from '../lib/sicap'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
@@ -11,8 +20,6 @@ export const Route = createFileRoute('/contracte')({
   head: () => ({ meta: [{ title: `${m.sicap_title()} | ${m.site_name()}` }] }),
   component: ContractsPage,
 })
-
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 
 const measureLabel: Record<Masura, () => string> = {
   contract: m.sicap_measure_contract,
@@ -82,34 +89,32 @@ function ContractsPage() {
         </h2>
         <p className="mt-1 max-w-prose text-sm text-ink-soft">{m.sicap_quarters_note()}</p>
         <div className="mt-4 overflow-x-auto">
-          <table className="w-full min-w-[46rem] border-collapse text-left tabular-nums">
-            <thead>
-              <tr className="border-b-2 border-ink">
-                <th scope="col" className="py-2 pr-4">
-                  {m.sicap_col_quarter()}
-                </th>
+          <Table className="min-w-[46rem]">
+            <TableHeader>
+              <TableRow className="border-b-2 border-ink">
+                <TableHead>{m.sicap_col_quarter()}</TableHead>
                 {(['contract', 'subsecvent', 'acord-cadru'] as const).map((k) => (
-                  <th key={k} scope="col" className="py-2 pr-4 text-right">
+                  <TableHead key={k} align="right">
                     {measureLabel[k]()}
-                  </th>
+                  </TableHead>
                 ))}
-              </tr>
-            </thead>
-            <tbody>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
               {data.quarters.map((q) => (
-                <tr key={q.quarter} className="border-b border-rule">
-                  <th scope="row" className="py-2 pr-4 font-normal">
+                <TableRow key={q.quarter} className="border-b border-rule">
+                  <TableHead scope="row" className="font-normal">
                     {quarter(q.quarter)}
-                  </th>
+                  </TableHead>
                   {(['contract', 'subsecvent', 'acord-cadru'] as const).map((k) => (
-                    <td key={k} className="py-2 pr-4 text-right">
+                    <TableCell key={k} align="right">
                       <Cell total={q[k]} lei={lei} nf={nf} />
-                    </td>
+                    </TableCell>
                   ))}
-                </tr>
+                </TableRow>
               ))}
-            </tbody>
-          </table>
+            </TableBody>
+          </Table>
         </div>
       </section>
 
@@ -141,43 +146,33 @@ function ContractsPage() {
         </h2>
         <p className="mt-1 max-w-prose text-sm text-ink-soft">{m.sicap_largest_note()}</p>
         <div className="mt-4 overflow-x-auto">
-          <table className="w-full min-w-[52rem] border-collapse text-left tabular-nums">
-            <thead>
-              <tr className="border-b-2 border-ink">
-                <th scope="col" className="py-2 pr-4">
-                  {m.sicap_col_date()}
-                </th>
-                <th scope="col" className="py-2 pr-4">
-                  {m.sicap_col_authority()}
-                </th>
-                <th scope="col" className="py-2 pr-4">
-                  {m.sicap_col_type()}
-                </th>
-                <th scope="col" className="py-2 pr-4">
-                  {m.sicap_col_notice()}
-                </th>
-                <th scope="col" className="py-2 text-right">
-                  {m.sicap_col_value()}
-                </th>
-              </tr>
-            </thead>
-            <tbody>
+          <Table className="min-w-[52rem]">
+            <TableHeader>
+              <TableRow className="border-b-2 border-ink">
+                <TableHead>{m.sicap_col_date()}</TableHead>
+                <TableHead>{m.sicap_col_authority()}</TableHead>
+                <TableHead>{m.sicap_col_type()}</TableHead>
+                <TableHead>{m.sicap_col_notice()}</TableHead>
+                <TableHead align="right">{m.sicap_col_value()}</TableHead>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
               {data.largest.map((c) => (
-                <tr
+                <TableRow
                   key={`${c.anunt}-${c.autoritate}-${c.valoare}-${c.data}`}
                   className="border-b border-rule"
                 >
-                  <td className="py-2 pr-4">{fmtDate(c.data)}</td>
-                  <td className="py-2 pr-4">{c.numeAutoritate}</td>
-                  <td className="py-2 pr-4">
+                  <TableCell>{fmtDate(c.data)}</TableCell>
+                  <TableCell>{c.numeAutoritate}</TableCell>
+                  <TableCell>
                     {c.tip}, {measureLabel[c.masura]().toLowerCase()}
-                  </td>
-                  <td className="py-2 pr-4">{c.anunt}</td>
-                  <td className="py-2 text-right">{lei(c.valoare)}</td>
-                </tr>
+                  </TableCell>
+                  <TableCell>{c.anunt}</TableCell>
+                  <TableCell align="right">{lei(c.valoare)}</TableCell>
+                </TableRow>
               ))}
-            </tbody>
-          </table>
+            </TableBody>
+          </Table>
         </div>
       </section>
 
@@ -261,44 +256,34 @@ function PartyTable({
       </h2>
       <p className="mt-1 max-w-prose text-sm text-ink-soft">{note}</p>
       <div className="mt-4 overflow-x-auto">
-        <table className="w-full min-w-[46rem] border-collapse text-left tabular-nums">
-          <thead>
-            <tr className="border-b-2 border-ink">
-              <th scope="col" className="py-2 pr-4">
-                {m.sicap_col_name()}
-              </th>
-              <th scope="col" className="py-2 pr-4">
-                {m.sicap_col_cui()}
-              </th>
-              <th scope="col" className="py-2 pr-4 text-right">
-                {m.sicap_col_committed()}
-              </th>
-              <th scope="col" className={joint ? 'py-2 pr-4 text-right' : 'py-2 text-right'}>
+        <Table className="min-w-[46rem]">
+          <TableHeader>
+            <TableRow className="border-b-2 border-ink">
+              <TableHead>{m.sicap_col_name()}</TableHead>
+              <TableHead>{m.sicap_col_cui()}</TableHead>
+              <TableHead align="right">{m.sicap_col_committed()}</TableHead>
+              <TableHead className={joint ? 'py-2 pr-4 text-right' : 'py-2 text-right'}>
                 {m.sicap_col_framework()}
-              </th>
-              {joint ? (
-                <th scope="col" className="py-2 text-right">
-                  {m.sicap_col_joint()}
-                </th>
-              ) : null}
-            </tr>
-          </thead>
-          <tbody>
+              </TableHead>
+              {joint ? <TableHead align="right">{m.sicap_col_joint()}</TableHead> : null}
+            </TableRow>
+          </TableHeader>
+          <TableBody>
             {rows.map((r) => (
-              <tr key={r.cui} className="border-b border-rule">
-                <th scope="row" className="py-2 pr-4 font-normal">
+              <TableRow key={r.cui} className="border-b border-rule">
+                <TableHead scope="row" className="font-normal">
                   {r.nume}
-                </th>
-                <td className="py-2 pr-4">{r.cui}</td>
-                <td className="py-2 pr-4 text-right">{lei(committed(r))}</td>
-                <td className={joint ? 'py-2 pr-4 text-right' : 'py-2 text-right'}>
+                </TableHead>
+                <TableCell>{r.cui}</TableCell>
+                <TableCell align="right">{lei(committed(r))}</TableCell>
+                <TableCell className={joint ? 'py-2 pr-4 text-right' : 'py-2 text-right'}>
                   {lei(r['acord-cadru'].valoare)}
-                </td>
-                {joint ? <td className="py-2 text-right">{r.inAsociere ?? 0}</td> : null}
-              </tr>
+                </TableCell>
+                {joint ? <TableCell align="right">{r.inAsociere ?? 0}</TableCell> : null}
+              </TableRow>
             ))}
-          </tbody>
-        </table>
+          </TableBody>
+        </Table>
       </div>
     </section>
   )

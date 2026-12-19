@@ -35,6 +35,16 @@ jobs:
           uv run udbn-etl sicap --web ../apps/web/src/data/sicap.json 2>&1 | tee data/run.log | tee -a "$GITHUB_STEP_SUMMARY"
       # Fișierele xlsx (circa 200 MB pe an) nu se copiază pe ramura date: chitanța fiecăruia
       # păstrează adresa și SHA-256, iar data.gov.ro rămâne sursa lor.
+      - name: Arhivează fișierele originale (dacă stocarea e configurată)
+        if: always()
+        continue-on-error: true
+        working-directory: etl
+        env:
+          ARHIVA_S3_ENDPOINT: ${{ secrets.ARHIVA_S3_ENDPOINT }}
+          ARHIVA_S3_BUCKET: ${{ secrets.ARHIVA_S3_BUCKET }}
+          ARHIVA_S3_KEY_ID: ${{ secrets.ARHIVA_S3_KEY_ID }}
+          ARHIVA_S3_SECRET: ${{ secrets.ARHIVA_S3_SECRET }}
+        run: uv run udbn-etl arhiva --originale
       - name: Publică chitanțele pe ramura date
         if: always()
         working-directory: .

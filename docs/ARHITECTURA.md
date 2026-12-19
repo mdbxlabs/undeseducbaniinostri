@@ -22,6 +22,8 @@ packages/registry/sources.json ── citit de ETL (Pydantic) și de site (Zod) 
   validați cu Zod, Query pentru date, Table v9, Base UI, Tailwind v4, Paraglide pentru texte
   (doar română). Paginile citesc datele prin `createServerFn`, deci sursa lor se poate schimba
   fără să atingem paginile. TanStack DB servește doar căutarea și filtrele live din browser.
+  Tabelele folosesc componentele din `src/components/ui/table.tsx`; starea de previzualizare și
+  verificarea unei surse vin dintr-un singur loc, `src/lib/preview.ts`.
 - **`tools/`**: prerevizia datelor și clasificarea de risc (`revizie/`), notele despre licențe
   (`note-terte/`), poarta agenților (`agenti/`), paznicul surselor (`paznic/`).
 
@@ -41,9 +43,19 @@ Unele site-uri guvernamentale refuză conexiunile din centre de date străine (d
 legislatie.just.ro, cdep.ro). Nu ocolim aceste blocări: ETL-urile lor rulează pe runner-ul din
 România.
 
-Limita actuală: ETL-urile TED, Senat, voturi, carburanți, alegeri și presă nu publică fișierele
-originale pe ramura `date`; TED, Senatul și alegerile le păstrează 90 de zile ca artefacte ale
-rulării. Direcția pentru arhiva pe termen lung este în [PERFORMANTA.md](PERFORMANTA.md).
+## Arhiva
+
+- **Fișierele originale**: fiecare workflow ETL rulează `udbn-etl arhiva --originale`, care
+  copiază fișierele din `etl/data/raw/` într-un spațiu de stocare S3, sub
+  `originale/<sursă>/<sha256>.<ext>`. Încărcarea e idempotentă și verifică hash-ul conținutului;
+  un fișier alterat oprește arhivarea, dar nu publicarea datelor.
+- **Tabelele Parquet**: workflow-ul „Arhiva Parquet” rulează `udbn-etl parquet` la fiecare
+  schimbare a instantaneelor: 21 de tabele (ZSTD, `DECIMAL` pentru sume, `NULL` păstrat) și un
+  `manifest.json` cu hash-ul fiecărui fișier și proveniența lui. Rezultatul rămâne 90 de zile ca
+  artefact și, cu stocarea configurată, se copiază sub `parquet/<data>-<commit>/`.
+- **Configurația** e opțională: secretele `ARHIVA_S3_ENDPOINT`, `ARHIVA_S3_BUCKET`,
+  `ARHIVA_S3_KEY_ID`, `ARHIVA_S3_SECRET` (și, la nevoie, `ARHIVA_S3_REGION`). Fără ele, pașii de
+  arhivare nu fac nimic și spun asta în jurnal.
 
 ## De ce aceste alegeri
 

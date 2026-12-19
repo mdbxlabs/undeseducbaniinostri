@@ -1,7 +1,7 @@
 import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
-import { sources } from '@udbn/registry'
 import { z } from 'zod'
+import { isSourceActive } from './preview'
 
 /**
  * Componența Camerei Deputaților, citită de ETL-ul `cdep` din listele oficiale de pe cdep.ro.
@@ -54,7 +54,6 @@ export function orderGroups<T extends { id: string; members: number; name: strin
 
 export async function loadCdep() {
   const snap = snapshotSchema.parse((await import('../data/cdep.json')).default)
-  const s = sources.find((x) => x.id === 'cdep-componenta')
   const groups = orderGroups(snap.groups).map((g) => ({
     ...g,
     deputies: snap.deputies
@@ -62,7 +61,7 @@ export async function loadCdep() {
       .sort((a, b) => a.name.localeCompare(b.name, 'ro')),
   }))
   return {
-    verified: s?.status === 'activ' && s.verifiedAt !== null,
+    verified: isSourceActive('cdep-componenta'),
     fetchedAt: snap.fetchedAt,
     legislature: snap.legislature,
     seats: snap.seats,
@@ -71,7 +70,6 @@ export async function loadCdep() {
     groupName: Object.fromEntries(snap.groups.map((g) => [g.id, g.name])),
   }
 }
-export type CdepView = Awaited<ReturnType<typeof loadCdep>>
 
 export const getCdep = createServerFn({ method: 'GET' }).handler(() => loadCdep())
 export const cdepQuery = queryOptions({ queryKey: ['cdep'], queryFn: () => getCdep() })

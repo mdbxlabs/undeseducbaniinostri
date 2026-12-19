@@ -13,6 +13,14 @@ import { domains } from '@udbn/registry'
 import { useMemo } from 'react'
 import { z } from 'zod'
 import { Button } from '../components/ui/button'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '../components/ui/table'
 import { domainLabel, type Source, sourcesQuery, statusLabel } from '../lib/sources'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
@@ -134,17 +142,16 @@ function SourcesPage() {
         {m.sources_count({ count: rows.length })}
       </p>
 
-      <table className="mt-3 w-full border-collapse text-left">
-        <thead className="max-md:sr-only">
+      <Table className="mt-3">
+        <TableHeader className="max-md:sr-only">
           {table.getHeaderGroups().map((group) => (
-            <tr key={group.id} className="border-b-2 border-ink">
+            <TableRow key={group.id} className="border-b-2 border-ink">
               {group.headers.map((header) => {
                 const sorted = header.column.getIsSorted()
                 return (
-                  <th
+                  <TableHead
                     key={header.id}
-                    scope="col"
-                    className="py-3 pr-4 align-bottom text-sm font-bold"
+                    className="py-3 align-bottom text-sm font-bold"
                     aria-sort={
                       sorted === 'asc' ? 'ascending' : sorted === 'desc' ? 'descending' : undefined
                     }
@@ -164,28 +171,28 @@ function SourcesPage() {
                     ) : (
                       <table.FlexRender header={header} />
                     )}
-                  </th>
+                  </TableHead>
                 )
               })}
-            </tr>
+            </TableRow>
           ))}
-        </thead>
-        <tbody>
+        </TableHeader>
+        <TableBody>
           {table.getRowModel().rows.map((row) => (
-            <tr key={row.id} className="border-b border-rule max-md:block max-md:py-4">
+            <TableRow key={row.id} className="border-b border-rule max-md:block max-md:py-4">
               {row.getAllCells().map((cell) => (
-                <td
+                <TableCell
                   key={cell.id}
                   data-label={String(cell.column.columnDef.header)}
-                  className="py-4 pr-4 align-top max-md:block max-md:py-1 md:max-w-[28ch] max-md:before:block max-md:before:text-sm max-md:before:font-bold max-md:before:content-[attr(data-label)] max-md:first:before:hidden"
+                  className="py-4 align-top max-md:block max-md:py-1 md:max-w-[28ch] max-md:before:block max-md:before:text-sm max-md:before:font-bold max-md:before:content-[attr(data-label)] max-md:first:before:hidden"
                 >
                   <table.FlexRender cell={cell} />
-                </td>
+                </TableCell>
               ))}
-            </tr>
+            </TableRow>
           ))}
-        </tbody>
-      </table>
+        </TableBody>
+      </Table>
     </div>
   )
 }

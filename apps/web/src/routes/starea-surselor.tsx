@@ -1,6 +1,14 @@
 import { queryOptions, useSuspenseQuery } from '@tanstack/react-query'
 import { createFileRoute } from '@tanstack/react-router'
 import { createServerFn } from '@tanstack/react-start'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '../components/ui/table'
 import { collectFetches, dayForm, type Freshness, freshnessOf, GRACE_DAYS } from '../lib/freshness'
 import { domainLabel, getSources, statusLabel } from '../lib/sources'
 import { m } from '../paraglide/messages.js'
@@ -82,46 +90,36 @@ function FreshnessPage() {
         })}
       </p>
       <div className="mt-6 overflow-x-auto">
-        <table className="w-full min-w-[48rem] border-collapse text-left">
-          <thead>
-            <tr className="border-b-2 border-ink">
-              <th scope="col" className="py-2 pr-4">
-                {m.col_source()}
-              </th>
-              <th scope="col" className="py-2 pr-4">
-                {m.fresh_col_cadence()}
-              </th>
-              <th scope="col" className="py-2 pr-4">
-                {m.fresh_col_fetched()}
-              </th>
-              <th scope="col" className="py-2 pr-4">
-                {m.fresh_col_state()}
-              </th>
-              <th scope="col" className="py-2">
-                {m.fresh_col_status()}
-              </th>
-            </tr>
-          </thead>
-          <tbody>
+        <Table className="min-w-[48rem]">
+          <TableHeader>
+            <TableRow className="border-b-2 border-ink">
+              <TableHead>{m.col_source()}</TableHead>
+              <TableHead>{m.fresh_col_cadence()}</TableHead>
+              <TableHead>{m.fresh_col_fetched()}</TableHead>
+              <TableHead>{m.fresh_col_state()}</TableHead>
+              <TableHead>{m.fresh_col_status()}</TableHead>
+            </TableRow>
+          </TableHeader>
+          <TableBody>
             {sources.map((s) => {
               const r = byId.get(s.id)
               return (
-                <tr key={s.id} className="border-b border-rule align-top">
-                  <th scope="row" className="py-3 pr-4 font-normal">
+                <TableRow key={s.id} className="border-b border-rule align-top">
+                  <TableHead scope="row" className="py-3 font-normal">
                     <a href={s.url} rel="noopener" className="font-bold">
                       {s.name[locale]}
                     </a>
                     <span className="block text-sm text-ink-soft">
                       {s.institution} · {domainLabel(s.domain)}
                     </span>
-                  </th>
-                  <td className="py-3 pr-4">
+                  </TableHead>
+                  <TableCell className="py-3">
                     {freqLabel[s.frequency]()}
                     <span className="block text-sm text-ink-soft">
                       {m.fresh_threshold({ span: daysText(GRACE_DAYS[s.frequency], locale) })}
                     </span>
-                  </td>
-                  <td className="py-3 pr-4 tabular-nums">
+                  </TableCell>
+                  <TableCell className="py-3 tabular-nums">
                     {r?.fetchedAt && r.ageDays !== null ? (
                       <>
                         {fmt.format(new Date(r.fetchedAt))}
@@ -134,9 +132,11 @@ function FreshnessPage() {
                     ) : (
                       m.budget_missing()
                     )}
-                  </td>
-                  <td className="py-3 pr-4 font-bold">{stateLabel[r?.state ?? 'unknown']()}</td>
-                  <td className="py-3">
+                  </TableCell>
+                  <TableCell className="py-3 font-bold">
+                    {stateLabel[r?.state ?? 'unknown']()}
+                  </TableCell>
+                  <TableCell className="py-3">
                     {statusLabel(s.status)}
                     <span className="block text-sm text-ink-soft">
                       {s.verifiedAt
@@ -145,12 +145,12 @@ function FreshnessPage() {
                           })
                         : m.fresh_unverified()}
                     </span>
-                  </td>
-                </tr>
+                  </TableCell>
+                </TableRow>
               )
             })}
-          </tbody>
-        </table>
+          </TableBody>
+        </Table>
       </div>
       <p className="mt-6 max-w-prose text-sm text-ink-soft">{m.fresh_note()}</p>
     </div>

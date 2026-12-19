@@ -90,6 +90,7 @@ export const NAV: readonly NavSection[] = [
     href: '/politica',
     label: m.navs_politics,
     lede: m.navs_politics_lede,
+    also: ['/deputati/'],
     pages: [
       { href: '/politica', label: m.navp_overview },
       {

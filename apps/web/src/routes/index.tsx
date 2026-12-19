@@ -8,6 +8,7 @@ import { formatDecimal, shiftDecimal } from '../lib/decimal'
 import { highlightsQuery } from '../lib/highlights'
 import { homeMinisQuery } from '../lib/home'
 import { TOPIC_PAGE } from '../lib/news'
+import { PREVIEW } from '../lib/preview'
 import { isOverview, NAV } from '../lib/site-navigation'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
@@ -20,8 +21,6 @@ export const Route = createFileRoute('/')({
     ]),
   component: HomePage,
 })
-
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 
 const rules = [m.rule_1, m.rule_2, m.rule_3, m.rule_4, m.rule_5] as const
 

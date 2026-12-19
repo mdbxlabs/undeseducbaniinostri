@@ -2,8 +2,17 @@ import { useSuspenseQuery } from '@tanstack/react-query'
 import { ClientOnly, createFileRoute } from '@tanstack/react-router'
 import { DeputiesExplorer } from '../components/deputies-explorer'
 import { PreviewBanner, Shell, Unverified } from '../components/theme-page'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '../components/ui/table'
 import { cdepQuery } from '../lib/cdep'
 import { toRows } from '../lib/db/deputies'
+import { PREVIEW } from '../lib/preview'
 import { m } from '../paraglide/messages.js'
 
 export const Route = createFileRoute('/camera')({
@@ -11,8 +20,6 @@ export const Route = createFileRoute('/camera')({
   head: () => ({ meta: [{ title: `${m.cdep_title()} | ${m.site_name()}` }] }),
   component: ChamberPage,
 })
-
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 
 function ChamberPage() {
   const { data } = useSuspenseQuery(cdepQuery)
@@ -49,37 +56,33 @@ function ChamberPage() {
         </h2>
         <p className="mt-1 max-w-prose text-sm text-ink-soft">{m.cdep_groups_note()}</p>
         <div className="mt-4 overflow-x-auto">
-          <table className="w-full min-w-[36rem] border-collapse text-left tabular-nums">
-            <thead>
-              <tr className="border-b-2 border-ink">
-                <th scope="col" className="py-2 pr-4">
-                  {m.cdep_col_group()}
-                </th>
-                <th scope="col" className="py-2 pr-4 text-right">
-                  {m.cdep_col_members()}
-                </th>
-                <th scope="col" className="w-1/3 py-2">
+          <Table className="min-w-[36rem]">
+            <TableHeader>
+              <TableRow className="border-b-2 border-ink">
+                <TableHead>{m.cdep_col_group()}</TableHead>
+                <TableHead align="right">{m.cdep_col_members()}</TableHead>
+                <TableHead className="w-1/3">
                   <span className="sr-only">{m.cdep_col_members()}</span>
-                </th>
-              </tr>
-            </thead>
-            <tbody>
+                </TableHead>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
               {data.groups.map((g) => (
-                <tr key={g.id} className="border-b border-rule">
-                  <th scope="row" className="py-2 pr-4 font-normal">
+                <TableRow key={g.id} className="border-b border-rule">
+                  <TableHead scope="row" className="font-normal">
                     {g.name}
-                  </th>
-                  <td className="py-2 pr-4 text-right">{nf.format(g.members)}</td>
-                  <td className="py-2" aria-hidden="true">
+                  </TableHead>
+                  <TableCell align="right">{nf.format(g.members)}</TableCell>
+                  <TableCell aria-hidden="true">
                     <div
                       className="h-3 bg-stamp"
                       style={{ width: `${(g.members / max) * 100}%` }}
                     />
-                  </td>
-                </tr>
+                  </TableCell>
+                </TableRow>
               ))}
-            </tbody>
-          </table>
+            </TableBody>
+          </Table>
         </div>
       </section>
 
@@ -108,21 +111,17 @@ function ChamberPage() {
                 {g.name} ({nf.format(g.members)})
               </summary>
               <div className="mt-2 overflow-x-auto">
-                <table className="w-full min-w-[30rem] border-collapse text-left">
-                  <thead>
-                    <tr className="border-b border-ink">
-                      <th scope="col" className="py-1 pr-4">
-                        {m.cdep_col_name()}
-                      </th>
-                      <th scope="col" className="py-1">
-                        {m.cdep_col_circ()}
-                      </th>
-                    </tr>
-                  </thead>
-                  <tbody>
+                <Table className="min-w-[30rem]">
+                  <TableHeader>
+                    <TableRow className="border-b border-ink">
+                      <TableHead className="py-1">{m.cdep_col_name()}</TableHead>
+                      <TableHead className="py-1">{m.cdep_col_circ()}</TableHead>
+                    </TableRow>
+                  </TableHeader>
+                  <TableBody>
                     {g.deputies.map((d) => (
-                      <tr key={d.id} className="border-b border-rule">
-                        <th scope="row" className="py-1 pr-4 font-normal">
+                      <TableRow key={d.id} className="border-b border-rule">
+                        <TableHead scope="row" className="py-1 font-normal">
                           {d.name}
                           {d.groupNote ? ` (${d.groupNote})` : ''}
                           {d.since ? (
@@ -131,12 +130,12 @@ function ChamberPage() {
                               · {m.cdep_since({ date: fmtDate(d.since) })}
                             </span>
                           ) : null}
-                        </th>
-                        <td className="py-1">{circ(d.circumscription)}</td>
-                      </tr>
+                        </TableHead>
+                        <TableCell className="py-1">{circ(d.circumscription)}</TableCell>
+                      </TableRow>
                     ))}
-                  </tbody>
-                </table>
+                  </TableBody>
+                </Table>
               </div>
             </details>
           ))}
@@ -150,32 +149,26 @@ function ChamberPage() {
           </h2>
           <p className="mt-1 max-w-prose text-sm text-ink-soft">{m.cdep_ended_note()}</p>
           <div className="mt-4 overflow-x-auto">
-            <table className="w-full min-w-[36rem] border-collapse text-left">
-              <thead>
-                <tr className="border-b-2 border-ink">
-                  <th scope="col" className="py-2 pr-4">
-                    {m.cdep_col_name()}
-                  </th>
-                  <th scope="col" className="py-2 pr-4">
-                    {m.cdep_col_group()}
-                  </th>
-                  <th scope="col" className="py-2">
-                    {m.cdep_col_until()}
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
+            <Table className="min-w-[36rem]">
+              <TableHeader>
+                <TableRow className="border-b-2 border-ink">
+                  <TableHead>{m.cdep_col_name()}</TableHead>
+                  <TableHead>{m.cdep_col_group()}</TableHead>
+                  <TableHead>{m.cdep_col_until()}</TableHead>
+                </TableRow>
+              </TableHeader>
+              <TableBody>
                 {data.ended.map((d) => (
-                  <tr key={d.id} className="border-b border-rule">
-                    <th scope="row" className="py-2 pr-4 font-normal">
+                  <TableRow key={d.id} className="border-b border-rule">
+                    <TableHead scope="row" className="font-normal">
                       {d.name}
-                    </th>
-                    <td className="py-2 pr-4">{data.groupName[d.groupId] ?? d.groupId}</td>
-                    <td className="py-2">{d.until ? fmtDate(d.until) : m.budget_missing()}</td>
-                  </tr>
+                    </TableHead>
+                    <TableCell>{data.groupName[d.groupId] ?? d.groupId}</TableCell>
+                    <TableCell>{d.until ? fmtDate(d.until) : m.budget_missing()}</TableCell>
+                  </TableRow>
                 ))}
-              </tbody>
-            </table>
+              </TableBody>
+            </Table>
           </div>
         </section>
       ) : null}

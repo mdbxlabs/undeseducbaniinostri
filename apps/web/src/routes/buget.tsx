@@ -7,9 +7,18 @@ import { TrendLine } from '../components/charts/trend-line'
 import { CountryPicker, shownCountries, useCompareCountries } from '../components/country-picker'
 import { Collapsible } from '../components/ui/collapsible'
 import { SelectField } from '../components/ui/select'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '../components/ui/table'
 import { type CofogData, cell, cofogQuery, DIVISIONS, type Division } from '../lib/cofog'
 import { availableMembers, compareSeries } from '../lib/countries'
 import { formatDecimal, formatPercent, shiftDecimal } from '../lib/decimal'
+import { PREVIEW } from '../lib/preview'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
 
@@ -41,7 +50,6 @@ const labels: Record<Division, [() => string, () => string]> = {
 }
 
 // Cifrele apar public doar după verificarea umană a sursei (docs/PRINCIPII.md).
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 
 function BudgetPage() {
   const { data } = useSuspenseQuery(cofogQuery)
@@ -225,55 +233,43 @@ function BudgetTable({ data, year, hasEu }: { data: CofogData; year: number; has
   return (
     <Collapsible title={m.budget_table_toggle()} className="mt-6">
       <div className="mt-4 overflow-x-auto">
-        <table className="w-full min-w-[36rem] border-collapse text-left text-sm tabular-nums">
-          <thead>
-            <tr className="border-b-2 border-ink">
-              <th scope="col" className="py-2 pr-4">
-                {m.budget_col_function()}
-              </th>
-              <th scope="col" className="py-2 pr-4 text-right">
-                {m.budget_col_share()}
-              </th>
-              <th scope="col" className="py-2 pr-4 text-right">
-                {m.budget_col_gdp()}
-              </th>
-              <th scope="col" className="py-2 pr-4 text-right">
-                {m.budget_col_amount()}
-              </th>
-              {hasEu ? (
-                <th scope="col" className="py-2 text-right">
-                  {m.budget_col_eu_share()}
-                </th>
-              ) : null}
-            </tr>
-          </thead>
-          <tbody>
+        <Table className="min-w-[36rem] text-sm">
+          <TableHeader>
+            <TableRow className="border-b-2 border-ink">
+              <TableHead>{m.budget_col_function()}</TableHead>
+              <TableHead align="right">{m.budget_col_share()}</TableHead>
+              <TableHead align="right">{m.budget_col_gdp()}</TableHead>
+              <TableHead align="right">{m.budget_col_amount()}</TableHead>
+              {hasEu ? <TableHead align="right">{m.budget_col_eu_share()}</TableHead> : null}
+            </TableRow>
+          </TableHeader>
+          <TableBody>
             {(['TOTAL', ...DIVISIONS] as const).map((code) => {
               const amount = cell(data, 'RO', year, code, 'MIO_NAC')
               return (
-                <tr key={code} className="border-b border-rule">
-                  <th scope="row" className="py-2 pr-4 font-normal">
+                <TableRow key={code} className="border-b border-rule">
+                  <TableHead scope="row" className="font-normal">
                     {code === 'TOTAL' ? m.cofog_TOTAL() : labels[code][0]()}
-                  </th>
-                  <td className="py-2 pr-4 text-right">
+                  </TableHead>
+                  <TableCell align="right">
                     {show(cell(data, 'RO', year, code, 'PC_TOT'), 1)}
-                  </td>
-                  <td className="py-2 pr-4 text-right">
+                  </TableCell>
+                  <TableCell align="right">
                     {show(cell(data, 'RO', year, code, 'PC_GDP'), 1)}
-                  </td>
-                  <td className="py-2 pr-4 text-right">
+                  </TableCell>
+                  <TableCell align="right">
                     {amount === null ? m.budget_missing() : show(shiftDecimal(amount, 3), 1)}
-                  </td>
+                  </TableCell>
                   {hasEu ? (
-                    <td className="py-2 text-right">
+                    <TableCell align="right">
                       {show(cell(data, EU, year, code, 'PC_TOT'), 1)}
-                    </td>
+                    </TableCell>
                   ) : null}
-                </tr>
+                </TableRow>
               )
             })}
-          </tbody>
-        </table>
+          </TableBody>
+        </Table>
       </div>
     </Collapsible>
   )
