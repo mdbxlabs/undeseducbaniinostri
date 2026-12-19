@@ -1,25 +1,14 @@
-# Overpass: aceeași interogare pe serverele publice (numărul de segmente și geometria).
+# Extrasul OpenStreetMap pentru România (Geofabrik): suma de control și starea actualizării,
+# ca să se vadă dacă descărcarea zilnică e accesibilă (fișierul .pbf are sute de MB).
 
 [[probe]]
-id = "overpass-kumi-numar"
-url = "https://overpass.kumi.systems/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A90%5D%3Barea%5B%22ISO3166-1%22%3D%22RO%22%5D%5Badmin_level%3D2%5D-%3E.ro%3B%28way%5B%22highway%22%3D%22motorway%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22trunk%22%5D%5B%22ref%22~%22DEx%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22construction%22%5D%5B%22construction%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22proposed%22%5D%5B%22proposed%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3B%29%3Bout%20count%3B"
+id = "geofabrik-romania-md5"
+url = "https://download.geofabrik.de/europe/romania-latest.osm.pbf.md5"
 
 [[probe]]
-id = "overpass-coffee-numar"
-url = "https://overpass.private.coffee/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A90%5D%3Barea%5B%22ISO3166-1%22%3D%22RO%22%5D%5Badmin_level%3D2%5D-%3E.ro%3B%28way%5B%22highway%22%3D%22motorway%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22trunk%22%5D%5B%22ref%22~%22DEx%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22construction%22%5D%5B%22construction%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22proposed%22%5D%5B%22proposed%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3B%29%3Bout%20count%3B"
+id = "geofabrik-romania-stare"
+url = "https://download.geofabrik.de/europe/romania-updates/state.txt"
 
 [[probe]]
-id = "overpass-de-numar"
-url = "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A90%5D%3Barea%5B%22ISO3166-1%22%3D%22RO%22%5D%5Badmin_level%3D2%5D-%3E.ro%3B%28way%5B%22highway%22%3D%22motorway%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22trunk%22%5D%5B%22ref%22~%22DEx%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22construction%22%5D%5B%22construction%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22proposed%22%5D%5B%22proposed%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3B%29%3Bout%20count%3B"
-
-[[probe]]
-id = "overpass-kumi-geom"
-url = "https://overpass.kumi.systems/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A90%5D%3Barea%5B%22ISO3166-1%22%3D%22RO%22%5D%5Badmin_level%3D2%5D-%3E.ro%3B%28way%5B%22highway%22%3D%22motorway%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22trunk%22%5D%5B%22ref%22~%22DEx%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22construction%22%5D%5B%22construction%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22proposed%22%5D%5B%22proposed%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3B%29%3Bout%20tags%20geom%20qt%3B"
-
-[[probe]]
-id = "overpass-coffee-geom"
-url = "https://overpass.private.coffee/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A90%5D%3Barea%5B%22ISO3166-1%22%3D%22RO%22%5D%5Badmin_level%3D2%5D-%3E.ro%3B%28way%5B%22highway%22%3D%22motorway%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22trunk%22%5D%5B%22ref%22~%22DEx%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22construction%22%5D%5B%22construction%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22proposed%22%5D%5B%22proposed%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3B%29%3Bout%20tags%20geom%20qt%3B"
-
-[[probe]]
-id = "overpass-de-geom"
-url = "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A90%5D%3Barea%5B%22ISO3166-1%22%3D%22RO%22%5D%5Badmin_level%3D2%5D-%3E.ro%3B%28way%5B%22highway%22%3D%22motorway%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22trunk%22%5D%5B%22ref%22~%22DEx%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22construction%22%5D%5B%22construction%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22proposed%22%5D%5B%22proposed%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3B%29%3Bout%20tags%20geom%20qt%3B"
+id = "geofabrik-romania-pagina"
+url = "https://download.geofabrik.de/europe/romania.html"
