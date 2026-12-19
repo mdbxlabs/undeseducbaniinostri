@@ -21,7 +21,10 @@
         "en": "Per-institution reports can only be viewed one at a time through a form with a security code; there is no complete downloadable file. Does not show contracts or payees."
       },
       "access": "scrape",
-      "format": ["html", "xlsx"],
+      "format": [
+        "html",
+        "xlsx"
+      ],
       "license": "de verificat",
       "frequency": "lunar",
       "verifiedAt": null
@@ -46,7 +49,9 @@
         "en": "Aggregated cash figures; not directly comparable with Eurostat ESA 2010 data."
       },
       "access": "bulk",
-      "format": ["xlsx"],
+      "format": [
+        "xlsx"
+      ],
       "license": "de verificat",
       "frequency": "lunar",
       "verifiedAt": "2026-12-18",
@@ -72,7 +77,9 @@
         "en": "Contains no amounts. Address and locality are self-declared and may be out of date."
       },
       "access": "bulk",
-      "format": ["xlsx"],
+      "format": [
+        "xlsx"
+      ],
       "license": "de verificat",
       "frequency": "lunar",
       "verifiedAt": "2026-12-18",
@@ -98,7 +105,9 @@
         "en": "Population by legal address differs from the population actually living there (resident population), especially where emigration is high."
       },
       "access": "bulk",
-      "format": ["xlsx"],
+      "format": [
+        "xlsx"
+      ],
       "license": "de verificat",
       "frequency": "anual",
       "verifiedAt": null
@@ -123,7 +132,9 @@
         "en": "Does not include self-financed institutions under city halls, nor contracts. The file layout changes from year to year."
       },
       "access": "bulk",
-      "format": ["xlsx"],
+      "format": [
+        "xlsx"
+      ],
       "license": "Legea 179/2022 (de verificat)",
       "frequency": "anual",
       "verifiedAt": "2026-12-18",
@@ -149,7 +160,10 @@
         "en": "Annual data, published with a lag; no breakdown by institution."
       },
       "access": "api",
-      "format": ["json-stat", "sdmx"],
+      "format": [
+        "json-stat",
+        "sdmx"
+      ],
       "license": "CC BY 4.0",
       "frequency": "anual",
       "verifiedAt": "2026-12-18",
@@ -175,7 +189,9 @@
         "en": "Debt of state-owned companies and guarantees are not included; figures are revised at each notification."
       },
       "access": "api",
-      "format": ["json"],
+      "format": [
+        "json"
+      ],
       "license": "CC BY 4.0 (Eurostat)",
       "frequency": "anual",
       "verifiedAt": "2026-12-18",
@@ -201,7 +217,10 @@
         "en": "Awarded value is not the amount paid; a framework agreement shows its ceiling, not spending; the template does not state whether VAT is included. Direct purchases are not included yet."
       },
       "access": "bulk",
-      "format": ["csv", "xlsx"],
+      "format": [
+        "csv",
+        "xlsx"
+      ],
       "license": "CC BY 4.0",
       "frequency": "trimestrial",
       "verifiedAt": "2026-12-18",
@@ -227,7 +246,10 @@
         "en": "Does not include procurement below EU thresholds."
       },
       "access": "api",
-      "format": ["json", "xml"],
+      "format": [
+        "json",
+        "xml"
+      ],
       "license": "reutilizare liberă cu atribuire",
       "frequency": "zilnic",
       "verifiedAt": "2026-12-18",
@@ -253,7 +275,9 @@
         "en": "Does not show actual payments, amendments or below-threshold procurement. Recent years may be missing until published."
       },
       "access": "bulk",
-      "format": ["csv"],
+      "format": [
+        "csv"
+      ],
       "license": "de verificat",
       "frequency": "anual",
       "verifiedAt": "2026-12-18",
@@ -279,7 +303,9 @@
         "en": "Does not show the price at a given station or regional differences. Prices are in euro, converted by the Commission at the weekly rate."
       },
       "access": "bulk",
-      "format": ["xlsx"],
+      "format": [
+        "xlsx"
+      ],
       "license": "de verificat",
       "frequency": "săptămânal",
       "verifiedAt": "2026-12-18",
@@ -305,7 +331,9 @@
         "en": "Does not include beneficial owners or financial statements."
       },
       "access": "bulk",
-      "format": ["csv"],
+      "format": [
+        "csv"
+      ],
       "license": "OGL-ROU-1.0 (de verificat)",
       "frequency": "trimestrial",
       "verifiedAt": null
@@ -330,7 +358,9 @@
         "en": "Point lookup, not a complete dataset."
       },
       "access": "api",
-      "format": ["json"],
+      "format": [
+        "json"
+      ],
       "license": "de verificat",
       "frequency": "zilnic",
       "verifiedAt": null
@@ -355,7 +385,10 @@
         "en": "The API is not officially documented and may change."
       },
       "access": "api",
-      "format": ["json", "csv"],
+      "format": [
+        "json",
+        "csv"
+      ],
       "license": "de verificat",
       "frequency": "anual",
       "verifiedAt": null
@@ -380,7 +413,10 @@
         "en": "Consolidated text is not official; the official text is the one in the Official Gazette."
       },
       "access": "api",
-      "format": ["html", "soap"],
+      "format": [
+        "html",
+        "soap"
+      ],
       "license": "de verificat",
       "frequency": "zilnic",
       "verifiedAt": null
@@ -405,7 +441,10 @@
         "en": "Does not by itself say whether Parliament amended the law accordingly."
       },
       "access": "scrape",
-      "format": ["html", "pdf"],
+      "format": [
+        "html",
+        "pdf"
+      ],
       "license": "de verificat",
       "frequency": "săptămânal",
       "verifiedAt": null
@@ -430,7 +469,9 @@
         "en": "It does not contain the text of laws or senators' individual votes; votes appear only when the record lists them."
       },
       "access": "scrape",
-      "format": ["html"],
+      "format": [
+        "html"
+      ],
       "license": "de verificat",
       "frequency": "săptămânal",
       "verifiedAt": "2026-12-18",
@@ -456,7 +497,9 @@
         "en": "It does not contain roll-call votes or deputies' activity; seats come from the official lists and are not inferred from votes."
       },
       "access": "scrape",
-      "format": ["html"],
+      "format": [
+        "html"
+      ],
       "license": "de verificat",
       "frequency": "săptămânal",
       "verifiedAt": "2026-12-18",
@@ -482,7 +525,9 @@
         "en": "A vote shows voters' preference, not what a party did; the diaspora has no geography."
       },
       "access": "api",
-      "format": ["json"],
+      "format": [
+        "json"
+      ],
       "license": "de verificat",
       "frequency": "anual",
       "verifiedAt": "2026-12-18",
@@ -508,7 +553,9 @@
         "en": "A deputy missing from a vote's list is not declared absent: they simply do not appear as present. Not voting does not mean not working. Each deputy's vote on each ballot is not stored, only totals. In joint sittings the group totals also include senators (marked as joint) while a deputy's totals count only their own rows. Attendance checks are not votes and are not included."
       },
       "access": "scrape",
-      "format": ["html"],
+      "format": [
+        "html"
+      ],
       "license": "de verificat",
       "frequency": "săptămânal",
       "verifiedAt": "2026-12-18",
@@ -534,7 +581,9 @@
         "en": "Scanned documents; values are declared, not verified."
       },
       "access": "pdf",
-      "format": ["pdf"],
+      "format": [
+        "pdf"
+      ],
       "license": "de verificat",
       "frequency": "anual",
       "verifiedAt": null
@@ -559,7 +608,9 @@
         "en": "Approved budget is not the amount paid; the recovery plan (PNRR) is not included."
       },
       "access": "api",
-      "format": ["json"],
+      "format": [
+        "json"
+      ],
       "license": "CC BY 4.0 (de verificat)",
       "frequency": "lunar",
       "verifiedAt": null
@@ -584,7 +635,9 @@
         "en": "Outlines are simplified (about 1 km precision); not suitable for measurement."
       },
       "access": "bulk",
-      "format": ["geojson"],
+      "format": [
+        "geojson"
+      ],
       "license": "© EuroGeographics, reutilizare cu atribuire",
       "frequency": "anual",
       "verifiedAt": null
@@ -609,7 +662,9 @@
         "en": "It does not measure service quality or explain the causes of differences. Series change over time through revisions and method changes; each indicator has its own unit and they are not added together."
       },
       "access": "api",
-      "format": ["json"],
+      "format": [
+        "json"
+      ],
       "license": "CC BY 4.0 (Eurostat)",
       "frequency": "anual",
       "verifiedAt": "2026-12-18",
@@ -635,7 +690,9 @@
         "en": "Declared expenditure is not the amount actually paid and can exceed the plan, so no absorption rate is computed. It excludes the 2021-2027 period and the recovery plan (PNRR)."
       },
       "access": "api",
-      "format": ["json"],
+      "format": [
+        "json"
+      ],
       "license": "CC0 1.0 (domeniu public, Comisia Europeană)",
       "frequency": "anual",
       "verifiedAt": "2026-12-18",
@@ -661,7 +718,9 @@
         "en": "Each series has its own last-update date, which can lag. Wages are hourly labour cost (gross wages), not a person's net pay; they are not adjusted for inflation and are not pensions."
       },
       "access": "api",
-      "format": ["json"],
+      "format": [
+        "json"
+      ],
       "license": "CC BY 4.0 (Eurostat)",
       "frequency": "lunar",
       "verifiedAt": "2026-12-18",
@@ -687,11 +746,40 @@
         "en": "We do not check the stories or copy their text. Topic sorting is automatic and can be wrong. The list of outlets is not complete."
       },
       "access": "api",
-      "format": ["xml"],
+      "format": [
+        "xml"
+      ],
       "license": "titluri și legături, fără text; drepturile rămân ale publicațiilor",
       "frequency": "zilnic",
       "verifiedAt": "2026-12-18",
       "verifiedBy": "automat"
+    },
+    {
+      "id": "osm-autostrazi",
+      "domain": "infrastructura",
+      "phase": 2,
+      "status": "in-lucru",
+      "institution": "OpenStreetMap (extras Geofabrik)",
+      "name": {
+        "ro": "Autostrăzile și drumurile expres pe hartă",
+        "en": "Motorways and expressways on the map"
+      },
+      "url": "https://download.geofabrik.de/europe/romania.html",
+      "measures": {
+        "ro": "Traseul autostrăzilor și al drumurilor expres din România, starea lor în OpenStreetMap (în exploatare, în construcție, planificate) și lungimea măsurată pe hartă, doar pe teritoriul țării.",
+        "en": "The route of Romania's motorways and expressways, their status in OpenStreetMap (open, under construction, planned) and the length measured on the map, within the country only."
+      },
+      "notMeasured": {
+        "ro": "Nu e o sursă oficială: starea și traseul sunt cele introduse de contribuitorii OpenStreetMap. Lungimea e o măsurătoare pe hartă, nu lungimea din contracte sau din raportările CNAIR; datele de deschidere nu sunt incluse.",
+        "en": "Not an official source: status and route are as entered by OpenStreetMap contributors. Length is a map measurement, not the contractual or CNAIR length; opening dates are not included."
+      },
+      "access": "bulk",
+      "format": [
+        "osm.pbf"
+      ],
+      "license": "ODbL 1.0, © contribuitorii OpenStreetMap",
+      "frequency": "săptămânal",
+      "verifiedAt": null
     }
   ]
 }

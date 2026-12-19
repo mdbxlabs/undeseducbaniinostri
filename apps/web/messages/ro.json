@@ -1137,5 +1137,6 @@
   "search_firms": "Firme (contracte TED)",
   "search_deputies": "Deputați",
   "search_bills": "Inițiative legislative",
-  "search_firm_won": "{count} anunțuri câștigate"
+  "search_firm_won": "{count} anunțuri câștigate",
+  "d_infrastructura": "Infrastructură"
 }

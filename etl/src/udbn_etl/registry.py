@@ -33,6 +33,7 @@ class Source(BaseModel):
         "integritate",
         "fonduri",
         "presa",
+        "infrastructura",
     ]
     phase: int
     status: Literal["planificat", "in-lucru", "activ", "suspendat"]
