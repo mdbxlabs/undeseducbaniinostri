@@ -1,7 +1,7 @@
 import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
-import { sources } from '@udbn/registry'
 import { z } from 'zod'
+import { isSourceActive } from './preview'
 
 const amount = z
   .string()
@@ -29,8 +29,7 @@ export const FUND_ORDER = ['ERDF', 'CF', 'ESF', 'YEI', 'EAFRD', 'EMFF'] as const
 
 export async function loadFunds(): Promise<FundsData> {
   const snap = snapshotSchema.parse((await import('../data/fonduri.json')).default)
-  const s = sources.find((x) => x.id === 'ue-coeziune')
-  return { ...snap, verified: s?.status === 'activ' && s.verifiedAt !== null }
+  return { ...snap, verified: isSourceActive('ue-coeziune') }
 }
 
 export const getFunds = createServerFn({ method: 'GET' }).handler(() => loadFunds())

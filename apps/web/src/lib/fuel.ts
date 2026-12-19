@@ -1,8 +1,8 @@
 import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
-import { sources } from '@udbn/registry'
 import { z } from 'zod'
 import { roundDecimal, shiftDecimal } from './decimal'
+import { isSourceActive } from './preview'
 
 const num = z
   .string()
@@ -34,11 +34,10 @@ export async function loadFuel(): Promise<FuelData | null> {
   const load = files['../data/carburanti.json']
   if (!load) return null
   const snap = snapshotSchema.parse(await load())
-  const s = sources.find((x) => x.id === 'ue-buletin-petrolier')
   return {
     fetchedAt: snap.fetchedAt,
     url: snap.url,
-    verified: s?.status === 'activ' && s.verifiedAt !== null,
+    verified: isSourceActive('ue-buletin-petrolier'),
     weeks: snap.rows.map(([date, roPetrol, roDiesel, roRate, euPetrol, euDiesel]) => ({
       date,
       roPetrol,

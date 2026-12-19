@@ -54,6 +54,7 @@ import { Route as ApiHealthRouteImport } from './routes/api/health'
 import { Route as ApiMcpRouteImport } from './routes/api/mcp'
 import { Route as ApiSurseRouteImport } from './routes/api/surse'
 import { Route as DataDrumuriDotjsonRouteImport } from './routes/data.drumuri[.]json'
+import { Route as DeputatiIdRouteImport } from './routes/deputati/$id'
 import { Route as FirmeCuiRouteImport } from './routes/firme/$cui'
 import { Route as InstitutiiIndexRouteImport } from './routes/institutii/index'
 import { Route as InstitutiiCuiRouteImport } from './routes/institutii/$cui'
@@ -286,6 +287,11 @@ const DataDrumuriDotjsonRoute = DataDrumuriDotjsonRouteImport.update({
   path: '/data/drumuri.json',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DeputatiIdRoute = DeputatiIdRouteImport.update({
+  id: '/deputati/$id',
+  path: '/deputati/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FirmeCuiRoute = FirmeCuiRouteImport.update({
   id: '/firme/$cui',
   path: '/firme/$cui',
@@ -363,6 +369,7 @@ export interface FileRoutesByFullPath {
   '/api/mcp': typeof ApiMcpRoute
   '/api/surse': typeof ApiSurseRoute
   '/data/drumuri.json': typeof DataDrumuriDotjsonRoute
+  '/deputati/$id': typeof DeputatiIdRoute
   '/firme/$cui': typeof FirmeCuiRoute
   '/institutii/$cui': typeof InstitutiiCuiRoute
   '/localitati/$id': typeof LocalitatiIdRoute
@@ -416,6 +423,7 @@ export interface FileRoutesByTo {
   '/api/mcp': typeof ApiMcpRoute
   '/api/surse': typeof ApiSurseRoute
   '/data/drumuri.json': typeof DataDrumuriDotjsonRoute
+  '/deputati/$id': typeof DeputatiIdRoute
   '/firme/$cui': typeof FirmeCuiRoute
   '/institutii/$cui': typeof InstitutiiCuiRoute
   '/localitati/$id': typeof LocalitatiIdRoute
@@ -470,6 +478,7 @@ export interface FileRoutesById {
   '/api/mcp': typeof ApiMcpRoute
   '/api/surse': typeof ApiSurseRoute
   '/data/drumuri.json': typeof DataDrumuriDotjsonRoute
+  '/deputati/$id': typeof DeputatiIdRoute
   '/firme/$cui': typeof FirmeCuiRoute
   '/institutii/$cui': typeof InstitutiiCuiRoute
   '/localitati/$id': typeof LocalitatiIdRoute
@@ -525,6 +534,7 @@ export interface FileRouteTypes {
     | '/api/mcp'
     | '/api/surse'
     | '/data/drumuri.json'
+    | '/deputati/$id'
     | '/firme/$cui'
     | '/institutii/$cui'
     | '/localitati/$id'
@@ -578,6 +588,7 @@ export interface FileRouteTypes {
     | '/api/mcp'
     | '/api/surse'
     | '/data/drumuri.json'
+    | '/deputati/$id'
     | '/firme/$cui'
     | '/institutii/$cui'
     | '/localitati/$id'
@@ -631,6 +642,7 @@ export interface FileRouteTypes {
     | '/api/mcp'
     | '/api/surse'
     | '/data/drumuri.json'
+    | '/deputati/$id'
     | '/firme/$cui'
     | '/institutii/$cui'
     | '/localitati/$id'
@@ -685,6 +697,7 @@ export interface RootRouteChildren {
   ApiMcpRoute: typeof ApiMcpRoute
   ApiSurseRoute: typeof ApiSurseRoute
   DataDrumuriDotjsonRoute: typeof DataDrumuriDotjsonRoute
+  DeputatiIdRoute: typeof DeputatiIdRoute
   FirmeCuiRoute: typeof FirmeCuiRoute
   InstitutiiCuiRoute: typeof InstitutiiCuiRoute
   LocalitatiIdRoute: typeof LocalitatiIdRoute
@@ -1010,6 +1023,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DataDrumuriDotjsonRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/deputati/$id': {
+      id: '/deputati/$id'
+      path: '/deputati/$id'
+      fullPath: '/deputati/$id'
+      preLoaderRoute: typeof DeputatiIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/firme/$cui': {
       id: '/firme/$cui'
       path: '/firme/$cui'
@@ -1101,6 +1121,7 @@ const rootRouteChildren: RootRouteChildren = {
   ApiMcpRoute: ApiMcpRoute,
   ApiSurseRoute: ApiSurseRoute,
   DataDrumuriDotjsonRoute: DataDrumuriDotjsonRoute,
+  DeputatiIdRoute: DeputatiIdRoute,
   FirmeCuiRoute: FirmeCuiRoute,
   InstitutiiCuiRoute: InstitutiiCuiRoute,
   LocalitatiIdRoute: LocalitatiIdRoute,

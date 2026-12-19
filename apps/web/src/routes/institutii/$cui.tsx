@@ -1,7 +1,16 @@
 import { useSuspenseQuery } from '@tanstack/react-query'
 import { createFileRoute, Link } from '@tanstack/react-router'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '../../components/ui/table'
 import { formatDecimal, shiftDecimal } from '../../lib/decimal'
 import { entityQuery } from '../../lib/entities'
+import { PREVIEW } from '../../lib/preview'
 import type { Party } from '../../lib/procurement'
 import { m } from '../../paraglide/messages.js'
 import { getLocale } from '../../paraglide/runtime.js'
@@ -11,8 +20,6 @@ export const Route = createFileRoute('/institutii/$cui')({
   head: () => ({ meta: [{ title: `${m.inst_title()} | ${m.site_name()}` }] }),
   component: EntityPage,
 })
-
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 
 function EntityPage() {
   const { cui } = Route.useParams()
@@ -96,34 +103,28 @@ function EntityPage() {
             <h2 id="achizitii" className="text-xl font-bold">
               {m.inst_profile_procurement()}
             </h2>
-            <table className="mt-4 w-full border-collapse text-left tabular-nums">
-              <thead>
-                <tr className="border-b-2 border-ink text-sm">
-                  <th scope="col" className="py-2 pr-4">
-                    {m.loc_year()}
-                  </th>
-                  <th scope="col" className="py-2 pr-4 text-right">
-                    {m.proc_col_notices()}
-                  </th>
-                  <th scope="col" className="py-2 text-right">
-                    {m.proc_col_value()}
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
+            <Table className="mt-4">
+              <TableHeader>
+                <TableRow className="border-b-2 border-ink text-sm">
+                  <TableHead>{m.loc_year()}</TableHead>
+                  <TableHead align="right">{m.proc_col_notices()}</TableHead>
+                  <TableHead align="right">{m.proc_col_value()}</TableHead>
+                </TableRow>
+              </TableHeader>
+              <TableBody>
                 {data.procurement.map((p) => (
-                  <tr key={p.year} className="border-b border-rule">
-                    <th scope="row" className="py-2 pr-4">
+                  <TableRow key={p.year} className="border-b border-rule">
+                    <TableHead scope="row">
                       <Link to="/achizitii" search={{ an: p.year, cumparator: e.cui }}>
                         {p.year}
                       </Link>
-                    </th>
-                    <td className="py-2 pr-4 text-right">{nf.format(p.notices)}</td>
-                    <td className="py-2 text-right">{p.value.RON ? money(p.value.RON) : '–'}</td>
-                  </tr>
+                    </TableHead>
+                    <TableCell align="right">{nf.format(p.notices)}</TableCell>
+                    <TableCell align="right">{p.value.RON ? money(p.value.RON) : '–'}</TableCell>
+                  </TableRow>
                 ))}
-              </tbody>
-            </table>
+              </TableBody>
+            </Table>
           </div>
           <div>
             <h2 className="text-xl font-bold">{m.inst_profile_winners()}</h2>

@@ -1,9 +1,18 @@
 import { useSuspenseQuery } from '@tanstack/react-query'
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute, Link } from '@tanstack/react-router'
 import { useMemo, useState } from 'react'
 import { PreviewBanner, Shell, Unverified } from '../components/theme-page'
 import { TextField } from '../components/ui/input'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '../components/ui/table'
 import { fold, OPTIONS, officialVoteUrl, share, voturiQuery } from '../lib/cdep-voturi'
+import { PREVIEW } from '../lib/preview'
 import { m } from '../paraglide/messages.js'
 
 export const Route = createFileRoute('/voturi')({
@@ -12,7 +21,6 @@ export const Route = createFileRoute('/voturi')({
   component: VotesPage,
 })
 
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 const nf = new Intl.NumberFormat('ro-RO')
 const pf = new Intl.NumberFormat('ro-RO', { style: 'percent', minimumFractionDigits: 1 })
 const pct = (part: number, whole: number) => {
@@ -69,41 +77,39 @@ function VotesPage() {
         </h2>
         <p className="mt-1 max-w-prose text-sm text-ink-soft">{m.voturi_groups_note()}</p>
         <div className="mt-4 overflow-x-auto">
-          <table className="w-full min-w-[44rem] border-collapse text-left tabular-nums">
-            <thead>
-              <tr className="border-b-2 border-ink">
-                <th scope="col" className="py-2 pr-4">
-                  {m.voturi_col_group()}
-                </th>
+          <Table className="min-w-[44rem]">
+            <TableHeader>
+              <TableRow className="border-b-2 border-ink">
+                <TableHead>{m.voturi_col_group()}</TableHead>
                 {OPTIONS.map((o) => (
-                  <th key={o} scope="col" className="py-2 pr-4 text-right">
+                  <TableHead key={o} align="right">
                     {LABEL[o]()}
-                  </th>
+                  </TableHead>
                 ))}
-                <th scope="col" className="w-1/4 py-2">
+                <TableHead className="w-1/4">
                   <span className="sr-only">{m.voturi_col_total()}</span>
-                </th>
-              </tr>
-            </thead>
-            <tbody>
+                </TableHead>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
               {data.groups.map((g) => (
-                <tr key={g.name} className="border-b border-rule">
-                  <th scope="row" className="py-2 pr-4 font-normal">
+                <TableRow key={g.name} className="border-b border-rule">
+                  <TableHead scope="row" className="font-normal">
                     {g.name}
-                  </th>
+                  </TableHead>
                   {OPTIONS.map((o) => (
-                    <td key={o} className="py-2 pr-4 text-right">
+                    <TableCell key={o} align="right">
                       {nf.format(g[o])}
                       <span className="block text-xs text-ink-soft">{pct(g[o], g.total)}</span>
-                    </td>
+                    </TableCell>
                   ))}
-                  <td className="py-2" aria-hidden="true">
+                  <TableCell aria-hidden="true">
                     <div className="h-3 bg-stamp" style={{ width: `${(g.total / max) * 100}%` }} />
-                  </td>
-                </tr>
+                  </TableCell>
+                </TableRow>
               ))}
-            </tbody>
-          </table>
+            </TableBody>
+          </Table>
         </div>
       </section>
 
@@ -130,42 +136,38 @@ function VotesPage() {
           <p className="mt-6 text-ink-soft">{m.voturi_empty()}</p>
         ) : (
           <div className="mt-4 overflow-x-auto">
-            <table className="w-full min-w-[48rem] border-collapse text-left tabular-nums">
-              <thead>
-                <tr className="border-b-2 border-ink">
-                  <th scope="col" className="py-2 pr-4">
-                    {m.voturi_col_deputy()}
-                  </th>
-                  <th scope="col" className="py-2 pr-4">
-                    {m.voturi_col_group()}
-                  </th>
-                  <th scope="col" className="py-2 pr-4 text-right">
-                    {m.voturi_col_listed()}
-                  </th>
+            <Table className="min-w-[48rem]">
+              <TableHeader>
+                <TableRow className="border-b-2 border-ink">
+                  <TableHead>{m.voturi_col_deputy()}</TableHead>
+                  <TableHead>{m.voturi_col_group()}</TableHead>
+                  <TableHead align="right">{m.voturi_col_listed()}</TableHead>
                   {OPTIONS.map((o) => (
-                    <th key={o} scope="col" className="py-2 pr-4 text-right">
+                    <TableHead key={o} align="right">
                       {LABEL[o]()}
-                    </th>
+                    </TableHead>
                   ))}
-                </tr>
-              </thead>
-              <tbody>
+                </TableRow>
+              </TableHeader>
+              <TableBody>
                 {rows.map((d) => (
-                  <tr key={d.id} className="border-b border-rule">
-                    <th scope="row" className="py-2 pr-4 font-normal">
-                      {d.name}
-                    </th>
-                    <td className="py-2 pr-4">{d.group}</td>
-                    <td className="py-2 pr-4 text-right">{nf.format(d.listed)}</td>
+                  <TableRow key={d.id} className="border-b border-rule">
+                    <TableHead scope="row" className="font-normal">
+                      <Link to="/deputati/$id" params={{ id: d.id }}>
+                        {d.name}
+                      </Link>
+                    </TableHead>
+                    <TableCell>{d.group}</TableCell>
+                    <TableCell align="right">{nf.format(d.listed)}</TableCell>
                     {OPTIONS.map((o) => (
-                      <td key={o} className="py-2 pr-4 text-right">
+                      <TableCell key={o} align="right">
                         {nf.format(d[o])}
-                      </td>
+                      </TableCell>
                     ))}
-                  </tr>
+                  </TableRow>
                 ))}
-              </tbody>
-            </table>
+              </TableBody>
+            </Table>
           </div>
         )}
       </section>
@@ -176,30 +178,24 @@ function VotesPage() {
         </h2>
         <p className="mt-1 max-w-prose text-sm text-ink-soft">{m.voturi_recent_note()}</p>
         <div className="mt-4 overflow-x-auto">
-          <table className="w-full min-w-[52rem] border-collapse text-left tabular-nums">
-            <thead>
-              <tr className="border-b-2 border-ink">
-                <th scope="col" className="py-2 pr-4">
-                  {m.voturi_col_date()}
-                </th>
-                <th scope="col" className="py-2 pr-4">
-                  {m.voturi_col_subject()}
-                </th>
-                <th scope="col" className="py-2 pr-4 text-right">
-                  {m.voturi_col_present()}
-                </th>
+          <Table className="min-w-[52rem]">
+            <TableHeader>
+              <TableRow className="border-b-2 border-ink">
+                <TableHead>{m.voturi_col_date()}</TableHead>
+                <TableHead>{m.voturi_col_subject()}</TableHead>
+                <TableHead align="right">{m.voturi_col_present()}</TableHead>
                 {OPTIONS.map((o) => (
-                  <th key={o} scope="col" className="py-2 pr-4 text-right">
+                  <TableHead key={o} align="right">
                     {LABEL[o]()}
-                  </th>
+                  </TableHead>
                 ))}
-              </tr>
-            </thead>
-            <tbody>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
               {data.recent.map((v) => (
-                <tr key={v.id} className="border-b border-rule align-top">
-                  <td className="py-2 pr-4 whitespace-nowrap">{fmtDate(v.at)}</td>
-                  <td className="py-2 pr-4">
+                <TableRow key={v.id} className="border-b border-rule align-top">
+                  <TableCell className="whitespace-nowrap">{fmtDate(v.at)}</TableCell>
+                  <TableCell>
                     {v.subject}
                     {v.joint ? (
                       <span className="block text-sm text-ink-soft">{m.voturi_joint()}</span>
@@ -212,17 +208,17 @@ function VotesPage() {
                     >
                       {m.voturi_official()}
                     </a>
-                  </td>
-                  <td className="py-2 pr-4 text-right">{nf.format(v.present)}</td>
+                  </TableCell>
+                  <TableCell align="right">{nf.format(v.present)}</TableCell>
                   {OPTIONS.map((o) => (
-                    <td key={o} className="py-2 pr-4 text-right">
+                    <TableCell key={o} align="right">
                       {nf.format(v[o])}
-                    </td>
+                    </TableCell>
                   ))}
-                </tr>
+                </TableRow>
               ))}
-            </tbody>
-          </table>
+            </TableBody>
+          </Table>
         </div>
       </section>
 

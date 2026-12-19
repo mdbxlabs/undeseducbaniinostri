@@ -1,7 +1,7 @@
 import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
-import { sources } from '@udbn/registry'
 import { z } from 'zod'
+import { isSourceActive } from './preview'
 
 const cell = z.tuple([
   z
@@ -32,8 +32,7 @@ export type RecentData = { series: RecentSeries[]; verified: boolean }
 
 export async function loadRecent(): Promise<RecentData> {
   const snap = snapshotSchema.parse((await import('../data/recente.json')).default)
-  const s = sources.find((x) => x.id === 'eurostat-recente')
-  return { series: snap.series, verified: s?.status === 'activ' && s.verifiedAt !== null }
+  return { series: snap.series, verified: isSourceActive('eurostat-recente') }
 }
 
 export const getRecent = createServerFn({ method: 'GET' }).handler(() => loadRecent())

@@ -1,8 +1,8 @@
 import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
-import { sources } from '@udbn/registry'
 import { z } from 'zod'
 import { toBani } from './money'
+import { isSourceActive } from './preview'
 
 /**
  * Contractele atribuite prin SEAP (setul ADR de pe data.gov.ro), agregate de ETL-ul `sicap`.
@@ -102,10 +102,9 @@ const TOP = 25
 /** Ce trimite serverul paginii: totalurile și primele rânduri, nu tot instantaneul (600 KB). */
 export async function loadSicap() {
   const snap = snapshotSchema.parse((await import('../data/sicap.json')).default)
-  const s = sources.find((x) => x.id === 'anap-sicap')
   const quarters = Object.keys(snap.quarters).sort()
   return {
-    verified: s?.status === 'activ' && s.verifiedAt !== null,
+    verified: isSourceActive('anap-sicap'),
     fetchedAt: snap.fetchedAt,
     since: snap.since,
     until: quarters.at(-1) ?? null,
@@ -134,7 +133,6 @@ export async function loadSicap() {
     implausible: snap.implausible,
   }
 }
-export type SicapView = Awaited<ReturnType<typeof loadSicap>>
 
 /** Ce s-a contractat efectiv: contracte plus contracte subsecvente (fără plafoanele acordurilor). */
 export function committed(g: { contract: Total; subsecvent: Total }): string {

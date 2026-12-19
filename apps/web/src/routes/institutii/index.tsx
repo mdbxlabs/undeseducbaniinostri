@@ -3,7 +3,16 @@ import { createFileRoute, Link, useNavigate } from '@tanstack/react-router'
 import { useEffect, useState } from 'react'
 import { TextField } from '../../components/ui/input'
 import { SelectField } from '../../components/ui/select'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '../../components/ui/table'
 import { entitiesQuery, PAGE_SIZE, searchInput } from '../../lib/entities'
+import { PREVIEW } from '../../lib/preview'
 import { m } from '../../paraglide/messages.js'
 import { getLocale } from '../../paraglide/runtime.js'
 
@@ -19,8 +28,6 @@ export const Route = createFileRoute('/institutii/')({
   head: () => ({ meta: [{ title: `${m.inst_title()} | ${m.site_name()}` }] }),
   component: InstitutionsPage,
 })
-
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 
 function InstitutionsPage() {
   const search = Route.useSearch()
@@ -120,29 +127,24 @@ function InstitutionsPage() {
       {data.total === 0 ? (
         <p className="mt-6 max-w-prose">{m.inst_none()}</p>
       ) : (
-        <table
+        <Table
           className={`mt-3 w-full border-collapse text-left ${isFetching ? 'opacity-60' : ''}`}
         >
-          <thead className="max-md:sr-only">
-            <tr className="border-b-2 border-ink text-sm">
-              <th scope="col" className="py-2 pr-4">
-                {m.inst_col_name()}
-              </th>
-              <th scope="col" className="py-2 pr-4">
-                {m.inst_col_cui()}
-              </th>
-              <th scope="col" className="py-2 pr-4">
-                {m.inst_col_place()}
-              </th>
-              <th scope="col" className="py-2">
-                {m.inst_col_parent()}
-              </th>
-            </tr>
-          </thead>
-          <tbody>
+          <TableHeader className="max-md:sr-only">
+            <TableRow className="border-b-2 border-ink text-sm">
+              <TableHead>{m.inst_col_name()}</TableHead>
+              <TableHead>{m.inst_col_cui()}</TableHead>
+              <TableHead>{m.inst_col_place()}</TableHead>
+              <TableHead>{m.inst_col_parent()}</TableHead>
+            </TableRow>
+          </TableHeader>
+          <TableBody>
             {data.rows.map((e) => (
-              <tr key={e.cui} className="border-b border-rule align-top max-md:block max-md:py-3">
-                <th scope="row" className="py-2 pr-4 font-bold max-md:block max-md:py-0">
+              <TableRow
+                key={e.cui}
+                className="border-b border-rule align-top max-md:block max-md:py-3"
+              >
+                <TableHead scope="row" className="font-bold max-md:block max-md:py-0">
                   <Link to="/institutii/$cui" params={{ cui: e.cui }}>
                     {e.name}
                   </Link>
@@ -158,15 +160,15 @@ function InstitutionsPage() {
                       })}
                     </Link>
                   ) : null}
-                </th>
-                <td className="py-2 pr-4 tabular-nums max-md:inline max-md:py-0 max-md:pr-3 max-md:text-sm">
+                </TableHead>
+                <TableCell className="tabular-nums max-md:inline max-md:py-0 max-md:pr-3 max-md:text-sm">
                   {e.cui}
-                </td>
-                <td className="py-2 pr-4 max-md:inline max-md:py-0 max-md:text-sm">
+                </TableCell>
+                <TableCell className="max-md:inline max-md:py-0 max-md:text-sm">
                   {e.uat ? `${e.uat}, ` : ''}
                   {e.county}
-                </td>
-                <td className="py-2 text-sm max-md:block max-md:py-1">
+                </TableCell>
+                <TableCell className="text-sm max-md:block max-md:py-1">
                   {e.parentCui ? (
                     <Link
                       to="/institutii"
@@ -185,11 +187,11 @@ function InstitutionsPage() {
                       —
                     </Link>
                   )}
-                </td>
-              </tr>
+                </TableCell>
+              </TableRow>
             ))}
-          </tbody>
-        </table>
+          </TableBody>
+        </Table>
       )}
 
       {pages > 1 ? (

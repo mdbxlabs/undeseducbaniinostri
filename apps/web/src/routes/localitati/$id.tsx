@@ -7,9 +7,18 @@ import { StackedBars } from '../../components/charts/stacked-bars'
 import { TrendLine } from '../../components/charts/trend-line'
 import { PeerSection } from '../../components/peer-comparison'
 import { SelectField } from '../../components/ui/select'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '../../components/ui/table'
 import { formatDecimal, formatPercent, shiftDecimal } from '../../lib/decimal'
 import { localityQuery, peersQuery } from '../../lib/local-budgets'
 import { economicLabel, functionLabel, kindGenitive, kindLabel } from '../../lib/locality-labels'
+import { PREVIEW } from '../../lib/preview'
 import { m } from '../../paraglide/messages.js'
 import { getLocale } from '../../paraglide/runtime.js'
 
@@ -38,8 +47,6 @@ export const Route = createFileRoute('/localitati/$id')({
   }),
   component: LocalityPage,
 })
-
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 
 function LocalityPage() {
   const { id } = Route.useParams()
@@ -252,40 +259,28 @@ function LocalityPage() {
                   />
                 </div>
               ) : null}
-              <table className="mt-4 w-full border-collapse text-left tabular-nums">
-                <thead>
-                  <tr className="border-b-2 border-ink text-sm">
-                    <th scope="col" className="py-2 pr-4">
-                      {m.loc_year()}
-                    </th>
-                    <th scope="col" className="py-2 pr-4 text-right">
-                      {m.rev_total()}
-                    </th>
-                    <th scope="col" className="py-2 pr-4 text-right">
-                      {m.exp_total()}
-                    </th>
-                    <th scope="col" className="py-2 text-right">
-                      {m.ind_cheltuieli_loc()}
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
+              <Table className="mt-4">
+                <TableHeader>
+                  <TableRow className="border-b-2 border-ink text-sm">
+                    <TableHead>{m.loc_year()}</TableHead>
+                    <TableHead align="right">{m.rev_total()}</TableHead>
+                    <TableHead align="right">{m.exp_total()}</TableHead>
+                    <TableHead align="right">{m.ind_cheltuieli_loc()}</TableHead>
+                  </TableRow>
+                </TableHeader>
+                <TableBody>
                   {data.trend.map((t) => (
-                    <tr key={t.year} className="border-b border-rule">
-                      <th scope="row" className="py-2 pr-4">
-                        {t.year}
-                      </th>
-                      <td className="py-2 pr-4 text-right">{t.revenue ? money(t.revenue) : '–'}</td>
-                      <td className="py-2 pr-4 text-right">
-                        {t.spending ? money(t.spending) : '–'}
-                      </td>
-                      <td className="py-2 text-right">
+                    <TableRow key={t.year} className="border-b border-rule">
+                      <TableHead scope="row">{t.year}</TableHead>
+                      <TableCell align="right">{t.revenue ? money(t.revenue) : '–'}</TableCell>
+                      <TableCell align="right">{t.spending ? money(t.spending) : '–'}</TableCell>
+                      <TableCell align="right">
                         {t.spendingPerCapita ? perCap(t.spendingPerCapita) : '–'}
-                      </td>
-                    </tr>
+                      </TableCell>
+                    </TableRow>
                   ))}
-                </tbody>
-              </table>
+                </TableBody>
+              </Table>
             </div>
             {data.elections.length ? (
               <section aria-labelledby="vot" className="mt-14">
@@ -363,79 +358,69 @@ function LocalityPage() {
                 <h2 id="economic" className="text-xl font-bold">
                   {m.loc_economic_title()}
                 </h2>
-                <table className="mt-4 w-full border-collapse text-left tabular-nums">
-                  <tbody>
+                <Table className="mt-4">
+                  <TableBody>
                     {data.economic.map((x) => (
-                      <tr key={x.code} className="border-b border-rule">
-                        <th scope="row" className="py-2 pr-4 font-normal">
+                      <TableRow key={x.code} className="border-b border-rule">
+                        <TableHead scope="row" className="font-normal">
                           {economicLabel[x.code]?.() ?? x.code}
-                        </th>
-                        <td className="py-2 pr-4 text-right">
+                        </TableHead>
+                        <TableCell align="right">
                           {x.amount ? money(x.amount) : m.budget_missing()}
-                        </td>
-                        <td className="py-2 text-right text-ink-soft">
+                        </TableCell>
+                        <TableCell className="text-ink-soft" align="right">
                           {x.perCapita ? perCap(x.perCapita) : ''}
-                        </td>
-                      </tr>
+                        </TableCell>
+                      </TableRow>
                     ))}
-                  </tbody>
-                </table>
+                  </TableBody>
+                </Table>
               </div>
             </section>
           </>
         ) : null}
         {current === 'comparatie' && peers ? <PeerSection data={peers} name={e.name} /> : null}
         {current === 'contracte' ? (
-          <>
-            {data.procurement.length && e.cui ? (
-              <section aria-labelledby="achizitii" className="mt-14 max-w-3xl">
-                <h2 id="achizitii" className="text-xl font-bold">
-                  {m.loc_procurement_title()}
-                </h2>
-                <p className="mt-1 text-sm text-ink-soft">{m.loc_procurement_note()}</p>
-                <table className="mt-4 w-full border-collapse text-left tabular-nums">
-                  <thead>
-                    <tr className="border-b-2 border-ink text-sm">
-                      <th scope="col" className="py-2 pr-4">
-                        {m.loc_year()}
-                      </th>
-                      <th scope="col" className="py-2 pr-4 text-right">
-                        {m.proc_col_notices()}
-                      </th>
-                      <th scope="col" className="py-2 text-right">
-                        {m.proc_col_value()}
-                      </th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {data.procurement.map((p) => (
-                      <tr key={p.year} className="border-b border-rule">
-                        <th scope="row" className="py-2 pr-4">
-                          <Link
-                            to="/achizitii"
-                            search={{ an: p.year, cumparator: e.cui ?? undefined }}
-                          >
-                            {p.year}
-                          </Link>
-                        </th>
-                        <td className="py-2 pr-4 text-right">
-                          {nf.format(p.notices)}
-                          {p.frameworks ? (
-                            <span className="block whitespace-nowrap text-sm text-ink-soft">
-                              {m.proc_frameworks_count({ count: nf.format(p.frameworks) })}
-                            </span>
-                          ) : null}
-                        </td>
-                        <td className="py-2 text-right">
-                          {p.value.RON ? money(p.value.RON) : '–'}
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </section>
-            ) : null}
-          </>
+          data.procurement.length && e.cui ? (
+            <section aria-labelledby="achizitii" className="mt-14 max-w-3xl">
+              <h2 id="achizitii" className="text-xl font-bold">
+                {m.loc_procurement_title()}
+              </h2>
+              <p className="mt-1 text-sm text-ink-soft">{m.loc_procurement_note()}</p>
+              <Table className="mt-4">
+                <TableHeader>
+                  <TableRow className="border-b-2 border-ink text-sm">
+                    <TableHead>{m.loc_year()}</TableHead>
+                    <TableHead align="right">{m.proc_col_notices()}</TableHead>
+                    <TableHead align="right">{m.proc_col_value()}</TableHead>
+                  </TableRow>
+                </TableHeader>
+                <TableBody>
+                  {data.procurement.map((p) => (
+                    <TableRow key={p.year} className="border-b border-rule">
+                      <TableHead scope="row">
+                        <Link
+                          to="/achizitii"
+                          search={{ an: p.year, cumparator: e.cui ?? undefined }}
+                        >
+                          {p.year}
+                        </Link>
+                      </TableHead>
+                      <TableCell align="right">
+                        {nf.format(p.notices)}
+                        {p.frameworks ? (
+                          <span className="block whitespace-nowrap text-sm text-ink-soft">
+                            {m.proc_frameworks_count({ count: nf.format(p.frameworks) })}
+                          </span>
+                        ) : null}
+                      </TableCell>
+                      <TableCell align="right">{p.value.RON ? money(p.value.RON) : '–'}</TableCell>
+                    </TableRow>
+                  ))}
+                </TableBody>
+              </Table>
+            </section>
+          ) : null
         ) : null}
       </div>
 

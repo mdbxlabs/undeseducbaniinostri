@@ -3,9 +3,18 @@ import { createFileRoute } from '@tanstack/react-router'
 import { AreaTrend } from '../components/charts/area-trend'
 import { TrendLine } from '../components/charts/trend-line'
 import { CountryPicker, shownCountries, useCompareCountries } from '../components/country-picker'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '../components/ui/table'
 import { availableMembers, compareSeries } from '../lib/countries'
 import { debtQuery, value } from '../lib/debt'
 import { formatDecimal, formatPercent, shiftDecimal } from '../lib/decimal'
+import { PREVIEW } from '../lib/preview'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
 
@@ -14,8 +23,6 @@ export const Route = createFileRoute('/datorie')({
   head: () => ({ meta: [{ title: `${m.debt_title()} | ${m.site_name()}` }] }),
   component: DebtPage,
 })
-
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 
 function DebtPage() {
   const { data } = useSuspenseQuery(debtQuery)
@@ -132,45 +139,35 @@ function DebtPage() {
         <h2 id="datorie-tabel" className="text-xl font-bold">
           {m.debt_table_title()}
         </h2>
-        <table className="mt-4 w-full max-w-3xl border-collapse text-left tabular-nums">
-          <thead>
-            <tr className="border-b-2 border-ink text-sm">
-              <th scope="col" className="py-2 pr-4">
-                {m.loc_year()}
-              </th>
-              <th scope="col" className="py-2 pr-4 text-right">
-                {m.debt_col_debt()}
-              </th>
-              <th scope="col" className="py-2 pr-4 text-right">
-                {m.debt_col_balance()}
-              </th>
-              <th scope="col" className="py-2 text-right">
-                {m.debt_col_interest()}
-              </th>
-            </tr>
-          </thead>
-          <tbody>
+        <Table className="mt-4 max-w-3xl">
+          <TableHeader>
+            <TableRow className="border-b-2 border-ink text-sm">
+              <TableHead>{m.loc_year()}</TableHead>
+              <TableHead align="right">{m.debt_col_debt()}</TableHead>
+              <TableHead align="right">{m.debt_col_balance()}</TableHead>
+              <TableHead align="right">{m.debt_col_interest()}</TableHead>
+            </TableRow>
+          </TableHeader>
+          <TableBody>
             {[...years].reverse().map((y) => {
               const d = value(data, 'RO', 'GD', 'MIO_NAC', y)
               const dp = value(data, 'RO', 'GD', 'PC_GDP', y)
               const b = value(data, 'RO', 'B9', 'PC_GDP', y)
               const i = value(data, 'RO', 'D41PAY', 'MIO_NAC', y)
               return (
-                <tr key={y} className="border-b border-rule">
-                  <th scope="row" className="py-2 pr-4">
-                    {y}
-                  </th>
-                  <td className="py-2 pr-4 text-right">
+                <TableRow key={y} className="border-b border-rule">
+                  <TableHead scope="row">{y}</TableHead>
+                  <TableCell align="right">
                     {d ? bn(d) : '–'}
                     {dp ? <span className="ml-2 text-sm text-ink-soft">{pct(dp)}</span> : null}
-                  </td>
-                  <td className="py-2 pr-4 text-right">{b ? pct(b) : '–'}</td>
-                  <td className="py-2 text-right">{i ? bn(i) : '–'}</td>
-                </tr>
+                  </TableCell>
+                  <TableCell align="right">{b ? pct(b) : '–'}</TableCell>
+                  <TableCell align="right">{i ? bn(i) : '–'}</TableCell>
+                </TableRow>
               )
             })}
-          </tbody>
-        </table>
+          </TableBody>
+        </Table>
       </section>
 
       <aside className="mt-16 grid gap-8 border-t-2 border-ink pt-6 md:grid-cols-2">

@@ -6,6 +6,14 @@ import { TrendLine } from '../components/charts/trend-line'
 import { Collapsible } from '../components/ui/collapsible'
 import { SelectField } from '../components/ui/select'
 import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '../components/ui/table'
+import {
   type BgcData,
   balance,
   bgcQuery,
@@ -14,6 +22,7 @@ import {
   samePeriodYearBefore,
 } from '../lib/bgc'
 import { formatDecimal, formatPercent, shiftDecimal } from '../lib/decimal'
+import { PREVIEW } from '../lib/preview'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
 
@@ -38,8 +47,6 @@ const fold = (t: string) =>
     .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
     .trim()
-
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 
 /** Rânduri afișate: cheie (sau prefix de cheie) din raportul MF → etichetă. */
 const SPENDING: [string, () => string][] = [
@@ -322,36 +329,30 @@ function FullTable({ period }: { period: Period }) {
   return (
     <Collapsible title={m.exec_table_toggle()} className="mt-12">
       <div className="mt-4 overflow-x-auto">
-        <table className="w-full min-w-[32rem] border-collapse text-left text-sm tabular-nums">
-          <thead>
-            <tr className="border-b-2 border-ink">
-              <th scope="col" className="py-2 pr-4">
-                {m.exec_col_line()}
-              </th>
-              <th scope="col" className="py-2 pr-4 text-right">
-                {m.exec_col_amount()}
-              </th>
-              <th scope="col" className="py-2 text-right">
-                {m.exec_col_pib()}
-              </th>
-            </tr>
-          </thead>
-          <tbody>
+        <Table className="min-w-[32rem] text-sm">
+          <TableHeader>
+            <TableRow className="border-b-2 border-ink">
+              <TableHead>{m.exec_col_line()}</TableHead>
+              <TableHead align="right">{m.exec_col_amount()}</TableHead>
+              <TableHead align="right">{m.exec_col_pib()}</TableHead>
+            </TableRow>
+          </TableHeader>
+          <TableBody>
             {period.lines.map(([key, label, amount, pib]) => (
-              <tr key={key} className="border-b border-rule">
-                <th scope="row" className="py-1.5 pr-4 font-normal">
+              <TableRow key={key} className="border-b border-rule">
+                <TableHead scope="row" className="py-1.5 font-normal">
                   {label}
-                </th>
-                <td className="py-1.5 pr-4 text-right">
+                </TableHead>
+                <TableCell className="py-1.5" align="right">
                   {amount === null ? m.budget_missing() : formatDecimal(amount, 1, locale)}
-                </td>
-                <td className="py-1.5 text-right">
+                </TableCell>
+                <TableCell className="py-1.5" align="right">
                   {pib === null ? m.budget_missing() : formatDecimal(pib, 2, locale)}
-                </td>
-              </tr>
+                </TableCell>
+              </TableRow>
             ))}
-          </tbody>
-        </table>
+          </TableBody>
+        </Table>
       </div>
     </Collapsible>
   )

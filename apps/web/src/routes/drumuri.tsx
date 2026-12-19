@@ -6,7 +6,16 @@ import { ReportChart } from '../components/report-chart'
 import { PreviewBanner, Shell, Unverified } from '../components/theme-page'
 import { TextField } from '../components/ui/input'
 import { SelectField } from '../components/ui/select'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '../components/ui/table'
 import { formatDecimal, shiftDecimal } from '../lib/decimal'
+import { PREVIEW } from '../lib/preview'
 import {
   type Award,
   type RoadKind,
@@ -24,8 +33,6 @@ export const Route = createFileRoute('/drumuri')({
   head: () => ({ meta: [{ title: `${m.roads_title()} | ${m.site_name()}` }] }),
   component: RoadsPage,
 })
-
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 
 function RoadsPage() {
   const { data } = useSuspenseQuery(roadsViewQuery)
@@ -104,53 +111,39 @@ function RoadsPage() {
           />
         </div>
         <div className="mt-6 overflow-x-auto">
-          <table className="w-full min-w-[48rem] border-collapse text-left tabular-nums">
-            <thead>
-              <tr className="border-b-2 border-ink">
-                <th scope="col" className="py-2 pr-4">
-                  {m.roads_col_year()}
-                </th>
-                <th scope="col" className="py-2 pr-4 text-right">
-                  {m.roads_col_motorway()}
-                </th>
-                <th scope="col" className="py-2 pr-4 text-right">
-                  {m.roads_col_other()}
-                </th>
-                <th scope="col" className="py-2 pr-4 text-right">
-                  {m.roads_col_count()}
-                </th>
-                <th scope="col" className="py-2 pr-4 text-right">
-                  {m.roads_col_single()}
-                </th>
-                <th scope="col" className="py-2 pr-4 text-right">
-                  {m.roads_col_framework()}
-                </th>
-                <th scope="col" className="py-2 text-right">
-                  {m.roads_col_missing()}
-                </th>
-              </tr>
-            </thead>
-            <tbody>
+          <Table className="min-w-[48rem]">
+            <TableHeader>
+              <TableRow className="border-b-2 border-ink">
+                <TableHead>{m.roads_col_year()}</TableHead>
+                <TableHead align="right">{m.roads_col_motorway()}</TableHead>
+                <TableHead align="right">{m.roads_col_other()}</TableHead>
+                <TableHead align="right">{m.roads_col_count()}</TableHead>
+                <TableHead align="right">{m.roads_col_single()}</TableHead>
+                <TableHead align="right">{m.roads_col_framework()}</TableHead>
+                <TableHead align="right">{m.roads_col_missing()}</TableHead>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
               {years.map((y) => (
-                <tr key={y.year} className="border-b border-rule">
-                  <th scope="row" className="py-2 pr-4 font-normal">
+                <TableRow key={y.year} className="border-b border-rule">
+                  <TableHead scope="row" className="font-normal">
                     {y.year}
-                  </th>
-                  <td className="py-2 pr-4 text-right">{eur(y.motorway)}</td>
-                  <td className="py-2 pr-4 text-right">{eur(y.other)}</td>
-                  <td className="py-2 pr-4 text-right">{y.count}</td>
-                  <td className="py-2 pr-4 text-right">
+                  </TableHead>
+                  <TableCell align="right">{eur(y.motorway)}</TableCell>
+                  <TableCell align="right">{eur(y.other)}</TableCell>
+                  <TableCell align="right">{y.count}</TableCell>
+                  <TableCell align="right">
                     {m.roads_single_value({
                       single: String(y.singleOffer),
                       total: String(y.withOffers),
                     })}
-                  </td>
-                  <td className="py-2 pr-4 text-right">{y.framework}</td>
-                  <td className="py-2 text-right">{y.missingValue}</td>
-                </tr>
+                  </TableCell>
+                  <TableCell align="right">{y.framework}</TableCell>
+                  <TableCell align="right">{y.missingValue}</TableCell>
+                </TableRow>
               ))}
-            </tbody>
-          </table>
+            </TableBody>
+          </Table>
         </div>
         <ReportChart kind="tabel" label={m.roads_year_title()} />
       </section>
@@ -187,32 +180,22 @@ function RoadsPage() {
           <p className="mt-6 text-ink-soft">{m.roads_empty_filter()}</p>
         ) : (
           <div className="mt-6 overflow-x-auto">
-            <table className="w-full min-w-[56rem] border-collapse text-left">
-              <thead>
-                <tr className="border-b-2 border-ink">
-                  <th scope="col" className="py-2 pr-4">
-                    {m.roads_col_year()}
-                  </th>
-                  <th scope="col" className="py-2 pr-4">
-                    {m.roads_col_title()}
-                  </th>
-                  <th scope="col" className="py-2 pr-4">
-                    {m.roads_col_winner()}
-                  </th>
-                  <th scope="col" className="py-2 pr-4 text-right">
-                    {m.roads_col_value()}
-                  </th>
-                  <th scope="col" className="py-2 text-right">
-                    {m.roads_col_offers()}
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
+            <Table className="min-w-[56rem]">
+              <TableHeader>
+                <TableRow className="border-b-2 border-ink">
+                  <TableHead>{m.roads_col_year()}</TableHead>
+                  <TableHead>{m.roads_col_title()}</TableHead>
+                  <TableHead>{m.roads_col_winner()}</TableHead>
+                  <TableHead align="right">{m.roads_col_value()}</TableHead>
+                  <TableHead align="right">{m.roads_col_offers()}</TableHead>
+                </TableRow>
+              </TableHeader>
+              <TableBody>
                 {shown.map((a) => (
                   <AwardRow key={`${a.notice}-${a.lot}-${a.winnerId}`} a={a} eur={eur} />
                 ))}
-              </tbody>
-            </table>
+              </TableBody>
+            </Table>
           </div>
         )}
         <ReportChart kind="tabel" label={m.roads_top_title()} />
@@ -224,32 +207,28 @@ function RoadsPage() {
         </h2>
         <p className="mt-1 max-w-prose text-sm text-ink-soft">{m.roads_winners_note()}</p>
         <div className="mt-4 overflow-x-auto">
-          <table className="w-full min-w-[40rem] border-collapse text-left tabular-nums">
-            <thead>
-              <tr className="border-b-2 border-ink">
-                <th scope="col" className="py-2 pr-4">
-                  {m.roads_col_winner()}
-                </th>
-                <th scope="col" className="py-2 pr-4 text-right">
-                  {m.roads_col_contracts()}
-                </th>
-                <th scope="col" className="py-2 text-right">
-                  {m.roads_col_value()}
-                </th>
-              </tr>
-            </thead>
-            <tbody>
+          <Table className="min-w-[40rem]">
+            <TableHeader>
+              <TableRow className="border-b-2 border-ink">
+                <TableHead>{m.roads_col_winner()}</TableHead>
+                <TableHead align="right">{m.roads_col_contracts()}</TableHead>
+                <TableHead align="right">{m.roads_col_value()}</TableHead>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
               {winners.map((w) => (
-                <tr key={w.name} className="border-b border-rule">
-                  <th scope="row" className="py-2 pr-4 font-normal">
+                <TableRow key={w.name} className="border-b border-rule">
+                  <TableHead scope="row" className="font-normal">
                     {winnerLabel(w.name)}
-                  </th>
-                  <td className="py-2 pr-4 text-right">{w.count}</td>
-                  <td className="py-2 text-right whitespace-nowrap">{eur(w.total)}</td>
-                </tr>
+                  </TableHead>
+                  <TableCell align="right">{w.count}</TableCell>
+                  <TableCell className="whitespace-nowrap" align="right">
+                    {eur(w.total)}
+                  </TableCell>
+                </TableRow>
               ))}
-            </tbody>
-          </table>
+            </TableBody>
+          </Table>
         </div>
         <ReportChart kind="tabel" label={m.roads_winners_title()} />
       </section>
@@ -278,9 +257,9 @@ function RoadsPage() {
 
 function AwardRow({ a, eur }: { a: Award; eur: (v: string) => string }) {
   return (
-    <tr className="border-b border-rule align-top">
-      <td className="py-2 pr-4 tabular-nums">{a.year}</td>
-      <td className="py-2 pr-4">
+    <TableRow className="border-b border-rule align-top">
+      <TableCell className="tabular-nums">{a.year}</TableCell>
+      <TableCell>
         {a.title || m.roads_no_title()}
         {a.url ? (
           <>
@@ -290,12 +269,14 @@ function AwardRow({ a, eur }: { a: Award; eur: (v: string) => string }) {
             </a>
           </>
         ) : null}
-      </td>
-      <td className="py-2 pr-4">{winnerLabel(a.winner)}</td>
-      <td className="py-2 pr-4 text-right whitespace-nowrap tabular-nums">
+      </TableCell>
+      <TableCell>{winnerLabel(a.winner)}</TableCell>
+      <TableCell className="whitespace-nowrap tabular-nums" align="right">
         {eur(a.valueEur as string)}
-      </td>
-      <td className="py-2 text-right tabular-nums">{a.offers ?? '–'}</td>
-    </tr>
+      </TableCell>
+      <TableCell className="tabular-nums" align="right">
+        {a.offers ?? '–'}
+      </TableCell>
+    </TableRow>
   )
 }

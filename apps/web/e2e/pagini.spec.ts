@@ -33,6 +33,8 @@ const PAGES = [
   '/localitati?nivel=localitati',
   '/institutii',
   '/institutii/4305857',
+  '/deputati/1',
+  '/voturi',
   '/achizitii',
   '/achizitii?vedere=anunturi',
   '/legislativ',
@@ -191,6 +193,17 @@ test('căutare: găsește și pagini ale site-ului, iar „/” mută focusul î
   await box.fill('fonduri')
   await page.getByRole('option', { name: /Fonduri europene/ }).click()
   await expect(page).toHaveURL(/\/fonduri$/)
+})
+
+test('căutare: un deputat, fără diacritice, duce la fișa lui', async ({ page }) => {
+  await page.goto('/')
+  await page.waitForLoadState('networkidle')
+  const box = page.getByRole('combobox').first()
+  await box.fill('adomnicai')
+  await page.getByRole('option', { name: /Adomnicăi/ }).click()
+  await expect(page).toHaveURL(/\/deputati\/1$/)
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(/Adomnicăi/)
+  await expect(page.getByText(/Apare pe lista nominală la/)).toBeVisible()
 })
 
 test('încheierea paginii duce spre paginile surori și alte secțiuni', async ({ page }) => {

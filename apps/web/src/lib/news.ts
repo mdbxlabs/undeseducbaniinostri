@@ -1,7 +1,7 @@
 import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
-import { sources } from '@udbn/registry'
 import { z } from 'zod'
+import { isSourceActive } from './preview'
 
 export const TOPICS = [
   'buget',
@@ -72,8 +72,7 @@ export async function loadNews(): Promise<NewsData | null> {
   const load = files['../data/stiri.json']
   if (!load) return null
   const snap = snapshotSchema.parse(await load())
-  const s = sources.find((x) => x.id === 'presa-rss')
-  return { ...snap, verified: s?.status === 'activ' && s.verifiedAt !== null }
+  return { ...snap, verified: isSourceActive('presa-rss') }
 }
 
 export const getNews = createServerFn({ method: 'GET' }).handler(() => loadNews())

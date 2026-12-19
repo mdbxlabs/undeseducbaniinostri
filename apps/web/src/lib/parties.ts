@@ -1,9 +1,9 @@
 import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
-import { sources } from '@udbn/registry'
 import { z } from 'zod'
 import { getLegislativeBills } from './legislative'
 import { partiesOf } from './party-label'
+import { isSourceActive } from './preview'
 
 export const partiesInput = z.object({
   an: z
@@ -28,14 +28,13 @@ export const getParties = createServerFn({ method: 'GET' })
         rows.set(p, r)
       }
     }
-    const s = sources.find((x) => x.id === 'senat-legis')
     return {
       years,
       year: data.an ?? null,
       parties: [...rows.entries()]
         .map(([name, r]) => ({ name, ...r }))
         .sort((a, b) => b.initiatives - a.initiatives || a.name.localeCompare(b.name, 'ro')),
-      verified: s?.status === 'activ' && s.verifiedAt !== null,
+      verified: isSourceActive('senat-legis'),
     }
   })
 

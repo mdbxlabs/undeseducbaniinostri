@@ -10,6 +10,7 @@ import {
   valueFormatter,
 } from '../components/theme-page'
 import { THEMES, themeHeadsQuery } from '../lib/indicators'
+import { PREVIEW } from '../lib/preview'
 import { isOverview, NAV } from '../lib/site-navigation'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
@@ -19,8 +20,6 @@ export const Route = createFileRoute('/societate')({
   head: () => ({ meta: [{ title: `${m.soc_title()} | ${m.site_name()}` }] }),
   component: SocietyPage,
 })
-
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 
 function SocietyPage() {
   const { data } = useSuspenseQuery(themeHeadsQuery)

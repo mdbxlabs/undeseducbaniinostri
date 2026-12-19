@@ -7,6 +7,7 @@ import { completeYear, kmAt, REGIONS, roadRegionsQuery } from '../lib/road-regio
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
 import { ChoroplethMap } from './charts/choropleth-map'
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from './ui/table'
 
 type RegionProps = { region: string; name: string }
 const geo = regions as unknown as FeatureCollection<Geometry, RegionProps>
@@ -48,48 +49,40 @@ export function RoadRegionsSection() {
           legendLabel={m.roadreg_legend()}
         />
         <div className="overflow-x-auto">
-          <table className="w-full border-collapse text-left tabular-nums">
-            <thead>
-              <tr className="border-b-2 border-ink">
-                <th scope="col" className="py-2 pr-4">
-                  {m.roadreg_col_region()}
-                </th>
+          <Table>
+            <TableHeader>
+              <TableRow className="border-b-2 border-ink">
+                <TableHead>{m.roadreg_col_region()}</TableHead>
                 {first !== undefined && first !== year ? (
-                  <th scope="col" className="py-2 pr-4 text-right">
-                    {first}
-                  </th>
+                  <TableHead align="right">{first}</TableHead>
                 ) : null}
-                <th scope="col" className="py-2 text-right">
-                  {year}
-                </th>
-              </tr>
-            </thead>
-            <tbody>
+                <TableHead align="right">{year}</TableHead>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
               {REGIONS.map((r) => (
-                <tr
+                <TableRow
                   key={r}
                   className={`border-b border-rule ${selected === r ? 'bg-paper-deep' : ''}`}
                 >
-                  <th scope="row" className="py-2 pr-4 font-normal">
+                  <TableHead scope="row" className="font-normal">
                     {nameOf[r] ?? r}
-                  </th>
+                  </TableHead>
                   {first !== undefined && first !== year ? (
-                    <td className="py-2 pr-4 text-right">{km(kmAt(data, r, first))}</td>
+                    <TableCell align="right">{km(kmAt(data, r, first))}</TableCell>
                   ) : null}
-                  <td className="py-2 text-right">{km(kmAt(data, r, year))}</td>
-                </tr>
+                  <TableCell align="right">{km(kmAt(data, r, year))}</TableCell>
+                </TableRow>
               ))}
-              <tr className="border-t-2 border-ink font-bold">
-                <th scope="row" className="py-2 pr-4">
-                  {m.roadreg_total()}
-                </th>
+              <TableRow className="border-t-2 border-ink font-bold">
+                <TableHead scope="row">{m.roadreg_total()}</TableHead>
                 {first !== undefined && first !== year ? (
-                  <td className="py-2 pr-4 text-right">{km(kmAt(data, 'RO', first))}</td>
+                  <TableCell align="right">{km(kmAt(data, 'RO', first))}</TableCell>
                 ) : null}
-                <td className="py-2 text-right">{km(kmAt(data, 'RO', year))}</td>
-              </tr>
-            </tbody>
-          </table>
+                <TableCell align="right">{km(kmAt(data, 'RO', year))}</TableCell>
+              </TableRow>
+            </TableBody>
+          </Table>
         </div>
       </div>
     </section>

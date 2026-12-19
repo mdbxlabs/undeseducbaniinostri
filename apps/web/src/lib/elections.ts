@@ -1,7 +1,7 @@
 import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
-import { sources } from '@udbn/registry'
 import { z } from 'zod'
+import { isSourceActive } from './preview'
 
 /** Rezultatele alegerilor (Rezultate Vot, din datele oficiale AEP), național, județ, UAT. */
 const counts = z.object({
@@ -35,11 +35,6 @@ let cache: Promise<z.infer<typeof snapshotSchema>> | undefined
 function load() {
   cache ??= import('../data/alegeri.json').then(({ default: raw }) => snapshotSchema.parse(raw))
   return cache
-}
-
-function isVerified() {
-  const s = sources.find((x) => x.id === 'rezultatevot')
-  return s?.status === 'activ' && s.verifiedAt !== null
 }
 
 /** Procent cu o zecimală, din numere întregi (fără float în rezultat). */
@@ -101,7 +96,7 @@ export const getElections = createServerFn({ method: 'GET' })
       leaders,
       bySiruta,
       fetchedAt: snap.fetchedAt,
-      verified: isVerified(),
+      verified: isSourceActive('rezultatevot'),
     }
   })
 
