@@ -1,8 +1,8 @@
 import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
-import { sources } from '@udbn/registry'
 import { z } from 'zod'
 import { partiesOf } from './party-label'
+import { isSourceActive } from './preview'
 import { fold } from './text'
 
 /** Fișele inițiativelor legislative de la Senat, așa cum le arată senat.ro. */
@@ -89,9 +89,26 @@ export async function getLegislativeBills() {
   return { bills: l.bills, years: l.years }
 }
 
-function isVerified() {
-  const s = sources.find((x) => x.id === 'senat-legis')
-  return s?.status === 'activ' && s.verifiedAt !== null
+/** Inițiativele care se potrivesc textului (număr, titlu, inițiatori), cele mai noi întâi. */
+export async function findBills(q: string, limit: number, preview = false) {
+  if (!isSourceActive('senat-legis') && !preview) return []
+  const l = await load()
+  const tokens = fold(q).split(' ').filter(Boolean)
+  if (tokens.length === 0) return []
+  const out: { id: string; title: string; registered: string | null }[] = []
+  for (let i = 0; i < l.bills.length; i++) {
+    if (!tokens.every((t) => (l.text[i] as string).includes(t))) continue
+    const b = l.bills[i] as Bill
+    out.push({ id: b.id, title: b.title, registered: b.registered })
+  }
+  const exact = q.trim().toUpperCase()
+  return out
+    .sort(
+      (a, b) =>
+        Number(b.id === exact) - Number(a.id === exact) ||
+        (b.registered ?? '').localeCompare(a.registered ?? ''),
+    )
+    .slice(0, limit)
 }
 
 const asText = (v: unknown) => (typeof v === 'number' ? String(v) : v)
@@ -154,7 +171,7 @@ export const getLegislative = createServerFn({ method: 'GET' })
         outcome: outcome(b),
       })),
       fetchedAt: l.fetchedAt,
-      verified: isVerified(),
+      verified: isSourceActive('senat-legis'),
     }
   })
 

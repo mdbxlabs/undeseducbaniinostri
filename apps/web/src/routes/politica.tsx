@@ -2,6 +2,7 @@ import { useSuspenseQuery } from '@tanstack/react-query'
 import { createFileRoute } from '@tanstack/react-router'
 import { Figure, SectionHub } from '../components/section-hub'
 import { highlightsQuery } from '../lib/highlights'
+import { PREVIEW } from '../lib/preview'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
 
@@ -10,8 +11,6 @@ export const Route = createFileRoute('/politica')({
   head: () => ({ meta: [{ title: `${m.navs_politics()} | ${m.site_name()}` }] }),
   component: PoliticsHub,
 })
-
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 
 function PoliticsHub() {
   const { data: hl } = useSuspenseQuery(highlightsQuery)

@@ -1,7 +1,7 @@
 import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
-import { sources } from '@udbn/registry'
 import { z } from 'zod'
+import { isSourceActive } from './preview'
 
 const money = z
   .string()
@@ -71,11 +71,10 @@ export async function loadRoads(): Promise<RoadsData | null> {
   const load = files['../data/drumuri-ted.json']
   if (!load) return null
   const snap = snapshotSchema.parse(await load())
-  const s = sources.find((x) => x.id === 'ted-csv')
   return {
     fetchedAt: snap.fetchedAt,
     years: snap.years,
-    verified: s?.status === 'activ' && s.verifiedAt !== null,
+    verified: isSourceActive('ted-csv'),
     awards: snap.rows.map((r) => {
       const w = r[8] === null ? undefined : snap.winners[r[8]]
       return {
@@ -97,9 +96,6 @@ export async function loadRoads(): Promise<RoadsData | null> {
     }),
   }
 }
-
-export const getRoads = createServerFn({ method: 'GET' }).handler(() => loadRoads())
-export const roadsQuery = queryOptions({ queryKey: ['roads'], queryFn: () => getRoads() })
 
 export const TOP = 40
 export type RoadKind = 'toate' | 'autostrada'

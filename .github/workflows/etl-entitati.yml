@@ -30,6 +30,16 @@ jobs:
           set -o pipefail
           mkdir -p data
           uv run udbn-etl entitati --web ../apps/web/src/data/entitati.json 2>&1 | tee data/run.log | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Arhivează fișierele originale (dacă stocarea e configurată)
+        if: always()
+        continue-on-error: true
+        working-directory: etl
+        env:
+          ARHIVA_S3_ENDPOINT: ${{ secrets.ARHIVA_S3_ENDPOINT }}
+          ARHIVA_S3_BUCKET: ${{ secrets.ARHIVA_S3_BUCKET }}
+          ARHIVA_S3_KEY_ID: ${{ secrets.ARHIVA_S3_KEY_ID }}
+          ARHIVA_S3_SECRET: ${{ secrets.ARHIVA_S3_SECRET }}
+        run: uv run udbn-etl arhiva --originale
       - name: Publică pe ramura date (și jurnalul, chiar dacă rularea a eșuat)
         if: always()
         working-directory: .

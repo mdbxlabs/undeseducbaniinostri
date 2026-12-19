@@ -1,7 +1,7 @@
 import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
-import { sources } from '@udbn/registry'
 import { z } from 'zod'
+import { isSourceActive } from './preview'
 
 /**
  * Voturile electronice ale Camerei Deputaților, citite de ETL-ul `cdep-voturi` din paginile
@@ -83,11 +83,10 @@ export function groupTotals(votes: readonly z.infer<typeof vote>[]): GroupTotals
 
 export async function loadVoturi() {
   const snap = snapshotSchema.parse((await import('../data/cdep-voturi.json')).default)
-  const s = sources.find((x) => x.id === 'cdep-voturi')
   const votes = [...snap.votes].sort((a, b) => Number(b.id) - Number(a.id))
   const dates = votes.map((v) => v.at.slice(0, 10)).sort()
   return {
-    verified: s?.status === 'activ' && s.verifiedAt !== null,
+    verified: isSourceActive('cdep-voturi'),
     fetchedAt: snap.fetchedAt,
     since: snap.since,
     count: votes.length,
@@ -100,7 +99,6 @@ export async function loadVoturi() {
     recent: votes.slice(0, RECENT).map(({ groups: _g, ...v }) => v),
   }
 }
-export type VoturiView = Awaited<ReturnType<typeof loadVoturi>>
 
 export const getVoturi = createServerFn({ method: 'GET' }).handler(() => loadVoturi())
 export const voturiQuery = queryOptions({ queryKey: ['voturi'], queryFn: () => getVoturi() })

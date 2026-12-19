@@ -26,6 +26,7 @@ describe('structura site-ului', () => {
     )
     expect(sectionOf('/firme/123')?.id).toBe('control')
     expect(sectionOf('/institutii/20715107')?.id).toBe('control')
+    expect(sectionOf('/deputati/1')?.id).toBe('politica')
   })
   it('pagina de pornire nu e într-o secțiune', () => {
     expect(sectionOf('/')).toBeUndefined()

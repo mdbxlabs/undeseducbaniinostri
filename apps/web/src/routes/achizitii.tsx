@@ -4,7 +4,16 @@ import { useEffect, useState } from 'react'
 import { Collapsible } from '../components/ui/collapsible'
 import { TextField } from '../components/ui/input'
 import { SelectField } from '../components/ui/select'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '../components/ui/table'
 import { formatDecimal, shiftDecimal } from '../lib/decimal'
+import { PREVIEW } from '../lib/preview'
 import {
   type NoticeOut,
   PAGE,
@@ -32,7 +41,6 @@ export const Route = createFileRoute('/achizitii')({
   component: ProcurementPage,
 })
 
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 const viewLabel = {
   cumparatori: m.proc_view_buyers,
   castigatori: m.proc_view_winners,
@@ -298,31 +306,25 @@ function ProcurementPage() {
           ))}
         </ol>
       ) : (
-        <table
+        <Table
           className={`mt-3 w-full border-collapse text-left ${isFetching ? 'opacity-60' : ''}`}
         >
-          <thead>
-            <tr className="border-b-2 border-ink text-sm">
-              <th scope="col" className="py-2 pr-4">
+          <TableHeader>
+            <TableRow className="border-b-2 border-ink text-sm">
+              <TableHead>
                 {data.view === 'cumparatori' ? m.proc_col_buyer() : m.proc_col_winner()}
-              </th>
-              <th scope="col" className="py-2 pr-4 max-sm:hidden">
-                {m.proc_col_cui()}
-              </th>
-              <th scope="col" className="py-2 pr-4 text-right">
-                {m.proc_col_notices()}
-              </th>
+              </TableHead>
+              <TableHead className="max-sm:hidden">{m.proc_col_cui()}</TableHead>
+              <TableHead align="right">{m.proc_col_notices()}</TableHead>
               {data.view === 'cumparatori' ? (
-                <th scope="col" className="py-2 text-right">
-                  {m.proc_col_value()}
-                </th>
+                <TableHead align="right">{m.proc_col_value()}</TableHead>
               ) : null}
-            </tr>
-          </thead>
-          <tbody>
+            </TableRow>
+          </TableHeader>
+          <TableBody>
             {data.parties.map((p) => (
-              <tr key={p.key} className="border-b border-rule align-baseline">
-                <th scope="row" className="py-2 pr-4 font-normal">
+              <TableRow key={p.key} className="border-b border-rule align-baseline">
+                <TableHead scope="row" className="font-normal">
                   <Link
                     to="/achizitii"
                     search={{
@@ -335,8 +337,8 @@ function ProcurementPage() {
                   >
                     {who(p)}
                   </Link>
-                </th>
-                <td className="py-2 pr-4 tabular-nums max-sm:hidden">
+                </TableHead>
+                <TableCell className="tabular-nums max-sm:hidden">
                   {p.cui && data.view === 'castigatori' ? (
                     <Link to="/firme/$cui" params={{ cui: p.cui }}>
                       {p.cui}
@@ -348,26 +350,26 @@ function ProcurementPage() {
                   ) : (
                     ''
                   )}
-                </td>
-                <td className="py-2 pr-4 text-right tabular-nums">
+                </TableCell>
+                <TableCell className="tabular-nums" align="right">
                   {nf.format(p.count)}
                   {p.frameworks ? (
                     <span className="block whitespace-nowrap text-sm text-ink-soft">
                       {m.proc_frameworks_count({ count: nf.format(p.frameworks) })}
                     </span>
                   ) : null}
-                </td>
+                </TableCell>
                 {data.view === 'cumparatori' ? (
-                  <td className="py-2 text-right tabular-nums">
+                  <TableCell className="tabular-nums" align="right">
                     {sums(p.value) ?? (
                       <span className="text-ink-soft">{m.proc_value_missing()}</span>
                     )}
-                  </td>
+                  </TableCell>
                 ) : null}
-              </tr>
+              </TableRow>
             ))}
-          </tbody>
-        </table>
+          </TableBody>
+        </Table>
       )}
 
       {pages > 1 ? (

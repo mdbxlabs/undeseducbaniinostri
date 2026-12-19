@@ -6,6 +6,7 @@ import { getLocale } from '../paraglide/runtime.js'
 import { band, bandLabel, PeerRadar, RADAR_CAP } from './peer-radar'
 import { ReportChart } from './report-chart'
 import { Term } from './term'
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from './ui/table'
 
 const label: Record<Indicator, () => string> = {
   cheltuieli_loc: m.ind_cheltuieli_loc,
@@ -47,44 +48,38 @@ export function PeerSection({ data, name }: { data: PeerComparison; name: string
       </p>
       <RadarBlock data={data} name={name} />
       <div className="mt-8 overflow-x-auto">
-        <table className="w-full min-w-[44rem] border-collapse text-left tabular-nums">
-          <thead>
-            <tr className="border-b-2 border-ink">
-              <th scope="col" className="py-2 pr-4">
-                {m.peers_col_measure()}
-              </th>
-              <th scope="col" className="py-2 pr-4 text-right">
-                {name}
-              </th>
-              <th scope="col" className="py-2 pr-4 text-right">
+        <Table className="min-w-[44rem]">
+          <TableHeader>
+            <TableRow className="border-b-2 border-ink">
+              <TableHead>{m.peers_col_measure()}</TableHead>
+              <TableHead align="right">{name}</TableHead>
+              <TableHead align="right">
                 <Term id="mediana">{m.peers_col_median()}</Term>
-              </th>
-              <th scope="col" className="py-2 pr-4 text-right">
+              </TableHead>
+              <TableHead align="right">
                 <Term id="interval">{m.peers_col_range()}</Term>
-              </th>
-              <th scope="col" className="py-2 text-right">
-                {m.peers_col_position()}
-              </th>
-            </tr>
-          </thead>
-          <tbody>
+              </TableHead>
+              <TableHead align="right">{m.peers_col_position()}</TableHead>
+            </TableRow>
+          </TableHeader>
+          <TableBody>
             {data.metrics.map((x) => (
-              <tr key={x.indicator} className="border-b border-rule">
-                <th scope="row" className="py-2 pr-4 font-normal">
+              <TableRow key={x.indicator} className="border-b border-rule">
+                <TableHead scope="row" className="font-normal">
                   {label[x.indicator]()}
-                </th>
-                <td className="py-2 pr-4 text-right font-bold whitespace-nowrap">
+                </TableHead>
+                <TableCell className="font-bold whitespace-nowrap" align="right">
                   {show(x.indicator, x.value)}
-                </td>
-                <td className="py-2 pr-4 text-right whitespace-nowrap">
+                </TableCell>
+                <TableCell className="whitespace-nowrap" align="right">
                   {show(x.indicator, x.median)}
-                </td>
-                <td className="py-2 pr-4 text-right">
+                </TableCell>
+                <TableCell align="right">
                   {x.p25 !== null && x.p75 !== null
                     ? `${show(x.indicator, x.p25)} – ${show(x.indicator, x.p75)}`
                     : m.budget_missing()}
-                </td>
-                <td className="py-2 text-right">
+                </TableCell>
+                <TableCell align="right">
                   {x.value === null || x.n === 0
                     ? x.missing > 0
                       ? m.peers_missing_only({ count: String(x.missing) })
@@ -96,11 +91,11 @@ export function PeerSection({ data, name }: { data: PeerComparison; name: string
                         n: String(x.n),
                         missing: x.missing ? m.peers_missing({ count: String(x.missing) }) : '',
                       })}
-                </td>
-              </tr>
+                </TableCell>
+              </TableRow>
             ))}
-          </tbody>
-        </table>
+          </TableBody>
+        </Table>
       </div>
       <p className="mt-3 max-w-prose text-sm text-ink-soft">{m.peers_note()}</p>
       <ReportChart kind="tabel" label={`${m.peers_title()}: ${name}`} />

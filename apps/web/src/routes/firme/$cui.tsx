@@ -1,6 +1,15 @@
 import { useSuspenseQuery } from '@tanstack/react-query'
 import { createFileRoute, Link } from '@tanstack/react-router'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '../../components/ui/table'
 import { formatDecimal, shiftDecimal } from '../../lib/decimal'
+import { PREVIEW } from '../../lib/preview'
 import { type Party, winnerQuery } from '../../lib/procurement'
 import { m } from '../../paraglide/messages.js'
 import { getLocale } from '../../paraglide/runtime.js'
@@ -10,8 +19,6 @@ export const Route = createFileRoute('/firme/$cui')({
   head: () => ({ meta: [{ title: `${m.firm_title_generic()} | ${m.site_name()}` }] }),
   component: FirmPage,
 })
-
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 
 function FirmPage() {
   const { cui } = Route.useParams()
@@ -79,30 +86,26 @@ function FirmPage() {
           <h2 id="ani" className="text-xl font-bold">
             {m.firm_by_year()}
           </h2>
-          <table className="mt-4 w-full border-collapse text-left tabular-nums">
-            <thead>
-              <tr className="border-b-2 border-ink text-sm">
-                <th scope="col" className="py-2 pr-4">
-                  {m.loc_year()}
-                </th>
-                <th scope="col" className="py-2 text-right">
-                  {m.proc_col_notices()}
-                </th>
-              </tr>
-            </thead>
-            <tbody>
+          <Table className="mt-4">
+            <TableHeader>
+              <TableRow className="border-b-2 border-ink text-sm">
+                <TableHead>{m.loc_year()}</TableHead>
+                <TableHead align="right">{m.proc_col_notices()}</TableHead>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
               {data.years.map(([y, n]) => (
-                <tr key={y} className="border-b border-rule">
-                  <th scope="row" className="py-2 pr-4">
+                <TableRow key={y} className="border-b border-rule">
+                  <TableHead scope="row">
                     <Link to="/achizitii" search={{ an: y, castigator: cui, vedere: 'anunturi' }}>
                       {y}
                     </Link>
-                  </th>
-                  <td className="py-2 text-right">{nf.format(n)}</td>
-                </tr>
+                  </TableHead>
+                  <TableCell align="right">{nf.format(n)}</TableCell>
+                </TableRow>
               ))}
-            </tbody>
-          </table>
+            </TableBody>
+          </Table>
         </section>
         <section aria-labelledby="cumparatori">
           <h2 id="cumparatori" className="text-xl font-bold">

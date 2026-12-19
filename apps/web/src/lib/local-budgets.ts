@@ -1,11 +1,11 @@
 import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
-import { sources } from '@udbn/registry'
 import { z } from 'zod'
 import judeteGeo from '../data/judete.geo.json'
 import { localityResults } from './elections'
 import { compareDecimal, divRound, median, perCapita, percent, toBani } from './money'
 import { nearestByPopulation, type Summary, summarize } from './peers'
+import { isSourceActive } from './preview'
 import { buyerActivity } from './procurement'
 import { fold } from './text'
 
@@ -147,11 +147,6 @@ function indicator(l: Loaded, year: string, e: LocalEntity, ind: Indicator): str
   }
 }
 
-function isVerified() {
-  const s = sources.find((x) => x.id === 'mdlpa-bugete-locale-uat')
-  return s?.status === 'activ' && s.verifiedAt !== null
-}
-
 const asText = (v: unknown) => (typeof v === 'number' ? String(v) : v)
 
 export const listInput = z.object({
@@ -217,7 +212,7 @@ export const listLocalities = createServerFn({ method: 'GET' })
       totalAll: l.snap.entities.filter((e) => e.kind !== 'judet').length,
       page,
       rows: rows.slice((page - 1) * LIST_PAGE, page * LIST_PAGE),
-      verified: isVerified(),
+      verified: isSourceActive('mdlpa-bugete-locale-uat'),
     }
   })
 
@@ -289,7 +284,7 @@ export async function loadLocality(data: z.infer<typeof detailInput>) {
       peers: peers.length,
       population: pop,
       file,
-      verified: isVerified(),
+      verified: isSourceActive('mdlpa-bugete-locale-uat'),
     }
   }
 }
@@ -349,7 +344,7 @@ export async function loadPeers(data: z.infer<typeof detailInput>): Promise<Peer
     groupSize: group.length,
     populationRange: [Math.min(...pops), Math.max(...pops)],
     metrics,
-    verified: isVerified(),
+    verified: isSourceActive('mdlpa-bugete-locale-uat'),
   }
 }
 

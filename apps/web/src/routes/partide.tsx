@@ -1,9 +1,18 @@
 import { useQuery } from '@tanstack/react-query'
 import { createFileRoute, Link, useNavigate } from '@tanstack/react-router'
 import { SelectField } from '../components/ui/select'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '../components/ui/table'
 import { formatPercent } from '../lib/decimal'
 import { share } from '../lib/elections-share'
 import { partiesInput, partiesQuery } from '../lib/parties'
+import { PREVIEW } from '../lib/preview'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
 
@@ -14,8 +23,6 @@ export const Route = createFileRoute('/partide')({
   head: () => ({ meta: [{ title: `${m.party_title()} | ${m.site_name()}` }] }),
   component: PartiesPage,
 })
-
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 
 function PartiesPage() {
   const search = Route.useSearch()
@@ -58,27 +65,21 @@ function PartiesPage() {
         />
       </search>
       <p className="mt-6 max-w-prose text-sm text-ink-soft">{m.party_note()}</p>
-      <table className="mt-4 w-full border-collapse text-left tabular-nums">
-        <thead>
-          <tr className="border-b-2 border-ink text-sm">
-            <th scope="col" className="py-2 pr-4">
-              {m.party_col_party()}
-            </th>
-            <th scope="col" className="py-2 pr-4 text-right">
-              {m.party_col_initiatives()}
-            </th>
-            <th scope="col" className="py-2 pr-4 text-right max-sm:hidden">
+      <Table className="mt-4">
+        <TableHeader>
+          <TableRow className="border-b-2 border-ink text-sm">
+            <TableHead>{m.party_col_party()}</TableHead>
+            <TableHead align="right">{m.party_col_initiatives()}</TableHead>
+            <TableHead className="max-sm:hidden" align="right">
               {m.party_col_alone()}
-            </th>
-            <th scope="col" className="py-2 text-right">
-              {m.party_col_laws()}
-            </th>
-          </tr>
-        </thead>
-        <tbody>
+            </TableHead>
+            <TableHead align="right">{m.party_col_laws()}</TableHead>
+          </TableRow>
+        </TableHeader>
+        <TableBody>
           {data.parties.map((p) => (
-            <tr key={p.name} className="border-b border-rule align-baseline">
-              <th scope="row" className="py-2 pr-4 font-normal">
+            <TableRow key={p.name} className="border-b border-rule align-baseline">
+              <TableHead scope="row" className="font-normal">
                 <Link
                   to="/legislativ"
                   search={{ partid: p.name, an: search.an }}
@@ -86,8 +87,8 @@ function PartiesPage() {
                 >
                   {p.name}
                 </Link>
-              </th>
-              <td className="py-2 pr-4 text-right">
+              </TableHead>
+              <TableCell align="right">
                 <span className="inline-flex items-center justify-end gap-3">
                   <span className="relative hidden h-2 w-28 sm:inline-block" aria-hidden="true">
                     <span
@@ -97,18 +98,20 @@ function PartiesPage() {
                   </span>
                   <span className="inline-block w-14 text-right">{nf.format(p.initiatives)}</span>
                 </span>
-              </td>
-              <td className="py-2 pr-4 text-right max-sm:hidden">{nf.format(p.alone)}</td>
-              <td className="py-2 text-right">
+              </TableCell>
+              <TableCell className="max-sm:hidden" align="right">
+                {nf.format(p.alone)}
+              </TableCell>
+              <TableCell align="right">
                 {nf.format(p.laws)}{' '}
                 <span className="text-sm text-ink-soft">
                   ({formatPercent(share(p.laws, p.initiatives) ?? '0', locale)})
                 </span>
-              </td>
-            </tr>
+              </TableCell>
+            </TableRow>
           ))}
-        </tbody>
-      </table>
+        </TableBody>
+      </Table>
       <aside className="mt-16 max-w-prose border-t-2 border-ink pt-6">
         <h2 className="text-lg font-bold">{m.proc_limits_title()}</h2>
         <p className="mt-2 text-ink-soft">{m.party_limits()}</p>

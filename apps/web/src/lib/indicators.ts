@@ -1,7 +1,7 @@
 import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
-import { sources } from '@udbn/registry'
 import { z } from 'zod'
+import { isSourceActive } from './preview'
 
 export const THEMES = [
   'saracie',
@@ -41,15 +41,8 @@ export type IndicatorData = { indicators: Indicator[]; verified: boolean }
 
 export async function loadIndicators(): Promise<IndicatorData> {
   const snap = snapshotSchema.parse((await import('../data/indicatori.json')).default)
-  const s = sources.find((x) => x.id === 'eurostat-indicatori')
-  return { indicators: snap.indicators, verified: s?.status === 'activ' && s.verifiedAt !== null }
+  return { indicators: snap.indicators, verified: isSourceActive('eurostat-indicatori') }
 }
-
-export const getIndicators = createServerFn({ method: 'GET' }).handler(() => loadIndicators())
-export const indicatorsQuery = queryOptions({
-  queryKey: ['indicators'],
-  queryFn: () => getIndicators(),
-})
 
 /** Doar indicatorii unei teme: o pagină tematică nu are nevoie de seriile celorlalte. */
 export async function loadThemeIndicators(theme: Theme): Promise<IndicatorData> {

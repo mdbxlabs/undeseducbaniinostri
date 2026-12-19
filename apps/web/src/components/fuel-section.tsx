@@ -13,6 +13,7 @@ import {
   parseInput,
   type Week,
 } from '../lib/fuel'
+import { PREVIEW } from '../lib/preview'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
 import { TrendLine } from './charts/trend-line'
@@ -20,7 +21,6 @@ import { PreviewBanner } from './theme-page'
 import { TextField } from './ui/input'
 import { SelectField } from './ui/select'
 
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 const MONTHS = [
   'ian.',
   'feb.',

@@ -3,6 +3,7 @@ import { createFileRoute } from '@tanstack/react-router'
 import { Collapsible } from '../components/ui/collapsible'
 import { catalogQuery } from '../lib/catalog'
 import { formatDecimal } from '../lib/decimal'
+import { PREVIEW } from '../lib/preview'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
 
@@ -11,8 +12,6 @@ export const Route = createFileRoute('/date')({
   head: () => ({ meta: [{ title: `${m.cat_title()} | ${m.site_name()}` }] }),
   component: CatalogPage,
 })
-
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
 
 function CatalogPage() {
   const { data } = useSuspenseQuery(catalogQuery)

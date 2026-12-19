@@ -1,6 +1,7 @@
 import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
 import { sources } from '@udbn/registry'
+import { isSourceActive } from './preview'
 
 export type SignalGroup = { id: 'empty' | 'header' | 'other'; count: number; examples: string[] }
 export type Checks = {
@@ -26,13 +27,11 @@ export async function loadChecks(): Promise<Checks> {
     groups.set(id, g)
   }
   const real = sources.filter((s) => s.status !== 'planificat')
-  const verified = real.filter((s) => s.status === 'activ' && s.verifiedAt !== null)
+  const verified = real.filter((s) => isSourceActive(s.id))
   return {
     verified: verified.length,
     total: real.length,
-    pending: real
-      .filter((s) => !(s.status === 'activ' && s.verifiedAt !== null))
-      .map((s) => ({ id: s.id, name: s.name.ro })),
+    pending: real.filter((s) => !isSourceActive(s.id)).map((s) => ({ id: s.id, name: s.name.ro })),
     groups: [...groups.values()].sort((a, b) => b.count - a.count),
     cofogSignals: (cofog.signals as string[]) ?? [],
   }

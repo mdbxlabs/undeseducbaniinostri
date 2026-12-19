@@ -1,0 +1,17 @@
+{
+  "$schema": "https://unpkg.com/knip@5/schema.json",
+  "ignoreExportsUsedInFile": true,
+  "workspaces": {
+    ".": { "entry": ["tools/**/*.mjs"], "project": ["tools/**/*.mjs"] },
+    "apps/web": {
+      "entry": ["src/routes/**/*.{ts,tsx}", "src/**/*.test.{ts,tsx}", "e2e/**/*.ts"],
+      "project": ["src/**/*.{ts,tsx}", "e2e/**/*.ts"],
+      "ignoreDependencies": [
+        "@fontsource-variable/*",
+        "tailwindcss",
+        "@inlang/plugin-message-format"
+      ]
+    },
+    "packages/registry": { "project": ["src/**/*.ts"] }
+  }
+}

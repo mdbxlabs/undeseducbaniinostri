@@ -54,6 +54,16 @@ Cifrele rămân „Previzualizare” până la verificarea surselor.
   sistem prin PR-uri, cu rețete în `.claude/skills/` și o poartă care interzice `verifiedAt`,
   `/aproba`, workflow-uri și infrastructură. COFOG se actualizează lunar, nu săptămânal.
 
+### 20.12.2026
+
+- Fișa fiecărui deputat (`/deputati/<id>`): mandatul, grupul, de câte ori apare pe lista nominală
+  din voturile ținute cât a avut mandat și cum a votat; legată din Camera, Voturi și căutare.
+- Căutarea din antet găsește și firme (contracte TED), deputați și inițiative legislative.
+- Arhiva: fișierele originale se copiază într-un spațiu de stocare S3, iar instantaneele devin
+  tabele Parquet cu manifest (`udbn-etl arhiva`, `udbn-etl parquet`, workflow-ul „Arhiva Parquet”).
+- Cod: o singură definiție a previzualizării și a verificării surselor; toate tabelele folosesc
+  componentele comune; codul nefolosit e verificat cu knip în CI.
+
 ### 18.12.2026
 
 - Voturile electronice ale Camerei Deputaților: pagina `/voturi`, cu totalurile pe grupuri și pe

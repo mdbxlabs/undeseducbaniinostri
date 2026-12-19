@@ -7,18 +7,17 @@ import {
   type Indicator,
   indicatorValue,
   latestYear,
-  THEMES,
   type Theme,
   themeIndicatorsQuery,
 } from '../lib/indicators'
+import { PREVIEW } from '../lib/preview'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
 import { TrendLine } from './charts/trend-line'
 import { CountryPicker, shownCountries, useCompareCountries } from './country-picker'
 import { PageToc } from './page-toc'
 import { Collapsible } from './ui/collapsible'
-
-const PREVIEW = import.meta.env.DEV || import.meta.env.VITE_PREVIEW === '1'
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from './ui/table'
 
 type Compare = ReturnType<typeof compareSeries>
 
@@ -242,49 +241,41 @@ function IndicatorSection({
       )}
       <Collapsible title={m.soc_table_toggle()} className="mt-4">
         <div className="mt-4 overflow-x-auto">
-          <table className="w-full min-w-[34rem] border-collapse text-left text-sm tabular-nums">
-            <thead>
-              <tr className="border-b-2 border-ink">
-                <th scope="col" className="py-2 pr-4">
-                  {m.soc_col_year()}
-                </th>
-                <th scope="col" className="py-2 pr-4 text-right">
-                  {m.budget_legend_ro()}
-                </th>
+          <Table className="min-w-[34rem] text-sm">
+            <TableHeader>
+              <TableRow className="border-b-2 border-ink">
+                <TableHead>{m.soc_col_year()}</TableHead>
+                <TableHead align="right">{m.budget_legend_ro()}</TableHead>
                 {compare.map((c) => (
-                  <th key={c.geo} scope="col" className="py-2 pr-4 text-right">
+                  <TableHead key={c.geo} align="right">
                     {c.label()}
-                  </th>
+                  </TableHead>
                 ))}
-              </tr>
-            </thead>
-            <tbody>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
               {[...years].reverse().map((y) => (
-                <tr key={y} className="border-b border-rule">
-                  <th scope="row" className="py-2 pr-4">
-                    {y}
-                  </th>
-                  <td className="py-2 pr-4 text-right">
+                <TableRow key={y} className="border-b border-rule">
+                  <TableHead scope="row">{y}</TableHead>
+                  <TableCell align="right">
                     {indicatorValue(ind, 'RO', y)
                       ? pct(indicatorValue(ind, 'RO', y) as string)
                       : '–'}
-                  </td>
+                  </TableCell>
                   {compare.map((c) => {
                     const v = indicatorValue(ind, c.geo, y)
                     return (
-                      <td key={c.geo} className="py-2 pr-4 text-right">
+                      <TableCell key={c.geo} align="right">
                         {v ? pct(v) : '–'}
-                      </td>
+                      </TableCell>
                     )
                   })}
-                </tr>
+                </TableRow>
               ))}
-            </tbody>
-          </table>
+            </TableBody>
+          </Table>
         </div>
       </Collapsible>
     </section>
   )
 }
-
-export { THEMES }

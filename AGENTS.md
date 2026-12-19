@@ -5,7 +5,7 @@ Proiect: site civic despre banii publici și legile României. Citește
 
 ## Comenzi
 
-- `pnpm verify`: lint (Biome) + tipuri (tsc) + teste (Vitest) + build. Trebuie să treacă.
+- `pnpm verify`: lint (Biome) + cod nefolosit (knip) + tipuri (tsc) + teste (Vitest) + build. Trebuie să treacă.
 - `cd etl && uv run pytest && uv run ruff check . && uv run ruff format --check .`
 
 ## Reguli care nu se negociază
@@ -43,6 +43,8 @@ Proiect: site civic despre banii publici și legile României. Citește
 ## Stil
 
 - Biome (2 spații, ghilimele simple, fără `;`), TypeScript strict.
+- Tabele: doar componentele din `apps/web/src/components/ui/table.tsx`; sortare și filtre cu TanStack Table.
+- Previzualizarea și verificarea surselor: `PREVIEW` și `isSourceActive` din `apps/web/src/lib/preview.ts`, fără copii locale.
 - Identitate vizuală: hârtie de registru, cerneală `ink`; tricolorul (`ro-blue`, `ro-yellow`,
   `ro-red`) doar în marcă (ștampilă, banda de sus). Datele (hărți, grafice) într-o singură
   nuanță neutră, `stamp` (violet), ca nicio culoare de partid să nu se citească în ele. Fără carduri cu umbre, fără etichete ALL CAPS.
