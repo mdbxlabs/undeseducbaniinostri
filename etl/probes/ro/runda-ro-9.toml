@@ -1,10 +1,25 @@
-# Autostrăzi și drumuri expres din OpenStreetMap (Overpass API): numărul de segmente și
-# geometria completă, ca să se vadă dimensiunea răspunsului și ce etichete există.
+# Overpass: aceeași interogare pe serverele publice (numărul de segmente și geometria).
 
 [[probe]]
-id = "overpass-autostrazi-numar"
-url = "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A180%5D%3Barea%5B%22ISO3166-1%22%3D%22RO%22%5D%5Badmin_level%3D2%5D-%3E.ro%3B%28way%5B%22highway%22%3D%22motorway%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22trunk%22%5D%5B%22ref%22~%22DEx%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22construction%22%5D%5B%22construction%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22proposed%22%5D%5B%22proposed%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3B%29%3Bout%20count%3B"
+id = "overpass-kumi-numar"
+url = "https://overpass.kumi.systems/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A90%5D%3Barea%5B%22ISO3166-1%22%3D%22RO%22%5D%5Badmin_level%3D2%5D-%3E.ro%3B%28way%5B%22highway%22%3D%22motorway%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22trunk%22%5D%5B%22ref%22~%22DEx%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22construction%22%5D%5B%22construction%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22proposed%22%5D%5B%22proposed%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3B%29%3Bout%20count%3B"
 
 [[probe]]
-id = "overpass-autostrazi-geom"
-url = "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A180%5D%3Barea%5B%22ISO3166-1%22%3D%22RO%22%5D%5Badmin_level%3D2%5D-%3E.ro%3B%28way%5B%22highway%22%3D%22motorway%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22trunk%22%5D%5B%22ref%22~%22DEx%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22construction%22%5D%5B%22construction%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22proposed%22%5D%5B%22proposed%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3B%29%3Bout%20tags%20geom%3B"
+id = "overpass-coffee-numar"
+url = "https://overpass.private.coffee/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A90%5D%3Barea%5B%22ISO3166-1%22%3D%22RO%22%5D%5Badmin_level%3D2%5D-%3E.ro%3B%28way%5B%22highway%22%3D%22motorway%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22trunk%22%5D%5B%22ref%22~%22DEx%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22construction%22%5D%5B%22construction%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22proposed%22%5D%5B%22proposed%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3B%29%3Bout%20count%3B"
+
+[[probe]]
+id = "overpass-de-numar"
+url = "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A90%5D%3Barea%5B%22ISO3166-1%22%3D%22RO%22%5D%5Badmin_level%3D2%5D-%3E.ro%3B%28way%5B%22highway%22%3D%22motorway%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22trunk%22%5D%5B%22ref%22~%22DEx%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22construction%22%5D%5B%22construction%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22proposed%22%5D%5B%22proposed%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3B%29%3Bout%20count%3B"
+
+[[probe]]
+id = "overpass-kumi-geom"
+url = "https://overpass.kumi.systems/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A90%5D%3Barea%5B%22ISO3166-1%22%3D%22RO%22%5D%5Badmin_level%3D2%5D-%3E.ro%3B%28way%5B%22highway%22%3D%22motorway%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22trunk%22%5D%5B%22ref%22~%22DEx%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22construction%22%5D%5B%22construction%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22proposed%22%5D%5B%22proposed%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3B%29%3Bout%20tags%20geom%20qt%3B"
+
+[[probe]]
+id = "overpass-coffee-geom"
+url = "https://overpass.private.coffee/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A90%5D%3Barea%5B%22ISO3166-1%22%3D%22RO%22%5D%5Badmin_level%3D2%5D-%3E.ro%3B%28way%5B%22highway%22%3D%22motorway%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22trunk%22%5D%5B%22ref%22~%22DEx%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22construction%22%5D%5B%22construction%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22proposed%22%5D%5B%22proposed%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3B%29%3Bout%20tags%20geom%20qt%3B"
+
+[[probe]]
+id = "overpass-de-geom"
+url = "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A90%5D%3Barea%5B%22ISO3166-1%22%3D%22RO%22%5D%5Badmin_level%3D2%5D-%3E.ro%3B%28way%5B%22highway%22%3D%22motorway%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22trunk%22%5D%5B%22ref%22~%22DEx%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22construction%22%5D%5B%22construction%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3Bway%5B%22highway%22%3D%22proposed%22%5D%5B%22proposed%22~%22%5E%28motorway%7Ctrunk%29%24%22%5D%28area.ro%29%3B%29%3Bout%20tags%20geom%20qt%3B"
