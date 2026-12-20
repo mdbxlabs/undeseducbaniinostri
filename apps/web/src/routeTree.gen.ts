@@ -49,7 +49,6 @@ import { Route as SaracieRouteImport } from './routes/saracie'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SocietateRouteImport } from './routes/societate'
 import { Route as StareaSurselorRouteImport } from './routes/starea-surselor'
-import { Route as StiriRouteImport } from './routes/stiri'
 import { Route as SurseRouteImport } from './routes/surse'
 import { Route as SustineRouteImport } from './routes/sustine'
 import { Route as TermeniRouteImport } from './routes/termeni'
@@ -269,11 +268,6 @@ const StareaSurselorRoute = StareaSurselorRouteImport.update({
   path: '/starea-surselor',
   getParentRoute: () => rootRouteImport,
 } as any)
-const StiriRoute = StiriRouteImport.update({
-  id: '/stiri',
-  path: '/stiri',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const SurseRoute = SurseRouteImport.update({
   id: '/surse',
   path: '/surse',
@@ -406,7 +400,6 @@ export interface FileRoutesByFullPath {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/societate': typeof SocietateRoute
   '/starea-surselor': typeof StareaSurselorRoute
-  '/stiri': typeof StiriRoute
   '/surse': typeof SurseRoute
   '/sustine': typeof SustineRoute
   '/termeni': typeof TermeniRoute
@@ -467,7 +460,6 @@ export interface FileRoutesByTo {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/societate': typeof SocietateRoute
   '/starea-surselor': typeof StareaSurselorRoute
-  '/stiri': typeof StiriRoute
   '/surse': typeof SurseRoute
   '/sustine': typeof SustineRoute
   '/termeni': typeof TermeniRoute
@@ -529,7 +521,6 @@ export interface FileRoutesById {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/societate': typeof SocietateRoute
   '/starea-surselor': typeof StareaSurselorRoute
-  '/stiri': typeof StiriRoute
   '/surse': typeof SurseRoute
   '/sustine': typeof SustineRoute
   '/termeni': typeof TermeniRoute
@@ -592,7 +583,6 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/societate'
     | '/starea-surselor'
-    | '/stiri'
     | '/surse'
     | '/sustine'
     | '/termeni'
@@ -653,7 +643,6 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/societate'
     | '/starea-surselor'
-    | '/stiri'
     | '/surse'
     | '/sustine'
     | '/termeni'
@@ -714,7 +703,6 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/societate'
     | '/starea-surselor'
-    | '/stiri'
     | '/surse'
     | '/sustine'
     | '/termeni'
@@ -776,7 +764,6 @@ export interface RootRouteChildren {
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SocietateRoute: typeof SocietateRoute
   StareaSurselorRoute: typeof StareaSurselorRoute
-  StiriRoute: typeof StiriRoute
   SurseRoute: typeof SurseRoute
   SustineRoute: typeof SustineRoute
   TermeniRoute: typeof TermeniRoute
@@ -1079,13 +1066,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof StareaSurselorRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/stiri': {
-      id: '/stiri'
-      path: '/stiri'
-      fullPath: '/stiri'
-      preLoaderRoute: typeof StiriRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/surse': {
       id: '/surse'
       path: '/surse'
@@ -1256,7 +1236,6 @@ const rootRouteChildren: RootRouteChildren = {
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SocietateRoute: SocietateRoute,
   StareaSurselorRoute: StareaSurselorRoute,
-  StiriRoute: StiriRoute,
   SurseRoute: SurseRoute,
   SustineRoute: SustineRoute,
   TermeniRoute: TermeniRoute,

@@ -49,7 +49,7 @@ describe('politici.json', () => {
   })
 
   it('o sursă activă are cel puțin o resursă care permite afișarea', () => {
-    for (const s of sources.filter((x) => x.status === 'activ' && x.id !== 'presa-rss')) {
+    for (const s of sources.filter((x) => x.status === 'activ')) {
       expect(authorizeSource(resources, s.id, 'display').ok, `${s.id} nu poate fi afișată`).toBe(
         true,
       )
@@ -67,12 +67,6 @@ describe('politici.json', () => {
       for (const a of ['acquire', 'classify', 'display', 'redistribute', 'archive'] as const) {
         expect(authorize(r as Resource, a).ok).toBe(false)
       }
-    }
-  })
-
-  it('nicio testată din presă nu are acquire permis la lansare', () => {
-    for (const r of resources.filter((x) => x.sourceId === 'presa-rss')) {
-      expect(authorize(r, 'acquire').ok, `${r.id} ar putea fi descărcată`).toBe(false)
     }
   })
 

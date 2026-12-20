@@ -3,7 +3,6 @@ import { createServerFn } from '@tanstack/react-start'
 import { geoMercator, geoPath } from 'd3-geo'
 import type { FeatureCollection, Geometry } from 'geojson'
 import { loadDebt, value } from './debt'
-import { distinctStories, loadNews } from './news'
 import { byYear, loadRoads } from './roads'
 
 const W = 220
@@ -11,8 +10,8 @@ const H = 150
 
 /**
  * Miniaturile primei pagini, din date reale și calculate pe server (pagina nu încarcă
- * fișierele mari): conturul județelor, datoria pe ani, contractele de drumuri pe ani,
- * ultimele titluri din presă. Fiecare vine cu starea ei de verificare.
+ * fișierele mari): conturul județelor, datoria pe ani, contractele de drumuri pe ani.
+ * Fiecare vine cu starea ei de verificare.
  */
 export const getHomeMinis = createServerFn({ method: 'GET' }).handler(async () => {
   const geo = (await import('../data/judete.geo.json'))
@@ -28,18 +27,6 @@ export const getHomeMinis = createServerFn({ method: 'GET' }).handler(async () =
 
   const roads = await loadRoads()
   const roadYears = roads ? byYear(roads.awards) : []
-
-  const news = await loadNews()
-  const latest = news
-    ? distinctStories(news.items, 5).map((i) => ({
-        id: i.id,
-        title: i.displayText,
-        url: i.url,
-        outlet: i.publisher,
-        date: i.publishedAt,
-        topics: i.themes,
-      }))
-    : []
 
   return {
     size: { w: W, h: H },
@@ -59,7 +46,6 @@ export const getHomeMinis = createServerFn({ method: 'GET' }).handler(async () =
           to: roadYears.at(-1)?.year ?? null,
         }
       : null,
-    news: news ? { verified: news.verified, items: latest } : null,
   }
 })
 

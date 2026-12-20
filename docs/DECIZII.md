@@ -29,7 +29,7 @@ Starea la 18.12.2026.
 ## 2026-12-20: politica surselor și conformitate
 
 - Politica fiecărei surse stă în `packages/registry/politici.json`; ETL-ul și site-ul o aplică la fel. O sursă fără politică este refuzată, iar `unknown` se tratează ca interzis.
-- La lansare nicio publicație de presă nu este aprobată: pagina `/stiri` afișează acest lucru. Referințele, când vor exista, arată titlul doar cu permisiune și cel mult 120 de semne, altfel o legătură neutră. Fără rezumate generate.
+- Funcția de referințe către presă (`/stiri`, fluxurile RSS, blocul din prima pagină) a fost eliminată: nicio publicație nu avea acord, iar valoarea pentru cititor era nulă. Codul rămâne în istoricul Git. O eventuală reluare cere acord scris al fiecărei publicații și o politică nouă în `politici.json`.
 - Fără cookie-uri și fără analiză de trafic. Consimțământul explicit se cere înainte de prima întrebare către asistent și se ține doar în memoria paginii.
 - Exporturile de date (API, MCP) respectă permisiunea `redistribute` și poartă manifest cu licență și amprentă.
 - Identitatea titularului vine din configurare (`VITE_TITULAR_*`); `pnpm lansare` blochează lansarea cât timp lipsește.

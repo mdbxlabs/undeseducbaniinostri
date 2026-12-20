@@ -11,7 +11,6 @@ export const domains = [
   'parlament',
   'integritate',
   'fonduri',
-  'presa',
   'infrastructura',
 ] as const
 

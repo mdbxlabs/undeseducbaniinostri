@@ -1,5 +1,4 @@
 import { createFileRoute, Link } from '@tanstack/react-router'
-import { authorizeSource, resources } from '@udbn/registry'
 import { LegalSections } from '../components/legal-sections'
 import { Shell } from '../components/theme-page'
 import { m } from '../paraglide/messages.js'
@@ -10,24 +9,12 @@ export const Route = createFileRoute('/politica-editoriala')({
 })
 
 function Page() {
-  const feeds = resources.filter((r) => r.sourceId === 'presa-rss')
-  const approved = feeds.filter((r) => authorizeSource(resources, r.id, 'display').ok).length
   return (
     <Shell heading={m.editorial_title()} lede={m.editorial_lede()}>
       <LegalSections
         items={[
           { id: 'neutralitate', title: m.editorial_neutral_t, body: m.editorial_neutral_b },
           { id: 'separare', title: m.editorial_separate_t, body: m.editorial_separate_b },
-          {
-            id: 'presa',
-            title: m.editorial_press_t,
-            body: m.editorial_press_b,
-            extra: (
-              <p className="mt-2 font-bold">
-                {m.editorial_press_status({ n: String(approved), total: String(feeds.length) })}
-              </p>
-            ),
-          },
           { id: 'asociere', title: m.editorial_assoc_t, body: m.editorial_assoc_b },
           { id: 'persoane', title: m.editorial_people_t, body: m.editorial_people_b },
           { id: 'alegeri', title: m.editorial_elections_t, body: m.editorial_elections_b },

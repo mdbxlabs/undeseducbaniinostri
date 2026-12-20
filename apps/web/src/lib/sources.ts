@@ -27,7 +27,6 @@ export function domainLabel(domain: Domain): string {
     parlament: m.d_parlament,
     integritate: m.d_integritate,
     fonduri: m.d_fonduri,
-    presa: m.d_presa,
     infrastructura: m.d_infrastructura,
   }
   return labels[domain]()

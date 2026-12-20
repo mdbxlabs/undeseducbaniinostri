@@ -20,7 +20,6 @@ const STATIC = [
   '/mobilitate',
   '/autostrazi',
   '/drumuri',
-  '/stiri',
   '/fonduri',
   '/recente',
   '/localitati',
