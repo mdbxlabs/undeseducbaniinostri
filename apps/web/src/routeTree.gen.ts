@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AchizitiiRouteImport } from './routes/achizitii'
 import { Route as AlegeriRouteImport } from './routes/alegeri'
 import { Route as AsistentRouteImport } from './routes/asistent'
+import { Route as AutostraziRouteImport } from './routes/autostrazi'
 import { Route as BaniRouteImport } from './routes/bani'
 import { Route as BugetRouteImport } from './routes/buget'
 import { Route as CameraRouteImport } from './routes/camera'
@@ -80,6 +81,11 @@ const AlegeriRoute = AlegeriRouteImport.update({
 const AsistentRoute = AsistentRouteImport.update({
   id: '/asistent',
   path: '/asistent',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AutostraziRoute = AutostraziRouteImport.update({
+  id: '/autostrazi',
+  path: '/autostrazi',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BaniRoute = BaniRouteImport.update({
@@ -328,6 +334,7 @@ export interface FileRoutesByFullPath {
   '/achizitii': typeof AchizitiiRoute
   '/alegeri': typeof AlegeriRoute
   '/asistent': typeof AsistentRoute
+  '/autostrazi': typeof AutostraziRoute
   '/bani': typeof BaniRoute
   '/buget': typeof BugetRoute
   '/camera': typeof CameraRoute
@@ -382,6 +389,7 @@ export interface FileRoutesByTo {
   '/achizitii': typeof AchizitiiRoute
   '/alegeri': typeof AlegeriRoute
   '/asistent': typeof AsistentRoute
+  '/autostrazi': typeof AutostraziRoute
   '/bani': typeof BaniRoute
   '/buget': typeof BugetRoute
   '/camera': typeof CameraRoute
@@ -437,6 +445,7 @@ export interface FileRoutesById {
   '/achizitii': typeof AchizitiiRoute
   '/alegeri': typeof AlegeriRoute
   '/asistent': typeof AsistentRoute
+  '/autostrazi': typeof AutostraziRoute
   '/bani': typeof BaniRoute
   '/buget': typeof BugetRoute
   '/camera': typeof CameraRoute
@@ -493,6 +502,7 @@ export interface FileRouteTypes {
     | '/achizitii'
     | '/alegeri'
     | '/asistent'
+    | '/autostrazi'
     | '/bani'
     | '/buget'
     | '/camera'
@@ -547,6 +557,7 @@ export interface FileRouteTypes {
     | '/achizitii'
     | '/alegeri'
     | '/asistent'
+    | '/autostrazi'
     | '/bani'
     | '/buget'
     | '/camera'
@@ -601,6 +612,7 @@ export interface FileRouteTypes {
     | '/achizitii'
     | '/alegeri'
     | '/asistent'
+    | '/autostrazi'
     | '/bani'
     | '/buget'
     | '/camera'
@@ -656,6 +668,7 @@ export interface RootRouteChildren {
   AchizitiiRoute: typeof AchizitiiRoute
   AlegeriRoute: typeof AlegeriRoute
   AsistentRoute: typeof AsistentRoute
+  AutostraziRoute: typeof AutostraziRoute
   BaniRoute: typeof BaniRoute
   BugetRoute: typeof BugetRoute
   CameraRoute: typeof CameraRoute
@@ -734,6 +747,13 @@ declare module '@tanstack/react-router' {
       path: '/asistent'
       fullPath: '/asistent'
       preLoaderRoute: typeof AsistentRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/autostrazi': {
+      id: '/autostrazi'
+      path: '/autostrazi'
+      fullPath: '/autostrazi'
+      preLoaderRoute: typeof AutostraziRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/bani': {
@@ -1080,6 +1100,7 @@ const rootRouteChildren: RootRouteChildren = {
   AchizitiiRoute: AchizitiiRoute,
   AlegeriRoute: AlegeriRoute,
   AsistentRoute: AsistentRoute,
+  AutostraziRoute: AutostraziRoute,
   BaniRoute: BaniRoute,
   BugetRoute: BugetRoute,
   CameraRoute: CameraRoute,

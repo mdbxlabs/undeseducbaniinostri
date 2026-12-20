@@ -18,6 +18,7 @@ const STATIC = [
   '/pensii',
   '/economie',
   '/mobilitate',
+  '/autostrazi',
   '/drumuri',
   '/stiri',
   '/fonduri',
