@@ -19,7 +19,7 @@ Proiect: site civic despre banii publici și legile României. Citește
 - Instantaneele noi se publică după clasificarea de risc (verde automat, risc cu `/aproba`,
   blocat cu problemă). Niciun agent nu scrie `/aproba` și nu setează `verifiedAt` de mână:
   doar workflow-ul „Verificarea surselor” îl scrie, din rezultatul măsurat.
-- Texte UI: doar prin Paraglide (`m.cheie()`), în `messages/ro.json`. Site-ul e doar în română (decizie confirmată de Marius).
+- Texte UI: doar prin Paraglide (`m.cheie()`), în `messages/ro.json`. Site-ul e doar în română (decizie confirmată de mentenant).
 
 ## Proză în issue-uri, PR-uri și comentarii
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Publică un instantaneu de date după clasificarea riscului (decizia lui Marius, 12.12.2026).
+# Publică un instantaneu de date după clasificarea riscului (decizia mentenantului, 12.12.2026).
 # Folosire: publica-instantaneu.sh <fișier> <titlu>
 #   verde  → toate porțile trec, nimic neobișnuit: se publică direct pe main;
 #   risc   → PR cu dovezile; se publică doar după comentariul „/aproba” al unui mentenant;
