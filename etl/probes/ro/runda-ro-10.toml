@@ -1,17 +1,21 @@
-# Proiectele CNIR (lista și o fișă de proiect) și stadiul proiectelor CNAIR.
+# CNIR: API-ul WordPress (tipurile de conținut, proiectele, segmentele); CNAIR: site-ul oficial.
 
 [[probe]]
-id = "cnir-proiecte"
-url = "https://www.cnir.ro/proiecte/"
+id = "cnir-wp-types"
+url = "https://www.cnir.ro/wp-json/wp/v2/types"
 
 [[probe]]
-id = "cnir-proiect-a3-3c2"
-url = "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-transilvania-a3-sectiunea-3c-suplacu-de-barcau-bors-subsectiunea-3c2-chiribis-biharia/"
+id = "cnir-wp-proiecte"
+url = "https://www.cnir.ro/wp-json/wp/v2/proiecte?per_page=100"
 
 [[probe]]
-id = "cnair-stadiu-finalizate"
-url = "https://www.cnair.ro/stadiu-proiecte/?stadiu=19"
+id = "cnir-wp-segment"
+url = "https://www.cnir.ro/wp-json/wp/v2/segment?per_page=100"
 
 [[probe]]
-id = "cnair-stadiu"
-url = "https://www.cnair.ro/stadiu-proiecte/"
+id = "cnir-harta"
+url = "https://www.cnir.ro/harta-interactiva/"
+
+[[probe]]
+id = "cnadnr-acasa"
+url = "https://www.cnadnr.ro/"
