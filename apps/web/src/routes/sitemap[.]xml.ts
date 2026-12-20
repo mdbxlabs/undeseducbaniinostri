@@ -8,6 +8,7 @@ const STATIC = [
   '/confidentialitate',
   '/termeni',
   '/asistent',
+  '/mcp',
   '/buget',
   '/executie',
   '/datorie',

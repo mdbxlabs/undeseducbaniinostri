@@ -36,6 +36,7 @@ import { Route as GlosarRouteImport } from './routes/glosar'
 import { Route as HartaRouteImport } from './routes/harta'
 import { Route as LegislativRouteImport } from './routes/legislativ'
 import { Route as LicenteRouteImport } from './routes/licente'
+import { Route as McpRouteImport } from './routes/mcp'
 import { Route as MetodologieRouteImport } from './routes/metodologie'
 import { Route as MobilitateRouteImport } from './routes/mobilitate'
 import { Route as PartideRouteImport } from './routes/partide'
@@ -201,6 +202,11 @@ const LegislativRoute = LegislativRouteImport.update({
 const LicenteRoute = LicenteRouteImport.update({
   id: '/licente',
   path: '/licente',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const McpRoute = McpRouteImport.update({
+  id: '/mcp',
+  path: '/mcp',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MetodologieRoute = MetodologieRouteImport.update({
@@ -387,6 +393,7 @@ export interface FileRoutesByFullPath {
   '/harta': typeof HartaRoute
   '/legislativ': typeof LegislativRoute
   '/licente': typeof LicenteRoute
+  '/mcp': typeof McpRoute
   '/metodologie': typeof MetodologieRoute
   '/mobilitate': typeof MobilitateRoute
   '/partide': typeof PartideRoute
@@ -447,6 +454,7 @@ export interface FileRoutesByTo {
   '/harta': typeof HartaRoute
   '/legislativ': typeof LegislativRoute
   '/licente': typeof LicenteRoute
+  '/mcp': typeof McpRoute
   '/metodologie': typeof MetodologieRoute
   '/mobilitate': typeof MobilitateRoute
   '/partide': typeof PartideRoute
@@ -508,6 +516,7 @@ export interface FileRoutesById {
   '/harta': typeof HartaRoute
   '/legislativ': typeof LegislativRoute
   '/licente': typeof LicenteRoute
+  '/mcp': typeof McpRoute
   '/metodologie': typeof MetodologieRoute
   '/mobilitate': typeof MobilitateRoute
   '/partide': typeof PartideRoute
@@ -570,6 +579,7 @@ export interface FileRouteTypes {
     | '/harta'
     | '/legislativ'
     | '/licente'
+    | '/mcp'
     | '/metodologie'
     | '/mobilitate'
     | '/partide'
@@ -630,6 +640,7 @@ export interface FileRouteTypes {
     | '/harta'
     | '/legislativ'
     | '/licente'
+    | '/mcp'
     | '/metodologie'
     | '/mobilitate'
     | '/partide'
@@ -690,6 +701,7 @@ export interface FileRouteTypes {
     | '/harta'
     | '/legislativ'
     | '/licente'
+    | '/mcp'
     | '/metodologie'
     | '/mobilitate'
     | '/partide'
@@ -751,6 +763,7 @@ export interface RootRouteChildren {
   HartaRoute: typeof HartaRoute
   LegislativRoute: typeof LegislativRoute
   LicenteRoute: typeof LicenteRoute
+  McpRoute: typeof McpRoute
   MetodologieRoute: typeof MetodologieRoute
   MobilitateRoute: typeof MobilitateRoute
   PartideRoute: typeof PartideRoute
@@ -973,6 +986,13 @@ declare module '@tanstack/react-router' {
       path: '/licente'
       fullPath: '/licente'
       preLoaderRoute: typeof LicenteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mcp': {
+      id: '/mcp'
+      path: '/mcp'
+      fullPath: '/mcp'
+      preLoaderRoute: typeof McpRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/metodologie': {
@@ -1223,6 +1243,7 @@ const rootRouteChildren: RootRouteChildren = {
   HartaRoute: HartaRoute,
   LegislativRoute: LegislativRoute,
   LicenteRoute: LicenteRoute,
+  McpRoute: McpRoute,
   MetodologieRoute: MetodologieRoute,
   MobilitateRoute: MobilitateRoute,
   PartideRoute: PartideRoute,

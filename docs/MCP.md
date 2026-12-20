@@ -14,6 +14,8 @@ fără sesiuni). Codul: `apps/web/src/lib/mcp/`.
 }
 ```
 
+Pagina publică de conectare, în română: `/mcp`. Modelul rulează în aplicația utilizatorului, pe contul lui; site-ul nu primește cheia sau abonamentul. Disponibilitatea în fiecare aplicație depinde de plan și de țară și se verifică la furnizorul aplicației.
+
 ## Instrumente
 
 - `list_datasets`: seturile de date, coloanele, sursa și dacă sursa a fost verificată.

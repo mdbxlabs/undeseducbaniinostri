@@ -47,3 +47,27 @@ Lanțul de drepturi al LegiNoi; răspunsul la cererea de reutilizare Legea 179/2
 - `data.gov.ro` interzice `/api/` în robots.txt; adaptorul SICAP folosește API-ul CKAN, cu interval de 10 s.
 - Instantaneele deja publicate în depozit (MF, MDLPA, Senat) rămân redistribuite, deși pentru unele permisiunea `redistribute` este `unknown`.
 - Titularul, contactul și păstrarea jurnalelor nu sunt definite.
+
+## Asistent AI și conectare MCP
+
+Sursă: raport secundar din 2026-12-20 (fapte atribuite documentațiilor furnizorilor), **neverificat de proiect**. Nu fundamentează decizii juridice.
+
+- Abonamentele personale (Claude, ChatGPT, Gemini) nu se folosesc prin autentificări de terți. Pentru ChatGPT există un program oficial, cu admitere neconfirmată pentru un site public găzduit la distanță: neactivat.
+- Cheie API proprie în browser: neactivată; compatibilitatea din browser, termenii și regimul datelor rămân de verificat pentru fiecare furnizor.
+- Informarea utilizatorului: sistem de inteligență artificială, furnizor, destinatarul întrebărilor, păstrare și antrenare, regiune, costuri pe contul propriu, păstrarea cheii, erori posibile.
+
+### De verificat cu un jurist
+
+1. Calificarea titularului ca operator, operator asociat sau furnizor tehnic, pe fiecare mod de funcționare.
+2. Art. 9 GDPR pentru conversații despre politică și opinii.
+3. Baza juridică pentru jurnale, istoric și cereri.
+4. Art. 44–49 GDPR pentru cereri directe din browser către furnizori din afara UE.
+5. Necesitatea unui acord de prelucrare cu furnizorii când fiecare utilizator are contract propriu.
+6. Legea 190/2018 pentru activități jurnalistice și informative.
+7. Obligațiile din Regulamentul (UE) 2024/1689 (transparență, art. 50) și versiunea consolidată în vigoare.
+8. Evaluarea impactului asupra protecției datelor și un eventual responsabil cu protecția datelor.
+9. Accesul minorilor.
+10. Compatibilitatea modelului cu clauzele privind transferul cheilor API.
+11. Condițiile de admitere în programul oficial de autentificare cu ChatGPT.
+12. Răspunderea editorială pentru răspunsuri inexacte sau referitoare la persoane fizice.
+13. Obligații privind cookie-uri și stocarea locală a credențialelor.
