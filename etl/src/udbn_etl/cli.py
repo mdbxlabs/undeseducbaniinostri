@@ -1122,6 +1122,7 @@ def _cmd_verifica(args: argparse.Namespace) -> int:
         *[x for x in lungi if x in _REPRODUCIBILE],
         "cdep-voturi",
         "cnir-proiecte",
+        "osm-autostrazi",
         "rezultatevot",
     ]
     if args.fara:
@@ -1145,6 +1146,31 @@ def _cmd_verifica(args: argparse.Namespace) -> int:
             raport = ver_voturi.verifica(
                 json.loads((_WEB_DATA / "cdep-voturi.json").read_text("utf-8")),
                 fetch_cv,
+                licenta=sursa.license,
+                url_sursa=str(sursa.url),
+                samanta=samanta,
+            )
+            registru, sumar_sursa = _inregistreaza(raport, out, registru, args.aplica, azi)
+            sumar.append(sumar_sursa)
+            _salveaza(registru, sumar, out, args.aplica)
+            continue
+        if sid == "osm-autostrazi":
+            from .verificare import autostrazi as ver_autostrazi
+
+            sursa = reg.get(sid)
+            needed = ("autostrazi.json", "cnir-proiecte.json", "indicatori.json")
+            if not all((_WEB_DATA / f).exists() for f in needed):
+                print(f"{sid}: lipsesc instantaneele de comparat; nu se verifică", file=sys.stderr)
+                continue
+
+            def fetch_geo(url: str) -> tuple[bytes | None, str | None]:
+                time.sleep(1.0)
+                receipt, content = ledger.fetch("cnir-proiecte", url, suffix=".geojson")
+                return (content if receipt.status != "eroare" else None), receipt.sha256
+
+            raport = ver_autostrazi.verifica(
+                *(json.loads((_WEB_DATA / f).read_text("utf-8")) for f in needed),
+                fetch_geo,
                 licenta=sursa.license,
                 url_sursa=str(sursa.url),
                 samanta=samanta,

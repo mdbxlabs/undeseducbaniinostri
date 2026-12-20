@@ -1,0 +1,13 @@
+# Traseele oficiale GeoJSON ale unor loturi CNIR (forma fișierului, coordonate).
+
+[[probe]]
+id = "cnir-geojson-tj-filiasi-lot4"
+url = "https://www.cnir.ro/wp-content/uploads/2025/01/Targu-Jiu-Filiasi_Lot-4__coord5.geojson"
+
+[[probe]]
+id = "cnir-geojson-a8-lot1d"
+url = "https://www.cnir.ro/wp-content/uploads/2024/11/Lot1D_Tg.Mures-Tg.Neamt_coord5Mod.geojson"
+
+[[probe]]
+id = "cnir-geojson-a3-chiribis"
+url = "https://www.cnir.ro/wp-content/uploads/2025/05/Chiribis-Biharia_coord5.geojson"

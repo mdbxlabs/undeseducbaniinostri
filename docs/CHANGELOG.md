@@ -56,6 +56,8 @@ Cifrele rămân „Previzualizare” până la verificarea surselor.
 
 ### 20.12.2026
 
+- Verificarea încrucișată (decizia 14): autostrăzile din OpenStreetMap se compară cu traseele
+  oficiale ale loturilor CNIR și cu lungimea oficială raportată la Eurostat.
 - Autostrăzi, legăturile oficiale: lungimea raportată de România la Eurostat (`road_if_motorwa`),
   loturile CNIR (sursă nouă `cnir-proiecte`, de pe cnir.ro: stadiu, procentul lucrărilor, lungime,
   valoare fără TVA, antreprenor, cu verificare automată pe eșantion) și contractele TED care

@@ -91,6 +91,9 @@ class Raport:
     temei: str = ""
     # Presa: sursa primară e chiar publicația (titlu și legătură), nu o instituție publică.
     editor_propriu: bool = False
+    # O sursă neoficială (de exemplu OpenStreetMap) verificată încrucișat: fiecare celulă e
+    # comparată cu o sursă oficială (decizia 14). Adresa sursei oficiale de referință.
+    referinta_oficiala: str | None = None
     nivel: Nivel = "gri"
     motive: list[str] = field(default_factory=list)
 
@@ -158,7 +161,13 @@ def puncteaza(raport: Raport, min_probe: int = MIN_PROBE) -> Raport:
         motive.append(f"{stari.count('indisponibil')} celule nu au putut fi descărcate")
     if identice < min_probe:
         motive.append(f"doar {identice} celule identice (minim {min_probe})")
-    if not adresa_oficiala(raport.url_sursa) and not raport.editor_propriu:
+    incrucisat = (
+        raport.referinta_oficiala is not None
+        and adresa_oficiala(raport.referinta_oficiala)
+        and bool(raport.probe)
+        and all(adresa_oficiala(p.url) for p in raport.probe)
+    )
+    if not adresa_oficiala(raport.url_sursa) and not raport.editor_propriu and not incrucisat:
         motive.append(f"adresa {raport.url_sursa} nu e pe un domeniu oficial cunoscut")
 
     raport.nivel = "gri" if motive else "verde"
