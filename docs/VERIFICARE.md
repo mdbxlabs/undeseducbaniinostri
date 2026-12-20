@@ -57,6 +57,25 @@ Limita: reproducerea folosește parserul ETL-ului, deci confirmă că site-ul ar
 fișierul oficial, nu că parserul e corect. Erorile de citire le prind testele ETL, clasificarea de
 risc la publicare și agenții de verificare (`docs/AUTOMATIZARE.md`).
 
+### Verificarea încrucișată (din 20.12.2026, decizia 14)
+
+O sursă care nu e publicată de o instituție (de exemplu OpenStreetMap, o bază de date
+comunitară) poate deveni verde doar dacă **fiecare** celulă a raportului e o comparație cu o
+sursă oficială, iar toate comparațiile sunt compatibile. Dacă o singură celulă trimite la o
+adresă neoficială, sursa rămâne gri.
+
+`osm-autostrazi` (`etl/src/udbn_etl/verificare/autostrazi.py`):
+
+- pentru fiecare lot CNIR cu traseu GeoJSON oficial se măsoară ce parte din traseu are, la cel
+  mult 400 m, o linie OSM în fiecare stare. Un lot în execuție trebuie să apară în OSM, în
+  construcție sau deschis, pe cel puțin 80 % din traseu; un lot neînceput (licitație,
+  contestație, proiectare) nu poate apărea deschis pe mai mult de jumătate din traseu;
+- totalul autostrăzilor deschise trebuie să fie cel puțin cifra oficială Eurostat a ultimului
+  an raportat și cel mult aceasta plus 250 km pentru fiecare an trecut de atunci.
+
+Limită: rețeaua deja deschisă nu se compară tronson cu tronson, pentru că nu există încă o
+sursă oficială deschisă cu traseele în exploatare.
+
 ## Verificarea de către un om
 
 Pentru sursele fără verificator sau în zona gri: durează 5–10 minute pe sursă.
