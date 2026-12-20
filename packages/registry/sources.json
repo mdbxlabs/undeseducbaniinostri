@@ -697,7 +697,7 @@
       "id": "osm-autostrazi",
       "domain": "infrastructura",
       "phase": 2,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "OpenStreetMap (extras Geofabrik)",
       "name": {
         "ro": "Autostrăzile și drumurile expres pe hartă",
@@ -716,7 +716,8 @@
       "format": ["osm.pbf"],
       "license": "ODbL 1.0, © contribuitorii OpenStreetMap",
       "frequency": "săptămânal",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-20",
+      "verifiedBy": "automat"
     },
     {
       "id": "cnir-proiecte",

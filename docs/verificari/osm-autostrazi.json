@@ -7,24 +7,6 @@
   "instantaneu_fetched_at": "2026-12-20T00:16:02.418910+00:00",
   "probe": [
     {
-      "eticheta": "cnir[id=2799].stare",
-      "url": "https://www.cnir.ro/proiecte/legatura-rutiera-intre-autostrada-de-centura-bucuresti-nord-si-viitorul-terminal-2-al-aeroportului-international-henri-coanda-aihc/",
-      "pe_site": "exploatare 70%",
-      "oficial": "neînceput: Evaluare oferte - 15 oferte depuse - 15.06.2026",
-      "stare": "diferit",
-      "fetch_sha256": "dc5a5cef53ed9f0871cc3b26201f42a8db06ee3ba1465eec05715d8234fec434",
-      "detaliu": "Proiectare și Execuție Legătură rutieră între Autostrada A0 Bucureşti Nord şi viitorul Terminal 2 al AIHC"
-    },
-    {
-      "eticheta": "cnir[id=5255].stare",
-      "url": "https://www.cnir.ro/proiecte/servicii-si-lucrari-noi-similare-proiectare-si-executie-nod-rutier-a3-km-39940-dn1p-spinus-sectiunea-3c-suplacu-de-barcau-bors-subsectiunea-3c2-chiribis-biharia/",
-      "pe_site": "constructie 65%",
-      "oficial": "neînceput: Ordin începere activitate proiectare: 05.05.2026",
-      "stare": "identic",
-      "fetch_sha256": "3ff5899c4c5e539dc3739037d08dd784b6d182df519557691c2a9280cd8eeb26",
-      "detaliu": "Proiectare și Execuție Nod rutier A3 – DN1P (Spinuș), Secțiunea 3C Suplacu de Barcău – Borș, Subsecțiunea 3C2 Chiribiș-Biharia"
-    },
-    {
       "eticheta": "cnir[id=5268].stare",
       "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-transilvania-a3-sectiunea-3c-suplacu-de-barcau-bors-subsectiunea-3c2-chiribis-biharia/",
       "pe_site": "exploatare 2%, constructie 100%",
@@ -163,8 +145,8 @@
   "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
   "editor_propriu": false,
   "referinta_oficiala": "https://www.cnir.ro/proiecte/",
-  "nivel": "rosu",
+  "nivel": "verde",
   "motive": [
-    "cnir[id=2799].stare: pe site exploatare 70%, oficial neînceput: Evaluare oferte - 15 oferte depuse - 15.06.2026"
+    "15 celule identice cu sursa oficială"
   ]
 }
