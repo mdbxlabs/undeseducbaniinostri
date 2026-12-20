@@ -384,6 +384,14 @@ function RoadDetail({
                     p.value && p.currency
                       ? `${money(p.value, p.currency === 'RON' ? 'lei' : p.currency)}${p.vat === 'fara_tva' ? ` ${m.mw_cnir_no_vat()}` : ''}`
                       : null,
+                    !p.value && p.estimatedValue && p.estimatedCurrency
+                      ? m.mw_cnir_estimate({
+                          value: money(
+                            p.estimatedValue,
+                            p.estimatedCurrency === 'RON' ? 'lei' : p.estimatedCurrency,
+                          ),
+                        })
+                      : null,
                     p.contractor,
                   ]
                     .filter(Boolean)
