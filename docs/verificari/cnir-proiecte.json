@@ -4,7 +4,7 @@
   "url_sursa": "https://www.cnir.ro/proiecte/",
   "samanta": 20261220,
   "instantaneu_sha256": "c372c34c78d30552bccebf8c3dd5fb2481de57824a2e1a88d3e850a2a0acfaaa",
-  "instantaneu_fetched_at": "2026-12-20T00:48:27.835792+00:00",
+  "instantaneu_fetched_at": "2026-12-20T01:04:29.081681+00:00",
   "probe": [
     {
       "eticheta": "$.projects[id=7241].value",
@@ -12,7 +12,7 @@
       "pe_site": "1014278.20",
       "oficial": "1014278.20",
       "stare": "identic",
-      "fetch_sha256": "4468471d05fc4ed220954b595fbce63dbbd7f8eb808b2906fb9d7fe2aaa150e8",
+      "fetch_sha256": "090d243e8a547fd9de3351a5770ca369ea2d2260dc4b23f01dc0735c8d657864",
       "detaliu": null
     },
     {
@@ -21,7 +21,7 @@
       "pe_site": "21.525",
       "oficial": "21.525",
       "stare": "identic",
-      "fetch_sha256": "2a431fe9bd073b3956d0ff35c6b75448ace99f18cf89cab52f01a4324fc91a6b",
+      "fetch_sha256": "91d2af20bc0c7209dbc42e2f3fb204229da0882175e35b6d1c2b6a71720a423d",
       "detaliu": null
     },
     {
@@ -30,7 +30,7 @@
       "pe_site": "28.55",
       "oficial": "28.55",
       "stare": "identic",
-      "fetch_sha256": "d2f1c891d150440fc2a2031f413001dbf83dcf1ddf9baa2d2e197d5ab6d5fab0",
+      "fetch_sha256": "e6399b9e5244218411f401c963ea18a955a13d0a905ae463ef12dc2b950fc57d",
       "detaliu": null
     },
     {
@@ -39,7 +39,7 @@
       "pe_site": "51",
       "oficial": "51",
       "stare": "identic",
-      "fetch_sha256": "a24928e5a4ec743d557e570d10c5de2f10fd57ae336422d1e53e0399ba448c64",
+      "fetch_sha256": "d457072615a177dc7af778637efaf3b4023b3fa914aad4a1635d1a371a0aa71f",
       "detaliu": null
     },
     {
@@ -48,7 +48,7 @@
       "pe_site": "6775686969.89",
       "oficial": "6775686969.89",
       "stare": "identic",
-      "fetch_sha256": "a24928e5a4ec743d557e570d10c5de2f10fd57ae336422d1e53e0399ba448c64",
+      "fetch_sha256": "d457072615a177dc7af778637efaf3b4023b3fa914aad4a1635d1a371a0aa71f",
       "detaliu": null
     },
     {
@@ -57,7 +57,7 @@
       "pe_site": "14.4",
       "oficial": "14.4",
       "stare": "identic",
-      "fetch_sha256": "724f59ebfe669b2c7a82182b23715aceef684cbf82dde9a791abb7562da7ec2c",
+      "fetch_sha256": "aac5ec4b25e24f220ae9e8fbac50b3e1ac8fdc80f35e4cd4b731f0559405e50f",
       "detaliu": null
     },
     {
@@ -66,7 +66,7 @@
       "pe_site": "911550338.03",
       "oficial": "911550338.03",
       "stare": "identic",
-      "fetch_sha256": "724f59ebfe669b2c7a82182b23715aceef684cbf82dde9a791abb7562da7ec2c",
+      "fetch_sha256": "aac5ec4b25e24f220ae9e8fbac50b3e1ac8fdc80f35e4cd4b731f0559405e50f",
       "detaliu": null
     },
     {
@@ -75,7 +75,7 @@
       "pe_site": "16",
       "oficial": "16",
       "stare": "identic",
-      "fetch_sha256": "724f59ebfe669b2c7a82182b23715aceef684cbf82dde9a791abb7562da7ec2c",
+      "fetch_sha256": "aac5ec4b25e24f220ae9e8fbac50b3e1ac8fdc80f35e4cd4b731f0559405e50f",
       "detaliu": null
     },
     {
@@ -84,7 +84,7 @@
       "pe_site": "28.55",
       "oficial": "28.55",
       "stare": "identic",
-      "fetch_sha256": "47056dbf61921a546011b66e5921d5e64b258c94b01d4a3013f381ea94880787",
+      "fetch_sha256": "243feb583a26e30cdec1efb79c2d6a33a798f6935de4ca138d0c70c4d51a1d80",
       "detaliu": null
     },
     {
@@ -93,7 +93,7 @@
       "pe_site": "785215709.98",
       "oficial": "785215709.98",
       "stare": "identic",
-      "fetch_sha256": "47056dbf61921a546011b66e5921d5e64b258c94b01d4a3013f381ea94880787",
+      "fetch_sha256": "243feb583a26e30cdec1efb79c2d6a33a798f6935de4ca138d0c70c4d51a1d80",
       "detaliu": null
     },
     {
@@ -102,7 +102,7 @@
       "pe_site": "85",
       "oficial": "85",
       "stare": "identic",
-      "fetch_sha256": "47056dbf61921a546011b66e5921d5e64b258c94b01d4a3013f381ea94880787",
+      "fetch_sha256": "243feb583a26e30cdec1efb79c2d6a33a798f6935de4ca138d0c70c4d51a1d80",
       "detaliu": null
     },
     {
@@ -111,7 +111,7 @@
       "pe_site": "112.74",
       "oficial": "112.74",
       "stare": "identic",
-      "fetch_sha256": "a959db59959b0dcb4a17e048050bf226403ddbcb2599f5db7a28a9f852955ec8",
+      "fetch_sha256": "40f1bc83f419db33c08d7081f4a5497ac539846810ca081ba520197631ec6d42",
       "detaliu": null
     },
     {
@@ -120,16 +120,25 @@
       "pe_site": "46554284.02",
       "oficial": "46554284.02",
       "stare": "identic",
-      "fetch_sha256": "a959db59959b0dcb4a17e048050bf226403ddbcb2599f5db7a28a9f852955ec8",
+      "fetch_sha256": "40f1bc83f419db33c08d7081f4a5497ac539846810ca081ba520197631ec6d42",
       "detaliu": null
     },
     {
-      "eticheta": "$.projects[id=2799].value",
-      "url": "https://www.cnir.ro/proiecte/legatura-rutiera-intre-autostrada-de-centura-bucuresti-nord-si-viitorul-terminal-2-al-aeroportului-international-henri-coanda-aihc/",
-      "pe_site": "473624512.38",
-      "oficial": null,
-      "stare": "lipsa-oficial",
-      "fetch_sha256": "10297a86065772fa414e2d9fb27a1e20c192bfccd6d6b7320ba7538370813faa",
+      "eticheta": "$.projects[id=4838].lengthKm",
+      "url": "https://www.cnir.ro/proiecte/drum-expres-braila-jijila-tulcea-cataloi/",
+      "pe_site": "61.638",
+      "oficial": "61.638",
+      "stare": "identic",
+      "fetch_sha256": "fa1a00700974e9db4af232608703b39fa31e8614c37245c7c5a0047940beac15",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.projects[id=4838].value",
+      "url": "https://www.cnir.ro/proiecte/drum-expres-braila-jijila-tulcea-cataloi/",
+      "pe_site": "14159206.13",
+      "oficial": "14159206.13",
+      "stare": "identic",
+      "fetch_sha256": "fa1a00700974e9db4af232608703b39fa31e8614c37245c7c5a0047940beac15",
       "detaliu": null
     },
     {
@@ -138,7 +147,7 @@
       "pe_site": "15.47",
       "oficial": "15.47",
       "stare": "identic",
-      "fetch_sha256": "6f652dbdc42431daac3bbb66da019319a9aa0ac60e797977dc36786c51c42b7e",
+      "fetch_sha256": "7dbf32b1746f07376abbfbce286d9c994d3db3108036d665d1212ff9bff1e5d5",
       "detaliu": null
     },
     {
@@ -147,7 +156,7 @@
       "pe_site": "3577156660.49",
       "oficial": "3577156660.49",
       "stare": "identic",
-      "fetch_sha256": "6f652dbdc42431daac3bbb66da019319a9aa0ac60e797977dc36786c51c42b7e",
+      "fetch_sha256": "7dbf32b1746f07376abbfbce286d9c994d3db3108036d665d1212ff9bff1e5d5",
       "detaliu": null
     },
     {
@@ -156,7 +165,7 @@
       "pe_site": "3",
       "oficial": "3",
       "stare": "identic",
-      "fetch_sha256": "f4edfd4bf721674fc3a61c14437de7940033190d39be384e29df5e7af3b05ae0",
+      "fetch_sha256": "05c63896b49a6e2d62e647d1d04544c9a9c26ced88e48e06e98d125578ab16de",
       "detaliu": null
     },
     {
@@ -165,7 +174,7 @@
       "pe_site": "1181595.10",
       "oficial": "1181595.10",
       "stare": "identic",
-      "fetch_sha256": "f4edfd4bf721674fc3a61c14437de7940033190d39be384e29df5e7af3b05ae0",
+      "fetch_sha256": "05c63896b49a6e2d62e647d1d04544c9a9c26ced88e48e06e98d125578ab16de",
       "detaliu": null
     },
     {
@@ -174,7 +183,7 @@
       "pe_site": "31.5",
       "oficial": "31.5",
       "stare": "identic",
-      "fetch_sha256": "97dfe5146f288c494c397a171e49e26e4fcfb4a68d27ab327027596f8c52e7ff",
+      "fetch_sha256": "c2e14817f9d121bf9928e59035dc2f366baff2f99c0ee61ec6c1034e0d9d415e",
       "detaliu": null
     },
     {
@@ -183,23 +192,32 @@
       "pe_site": "5975737362.76",
       "oficial": "5975737362.76",
       "stare": "identic",
-      "fetch_sha256": "97dfe5146f288c494c397a171e49e26e4fcfb4a68d27ab327027596f8c52e7ff",
+      "fetch_sha256": "c2e14817f9d121bf9928e59035dc2f366baff2f99c0ee61ec6c1034e0d9d415e",
       "detaliu": null
     },
     {
-      "eticheta": "$.projects[id=401].value",
-      "url": "https://www.cnir.ro/proiecte/bucuresti-giurgiu/",
-      "pe_site": "33006329.86",
-      "oficial": "33006329.86",
+      "eticheta": "$.projects[id=5341].lengthKm",
+      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-drum-expres-focsani-braila/",
+      "pe_site": "73.5",
+      "oficial": "73.5",
       "stare": "identic",
-      "fetch_sha256": "88bda2cbd1de81931f7b92f6d2570f1d353e821feb9273be40d29d8821999d28",
+      "fetch_sha256": "ce1c76750888bb26f327c9f561486ca49073e9bb700600259c3111bd9140abf3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.projects[id=5341].value",
+      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-drum-expres-focsani-braila/",
+      "pe_site": "4292745059.97",
+      "oficial": "4292745059.97",
+      "stare": "identic",
+      "fetch_sha256": "ce1c76750888bb26f327c9f561486ca49073e9bb700600259c3111bd9140abf3",
       "detaliu": null
     }
   ],
   "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
   "editor_propriu": false,
-  "nivel": "rosu",
+  "nivel": "verde",
   "motive": [
-    "$.projects[id=2799].value: pe site 473624512.38, oficial lipsă"
+    "23 celule identice cu sursa oficială"
   ]
 }
