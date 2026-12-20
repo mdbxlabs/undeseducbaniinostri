@@ -25,7 +25,6 @@ on:
       - ETL INS populația pe localitate (TEMPO)
       - ETL cele mai recente cifre Eurostat
       - ETL Senat fișe legislative
-      - ETL titlurile presei (RSS)
       - ETL TED anunțuri de atribuire
       - ETL contracte SICAP
       - ETL componența Camerei Deputaților

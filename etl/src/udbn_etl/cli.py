@@ -798,57 +798,6 @@ def _cmd_drumuri_regiuni(args: argparse.Namespace) -> int:
     return 0
 
 
-def _cmd_stiri(args: argparse.Namespace) -> int:
-    from . import politici
-    from .stiri import rss
-
-    ledger = Ledger(Path(args.data_dir))
-    out = Path(args.web)
-    previous: list[dict] = []
-    if out.exists():
-        try:
-            previous = json.loads(out.read_text("utf-8")).get("items", [])
-        except (json.JSONDecodeError, AttributeError):
-            previous = []
-    fresh: list[dict] = []
-    feeds: dict[str, dict] = {}
-    for f in rss.FEEDS:
-        info = {"name": f.name, "url": f.url}
-        decision = politici.authorize_resource(f.resource_id, "acquire")
-        if not decision.ok:
-            feeds[f.id] = {**info, "status": "blocat", "error": decision.reason}
-            print(f"OMIS {f.id}: {decision.reason}")
-            continue
-        r, body = ledger.fetch(
-            rss.SOURCE_ID, f.url, suffix=".xml", timeout=30.0, resource_id=f.resource_id
-        )
-        info["fetchedAt"] = r.fetched_at
-        if body is None:
-            feeds[f.id] = {**info, "status": "eroare", "error": r.error}
-            print(f"EROARE {f.id}: {r.error}", file=sys.stderr)
-            continue
-        try:
-            items = rss.parse_feed(f, body)
-        except Exception as exc:  # XML stricat sau periculos: flux sărit, nu oprit totul
-            feeds[f.id] = {**info, "status": "eroare", "error": f"XML: {exc}"[:200]}
-            print(f"EROARE {f.id}: XML {exc}", file=sys.stderr)
-            continue
-        fresh += items
-        feeds[f.id] = {**info, "status": "ok", "items": len(items)}
-        print(f"{f.id}: {len(items)} referințe pe temele site-ului")
-    if not any(v["status"] == "ok" for v in feeds.values()):
-        # Nicio publicație aprobată sau citită: nu se scrie nimic (fără instantanee zilnice goale).
-        print("Nicio publicație aprobată de politica resurselor; nu se publică nimic.")
-        return 0
-    now = datetime.now(UTC)
-    merged = rss.merge(previous, fresh, now)
-    snap = rss.web_snapshot(merged, feeds, now.isoformat(timespec="seconds"))
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
-    print(f"{len(merged)} referințe păstrate; {out}")
-    return 0
-
-
 def _cmd_recente(args: argparse.Namespace) -> int:
     from .eurostat import recente
 
@@ -1019,7 +968,6 @@ _REPRODUCIBILE: dict[str, tuple[str, Callable[[Path, dict], list[str]]]] = {
         lambda o, s: ["ted", "--start", _luni_recente(s), "--web", str(o)],
     ),
     "ue-buletin-petrolier": ("carburanti.json", lambda o, s: ["carburanti", "--web", str(o)]),
-    "presa-rss": ("stiri.json", lambda o, s: ["stiri", "--web", str(o)]),
     "anap-sicap": (
         "sicap.json",
         lambda o, s: [
@@ -1085,7 +1033,6 @@ def _reproduce(sid: str, sursa: Any, data_dir: str, samanta: int) -> Any:
         instantaneu_sha256=publicat.get("sha256"),
         instantaneu_fetched_at=publicat.get("fetchedAt"),
     )
-    raport.editor_propriu = getattr(sursa, "domain", None) == "presa"
     if reprodus is None:
         print(f"{sid}: reproducerea a eșuat ({cod})\n{eroare[-2000:]}", file=sys.stderr)
     return rep.compara(publicat, reprodus, raport, samanta=samanta, url_proba=str(sursa.url))
@@ -1564,9 +1511,6 @@ def main(argv: list[str] | None = None) -> int:
     drg = sub.add_parser("drumuri-regiuni", help="Eurostat: km de autostradă pe regiuni")
     drg.add_argument("--web", required=True)
     drg.set_defaults(func=_cmd_drumuri_regiuni)
-    st = sub.add_parser("stiri", help="Titlurile presei din fluxurile RSS, pe teme")
-    st.add_argument("--web", required=True)
-    st.set_defaults(func=_cmd_stiri)
     sic = sub.add_parser("sicap", help="SEAP/SICAP: contractele atribuite (data.gov.ro, ADR)")
     sic.add_argument("--years", default=f"2025-{date.today().year}", help="ex. 2025-2026")
     # 2024 pe data.gov.ro e trunchiat la 64.999 de rânduri pe trimestru (limita exportului xls).

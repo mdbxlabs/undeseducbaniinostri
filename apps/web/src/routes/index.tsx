@@ -7,7 +7,6 @@ import { assistantStatusQuery } from '../lib/assistant/status'
 import { formatDecimal, shiftDecimal } from '../lib/decimal'
 import { highlightsQuery } from '../lib/highlights'
 import { homeMinisQuery } from '../lib/home'
-import { TOPIC_PAGE } from '../lib/news'
 import { PREVIEW } from '../lib/preview'
 import { isOverview, NAV } from '../lib/site-navigation'
 import { m } from '../paraglide/messages.js'
@@ -109,12 +108,6 @@ function HomePage() {
           })
         : m.home_atlas_roads_text_novalue(),
       visual: roads ? <MiniBars points={roads.series} /> : null,
-    },
-    {
-      to: '/stiri',
-      title: m.home_atlas_news(),
-      text: m.home_atlas_news_text(),
-      visual: <NewsGlyph />,
     },
   ]
   const questions = [
@@ -223,37 +216,6 @@ function HomePage() {
           </ul>
         </section>
 
-        {mini.news && (mini.news.verified || PREVIEW) && mini.news.items.length ? (
-          <section aria-labelledby="presa" className="mt-20">
-            <h2 id="presa" className="text-3xl font-extrabold">
-              {m.home_news_title()}
-            </h2>
-            <ol className="mt-6 max-w-4xl list-none p-0">
-              {mini.news.items.map((n) => (
-                <li key={n.id} className="border-b border-rule py-3">
-                  <a href={n.url} target="_blank" rel="noreferrer noopener" className="font-bold">
-                    {n.title}
-                  </a>
-                  <p className="mt-1 flex flex-wrap gap-x-4 text-sm text-ink-soft">
-                    <span>{n.outlet}</span>
-                    {n.topics.slice(0, 2).map((t) => (
-                      <Link key={t} to={TOPIC_PAGE[t] as never}>
-                        {m[`topic_${t}`]()}
-                      </Link>
-                    ))}
-                  </p>
-                </li>
-              ))}
-            </ol>
-            <p className="mt-4 max-w-prose text-sm text-ink-soft">{m.news_note()}</p>
-            <p className="mt-4">
-              <Link to="/stiri" className="font-bold">
-                {m.home_news_all()}
-              </Link>
-            </p>
-          </section>
-        ) : null}
-
         <nav aria-labelledby="index" className="mt-20 border-t-2 border-ink pt-6">
           <h2 id="index" className="text-lg font-bold">
             {m.home_index_title()}
@@ -304,26 +266,5 @@ function HomePage() {
         </section>
       </div>
     </>
-  )
-}
-
-/** Coloane de ziar în linii de registru: fără date, doar semnul secțiunii. */
-function NewsGlyph() {
-  return (
-    <svg viewBox="0 0 220 110" className="h-auto w-full" aria-hidden="true">
-      {[0, 1, 2].map((c) =>
-        [0, 1, 2, 3, 4, 5, 6].map((r) => (
-          <rect
-            key={`${c}-${r}`}
-            x={8 + c * 70}
-            y={10 + r * 13}
-            width={r === 0 ? 60 : 60 - ((r * 7 + c * 5) % 18)}
-            height={r === 0 ? 8 : 4}
-            fill="var(--color-stamp)"
-            fillOpacity={r === 0 ? 0.9 : 0.35}
-          />
-        )),
-      )}
-    </svg>
   )
 }

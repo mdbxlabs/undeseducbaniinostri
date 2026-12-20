@@ -21,7 +21,6 @@ const PAGES = [
   '/mobilitate',
   '/autostrazi',
   '/drumuri',
-  '/stiri',
   '/fonduri',
   '/recente',
   '/localitati',

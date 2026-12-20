@@ -668,32 +668,6 @@
       "verifiedBy": "automat"
     },
     {
-      "id": "presa-rss",
-      "domain": "presa",
-      "phase": 1,
-      "status": "activ",
-      "institution": "Publicații de presă din România",
-      "name": {
-        "ro": "Titlurile presei (fluxuri RSS)",
-        "en": "Press headlines (RSS feeds)"
-      },
-      "url": "https://www.realitatea.net/rss",
-      "measures": {
-        "ro": "Titlul, legătura, data și publicația articolelor din fluxurile RSS publice ale câtorva publicații, clasificate pe teme după cuvintele din titlu.",
-        "en": "Title, link, date and outlet of articles from the public RSS feeds of several outlets, sorted into topics by words in the title."
-      },
-      "notMeasured": {
-        "ro": "Nu verificăm știrile și nu copiem textul lor. Clasificarea pe teme e automată și poate greși. Lista de publicații nu e completă.",
-        "en": "We do not check the stories or copy their text. Topic sorting is automatic and can be wrong. The list of outlets is not complete."
-      },
-      "access": "api",
-      "format": ["xml"],
-      "license": "titluri și legături, fără text; drepturile rămân ale publicațiilor",
-      "frequency": "zilnic",
-      "verifiedAt": "2026-12-18",
-      "verifiedBy": "automat"
-    },
-    {
       "id": "osm-autostrazi",
       "domain": "infrastructura",
       "phase": 2,

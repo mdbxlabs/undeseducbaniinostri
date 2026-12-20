@@ -32,7 +32,6 @@ class Source(BaseModel):
         "parlament",
         "integritate",
         "fonduri",
-        "presa",
         "infrastructura",
     ]
     phase: int

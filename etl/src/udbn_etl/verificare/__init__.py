@@ -89,8 +89,6 @@ class Raport:
     instantaneu_fetched_at: str | None
     probe: list[Proba] = field(default_factory=list)
     temei: str = ""
-    # Presa: sursa primară e chiar publicația (titlu și legătură), nu o instituție publică.
-    editor_propriu: bool = False
     # O sursă neoficială (de exemplu OpenStreetMap) verificată încrucișat: fiecare celulă e
     # comparată cu o sursă oficială (decizia 14). Adresa sursei oficiale de referință.
     referinta_oficiala: str | None = None
@@ -167,7 +165,7 @@ def puncteaza(raport: Raport, min_probe: int = MIN_PROBE) -> Raport:
         and bool(raport.probe)
         and all(adresa_oficiala(p.url) for p in raport.probe)
     )
-    if not adresa_oficiala(raport.url_sursa) and not raport.editor_propriu and not incrucisat:
+    if not adresa_oficiala(raport.url_sursa) and not incrucisat:
         motive.append(f"adresa {raport.url_sursa} nu e pe un domeniu oficial cunoscut")
 
     raport.nivel = "gri" if motive else "verde"
