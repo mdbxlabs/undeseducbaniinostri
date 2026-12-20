@@ -692,6 +692,31 @@
       "frequency": "zilnic",
       "verifiedAt": "2026-12-18",
       "verifiedBy": "automat"
+    },
+    {
+      "id": "osm-autostrazi",
+      "domain": "infrastructura",
+      "phase": 2,
+      "status": "in-lucru",
+      "institution": "OpenStreetMap (extras Geofabrik)",
+      "name": {
+        "ro": "Autostrăzile și drumurile expres pe hartă",
+        "en": "Motorways and expressways on the map"
+      },
+      "url": "https://download.geofabrik.de/europe/romania.html",
+      "measures": {
+        "ro": "Traseul autostrăzilor și al drumurilor expres din România, starea lor în OpenStreetMap (în exploatare, în construcție, planificate) și lungimea măsurată pe hartă, doar pe teritoriul țării.",
+        "en": "The route of Romania's motorways and expressways, their status in OpenStreetMap (open, under construction, planned) and the length measured on the map, within the country only."
+      },
+      "notMeasured": {
+        "ro": "Nu e o sursă oficială: starea și traseul sunt cele introduse de contribuitorii OpenStreetMap. Lungimea e o măsurătoare pe hartă, nu lungimea din contracte sau din raportările CNAIR; datele de deschidere nu sunt incluse.",
+        "en": "Not an official source: status and route are as entered by OpenStreetMap contributors. Length is a map measurement, not the contractual or CNAIR length; opening dates are not included."
+      },
+      "access": "bulk",
+      "format": ["osm.pbf"],
+      "license": "ODbL 1.0, © contribuitorii OpenStreetMap",
+      "frequency": "săptămânal",
+      "verifiedAt": null
     }
   ]
 }

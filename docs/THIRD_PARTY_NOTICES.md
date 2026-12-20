@@ -37,6 +37,7 @@ nu o prezentăm ca fiind una anume.
 | `ue-coeziune`               | Comisia Europeană                                                    | CC0 1.0 (domeniu public, Comisia Europeană)                        | https://cohesiondata.ec.europa.eu/d/99js-gm52                                                                 |
 | `eurostat-recente`          | Eurostat                                                             | CC BY 4.0 (Eurostat)                                               | https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_manr/default/table                                    |
 | `presa-rss`                 | Publicații de presă din România                                      | titluri și legături, fără text; drepturile rămân ale publicațiilor | https://www.realitatea.net/rss                                                                                |
+| `osm-autostrazi`            | OpenStreetMap (extras Geofabrik)                                     | ODbL 1.0, © contribuitorii OpenStreetMap                           | https://download.geofabrik.de/europe/romania.html                                                             |
 
 ## Atribuiri cerute
 

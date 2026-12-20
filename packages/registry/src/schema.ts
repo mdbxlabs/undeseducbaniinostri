@@ -12,6 +12,7 @@ export const domains = [
   'integritate',
   'fonduri',
   'presa',
+  'infrastructura',
 ] as const
 
 export const statuses = ['planificat', 'in-lucru', 'activ', 'suspendat'] as const

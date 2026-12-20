@@ -1,0 +1,14 @@
+# Extrasul OpenStreetMap pentru România (Geofabrik): suma de control și starea actualizării,
+# ca să se vadă dacă descărcarea zilnică e accesibilă (fișierul .pbf are sute de MB).
+
+[[probe]]
+id = "geofabrik-romania-md5"
+url = "https://download.geofabrik.de/europe/romania-latest.osm.pbf.md5"
+
+[[probe]]
+id = "geofabrik-romania-stare"
+url = "https://download.geofabrik.de/europe/romania-updates/state.txt"
+
+[[probe]]
+id = "geofabrik-romania-pagina"
+url = "https://download.geofabrik.de/europe/romania.html"

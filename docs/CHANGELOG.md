@@ -56,6 +56,9 @@ Cifrele rămân „Previzualizare” până la verificarea surselor.
 
 ### 20.12.2026
 
+- Harta autostrăzilor și a drumurilor expres (`/autostrazi`), din extrasul OpenStreetMap pentru
+  România (Geofabrik, sumă MD5 verificată): în exploatare, în construcție, planificate, cu lungimea
+  măsurată pe teritoriul țării; ETL săptămânal `etl-autostrazi.yml`, sursa `osm-autostrazi`.
 - Fișa fiecărui deputat (`/deputati/<id>`): mandatul, grupul, de câte ori apare pe lista nominală
   din voturile ținute cât a avut mandat și cum a votat; legată din Camera, Voturi și căutare.
 - Căutarea din antet găsește și firme (contracte TED), deputați și inițiative legislative.

@@ -19,6 +19,7 @@ const PAGES = [
   '/pensii',
   '/economie',
   '/mobilitate',
+  '/autostrazi',
   '/drumuri',
   '/stiri',
   '/fonduri',

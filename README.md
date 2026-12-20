@@ -17,14 +17,14 @@ codurile oficiale (CUI, SIRUTA) și arată de unde vine fiecare număr.
 
 ## Ce găsești pe site
 
-| Secțiune                | Pagini                                                                                                                             | Surse principale                                                      |
-| ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
-| Bani publici            | buget pe funcții comparat cu UE, execuția lunară, datoria, fondurile de coeziune, contractele de drumuri, fișa fiecărei localități | Eurostat, Ministerul Finanțelor, MDLPA, Comisia Europeană, TED        |
-| Societate și economie   | cele mai recente cifre, economie, drumuri și mobilitate (inclusiv prețul carburanților), sărăcie, sănătate, educație, pensii       | Eurostat, Buletinul petrolier al UE                                   |
-| Legi și politică        | inițiativele legislative, presa lângă date, alegeri, partide, componența Camerei, voturile și fișa fiecărui deputat                | Senatul, Camera Deputaților, AEP (prin Code for Romania), fluxuri RSS |
-| Achiziții și instituții | contractele peste pragurile UE, contractele din SEAP, registrul instituțiilor, ce merită verificat, date deschise                  | TED, SEAP (data.gov.ro), Ministerul Finanțelor                        |
-| Ban                     | asistent care răspunde doar din datele site-ului, cu cifrele și sursele lor                                                        | toate de mai sus                                                      |
-| Surse                   | registrul și starea surselor, cum citești sumele, glosar, metodologie                                                              |                                                                       |
+| Secțiune                | Pagini                                                                                                                                                  | Surse principale                                                              |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| Bani publici            | buget pe funcții comparat cu UE, execuția lunară, datoria, fondurile de coeziune, harta autostrăzilor, contractele de drumuri, fișa fiecărei localități | Eurostat, Ministerul Finanțelor, MDLPA, Comisia Europeană, TED, OpenStreetMap |
+| Societate și economie   | cele mai recente cifre, economie, drumuri și mobilitate (inclusiv prețul carburanților), sărăcie, sănătate, educație, pensii                            | Eurostat, Buletinul petrolier al UE                                           |
+| Legi și politică        | inițiativele legislative, presa lângă date, alegeri, partide, componența Camerei, voturile și fișa fiecărui deputat                                     | Senatul, Camera Deputaților, AEP (prin Code for Romania), fluxuri RSS         |
+| Achiziții și instituții | contractele peste pragurile UE, contractele din SEAP, registrul instituțiilor, ce merită verificat, date deschise                                       | TED, SEAP (data.gov.ro), Ministerul Finanțelor                                |
+| Ban                     | asistent care răspunde doar din datele site-ului, cu cifrele și sursele lor                                                                             | toate de mai sus                                                              |
+| Surse                   | registrul și starea surselor, cum citești sumele, glosar, metodologie                                                                                   |                                                                               |
 
 Fiecare grafic și tabel are legătura „Semnalează…”, care deschide o problemă cu pagina și valorile
 completate.
@@ -32,7 +32,7 @@ completate.
 ## Cum se citește proiectul
 
 - **Sursă:** registrul [`packages/registry/sources.json`](packages/registry/sources.json) are
-  27 de surse, cu titularul, adresa oficială, licența și ce _nu_ măsoară fiecare.
+  28 de surse, cu titularul, adresa oficială, licența și ce _nu_ măsoară fiecare.
 - **Verificare:** o sursă apare pe site doar după verificarea automată cu punctaj (cifrele
   reproduse din fișierul oficial) sau după verificarea unui om. Azi sunt active 17 surse. Metoda:
   [docs/VERIFICARE.md](docs/VERIFICARE.md).

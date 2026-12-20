@@ -1294,6 +1294,66 @@ def _cmd_arhiva(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_autostrazi(args: argparse.Namespace) -> int:
+    from .osm import autostrazi as a
+
+    ledger = Ledger(Path(args.data_dir))
+    judete_geo = json.loads(Path(args.judete).read_text(encoding="utf-8"))
+    if args.pbf:
+        pbf = Path(args.pbf)
+        meta: dict[str, Any] = {
+            "url": a.URL,
+            "sha256": hashlib.sha256(pbf.read_bytes()).hexdigest(),
+        }
+        osm_time = None
+    else:
+        r_md5, md5_body = ledger.fetch(a.SOURCE_ID, a.URL_MD5, suffix=".md5")
+        _, state_body = ledger.fetch(a.SOURCE_ID, a.URL_STATE, suffix=".txt")
+        r_pbf, pbf_body = ledger.fetch(a.SOURCE_ID, a.URL, suffix=".osm.pbf", timeout=900.0)
+        for r, body in ((r_md5, md5_body), (r_pbf, pbf_body)):
+            if body is None:
+                print(f"EROARE {r.url}: {r.error}", file=sys.stderr)
+                return 2
+        assert r_pbf.storage_path is not None and md5_body is not None
+        pbf = Path(args.data_dir) / r_pbf.storage_path
+        expected = a.parse_md5(md5_body.decode("utf-8", "replace"))
+        actual = a.md5_file(pbf)
+        if actual != expected:
+            print(f"EROARE: MD5 {actual}, publicat {expected}", file=sys.stderr)
+            return 2
+        osm_time = (
+            a.parse_state_timestamp(state_body.decode("utf-8", "replace")) if state_body else None
+        )
+        meta = {
+            "url": r_pbf.url,
+            "sha256": r_pbf.sha256,
+            "md5": expected,
+            "bytes": r_pbf.bytes,
+            "fetchedAt": r_pbf.fetched_at,
+        }
+    result = a.build(a.read_ways(pbf), a.country_shape(judete_geo))
+    snap = {
+        "sourceId": a.SOURCE_ID,
+        **meta,
+        "osmTimestamp": osm_time,
+        "license": a.LICENSE,
+        "attribution": a.ATTRIBUTION,
+        **result,
+    }
+    out = Path(args.output)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(a.summary(result))
+    t = result["totals"]
+    print(
+        f"{len(result['roads'])} drumuri, {result['ways']} căi; autostrăzi în exploatare "
+        f"{t['autostrada']['exploatare']} km, în construcție {t['autostrada']['constructie']} km; "
+        f"drumuri expres în exploatare {t['drum_expres']['exploatare']} km "
+        f"({out.stat().st_size // 1024} KB)"
+    )
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="udbn-etl")
     parser.add_argument("--data-dir", default=str(DEFAULT_DATA_DIR))
@@ -1441,6 +1501,16 @@ def main(argv: list[str] | None = None) -> int:
     ar.add_argument("--parquet", help="dosarul produs de `udbn-etl parquet`")
     ar.add_argument("--eticheta", help="subdosarul versiunii Parquet (implicit: ora UTC)")
     ar.set_defaults(func=_cmd_arhiva)
+
+    au = sub.add_parser("autostrazi", help="autostrăzile și drumurile expres din OpenStreetMap")
+    au.add_argument("--output", required=True)
+    au.add_argument("--pbf", help="un extras .osm.pbf/.osm local, în loc de descărcare")
+    au.add_argument(
+        "--judete",
+        default=str(Path(__file__).resolve().parents[3] / "apps/web/src/data/judete.geo.json"),
+        help="contururile județelor (GISCO), pentru tăierea la granița țării",
+    )
+    au.set_defaults(func=_cmd_autostrazi)
 
     args = parser.parse_args(argv)
     return int(args.func(args))
