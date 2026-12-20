@@ -3,6 +3,7 @@ import { createFileRoute, Link } from '@tanstack/react-router'
 import { useState } from 'react'
 import { ReportChart } from '../components/report-chart'
 import { PreviewBanner, Shell, Unverified } from '../components/theme-page'
+import { Collapsible } from '../components/ui/collapsible'
 import {
   Table,
   TableBody,
@@ -11,8 +12,10 @@ import {
   TableHeader,
   TableRow,
 } from '../components/ui/table'
+import { formatDecimal, shiftDecimal } from '../lib/decimal'
 import {
   addKm,
+  type CnirProject,
   MAP_H,
   MAP_W,
   type MotorwayView,
@@ -68,6 +71,8 @@ function MotorwaysPage() {
       <Totals d={data} />
       <MotorwayMap d={data} />
       <RoadsTable d={data} />
+      <Official d={data} />
+      <Projects d={data} />
       <Limits d={data} />
     </Shell>
   )
@@ -251,6 +256,172 @@ function RoadsTable({ d }: { d: MotorwayView }) {
   )
 }
 
+const money = (value: string, cur: string) => {
+  const digits = (value.split('.')[0] ?? '').length
+  if (digits > 9)
+    return m.mw_money_bn({ value: formatDecimal(shiftDecimal(value, 9), 2, 'ro'), cur })
+  if (digits > 6)
+    return m.mw_money_mil({ value: formatDecimal(shiftDecimal(value, 6), 1, 'ro'), cur })
+  return m.mw_money({ value: formatDecimal(value, 0, 'ro'), cur })
+}
+
+function Official({ d }: { d: MotorwayView }) {
+  const o = d.official
+  if (!o || o.series.length === 0 || (!o.verified && !PREVIEW)) return null
+  const last = o.series.at(-1) as { year: string; km: string }
+  const recent = o.series.slice(-10)
+  const int = new Intl.NumberFormat('ro-RO', { maximumFractionDigits: 1 })
+  return (
+    <section aria-labelledby="oficial" className="mt-14 max-w-4xl">
+      <h2 id="oficial" className="text-xl font-bold">
+        {m.mw_official_title()}
+      </h2>
+      <p className="mt-2 max-w-prose">
+        {m.mw_official_lede({
+          km: int.format(Number(last.km)),
+          year: last.year,
+          osm: kmText(d.totals.autostrada.exploatare),
+          date: (d.osmTimestamp ?? '').slice(0, 10) || '–',
+        })}
+      </p>
+      <div className="mt-4 overflow-x-auto">
+        <Table className="min-w-[36rem] text-sm">
+          <TableHeader>
+            <TableRow className="border-b-2 border-ink">
+              <TableHead>{m.mw_official_year()}</TableHead>
+              {recent.map((p) => (
+                <TableHead key={p.year} align="right">
+                  {p.year}
+                </TableHead>
+              ))}
+            </TableRow>
+          </TableHeader>
+          <TableBody>
+            <TableRow className="border-b border-rule">
+              <TableHead scope="row" className="font-normal">
+                {m.mw_official_row()}
+              </TableHead>
+              {recent.map((p) => (
+                <TableCell key={p.year} align="right">
+                  {int.format(Number(p.km))}
+                </TableCell>
+              ))}
+            </TableRow>
+          </TableBody>
+        </Table>
+      </div>
+      <p className="mt-2 text-sm text-ink-soft">{m.mw_official_source()}</p>
+    </section>
+  )
+}
+
+function Projects({ d }: { d: MotorwayView }) {
+  const cnir = d.cnir && (d.cnir.verified || PREVIEW) ? d.cnir : null
+  const ted = d.contracts && (d.contracts.verified || PREVIEW) ? d.contracts : null
+  if (!cnir && !ted) return null
+  const refs = [...d.roads.map((r) => r.ref), ''].filter(
+    (r) => (cnir?.byRef[r]?.length ?? 0) > 0 || (r !== '' && ted?.byRef[r]),
+  )
+  return (
+    <section aria-labelledby="proiecte" className="mt-14 max-w-4xl">
+      <h2 id="proiecte" className="text-xl font-bold">
+        {m.mw_projects_title()}
+      </h2>
+      <p className="mt-1 max-w-prose text-sm text-ink-soft">{m.mw_projects_note()}</p>
+      {cnir && !cnir.verified ? (
+        <p className="mt-3 inline-block bg-caution px-3 py-1 text-sm font-bold text-paper">
+          {m.budget_preview_banner()}
+        </p>
+      ) : null}
+      <div className="mt-4 grid gap-2">
+        {refs.map((ref) => (
+          <Collapsible
+            key={ref || 'fara'}
+            title={ref ? m.mw_projects_road({ ref }) : m.mw_projects_other()}
+            className="border-b border-rule pb-2"
+          >
+            <RoadDetail
+              projects={cnir?.byRef[ref] ?? []}
+              contracts={ref ? ted?.byRef[ref] : undefined}
+            />
+          </Collapsible>
+        ))}
+      </div>
+    </section>
+  )
+}
+
+function RoadDetail({
+  projects,
+  contracts,
+}: {
+  projects: CnirProject[]
+  contracts: NonNullable<MotorwayView['contracts']>['byRef'][string] | undefined
+}) {
+  return (
+    <div className="grid gap-6 pt-2 pb-4">
+      {projects.length > 0 ? (
+        <div>
+          <h3 className="font-bold">{m.mw_cnir_title({ count: String(projects.length) })}</h3>
+          <ul className="mt-2 grid gap-4">
+            {projects.map((p) => (
+              <li key={p.id} className="grid gap-1">
+                <a href={p.link} rel="noopener">
+                  {p.title}
+                </a>
+                <span className="text-sm text-ink-soft">{p.status ?? '–'}</span>
+                {p.progress !== null ? (
+                  <span className="flex items-center gap-3 text-sm">
+                    <span className="block h-2 w-40 bg-rule" aria-hidden="true">
+                      <span className="block h-2 bg-stamp" style={{ width: `${p.progress}%` }} />
+                    </span>
+                    {m.mw_cnir_progress({ value: String(p.progress) })}
+                  </span>
+                ) : null}
+                <span className="text-sm">
+                  {[
+                    p.lengthKm ? kmText(Number(p.lengthKm).toFixed(1)) : null,
+                    p.value && p.currency
+                      ? `${money(p.value, p.currency === 'RON' ? 'lei' : p.currency)}${p.vat === 'fara_tva' ? ` ${m.mw_cnir_no_vat()}` : ''}`
+                      : null,
+                    p.contractor,
+                  ]
+                    .filter(Boolean)
+                    .join(' · ')}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ) : null}
+      {contracts ? (
+        <div>
+          <h3 className="font-bold">
+            {m.mw_ted_title({
+              count: String(contracts.count),
+              total: money(contracts.totalEur, '€'),
+            })}
+          </h3>
+          <ul className="mt-2 grid gap-2 text-sm">
+            {contracts.top.map((c) => (
+              <li key={c.url}>
+                <a href={c.url} rel="noopener">
+                  {c.title.length > 140 ? `${c.title.slice(0, 137)}…` : c.title}
+                </a>{' '}
+                <span className="text-ink-soft">
+                  {[String(c.year), c.winner, c.valueEur ? money(c.valueEur, '€') : null]
+                    .filter(Boolean)
+                    .join(' · ')}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ) : null}
+    </div>
+  )
+}
+
 function Limits({ d }: { d: MotorwayView }) {
   return (
     <aside aria-labelledby="limite" className="mt-14 max-w-prose border-l-4 border-rule pl-5">
@@ -261,6 +432,7 @@ function Limits({ d }: { d: MotorwayView }) {
         <li>{m.mw_limit_source()}</li>
         <li>{m.mw_limit_length()}</li>
         <li>{m.mw_limit_status()}</li>
+        <li>{m.mw_limit_contracts()}</li>
       </ul>
       <p className="mt-3 text-sm text-ink-soft">
         {m.mw_source_line({ date: (d.osmTimestamp ?? '').slice(0, 10) || '–' })}{' '}

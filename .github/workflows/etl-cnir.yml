@@ -1,0 +1,75 @@
+name: ETL proiectele CNIR
+
+# Proiectele Companiei Naționale de Investiții Rutiere (cnir.ro): lista din API-ul site-ului și
+# fișa fiecărui proiect (stadiu, lungimea lotului, valoarea contractului, antreprenor).
+# Serverul din România descarcă; publicarea se face pe un runner GitHub.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 4 * * 2" # marți, 04:41 UTC
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  cnir:
+    runs-on: [self-hosted, ro]
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: etl
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --locked
+      - name: Descarcă și verifică
+        run: |
+          set -o pipefail
+          mkdir -p data
+          uv run udbn-etl cnir --output ../apps/web/src/data/cnir-proiecte.json 2>&1 | tee data/run.log | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Arhivează fișierele originale (dacă stocarea e configurată)
+        if: always()
+        continue-on-error: true
+        working-directory: etl
+        env:
+          ARHIVA_S3_ENDPOINT: ${{ secrets.ARHIVA_S3_ENDPOINT }}
+          ARHIVA_S3_BUCKET: ${{ secrets.ARHIVA_S3_BUCKET }}
+          ARHIVA_S3_KEY_ID: ${{ secrets.ARHIVA_S3_KEY_ID }}
+          ARHIVA_S3_SECRET: ${{ secrets.ARHIVA_S3_SECRET }}
+        run: uv run udbn-etl arhiva --originale
+      - name: Publică chitanțele pe ramura date
+        if: always()
+        working-directory: .
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash .github/scripts/publish-date.sh etl/data "surse/cnir-proiecte" "Proiecte CNIR ${{ github.run_id }}"
+      - name: Păstrează instantaneul pentru publicare
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: cnir
+          path: apps/web/src/data/cnir-proiecte.json
+          retention-days: 3
+
+  publica:
+    needs: cnir
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: cnir
+          path: apps/web/src/data
+      - name: Publică instantaneul (clasificare de risc)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        uses: ./.github/actions/publica-instantaneu
+        with:
+          file: apps/web/src/data/cnir-proiecte.json
+          title: "proiectele CNIR"
