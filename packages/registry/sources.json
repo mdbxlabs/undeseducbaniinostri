@@ -722,7 +722,7 @@
       "id": "cnir-proiecte",
       "domain": "infrastructura",
       "phase": 2,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Compania Națională de Investiții Rutiere (CNIR)",
       "name": {
         "ro": "Proiectele de autostrăzi și drumuri expres ale CNIR",
@@ -741,7 +741,8 @@
       "format": ["json", "html"],
       "license": "de verificat",
       "frequency": "săptămânal",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-20",
+      "verifiedBy": "automat"
     }
   ]
 }
