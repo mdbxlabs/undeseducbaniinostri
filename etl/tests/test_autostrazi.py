@@ -147,3 +147,46 @@ def test_read_ways_din_fisier_osm(tmp_path: Path) -> None:
     ways = read_ways(path)
     assert [w.id for w in ways] == [10]
     assert ways[0].coords[0] == pytest.approx((26.01, 44.5))
+
+
+def test_cli_reincearca_eroarea_de_retea(tmp_path: Path, monkeypatch) -> None:
+    """Prima descărcare eșuează (rețea), a doua reușește; MD5 greșit oprește rularea."""
+    from udbn_etl import cli
+    from udbn_etl.ledger import FetchReceipt, Ledger
+
+    calls: list[str] = []
+
+    def fake_fetch(self, source_id, url, *, suffix="", timeout=60.0, **_):
+        calls.append(url)
+        if url.endswith(".md5") and calls.count(url) == 1:
+            r = FetchReceipt(source_id, url, "eroare", "x", "v", error="ConnectError(101)")
+            return r, None
+        body = b"0" * 32 + b"  romania-latest.osm.pbf\n" if url.endswith(".md5") else b"x"
+        path = tmp_path / "raw" / f"{len(calls)}{suffix}"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(body)
+        r = FetchReceipt(
+            source_id,
+            url,
+            "ok",
+            "x",
+            "v",
+            sha256="0" * 64,
+            storage_path=str(path.relative_to(tmp_path)),
+        )
+        return r, body
+
+    monkeypatch.setattr(Ledger, "fetch", fake_fetch)
+    code = cli.main(
+        [
+            "--data-dir",
+            str(tmp_path),
+            "autostrazi",
+            "--output",
+            str(tmp_path / "o.json"),
+            "--pauza",
+            "0",
+        ]
+    )
+    assert code == 2  # MD5-ul sintetic nu se potrivește cu fișierul descărcat
+    assert sum(u.endswith(".md5") for u in calls) == 2  # a reîncercat după eroarea de rețea

@@ -1307,9 +1307,26 @@ def _cmd_autostrazi(args: argparse.Namespace) -> int:
         }
         osm_time = None
     else:
-        r_md5, md5_body = ledger.fetch(a.SOURCE_ID, a.URL_MD5, suffix=".md5")
-        _, state_body = ledger.fetch(a.SOURCE_ID, a.URL_STATE, suffix=".txt")
-        r_pbf, pbf_body = ledger.fetch(a.SOURCE_ID, a.URL, suffix=".osm.pbf", timeout=900.0)
+        from .cdep.voturi import cu_reincercari
+
+        def fetch(
+            url: str, suffix: str, timeout: float = 60.0
+        ) -> tuple[FetchReceipt, bytes | None]:
+            # Erorile de rețea ale runner-ului sunt trecătoare: patru încercări, pauză crescătoare.
+            # Fiecare încercare eșuată rămâne în chitanțe.
+            last: list[FetchReceipt] = []
+
+            def once() -> tuple[bytes | None, str | None]:
+                r, body = ledger.fetch(a.SOURCE_ID, url, suffix=suffix, timeout=timeout)
+                last.append(r)
+                return body, r.error
+
+            body = cu_reincercari(once, incercari=4, pauza=args.pauza)
+            return last[-1], body
+
+        r_md5, md5_body = fetch(a.URL_MD5, ".md5")
+        _, state_body = fetch(a.URL_STATE, ".txt")
+        r_pbf, pbf_body = fetch(a.URL, ".osm.pbf", timeout=900.0)
         for r, body in ((r_md5, md5_body), (r_pbf, pbf_body)):
             if body is None:
                 print(f"EROARE {r.url}: {r.error}", file=sys.stderr)
@@ -1505,6 +1522,7 @@ def main(argv: list[str] | None = None) -> int:
     au = sub.add_parser("autostrazi", help="autostrăzile și drumurile expres din OpenStreetMap")
     au.add_argument("--output", required=True)
     au.add_argument("--pbf", help="un extras .osm.pbf/.osm local, în loc de descărcare")
+    au.add_argument("--pauza", type=float, default=30.0, help="secunde între încercări (crește)")
     au.add_argument(
         "--judete",
         default=str(Path(__file__).resolve().parents[3] / "apps/web/src/data/judete.geo.json"),
