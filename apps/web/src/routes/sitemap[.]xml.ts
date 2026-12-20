@@ -42,6 +42,12 @@ const STATIC = [
   '/credite',
   '/sustine',
   '/metodologie',
+  '/despre',
+  '/politica-editoriala',
+  '/corecturi',
+  '/licente',
+  '/transparenta-ai',
+  '/transparenta-finantarii',
 ]
 
 /** Harta site-ului: paginile statice, fișa fiecărei localități și a fiecărui deputat. */

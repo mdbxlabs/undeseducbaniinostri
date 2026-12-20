@@ -124,6 +124,11 @@ function SourcesPage() {
     <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8">
       <h1 className="text-3xl font-extrabold [font-stretch:80%]">{m.sources_title()}</h1>
       <p className="mt-4 max-w-prose text-lg text-ink-soft">{m.sources_lede()}</p>
+      <p className="mt-2 text-sm">
+        <Link to="/licente">{m.lic_title()}</Link>
+        {' · '}
+        <Link to="/politica-editoriala">{m.editorial_title()}</Link>
+      </p>
 
       <nav aria-label={m.sources_filter_label()} className="mt-10">
         <ul className="flex flex-wrap gap-2">

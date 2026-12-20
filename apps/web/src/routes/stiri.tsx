@@ -59,8 +59,23 @@ function NewsPage() {
       </Shell>
     )
   }
+  if (data.approvedFeeds === 0) {
+    return (
+      <Shell heading={heading} lede={lede}>
+        <p className="mt-10 max-w-prose border-l-4 border-ink pl-4">{m.news_none_approved()}</p>
+        <p className="mt-6 max-w-prose text-ink-soft">{m.news_none_why()}</p>
+        <p className="mt-6 flex flex-wrap gap-x-6 gap-y-2">
+          <Link to="/politica-editoriala" className="font-bold">
+            {m.editorial_title()}
+          </Link>
+          <Link to="/surse" className="font-bold">
+            {m.nav_sources()}
+          </Link>
+        </p>
+      </Shell>
+    )
+  }
   if (!data.verified && !PREVIEW) return <Unverified heading={heading} lede={lede} />
-  const feedName = (id: string) => data.feeds[id]?.name ?? id
 
   return (
     <Shell heading={heading} lede={lede}>
@@ -91,7 +106,10 @@ function NewsPage() {
           }}
           options={[
             { value: '', label: m.news_all_outlets() },
-            ...Object.entries(data.feeds).map(([id, f]) => ({ value: id, label: f.name })),
+            ...Object.entries(data.feeds).map(([id, f]) => ({
+              value: `presa-${id}`,
+              label: f.name,
+            })),
           ]}
         />
         <TextField
@@ -134,16 +152,18 @@ function NewsPage() {
                 rel="noreferrer noopener"
                 className="text-lg font-bold"
               >
-                {i.title}
+                {i.displayText}
               </a>
               <p className="mt-1 text-sm text-ink-soft">
-                {feedName(i.feed)}
-                {i.date ? `, ${when.format(new Date(i.date))}` : ''}
+                {i.publisher}
+                {i.publishedAt ? `, ${when.format(new Date(i.publishedAt))}` : ''}
+                {' · '}
+                {m.news_auto_label()}
               </p>
-              {i.topics.length ? (
+              {i.themes.length ? (
                 <p className="mt-1 flex flex-wrap gap-x-4 gap-y-1 text-sm">
                   <span className="text-ink-soft">{m.news_data()}</span>
-                  {i.topics.map((t) => (
+                  {i.themes.map((t) => (
                     <Link key={t} to={TOPIC_PAGE[t]}>
                       {topicLabel[t]()}
                     </Link>
@@ -167,7 +187,9 @@ function NewsPage() {
             <li key={f.url}>
               {f.status === 'ok'
                 ? m.news_feed_ok({ name: f.name, count: String(f.items ?? 0) })
-                : m.news_feed_error({ name: f.name })}
+                : f.status === 'blocat'
+                  ? m.news_feed_pending({ name: f.name })
+                  : m.news_feed_error({ name: f.name })}
             </li>
           ))}
         </ul>

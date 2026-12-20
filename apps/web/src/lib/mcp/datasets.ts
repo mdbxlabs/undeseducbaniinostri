@@ -1,5 +1,5 @@
 import { sources } from '@udbn/registry'
-import { isSourceActive } from '../preview'
+import { isRedistributable, isSourceActive } from '../preview'
 
 /** Un set de date expus prin MCP: rânduri plate, coloane descrise, sursă verificabilă. */
 export type Dataset = {
@@ -17,6 +17,11 @@ export const PREVIEW = process.env.NODE_ENV !== 'production' || process.env.MCP_
 
 export function isVerified(sourceId: string): boolean {
   return isSourceActive(sourceId)
+}
+
+/** Registrul propriu se oferă mereu; celelalte seturi, doar dacă politica sursei permite redistribuirea brută. */
+export function canExport(sourceId: string): boolean {
+  return sourceId === 'registru' || isRedistributable(sourceId)
 }
 
 export const DATASETS: Dataset[] = [

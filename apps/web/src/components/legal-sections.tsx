@@ -1,0 +1,25 @@
+import type { ReactNode } from 'react'
+
+export type LegalSection = {
+  id: string
+  title: () => string
+  body: () => string
+  extra?: ReactNode
+}
+
+/** Secțiuni de text juridic sau editorial, fiecare cu titlu și paragraf; `extra` adaugă conținut dinamic dedesubt. */
+export function LegalSections({ items }: { items: readonly LegalSection[] }) {
+  return (
+    <div className="mt-10 grid max-w-prose gap-8">
+      {items.map((s) => (
+        <section key={s.id} aria-labelledby={s.id}>
+          <h2 id={s.id} className="text-xl font-bold">
+            {s.title()}
+          </h2>
+          <p className="mt-2 text-ink-soft">{s.body()}</p>
+          {s.extra}
+        </section>
+      ))}
+    </div>
+  )
+}
