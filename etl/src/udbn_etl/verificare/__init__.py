@@ -55,7 +55,10 @@ DOMENII_OFICIALE = (
     "roaep.ro",
     "rezultatevot.ro",
     "integritate.eu",
-    "cnair.ro",
+    # Companiile naționale de drumuri: CNAIR (cnadnr.ro) și CNIR (cnir.ro). Nu cnair.ro: acel
+    # domeniu aparține unui produs software fără legătură cu CNAIR.
+    "cnadnr.ro",
+    "cnir.ro",
 )
 
 MIN_PROBE = 10
