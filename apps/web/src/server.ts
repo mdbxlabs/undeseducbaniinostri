@@ -29,7 +29,6 @@ const WARM = [
   '/partide',
   '/camera',
   '/alegeri',
-  '/stiri',
   '/harta',
   '/control',
 ]

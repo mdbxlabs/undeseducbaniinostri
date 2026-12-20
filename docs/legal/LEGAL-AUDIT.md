@@ -28,9 +28,9 @@ Cerințele verificate au dovadă citată în câmpul `evidence` al politicii (ad
 
 - **Permise**: Eurostat (patru seturi), TED.
 - **Condiționate**: date MF și MDLPA (Legea 179/2022, art. 3), ANAP prin data.gov.ro (interval de 10 s), UE coeziune, OSM (ODbL), GISCO, Senat, Camera, rezultatevot, buletin petrolier UE, CNIR.
-- **Blocate**: portalul SICAP, declarațiile ANI, patru publicații de presă (HotNews, Economica, Libertatea, Recorder).
-- **Carantină**: surse planificate fără verificare (MF transparență bugetară, ONRC, ANAF, INSSE Tempo, portalul legislativ, CCR, Kohesio), alte trei publicații, Factual și LegiNoi.
-- **Presa**: nicio publicație nu este aprobată la lansare; pagina `/stiri` afișează acest lucru.
+- **Blocate**: portalul SICAP, declarațiile ANI.
+- **Carantină**: surse planificate fără verificare (MF transparență bugetară, ONRC, ANAF, INSSE Tempo, portalul legislativ, CCR, Kohesio), Factual și LegiNoi.
+- **Presa**: funcția a fost eliminată din produs (fără pagină, fără ETL, fără resurse în politici). Constatările din probele din 2026-12-20 rămân aici ca evidență pentru o eventuală reluare.
 
 ## Surse care se contrazic
 

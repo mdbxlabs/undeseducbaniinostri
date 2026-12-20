@@ -22,12 +22,6 @@ const scadente = politici.resources.filter(
 )
 if (scadente.length) probleme.push(`${scadente.length} politici cu revizuirea depășită`)
 
-const stiri = JSON.parse(
-  readFileSync(new URL('../../apps/web/src/data/stiri.json', import.meta.url), 'utf-8'),
-)
-const aprobate = Object.values(stiri.feeds ?? {}).filter((f) => f.status === 'ok').length
-console.log(`publicații de presă aprobate: ${aprobate}`)
-
 if (probleme.length) {
   console.error('Lansarea este blocată:')
   for (const p of probleme) console.error(`- ${p}`)

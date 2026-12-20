@@ -25,21 +25,17 @@ const level = {
 } as const
 
 function Page() {
-  // Presa are pagina ei; aici apar sursele de date, nu referințele către publicații.
-  const rows = sources
-    .filter((s) => s.id !== 'presa-rss')
-    .map((s) => ({
-      s,
-      d: authorizeSource(resources, s.id, 'redistribute'),
-      attribution: resourcesOf(resources, s.id)[0]?.attribution ?? null,
-    }))
+  const rows = sources.map((s) => ({
+    s,
+    d: authorizeSource(resources, s.id, 'redistribute'),
+    attribution: resourcesOf(resources, s.id)[0]?.attribution ?? null,
+  }))
   return (
     <Shell heading={m.lic_title()} lede={m.lic_lede()}>
       <LegalSections
         items={[
           { id: 'cod', title: m.lic_code_t, body: m.lic_code_b },
           { id: 'date', title: m.lic_data_t, body: m.lic_data_b },
-          { id: 'presa', title: m.lic_press_t, body: m.lic_press_b },
           { id: 'export', title: m.lic_export_t, body: m.lic_export_b },
           {
             id: 'terte',

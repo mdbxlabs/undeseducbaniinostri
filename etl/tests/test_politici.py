@@ -57,13 +57,6 @@ def test_ani_si_portalul_seap_sunt_blocate():
             assert not politici.authorize_resource(rid, action).ok
 
 
-def test_nicio_testata_nu_poate_fi_descarcata_la_lansare():
-    feeds = [r for r in politici.load_resources() if r.sourceId == "presa-rss"]
-    assert len(feeds) == 9
-    for r in feeds:
-        assert not politici.authorize(r, "acquire").ok, r.id
-
-
 def test_data_gov_ro_cere_zece_secunde_intre_cereri():
     # robots.txt al data.gov.ro: Crawl-Delay: 10 (sondă din 20.12.2026).
     assert politici.min_interval("anap-sicap") >= 10
@@ -80,7 +73,7 @@ def test_ledger_refuza_o_resursa_blocata_fara_cerere_de_retea(tmp_path):
     ledger = Ledger(tmp_path)
     client = httpx.Client(transport=httpx.MockTransport(handler))
     receipt, body = ledger.fetch(
-        "presa-rss", "https://www.digi24.ro/rss", client=client, resource_id="presa-digi24"
+        "ani-declaratii", "https://x.test/a", client=client, resource_id="ani-declaratii"
     )
     assert body is None
     assert receipt.status == "eroare"
@@ -89,13 +82,13 @@ def test_ledger_refuza_o_resursa_blocata_fara_cerere_de_retea(tmp_path):
     assert (tmp_path / "receipts.jsonl").read_text("utf-8").count("POLITICA:") == 1
 
 
-def test_ledger_refuza_sursa_presei_fara_resursa_aprobata(tmp_path):
+def test_ledger_refuza_o_sursa_blocata_si_fara_resursa_numita(tmp_path):
     import httpx
 
     from udbn_etl.ledger import Ledger
 
     client = httpx.Client(transport=httpx.MockTransport(lambda r: httpx.Response(200)))
-    receipt, body = Ledger(tmp_path).fetch("presa-rss", "https://x.test/rss", client=client)
+    receipt, body = Ledger(tmp_path).fetch("ani-declaratii", "https://x.test/a", client=client)
     assert body is None and receipt.error.startswith("POLITICA:")
 
 
