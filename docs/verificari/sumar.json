@@ -73,11 +73,11 @@
   },
   {
     "sursa": "osm-autostrazi",
-    "nivel": "rosu",
+    "nivel": "verde",
     "motive": [
-      "cnir[id=2799].stare: pe site exploatare 70%, oficial neînceput: Evaluare oferte - 15 oferte depuse - 15.06.2026"
+      "15 celule identice cu sursa oficială"
     ],
     "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": null
+    "schimbare": "osm-autostrazi: activ, verificată automat la 2026-12-20"
   }
 ]
