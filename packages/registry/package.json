@@ -5,7 +5,8 @@
   "exports": {
     ".": "./src/index.ts",
     "./sources.json": "./sources.json",
-    "./politici.json": "./politici.json"
+    "./politici.json": "./politici.json",
+    "./ai-furnizori.json": "./ai-furnizori.json"
   },
   "scripts": {
     "typecheck": "tsc --noEmit",

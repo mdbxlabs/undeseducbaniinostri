@@ -53,6 +53,7 @@ const PAGES = [
   '/sustine',
   '/metodologie',
   '/asistent',
+  '/mcp',
 ]
 
 for (const path of PAGES) {

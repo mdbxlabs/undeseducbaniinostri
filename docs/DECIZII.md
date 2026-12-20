@@ -33,3 +33,6 @@ Starea la 18.12.2026.
 - Exporturile de date (API, MCP) respectă permisiunea `redistribute` și poartă manifest cu licență și amprentă.
 - Identitatea titularului vine din configurare (`VITE_TITULAR_*`); `pnpm lansare` blochează lansarea cât timp lipsește.
 - Cele de mai sus sunt decizii prudențiale, nu aviz juridic. Vezi `docs/legal/LEGAL-AUDIT.md`.
+- Asistentul propriu al utilizatorului prin serverul MCP este canalul principal. Site-ul nu plătește inferența și nu primește abonamentul sau cheia utilizatorului.
+- Furnizorii de modele sunt evidențiați în `packages/registry/ai-furnizori.json`; niciunul nu este activat. Un furnizor se activează doar cu verificare completă (acces din browser, păstrare, antrenare, regiune, adrese oficiale, dată). Abonamentele personale nu se folosesc prin autentificări neautorizate. Nu se adaugă un server intermediar dacă accesul din browser este blocat.
+- Ban rămâne cu consimțământ explicit înainte de prima trimitere și marcat ca sistem de inteligență artificială.

@@ -145,7 +145,10 @@ export const NAV: readonly NavSection[] = [
     id: 'ban',
     href: '/asistent',
     label: m.asst_name,
-    pages: [{ href: '/asistent', label: m.asst_name }],
+    pages: [
+      { href: '/asistent', label: m.asst_name },
+      { href: '/mcp', label: m.footer_mcp, note: m.mcp_nav },
+    ],
   },
   {
     id: 'surse',

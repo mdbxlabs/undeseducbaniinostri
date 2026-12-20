@@ -15,6 +15,7 @@ const SECTIONS = [
   { title: m.priv_data_t, body: m.priv_data_b },
   { title: m.priv_cookies_t, body: m.priv_cookies_b },
   { title: m.priv_ai_t, body: m.priv_ai_b },
+  { title: m.priv_mcp_t, body: m.priv_mcp_b },
   { title: m.priv_public_t, body: m.priv_public_b },
   { title: m.priv_third_t, body: m.priv_third_b },
   { title: m.priv_rights_t, body: m.priv_rights_b },
