@@ -56,6 +56,11 @@ Cifrele rămân „Previzualizare” până la verificarea surselor.
 
 ### 20.12.2026
 
+- Autostrăzi, legăturile oficiale: lungimea raportată de România la Eurostat (`road_if_motorwa`),
+  loturile CNIR (sursă nouă `cnir-proiecte`, de pe cnir.ro: stadiu, procentul lucrărilor, lungime,
+  valoare fără TVA, antreprenor, cu verificare automată pe eșantion) și contractele TED care
+  numesc autostrada în titlu. Lista domeniilor oficiale a verificatorului: `cnair.ro` scos (alt
+  site, fără legătură cu CNAIR), `cnadnr.ro` și `cnir.ro` adăugate.
 - Harta autostrăzilor și a drumurilor expres (`/autostrazi`), din extrasul OpenStreetMap pentru
   România (Geofabrik, sumă MD5 verificată): în exploatare, în construcție, planificate, cu lungimea
   măsurată pe teritoriul țării; ETL săptămânal `etl-autostrazi.yml`, sursa `osm-autostrazi`.

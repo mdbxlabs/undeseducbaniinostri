@@ -1121,6 +1121,7 @@ def _cmd_verifica(args: argparse.Namespace) -> int:
         *sorted(x for x in _REPRODUCIBILE if x not in lungi),
         *[x for x in lungi if x in _REPRODUCIBILE],
         "cdep-voturi",
+        "cnir-proiecte",
         "rezultatevot",
     ]
     if args.fara:
@@ -1144,6 +1145,30 @@ def _cmd_verifica(args: argparse.Namespace) -> int:
             raport = ver_voturi.verifica(
                 json.loads((_WEB_DATA / "cdep-voturi.json").read_text("utf-8")),
                 fetch_cv,
+                licenta=sursa.license,
+                url_sursa=str(sursa.url),
+                samanta=samanta,
+            )
+            registru, sumar_sursa = _inregistreaza(raport, out, registru, args.aplica, azi)
+            sumar.append(sumar_sursa)
+            _salveaza(registru, sumar, out, args.aplica)
+            continue
+        if sid == "cnir-proiecte":
+            from .verificare import cnir as ver_cnir
+
+            if not (_WEB_DATA / "cnir-proiecte.json").exists():
+                print(f"{sid}: instantaneul nu e încă publicat; nu se verifică", file=sys.stderr)
+                continue
+            sursa = reg.get(sid)
+
+            def fetch_cnir(url: str) -> tuple[bytes | None, str | None]:
+                time.sleep(1.0)
+                receipt, content = ledger.fetch("cnir-proiecte", url, suffix=".html")
+                return (content if receipt.status != "eroare" else None), receipt.sha256
+
+            raport = ver_cnir.verifica(
+                json.loads((_WEB_DATA / "cnir-proiecte.json").read_text("utf-8")),
+                fetch_cnir,
                 licenta=sursa.license,
                 url_sursa=str(sursa.url),
                 samanta=samanta,
@@ -1371,6 +1396,65 @@ def _cmd_autostrazi(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_cnir(args: argparse.Namespace) -> int:
+    from .cdep.voturi import cu_reincercari
+    from .cnir import proiecte as cp
+
+    ledger = Ledger(Path(args.data_dir))
+
+    def fetch(url: str, suffix: str) -> tuple[FetchReceipt | None, bytes | None]:
+        last: list[FetchReceipt] = []
+
+        def once() -> tuple[bytes | None, str | None]:
+            r, body = ledger.fetch(cp.SOURCE_ID, url, suffix=suffix)
+            last.append(r)
+            return body, r.error
+
+        body = cu_reincercari(once, incercari=3, pauza=args.pauza)
+        return (last[-1] if last else None), body
+
+    r_list, body = fetch(cp.URL_LIST, ".json")
+    if body is None or r_list is None:
+        print("EROARE: lista de proiecte CNIR nu s-a putut descărca", file=sys.stderr)
+        return 2
+    try:
+        projects = cp.parse_list(body)
+    except cp.CnirError as e:
+        print(f"EROARE: {e}", file=sys.stderr)
+        return 2
+    missing = 0
+    for p in projects:
+        time.sleep(args.pauza / 5)
+        r_page, page = fetch(p["link"], ".html")
+        if page is None or r_page is None:
+            missing += 1
+            p.update({"pageSha256": None, "lengthKm": None, "value": None, "progress": None})
+            continue
+        p.update(cp.parse_page(page.decode("utf-8", "replace")))
+        p["pageSha256"] = r_page.sha256
+    if missing > len(projects) // 5:
+        print(f"EROARE: {missing} pagini de proiect lipsă din {len(projects)}", file=sys.stderr)
+        return 2
+    snap = {
+        "sourceId": cp.SOURCE_ID,
+        "url": cp.URL_LIST,
+        "sha256": r_list.sha256,
+        "fetchedAt": r_list.fetched_at,
+        "missingPages": missing,
+        "projects": projects,
+    }
+    out = Path(args.output)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, indent=1) + "\n", "utf-8")
+    with_value = sum(1 for p in projects if p.get("value"))
+    print(
+        f"{len(projects)} proiecte CNIR, {with_value} cu valoarea contractului, "
+        f"{sum(1 for p in projects if p.get('lengthKm'))} cu lungimea lotului, "
+        f"{missing} pagini lipsă"
+    )
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="udbn-etl")
     parser.add_argument("--data-dir", default=str(DEFAULT_DATA_DIR))
@@ -1529,6 +1613,13 @@ def main(argv: list[str] | None = None) -> int:
         help="contururile județelor (GISCO), pentru tăierea la granița țării",
     )
     au.set_defaults(func=_cmd_autostrazi)
+
+    cn = sub.add_parser(
+        "cnir", help="proiectele CNIR (cnir.ro): stare, lungime, valoare, antreprenor"
+    )
+    cn.add_argument("--output", required=True)
+    cn.add_argument("--pauza", type=float, default=5.0, help="secunde între reîncercări")
+    cn.set_defaults(func=_cmd_cnir)
 
     args = parser.parse_args(argv)
     return int(args.func(args))

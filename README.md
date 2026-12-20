@@ -32,7 +32,7 @@ completate.
 ## Cum se citește proiectul
 
 - **Sursă:** registrul [`packages/registry/sources.json`](packages/registry/sources.json) are
-  28 de surse, cu titularul, adresa oficială, licența și ce _nu_ măsoară fiecare.
+  29 de surse, cu titularul, adresa oficială, licența și ce _nu_ măsoară fiecare.
 - **Verificare:** o sursă apare pe site doar după verificarea automată cu punctaj (cifrele
   reproduse din fișierul oficial) sau după verificarea unui om. Azi sunt active 17 surse. Metoda:
   [docs/VERIFICARE.md](docs/VERIFICARE.md).

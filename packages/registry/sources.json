@@ -717,6 +717,31 @@
       "license": "ODbL 1.0, © contribuitorii OpenStreetMap",
       "frequency": "săptămânal",
       "verifiedAt": null
+    },
+    {
+      "id": "cnir-proiecte",
+      "domain": "infrastructura",
+      "phase": 2,
+      "status": "in-lucru",
+      "institution": "Compania Națională de Investiții Rutiere (CNIR)",
+      "name": {
+        "ro": "Proiectele de autostrăzi și drumuri expres ale CNIR",
+        "en": "CNIR motorway and expressway projects"
+      },
+      "url": "https://www.cnir.ro/proiecte/",
+      "measures": {
+        "ro": "Pentru fiecare proiect publicat de CNIR: stadiul declarat, procentul lucrărilor executate (când e publicat), lungimea lotului, valoarea contractului fără TVA și antreprenorul.",
+        "en": "For each project published by CNIR: the declared stage, the share of works completed (when published), the lot length, the contract value excluding VAT and the contractor."
+      },
+      "notMeasured": {
+        "ro": "Doar proiectele CNIR: tronsoanele administrate de CNAIR nu sunt incluse. Valoarea e cea a contractului semnat, nu costul final; plățile efective nu apar.",
+        "en": "CNIR projects only: sections managed by CNAIR are not included. The value is the signed contract value, not the final cost; actual payments are not shown."
+      },
+      "access": "scrape",
+      "format": ["json", "html"],
+      "license": "de verificat",
+      "frequency": "săptămânal",
+      "verifiedAt": null
     }
   ]
 }

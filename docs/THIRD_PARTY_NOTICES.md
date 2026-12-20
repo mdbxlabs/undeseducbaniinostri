@@ -38,6 +38,7 @@ nu o prezentăm ca fiind una anume.
 | `eurostat-recente`          | Eurostat                                                             | CC BY 4.0 (Eurostat)                                               | https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_manr/default/table                                    |
 | `presa-rss`                 | Publicații de presă din România                                      | titluri și legături, fără text; drepturile rămân ale publicațiilor | https://www.realitatea.net/rss                                                                                |
 | `osm-autostrazi`            | OpenStreetMap (extras Geofabrik)                                     | ODbL 1.0, © contribuitorii OpenStreetMap                           | https://download.geofabrik.de/europe/romania.html                                                             |
+| `cnir-proiecte`             | Compania Națională de Investiții Rutiere (CNIR)                      | de verificat                                                       | https://www.cnir.ro/proiecte/                                                                                 |
 
 ## Atribuiri cerute
 
