@@ -2,7 +2,7 @@
  "sourceId": "cnir-proiecte",
  "url": "https://www.cnir.ro/wp-json/wp/v2/proiecte?per_page=100",
  "sha256": "c372c34c78d30552bccebf8c3dd5fb2481de57824a2e1a88d3e850a2a0acfaaa",
- "fetchedAt": "2026-12-20T00:48:27.835792+00:00",
+ "fetchedAt": "2026-12-20T01:04:29.081681+00:00",
  "missingPages": 0,
  "projects": [
   {
@@ -26,9 +26,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "4.292.745.059,97 lei fără TVA",
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": "Asocierea SA&PE CONSTRUCT S.R.L (Lider) - TEHNOSTRADE S.R.L., SPEDITION UMB - ARCADA COMPANY SA",
    "term": "42 de luni (6 proiectare și 36 execuție)",
-   "pageSha256": "ce5bccfdc9019decde6828f2b66dc76f915e2eed2f494410e36cd9929f318c5f"
+   "pageSha256": "48ba9d0a6bf2379851f70b8a639041c6949889379fc69ab343e770b68675b70e"
   },
   {
    "id": "5337",
@@ -51,9 +55,13 @@
    "currency": null,
    "vat": null,
    "valueText": null,
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": null,
    "term": null,
-   "pageSha256": "5283f4b0ba57cf06d2a04e117a531d1bc7ec13126dfcf7e93be1d31c8947712c"
+   "pageSha256": "32af02e8dcbcbdd6750ac7e3f462e1164bba9aed7c0075440a7c7b969b1df64b"
   },
   {
    "id": "5334",
@@ -76,9 +84,13 @@
    "currency": null,
    "vat": null,
    "valueText": null,
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": null,
    "term": null,
-   "pageSha256": "2a28bdb50694badd1ccf8355eab6556e4e5d91871cb9bd172d5cebbfa965ab93"
+   "pageSha256": "268dc127cbe10f7ec9a120149a24e69ffc3572b0e1f99840a4f8e30032b396a0"
   },
   {
    "id": "5328",
@@ -101,9 +113,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "6.775.686.969,89 lei fără TVA",
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": null,
    "term": "48 luni (12 luni proiectare și 36 luni execuție)",
-   "pageSha256": "916941f0239c18aa51bb0471c2868200844f76abdb1440a5d3b3f8eaa1da1531"
+   "pageSha256": "bad92916905d9d7f65f17c17d931923fe6cbe6386c1077c2f6f74a52d3eef114"
   },
   {
    "id": "5318",
@@ -126,9 +142,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "4.871.217.377,31 lei fără TVA",
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": "Asocierea SA&PE CONSTRUCT SRL (Lider)-TEHNOSTRADE S.R.L., SPEDITION UMB, Euro-Asfalt",
    "term": "46 luni (10 luni proiectare și 36 luni execuție)",
-   "pageSha256": "7689a15ab910a24006291ed4cdbf070d5c923065c493ed151c8dc337ca90d4c5"
+   "pageSha256": "9787039ef05680d1c34bf90e46445c794e9f4afd8d5090eae3ef6cdabf028e33"
   },
   {
    "id": "5315",
@@ -151,9 +171,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "5.528.172.286,45 lei fără TVA",
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": null,
    "term": "46 luni (10 luni proiectare și 36 luni execuție)",
-   "pageSha256": "e27a98cfa03faa39561db798da182901cb726bd36e547bd940fd779a2cdd5701"
+   "pageSha256": "edf73a0b19da5c7206b516800da396143551c2249c6fd4733bf1fd82fc677b0f"
   },
   {
    "id": "5312",
@@ -176,9 +200,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "3.935.704.487,00 lei fără TVA",
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": "FCC Construccion",
    "term": "46 luni (10 luni proiectare și 36 luni execuție)",
-   "pageSha256": "362473f896a78017d1637ac4b6ec7a541e6c0322085b80ced6e69471d948cd1e"
+   "pageSha256": "c5bc1ccb40c8661c2a43ddae298b9695dfa4540caafc81514abf5f54d2ce2df1"
   },
   {
    "id": "5308",
@@ -201,9 +229,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "3.577.156.660,49 lei fără TVA",
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": "Asocierea ITINERA S.p.A, SAIPEM S.p.A, ICM SPA",
    "term": "46 luni (10 luni proiectare și 36 luni execuție)",
-   "pageSha256": "84964bc47ba05f146fe65ed062cc4232639c759997a6e8c1aa8ab44fc2ce91ba"
+   "pageSha256": "f0ce2e5e1c1f60be0c7f740e5b8e685ebe3bf6007b40e16400f51f1ac217d358"
   },
   {
    "id": "5293",
@@ -226,9 +258,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "4.940.170.423,69 lei fără TVA",
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": "Asocierea SA&PE CONSTRUCT S.R.L (Lider) - Euro-Asfalt d.o.o. - TEHNOSTRADE S.R.L. - SPEDITION UMB S.R.L.",
    "term": "54 de luni (14 proiectare și 40 execuție)",
-   "pageSha256": "459ae19b3896b562be4e88833877e2bb9acf2c938e4ef88c3c8f0e7f343298b2"
+   "pageSha256": "2dae48fb8bb59bcf8c0b2ffef765dbd165d59ccd9c110ded4dc533b267aa0208"
   },
   {
    "id": "5290",
@@ -251,9 +287,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "911.550.338,03 lei fără TVA",
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": "Asocierea DANLIN XXL (Lider) - GROMA HOLD LTD - Intertranscom Impex S.R.L.",
    "term": "34 de luni (10 proiectare și 24 execuție)",
-   "pageSha256": "5982412700f3533c1707f5b6b03f6ae09d5e3beee00a166a34e16520ab141ea5"
+   "pageSha256": "01d0dd472e11b0f7c007803d2ef2e7073160f5f8e75ae202e9b9c0c5334e8cab"
   },
   {
    "id": "5286",
@@ -276,9 +316,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "6.142.792.901,06 lei fără TVA",
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": "Asocierea SA&PE CONSTRUCT S.R.L (Lider) - Euro-Asfalt d.o.o. - TEHNOSTRADE S.R.L. SPEDITION UMB S.R.L.",
    "term": "54 de luni (14 proiectare și 40 execuție)",
-   "pageSha256": "7c462e832690b1f15642688b42096efbcc31651457d997e4baa0b76f15ed9087"
+   "pageSha256": "7bfead14740ff7e865c3d53b375b953f8661d0161522ee7de6a5ca0fa254ce48"
   },
   {
    "id": "5283",
@@ -301,9 +345,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "5.975.737.362,76 lei fără TVA",
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": "Asocierea SA&PE CONSTRUCT S.R.L (Lider) - Euro-Asfalt d.o.o. - TEHNOSTRADE S.R.L. - SPEDITION UMB S.R.L.",
    "term": "54 de luni (14 proiectare și 40 execuție)",
-   "pageSha256": "95cb05fd1ee28b972bce48518dc815c2645087a11666b2c9e7d6bd4060de5894"
+   "pageSha256": "9c21ebfc24daec9f58787da7b904d24699564d94ad7b0e6f33b2d53febe25ea1"
   },
   {
    "id": "5268",
@@ -326,9 +374,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "785.215.709,98 lei fără TVA",
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": "Asocierea S.C. PRECON TRANSILVANIA S.R.L (Lider de asociere) - CITADINA 98 S.A. (Asociat)",
    "term": "24 luni (6 luni proiectare și 18 execuție)",
-   "pageSha256": "6967ab0e2b75fbee86f79299a33afcd24a7e06958ca4c1b775c18d0a540cb069"
+   "pageSha256": "d3b040c0045ecf6ee2b47b9c0e0c310a78c37cea23f89a98add4d13206858e0a"
   },
   {
    "id": "5261",
@@ -351,9 +403,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "84.516.136,95 lei fără TVA",
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": "Asocierea S.C. PRECON TRANSILVANIA S.R.L (Lider de asociere) - CITADINA 98 S.A. (Asociat)",
    "term": "11 luni (5 luni proiectare și 6 luni execuție)",
-   "pageSha256": "42f98dcf2043b28ecf6d76c2cb48b0002ce08ac72e6bf09661f6b565dda340bb"
+   "pageSha256": "dcc5c65dd8ef982d81edd5374610c8691134cebd632b4d826beaf8bc679c3a11"
   },
   {
    "id": "5255",
@@ -376,9 +432,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "72.764.318,43 lei fără TVA",
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": "Asocierea S.C. PRECON TRANSILVANIA S.R.L (Lider de asociere) - CITADINA 98 S.A. (Asociat)",
    "term": "11 luni (5 luni proiectare și 6 luni execuție)",
-   "pageSha256": "094a41cad384a84f4cbce4714b4400ab3c628dfd58e2216b378c9ea9879bd16a"
+   "pageSha256": "e327f94e0d332594aca1b5f97233e727726253e778128bcb6b8954383043e54c"
   },
   {
    "id": "5233",
@@ -401,9 +461,13 @@
    "currency": null,
    "vat": null,
    "valueText": "55,1 mil lei",
-   "contractor": null,
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
+   "contractor": "TPF INGINERIE",
    "term": null,
-   "pageSha256": "a751534a89792560b3e5f18b49ed81acd82485494f41972165bf314c3bc930c6"
+   "pageSha256": "d8f901275e785483753cb78db1376b28c2258c9ed1967bd9a908fde922865237"
   },
   {
    "id": "5219",
@@ -426,9 +490,13 @@
    "currency": null,
    "vat": null,
    "valueText": null,
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": null,
    "term": null,
-   "pageSha256": "c07eb621ea65520e73171cabc413331d77c0249bd92f065a68956ed232026e8e"
+   "pageSha256": "65fa5cecb6e7b88233a2660203c4dc2a3a75f7c3a9f079e09fc899346eb36295"
   },
   {
    "id": "5204",
@@ -451,9 +519,13 @@
    "currency": null,
    "vat": null,
    "valueText": null,
-   "contractor": null,
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
+   "contractor": "Asocierea SC Ventra Project Management SRL, UTIBER Közúti Beruházó Kft.",
    "term": null,
-   "pageSha256": "615015094d5e76762fa53f2edde5ffad4ba568dc0db9cf2cd3021e14473daeac"
+   "pageSha256": "e37acfe7759d8f492fd4f73400de88e94226e5a63a720a9c18ae1bdef76fb74b"
   },
   {
    "id": "7232",
@@ -476,9 +548,13 @@
    "currency": "RON",
    "vat": null,
    "valueText": "1.181.595,10 lei fără T.V.A.",
-   "contractor": null,
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
+   "contractor": "Asocierea SC Ventra Project Management SRL, UTIBER Közúti Beruházó Kft",
    "term": null,
-   "pageSha256": "4b127edf57cd821578ae3da2e4bbb17c08bf030988726dff75fd0213c038f1a1"
+   "pageSha256": "44a8e9b285c082f3b15dc9583651ac87823e8932611610b97037d59e3a907d38"
   },
   {
    "id": "7241",
@@ -501,9 +577,13 @@
    "currency": "RON",
    "vat": null,
    "valueText": "1.014.278,20 lei fără T.V.A.",
-   "contractor": null,
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
+   "contractor": "Asocierea SC Ventra Project Management SRL, UTIBER Közúti Beruházó Kft",
    "term": null,
-   "pageSha256": "55afb5763d3f727e3e763e06951390c5328ff143ab4df345af8ed5f7104f918e"
+   "pageSha256": "484bedc38f533e23f1c130981a61bdb1d94be45e1707693d2c21e2c66f995326"
   },
   {
    "id": "5199",
@@ -526,9 +606,13 @@
    "currency": null,
    "vat": null,
    "valueText": null,
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": null,
    "term": null,
-   "pageSha256": "f85c0e100b2ec04c61e4ca0515a2e6df80d3b9d626becf82393226163be8c187"
+   "pageSha256": "2caa5629d854c262c1ee9fd9b5d02cb9629b44fa5ba0608c496ed38fb03e4416"
   },
   {
    "id": "5196",
@@ -551,9 +635,13 @@
    "currency": null,
    "vat": null,
    "valueText": "35,6 mil lei",
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": "Tecnic Consulting S.R.L.",
    "term": null,
-   "pageSha256": "fa80003e603f9d07c8f93f0b676e18430399c694dfd03078edf50080f5ce71b6"
+   "pageSha256": "2b83b50e9761002945c08ac580bd4a935372669b6d2c1892334cdaa6d06716c6"
   },
   {
    "id": "5190",
@@ -576,9 +664,13 @@
    "currency": null,
    "vat": null,
    "valueText": null,
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": null,
    "term": null,
-   "pageSha256": "ea32bc5d84e867060ee99841fdd9a086bf89f76f250031e88f528681f6cffd41"
+   "pageSha256": "ae33a386d83c625adede4fdfc0d1f71002164f06f1b63d623a41e2b3d4fdf5a8"
   },
   {
    "id": "5187",
@@ -601,9 +693,13 @@
    "currency": null,
    "vat": null,
    "valueText": null,
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": null,
    "term": null,
-   "pageSha256": "124640d7395d9e92c81507495ef7e49802c30b5f647e10528910dfd11c0af386"
+   "pageSha256": "aedc029854d648b4ebba1d4cac4382f96ffb4cfcd7a18625dc0b3b10023532b3"
   },
   {
    "id": "5174",
@@ -626,9 +722,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "51.430.000,00 lei fără TVA",
-   "contractor": null,
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
+   "contractor": "Asocierea ACTIV PROIECTARE INFRASTRUCTURĂ S.R.L. (Lider) - EMAY ULUSLARARASI MÜHENDISLIK VE MÜŞAVIRLIK ANONIM ŞIRKETI",
    "term": null,
-   "pageSha256": "09d8b0a79d4a7551aa3a407c9b3a2ce892acd2c4c9d03feda5b8c5b12e685df1"
+   "pageSha256": "51c0abf4caf716a412a67d7bd04036b7276f124e7a9f4a5310eb95fbc1140a74"
   },
   {
    "id": "5157",
@@ -651,9 +751,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "30.054.958,15 lei fără TVA",
-   "contractor": null,
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
+   "contractor": "IRD ENGINEERING",
    "term": null,
-   "pageSha256": "2841653e968fd2494cfd2d45196930882de66edffaf8fb860d607b7046a1e1e3"
+   "pageSha256": "c29ba3028f7ac1b90b447d5cb346a962b83a22dc9cc5c6f60ff5a69dba97c1c3"
   },
   {
    "id": "5153",
@@ -676,9 +780,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "49.287.703,76 lei fără TVA",
-   "contractor": null,
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
+   "contractor": "TPF INGINERIE S.R.L",
    "term": null,
-   "pageSha256": "a7b3d17fa6ddc583291c3a0bbfa1676187d213c70be15ea5ffb1b699698c2465"
+   "pageSha256": "af6c75b06e330532a07e4c30bd69f0c0b1b30150e8e6e45609290b50a7ed3646"
   },
   {
    "id": "4993",
@@ -701,9 +809,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "46.943.935,6 lei fără TVA",
-   "contractor": null,
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
+   "contractor": "VENTURO INVESTMENT S.R.L. (Lider) - AE DOZORING SRO",
    "term": null,
-   "pageSha256": "f050337ba660bb84b8aeb9197bb09fc296b7b612cecdbb95d1efd3b015795aab"
+   "pageSha256": "158cd5e2731ef54067500de7c92653b6ac48017fe3edf0be175031d14dadb391"
   },
   {
    "id": "4838",
@@ -726,9 +838,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "14.159.206,13 lei fără TVA",
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": "INGENIERIA ESPECIALIZADA OBRA CIVIL E INDUSTRIAL S.A.",
-   "term": null,
-   "pageSha256": "01a6861d86fcca7845e8c37f1dc145dd5719685bb9205d6be22afb4e198db67b"
+   "term": "24 de luni",
+   "pageSha256": "ce3e7b8bde3afd9e510abfe4183eca1780c5c17254f036c566621b8f1bc14ffb"
   },
   {
    "id": "2799",
@@ -747,13 +863,17 @@
    "progress": null,
    "lengthKm": null,
    "lengthText": "2.55 km drum expres + 7.5 km bretele noduri rutiere",
-   "value": "473624512.38",
-   "currency": "RON",
-   "vat": "fara_tva",
-   "valueText": "473.624.512,38 lei fără TVA",
+   "value": null,
+   "currency": null,
+   "vat": null,
+   "valueText": null,
+   "estimatedValue": "473624512.38",
+   "estimatedCurrency": "RON",
+   "estimatedVat": "fara_tva",
+   "estimatedText": "473.624.512,38 lei fără TVA",
    "contractor": null,
    "term": "30 luni",
-   "pageSha256": "ad0be4abcda70dad631703c1a504a2a2641d8be240f920ad430b5cd363b4a6cc"
+   "pageSha256": "eb16bbd7acc324d82803c940ab2f453926939b0913b2a421e7dd3e3e98a57fbf"
   },
   {
    "id": "929",
@@ -776,9 +896,13 @@
    "currency": null,
    "vat": null,
    "valueText": null,
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": null,
    "term": null,
-   "pageSha256": "055b67a9928a7744343e2fcab64ff326ba76bd6325acdc7d0b16cd169cbae1b3"
+   "pageSha256": "c4896fcb85403fb86e7162752d2cc1da36c2e0cb7b1bfa043b31ad53b12c6349"
   },
   {
    "id": "912",
@@ -801,9 +925,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "46.554.284,02 lei fără TVA",
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": "CONSITRANS S.R.L.",
-   "term": null,
-   "pageSha256": "6ea593aa9d7fa183f43c884865d2f4c9fc9a101f2aaf48598eda90ed530ffac3"
+   "term": "123 luni și 8 zile",
+   "pageSha256": "fa2af3ae9a87cb8a352ca258cbfd7d18d643e5038dc279d934cd4f9d0d1af8a8"
   },
   {
    "id": "569",
@@ -826,9 +954,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "81.208.055,73 lei fără TVA",
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": "CONSITRANS S.R.L.",
-   "term": null,
-   "pageSha256": "8fe0750ccc0b891e03be20ce834ce1f4bb13c8fdaf894483c4ae1bad14a12d68"
+   "term": "125 de luni",
+   "pageSha256": "e33b20049a225ca275de1abfa0b1ece6055c939939496550ab106c7fb0f9dd1a"
   },
   {
    "id": "401",
@@ -851,9 +983,13 @@
    "currency": "RON",
    "vat": "fara_tva",
    "valueText": "33.006.329,86 lei fără TVA",
+   "estimatedValue": null,
+   "estimatedCurrency": null,
+   "estimatedVat": null,
+   "estimatedText": null,
    "contractor": "Asocierea ACTIV PROIECTARE INFRASTRUCTURĂ S.R.L. (Lider), EMAY ULUSLARARASI MÜHENDISLIK VE MÜŞAVIRLIK ANONIM ŞIRKETI",
-   "term": null,
-   "pageSha256": "cb712bde791ed411f6c5af04c7c4826d21f6a423d57f109c70d64e1803904e92"
+   "term": "18 luni",
+   "pageSha256": "f3f0dd192f05c58d2bc9ab964c1128ae593214c0b2c40305ee08d667107eb7e9"
   }
  ]
 }
