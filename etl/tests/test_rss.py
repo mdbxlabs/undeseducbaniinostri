@@ -44,6 +44,20 @@ def test_atom_and_topics():
         ("Lotul național a câștigat", []),
         ("Profesorii protestează", ["educatie"]),
         ("Elevator nou la mall", []),
+        # Titluri reale clasificate greșit de regulile vechi, pe prefixe.
+        ("Un pensionar rus este autorul atentatului de la Kiev", []),
+        ("CASS pentru pensionari, din nou în discuție", ["pensii"]),
+        ("Fritz cere retragerea președintelui Comisiei de apărare din Senat", []),
+        ("Senatul american va investiga războiul cu Iranul", []),
+        ("Propuneri pentru modificarea Legii RO-ALERT", ["legi"]),
+        ("Merz vrea să scoată în afara legii partidul AfD", []),
+        ("Un brand legendar de modă se închide", []),
+        ("Industria viticolă a crescut datorită fondurilor UE", ["fonduri-ue"]),
+        ("Datoria publică a ajuns la 60% din PIB", ["datorie"]),
+        ("Accident grav pe Centura Brăilei", []),
+        ("Subvenția pentru producătorii din sectorul primar", []),
+        ("Primarul Capitalei anunță bugetul", ["buget", "localitati"]),
+        ("Proiect de OUG pentru bugetul instanțelor", ["buget", "legi"]),
     ],
 )
 def test_topics(title, topics):
@@ -60,6 +74,17 @@ def test_merge_keeps_recent_with_topics_newest_first():
     ]
     out = rss.merge([old, kept], fresh, now)
     assert [x["id"] for x in out] == ["3", "2"]
+
+
+def test_merge_reclassifies_kept_titles():
+    now = datetime(2026, 12, 13, tzinfo=UTC)
+    stale = {
+        "id": "1",
+        "title": "Un pensionar rus, autorul atentatului",
+        "topics": ["pensii"],
+        "date": "2026-12-12T00:00+00:00",
+    }
+    assert rss.merge([stale], [], now) == []
 
 
 def test_xml_bomb_is_rejected():
