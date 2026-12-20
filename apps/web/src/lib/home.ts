@@ -3,7 +3,7 @@ import { createServerFn } from '@tanstack/react-start'
 import { geoMercator, geoPath } from 'd3-geo'
 import type { FeatureCollection, Geometry } from 'geojson'
 import { loadDebt, value } from './debt'
-import { loadNews } from './news'
+import { distinctStories, loadNews } from './news'
 import { byYear, loadRoads } from './roads'
 
 const W = 220
@@ -31,7 +31,7 @@ export const getHomeMinis = createServerFn({ method: 'GET' }).handler(async () =
 
   const news = await loadNews()
   const latest = news
-    ? news.items.slice(0, 5).map((i) => ({
+    ? distinctStories(news.items, 5).map((i) => ({
         id: i.id,
         title: i.title,
         url: i.url,

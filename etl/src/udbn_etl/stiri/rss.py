@@ -40,37 +40,125 @@ FEEDS: tuple[Feed, ...] = (
     Feed("recorder", "Recorder", "https://recorder.ro/feed/"),
 )
 
-# Tema → fragmente de cuvinte (fără diacritice, litere mici), potrivite la început de cuvânt.
+# Tema → expresii regulate peste titlul normalizat (fără diacritice, litere mici, punctuația
+# înlocuită cu spațiu), potrivite pe cuvinte întregi. Formele sunt scrise explicit: „pensi”
+# ar prinde și „un pensionar rus”, „senat” orice știre despre un senator, „datori” și
+# „datorită”. O temă se dă doar când titlul vorbește despre politica publică respectivă.
 TOPICS: dict[str, tuple[str, ...]] = {
-    "buget": ("buget", "deficit", "rectificar", "cheltuieli publice", "cheltuielile statului"),
-    "datorie": ("datori", "imprumut", "titluri de stat", "obligatiuni", "rating"),
-    "taxe": ("tva", "impozit", "taxe", "taxa ", "accize", "anaf", "fiscal"),
-    "fonduri-ue": ("pnrr", "fonduri europene", "fonduri ue", "fondurile europene", "coeziune"),
-    "achizitii": ("licitati", "achizitii publice", "achizitie publica", "sicap", "contract de"),
-    "drumuri": ("autostra", "cnair", "drum expres", "drumul expres", "drumuri expres", "centura"),
-    "carburanti": ("benzin", "motorin", "carburant", "pretul la pompa", "preturile la pompa"),
-    "pensii": ("pensi",),
-    "sanatate": ("spital", "sanatat", "cnas", "medicament"),
-    "educatie": ("scoal", "scoli", "educati", "profesor", "elevi", "bacalaureat"),
-    "inflatie": ("inflati", "preturi", "scumpir", "ieftinir"),
-    "legi": ("lege", "legii", "ordonant", "parlament", "senat", "camera deputatilor", "ccr"),
-    "localitati": ("primari", "consiliul local", "consiliul judetean", "primarul"),
+    "buget": (
+        r"buget\w*",
+        r"deficit\w*",
+        r"rectificar\w*",
+        r"cheltuieli(le)? (publice|statului)",
+    ),
+    "datorie": (
+        r"datori(a|ei|ile|ilor|i) (public(a|e)|tarii|romaniei|statului|externa|externe)",
+        r"imprumut\w*",
+        r"titluri(le)? de stat",
+        r"obligatiuni\w*",
+        r"rating\w*",
+    ),
+    "taxe": (
+        r"tva\w*",
+        r"impozit\w*",
+        r"tax(a|e|ele|ei|elor)",
+        r"accize\w*",
+        r"anaf",
+        r"fiscal\w*",
+    ),
+    "fonduri-ue": (
+        r"pnrr",
+        r"fonduri(le|lor)? (europene|ue)",
+        r"coeziune\w*",
+    ),
+    "achizitii": (
+        r"licitati\w*",
+        r"achizitii(le|lor)? publice",
+        r"achizitie publica",
+        r"sicap",
+        r"seap",
+        r"contract(ul|e|ele)? de (lucrari|servicii|furnizare|achizitie)",
+    ),
+    "drumuri": (
+        r"autostra\w*",
+        r"cnair",
+        r"drum(ul|uri|urile|urilor)? expres\w*",
+        r"(centura|centurii|varianta|variantei) ocolitoare",
+    ),
+    "carburanti": (
+        r"benzin\w*",
+        r"motorin\w*",
+        r"carburant\w*",
+        r"pret(ul|urile) la pompa",
+    ),
+    "pensii": (
+        r"pensii(le|lor)?",
+        r"pensia",
+        r"pensiei",
+        r"pensionari(i|lor)?",
+        r"pensionare(a|ii)?",
+        r"punct(ul)? de pensie",
+    ),
+    "sanatate": (
+        r"spital\w*",
+        r"sanatat\w*",
+        r"cnas",
+        r"medicament\w*",
+    ),
+    "educatie": (
+        r"scoal\w*",
+        r"scoli\w*",
+        r"educati\w*",
+        r"profesor\w*",
+        r"elev(i|ii|ilor)",
+        r"bacalaureat\w*",
+    ),
+    "inflatie": (
+        r"inflati\w*",
+        r"preturi(le|lor)?",
+        r"scumpir\w*",
+        r"ieftinir\w*",
+    ),
+    "legi": (
+        r"lege(a)?",
+        r"legii",
+        r"legi(le|lor)?",
+        r"legislati\w*",
+        r"proiect(ul|e|ele)? de lege",
+        r"ordonant\w*",
+        r"oug",
+        r"ccr",
+        r"curtea constitutionala",
+        r"promulga\w*",
+        r"(parlamentul|senatul|camera deputatilor) a (adoptat|votat|aprobat|respins)",
+    ),
+    "localitati": (
+        r"primar(ul|ului|ii|ilor)",
+        r"primari(a|ei|ile|ilor)",
+        r"consiliul(ui)? (local|judetean)",
+        r"cgmb",
+    ),
+}
+
+_PATTERNS: dict[str, re.Pattern[str]] = {
+    topic: re.compile(r"(?<![a-z0-9])(?:" + "|".join(words) + r")(?![a-z0-9])")
+    for topic, words in TOPICS.items()
 }
 
 
 def plain(s: str) -> str:
     t = unicodedata.normalize("NFKD", s.replace("ş", "ș").replace("ţ", "ț"))
-    t = "".join(c for c in t if not unicodedata.combining(c))
-    return re.sub(r"\s+", " ", t).strip().lower()
+    t = "".join(c for c in t if not unicodedata.combining(c)).lower()
+    return re.sub(r"[^a-z0-9]+", " ", t).strip()
+
+
+# Expresii fixe care conțin cuvintele unei teme fără să fie despre ea.
+_IDIOMS = re.compile(r"(?<![a-z0-9])(in )?afara legii(?![a-z0-9])")
 
 
 def topics_of(title: str) -> list[str]:
-    t = f" {plain(title)} "
-    out = []
-    for topic, words in TOPICS.items():
-        if any(re.search(r"(?<![a-z])" + re.escape(w), t) for w in words):
-            out.append(topic)
-    return out
+    t = _IDIOMS.sub(" ", plain(title))
+    return [topic for topic, rx in _PATTERNS.items() if rx.search(t)]
 
 
 def _date(raw: str | None) -> str | None:
@@ -128,11 +216,16 @@ def parse_feed(feed: Feed, content: bytes) -> list[dict]:
 
 def merge(previous: list[dict], fresh: list[dict], now: datetime) -> list[dict]:
     """Articolele noi peste cele deja păstrate (același id = același articol), fără cele mai
-    vechi de KEEP_DAYS zile și doar cele cu cel puțin o temă; cele mai noi primele."""
+    vechi de KEEP_DAYS zile și doar cele cu cel puțin o temă; cele mai noi primele.
+    Temele se recalculează din titlu și pentru cele păstrate, ca o regulă corectată să se
+    aplice imediat întregii liste, nu doar titlurilor noi."""
     cutoff = (now - timedelta(days=KEEP_DAYS)).isoformat(timespec="minutes")
     by_id = {x["id"]: x for x in previous}
     for x in fresh:
         by_id[x["id"]] = {**by_id.get(x["id"], {}), **x}
+    for k, x in by_id.items():
+        if "title" in x:
+            by_id[k] = {**x, "topics": topics_of(x["title"])}
     kept = [x for x in by_id.values() if x["topics"] and (x["date"] or "") >= cutoff]
     kept.sort(key=lambda x: (x["date"] or "", x["id"]), reverse=True)
     return kept[:MAX_ITEMS]

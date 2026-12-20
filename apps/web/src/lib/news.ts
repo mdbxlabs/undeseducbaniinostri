@@ -90,3 +90,28 @@ export function filterNews(
       (!q || i.title.toLocaleLowerCase('ro').includes(q)),
   )
 }
+
+function words(title: string): Set<string> {
+  const plain = title.normalize('NFKD').replace(/\p{M}/gu, '').toLocaleLowerCase('ro')
+  return new Set(plain.split(/[^\p{L}\p{N}]+/u).filter((w) => w.length >= 4))
+}
+
+/**
+ * Primele `n` titluri, fără aceeași știre preluată de mai multe publicații: un titlu se sare
+ * când împarte cel puțin 60% din cuvintele de peste trei litere cu unul deja ales.
+ */
+export function distinctStories(items: readonly NewsItem[], n: number): NewsItem[] {
+  const picked: { item: NewsItem; w: Set<string> }[] = []
+  for (const item of items) {
+    if (picked.length >= n) break
+    const w = words(item.title)
+    const dup = picked.some((p) => {
+      let common = 0
+      for (const x of w) if (p.w.has(x)) common++
+      const union = w.size + p.w.size - common
+      return union > 0 && common / union >= 0.6
+    })
+    if (!dup) picked.push({ item, w })
+  }
+  return picked.map((p) => p.item)
+}
