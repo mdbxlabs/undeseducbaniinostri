@@ -7,7 +7,7 @@ import json
 from datetime import date
 
 from udbn_etl.verificare import Proba, Raport, puncteaza
-from udbn_etl.verificare.autostrazi import acoperire, in_executie, verifica
+from udbn_etl.verificare.autostrazi import acoperire, in_executie, traseu_nou, verifica
 
 
 def _linie(lon0: float, lat: float, lon1: float, n: int = 30) -> list[list[float]]:
@@ -45,6 +45,16 @@ def test_in_executie() -> None:
     assert in_executie({"progress": None, "status": "Ordin Începere Lucrări (OIL) 17.08.2026"})
     assert not in_executie({"progress": None, "status": "Licitație lansată în SEAP"})
     assert not in_executie({"progress": None, "status": "Contract semnat 28.05.2026"})
+
+
+def test_legaturile_si_nodurile_nu_se_compara() -> None:
+    lot = {"kind": "proiectare_executie"}
+    assert traseu_nou({**lot, "title": "Proiectare și Execuție Autostrada A8 Lot 1D"})
+    assert not traseu_nou(
+        {**lot, "title": "Proiectare și Execuție Legătură rutieră între Autostrada A0 și AIHC"}
+    )
+    assert not traseu_nou({**lot, "title": "Proiectare și Execuție Nod rutier A3 - DN1P"})
+    assert not traseu_nou({"kind": "supervizare", "title": "Supervizare Autostrada A8"})
 
 
 def test_acoperire_pe_stari() -> None:

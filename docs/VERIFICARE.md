@@ -73,6 +73,14 @@ adresă neoficială, sursa rămâne gri.
 - totalul autostrăzilor deschise trebuie să fie cel puțin cifra oficială Eurostat a ultimului
   an raportat și cel mult aceasta plus 250 km pentru fiecare an trecut de atunci.
 
+Legăturile rutiere și nodurile nu intră în comparație: traseul lor oficial e lipit de autostrăzi
+deja deschise, iar culoarul de 400 m nu le poate deosebi de drumul existent (prima rulare,
+50564940045, a marcat astfel greșit legătura A0–Terminal 2 AIHC).
+
+În OSM, „în construcție” include și loturi cu contract semnat sau în proiectare, unde lucrările
+nu au început (de exemplu loturile A8 1C, 2A, 2B); regula o acceptă, iar pagina numește starea
+„în construcție sau contractate”.
+
 Limită: rețeaua deja deschisă nu se compară tronson cu tronson, pentru că nu există încă o
 sursă oficială deschisă cu traseele în exploatare.
 

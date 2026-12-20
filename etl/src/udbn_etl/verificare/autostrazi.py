@@ -13,6 +13,10 @@ Fiecare celulă a raportului e o comparație cu o sursă oficială:
    în OSM nu pot fi mai puține decât cifra oficială a ultimului an și nici mai multe decât aceasta
    plus 250 km pentru fiecare an trecut de atunci (ritmul maxim de construcție plauzibil).
 
+Legăturile rutiere și nodurile („Legătură rutieră”, „Nod rutier”) nu intră în comparație: traseul
+lor oficial e lipit de autostrăzi deja deschise (bretele, racorduri), deci culoarul de 400 m nu
+le poate deosebi de drumul existent. Se compară doar loturile de traseu nou.
+
 Rețeaua deschisă nu e comparată tronson cu tronson: nu există încă o sursă oficială deschisă cu
 traseele în exploatare; raportul o spune.
 """
@@ -21,6 +25,7 @@ from __future__ import annotations
 
 import json
 import math
+import re
 from collections.abc import Callable
 from datetime import date
 from decimal import Decimal
@@ -50,6 +55,16 @@ def _proiectie(lat0: float):
         return [(x * 111_320.0 * k, y * 110_540.0) for x, y, *_ in coords]
 
     return p
+
+
+_LEGATURA = re.compile(r"\b(leg[aă]tur[aă] rutier[aă]|nod rutier)\b", re.I)
+
+
+def traseu_nou(proiect: dict[str, Any]) -> bool:
+    """Lot de autostradă sau drum expres pe traseu nou (nu legătură sau nod)."""
+    return proiect.get("kind") == "proiectare_executie" and not _LEGATURA.search(
+        proiect.get("title") or ""
+    )
 
 
 def in_executie(proiect: dict[str, Any]) -> bool:
@@ -123,9 +138,7 @@ def verifica(
         instantaneu_fetched_at=osm.get("fetchedAt"),
         referinta_oficiala="https://www.cnir.ro/proiecte/",
     )
-    loturi = [
-        p for p in cnir["projects"] if p.get("kind") == "proiectare_executie" and p.get("geojson")
-    ]
+    loturi = [p for p in cnir["projects"] if traseu_nou(p) and p.get("geojson")]
     for lot in sorted(loturi, key=lambda p: p["id"]):
         content, sha = fetch(lot["geojson"])
         eticheta = f"cnir[id={lot['id']}]"
