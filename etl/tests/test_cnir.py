@@ -118,6 +118,15 @@ def test_domenii_oficiale_drumuri() -> None:
     assert not adresa_oficiala("https://www.cnair.ro/")  # alt site, fără legătură cu CNAIR
 
 
+def test_verificatorul_ignora_scripturile_indiferent_de_majuscule() -> None:
+    page = (
+        "<SCRIPT>var t='Lungime Secțiune/LoT 99 km Valoare contract 1 lei'</SCRIPT>"
+        "<Style>.x{}</Style>" + _pagina("x", "10,5 km", "1.000,50 lei fără TVA", "Z")
+    )
+    assert citeste(page)["lengthKm"] == "10.5"
+    assert citeste(page)["value"] == "1000.50"
+
+
 def test_verificatorul_citeste_independent() -> None:
     page = _pagina("x / Stadiu lucrări execuție - 40%", "10,5 km", "1.000,50 lei fără TVA", "Z")
     assert citeste(page) == {"lengthKm": "10.5", "value": "1000.50", "progress": "40"}

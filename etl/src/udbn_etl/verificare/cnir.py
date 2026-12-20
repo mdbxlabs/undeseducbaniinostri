@@ -9,21 +9,43 @@ actualizare a sursei („revizuit”), nu o greșeală.
 
 from __future__ import annotations
 
-import html
 import random
 import re
 from collections.abc import Callable
 from decimal import Decimal
+from html.parser import HTMLParser
 
 from . import Proba, Raport, la_fel, puncteaza
 
 Fetch = Callable[[str], tuple[bytes | None, str | None]]
 
 
+class _Text(HTMLParser):
+    """Textul vizibil al paginii: fără conținutul elementelor `script` și `style`."""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.parts: list[str] = []
+        self._skip = 0
+
+    def handle_starttag(self, tag: str, attrs: object) -> None:
+        if tag in ("script", "style"):
+            self._skip += 1
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag in ("script", "style") and self._skip:
+            self._skip -= 1
+
+    def handle_data(self, data: str) -> None:
+        if not self._skip:
+            self.parts.append(data)
+
+
 def _text(page: str) -> str:
-    t = re.sub(r"(?s)<script.*?</script>|<style.*?</style>", " ", page)
-    t = html.unescape(re.sub(r"<[^>]+>", " ", t))
-    return re.sub(r"\s+", " ", t)
+    p = _Text()
+    p.feed(page)
+    p.close()
+    return re.sub(r"\s+", " ", " ".join(p.parts))
 
 
 def _numar(s: str) -> str:
