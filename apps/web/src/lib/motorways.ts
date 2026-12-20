@@ -80,6 +80,9 @@ export type CnirProject = {
   value: string | null
   currency: string | null
   vat: string | null
+  /** Valoarea estimată a unei licitații neatribuite: altă măsură decât valoarea contractului. */
+  estimatedValue: string | null
+  estimatedCurrency: string | null
   contractor: string | null
 }
 
@@ -224,6 +227,8 @@ async function loadCnir(): Promise<MotorwayView['cnir']> {
       value: p.value,
       currency: p.currency,
       vat: p.vat,
+      estimatedValue: p.estimatedValue ?? null,
+      estimatedCurrency: p.estimatedCurrency ?? null,
       contractor: p.contractor,
     })
   }

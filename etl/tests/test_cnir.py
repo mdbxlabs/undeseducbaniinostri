@@ -74,6 +74,24 @@ def test_pagina_cu_toate_campurile() -> None:
     assert p["contractor"] == "Asocierea X SRL - Y SA"
 
 
+def test_valoarea_estimata_nu_e_valoarea_contractului() -> None:
+    page = _pagina("Evaluare oferte - 15 oferte depuse", "2,5 km", None, "-").replace(
+        '<span class="text-uppercase project-label">Antreprenor</span>',
+        '<span class="text-uppercase project-label">Valoarea estimata a contractului</span>'
+        '\n<p class="m-0 fw-bold">473.624.512,38 lei fără TVA</p>'
+        '<span class="text-uppercase project-label">Supervizor</span>',
+    )
+    p = parse_page(page)
+    assert p["value"] is None and p["currency"] is None
+    assert (p["estimatedValue"], p["estimatedCurrency"], p["estimatedVat"]) == (
+        "473624512.38",
+        "RON",
+        "fara_tva",
+    )
+    assert p["contractor"] == "-"  # citit din „Supervizor”
+    assert citeste(page)["value"] is None  # nici verificatorul nu o ia drept contract
+
+
 def test_pagina_fara_cifre_ramane_lipsa_nu_zero() -> None:
     p = parse_page(_pagina("Licitație lansată în SEAP", None, "în evaluare", "-"))
     assert p["lengthKm"] is None

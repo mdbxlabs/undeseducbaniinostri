@@ -1185,5 +1185,6 @@
   "mw_cnir_progress": "lucrări executate: {value}%",
   "mw_cnir_no_vat": "fără TVA",
   "mw_ted_title": "Contracte TED care numesc drumul: {count}, în total {total}",
-  "mw_limit_contracts": "Contractele TED sunt legate de un drum doar când titlul conține cuvântul „autostradă” (sau „drum expres”) și numărul drumului; titlurile despre drumuri de legătură sau conexiuni și cele care numesc doar tronsonul (de exemplu „Sibiu–Pitești”) nu sunt incluse. Valorile includ întreținere și servicii, nu doar construcție."
+  "mw_limit_contracts": "Contractele TED sunt legate de un drum doar când titlul conține cuvântul „autostradă” (sau „drum expres”) și numărul drumului; titlurile despre drumuri de legătură sau conexiuni și cele care numesc doar tronsonul (de exemplu „Sibiu–Pitești”) nu sunt incluse. Valorile includ întreținere și servicii, nu doar construcție.",
+  "mw_cnir_estimate": "valoare estimată a licitației: {value} (contractul nu e încă semnat)"
 }
