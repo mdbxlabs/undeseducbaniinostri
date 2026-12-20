@@ -1,18 +1,17 @@
-# Lungimea oficială a autostrăzilor: Eurostat (road_if_motorwa) și paginile CNAIR, pentru
-# comparația cu traseele din OpenStreetMap.
+# Proiectele CNIR (lista și o fișă de proiect) și stadiul proiectelor CNAIR.
 
 [[probe]]
-id = "eurostat-road-if-motorwa"
-url = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_if_motorwa?format=JSON&lang=EN&geo=RO&sinceTimePeriod=2015"
+id = "cnir-proiecte"
+url = "https://www.cnir.ro/proiecte/"
 
 [[probe]]
-id = "cnair-acasa"
-url = "https://www.cnair.ro/"
+id = "cnir-proiect-a3-3c2"
+url = "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-transilvania-a3-sectiunea-3c-suplacu-de-barcau-bors-subsectiunea-3c2-chiribis-biharia/"
 
 [[probe]]
-id = "cnair-retea"
-url = "https://www.cnair.ro/index.php/retea-de-drumuri"
+id = "cnair-stadiu-finalizate"
+url = "https://www.cnair.ro/stadiu-proiecte/?stadiu=19"
 
 [[probe]]
-id = "cnir-acasa"
-url = "https://www.cnir.ro/"
+id = "cnair-stadiu"
+url = "https://www.cnair.ro/stadiu-proiecte/"
