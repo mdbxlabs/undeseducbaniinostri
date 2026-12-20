@@ -1,0 +1,62 @@
+# Verificare robots.txt și termeni pentru testatele din politici.json și pentru sursele parlamentare.
+# Doar GET; rezultatul documentează accesul tehnic, nu o licență.
+
+[[probe]]
+id = "robots-digi24"
+url = "https://www.digi24.ro/robots.txt"
+
+[[probe]]
+id = "robots-hotnews"
+url = "https://hotnews.ro/robots.txt"
+
+[[probe]]
+id = "robots-g4media"
+url = "https://www.g4media.ro/robots.txt"
+
+[[probe]]
+id = "robots-zf"
+url = "https://www.zf.ro/robots.txt"
+
+[[probe]]
+id = "robots-economica"
+url = "https://www.economica.net/robots.txt"
+
+[[probe]]
+id = "robots-profit"
+url = "https://www.profit.ro/robots.txt"
+
+[[probe]]
+id = "robots-libertatea"
+url = "https://www.libertatea.ro/robots.txt"
+
+[[probe]]
+id = "robots-realitatea"
+url = "https://www.realitatea.net/robots.txt"
+
+[[probe]]
+id = "robots-recorder"
+url = "https://recorder.ro/robots.txt"
+
+[[probe]]
+id = "termeni-zf"
+url = "https://www.zf.ro/termeni-si-conditii"
+
+[[probe]]
+id = "termeni-libertatea"
+url = "https://www.libertatea.ro/confidentialitate"
+
+[[probe]]
+id = "robots-cdep"
+url = "https://www.cdep.ro/robots.txt"
+
+[[probe]]
+id = "robots-senat"
+url = "https://www.senat.ro/robots.txt"
+
+[[probe]]
+id = "robots-datagov"
+url = "https://data.gov.ro/robots.txt"
+
+[[probe]]
+id = "robots-leginoi"
+url = "https://leginoi.ro/robots.txt"
