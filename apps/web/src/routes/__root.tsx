@@ -13,15 +13,19 @@ import appCss from '../styles/app.css?url'
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: ({ matches }) => {
-    const description = descriptionFor(matches.at(-1)?.pathname ?? '/')
+    const pathname = matches.at(-1)?.pathname ?? '/'
+    const description = descriptionFor(pathname)
+    const canonical = `${SITE_URL}${pathname === '/' ? '' : pathname.replace(/\/$/, '')}`
     return {
       meta: [
         { charSet: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { title: m.site_name() },
         { name: 'description', content: description },
-        { name: 'theme-color', content: '#f2f4f1' },
         { property: 'og:type', content: 'website' },
+        { property: 'og:url', content: canonical },
+        { property: 'og:locale', content: 'ro_RO' },
+        { property: 'og:site_name', content: m.site_name() },
         { property: 'og:title', content: m.site_name() },
         { property: 'og:description', content: description },
         { property: 'og:image', content: `${SITE_URL}/og.png` },
@@ -29,9 +33,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         { property: 'og:image:height', content: '630' },
         { name: 'twitter:card', content: 'summary_large_image' },
         { name: 'theme-color', content: '#5b3e9e' },
-        { name: 'twitter:card', content: 'summary_large_image' },
+        {
+          'script:ld+json': {
+            '@context': 'https://schema.org',
+            '@type': 'WebSite',
+            name: m.site_name(),
+            url: SITE_URL,
+            inLanguage: 'ro',
+          },
+        },
       ],
       links: [
+        { rel: 'canonical', href: canonical },
         { rel: 'stylesheet', href: appCss },
         { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' },
         { rel: 'icon', href: '/favicon-32.png', type: 'image/png', sizes: '32x32' },

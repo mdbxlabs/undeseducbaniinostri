@@ -245,6 +245,7 @@ function HomePage() {
                 </li>
               ))}
             </ol>
+            <p className="mt-4 max-w-prose text-sm text-ink-soft">{m.news_note()}</p>
             <p className="mt-4">
               <Link to="/stiri" className="font-bold">
                 {m.home_news_all()}

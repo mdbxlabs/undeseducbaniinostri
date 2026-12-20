@@ -6,6 +6,7 @@ import { m } from '../paraglide/messages.js'
 import { Markdown } from './assistant-markdown'
 import { ToolResult } from './assistant-results'
 import { Button } from './ui/button'
+import { Dialog } from './ui/dialog'
 
 type Msg = {
   role: 'user' | 'assistant'
@@ -25,6 +26,13 @@ const activity: Record<string, () => string> = {
 const starters = () => [m.asst_q1(), m.asst_q2(), m.asst_q3(), m.asst_q4()]
 
 /** Conversația cu Ban: aceeași componentă în panoul lateral și pe pagina întreagă. */
+/**
+ * Consimțământul pentru trimiterea întrebărilor către furnizorul modelului, dat explicit înainte de
+ * prima trimitere. Se ține doar în memoria paginii (nu în cookie sau stocare locală): se cere din
+ * nou la reîncărcarea paginii.
+ */
+let consimtamantAcordat = false
+
 export function AssistantChat({ pagina, compact }: { pagina?: string; compact?: boolean }) {
   const { data } = useQuery(assistantStatusQuery)
   const [msgs, setMsgs] = useState<Msg[]>([])
@@ -32,6 +40,7 @@ export function AssistantChat({ pagina, compact }: { pagina?: string; compact?: 
   const [busy, setBusy] = useState(false)
   const [doing, setDoing] = useState<string | null>(null)
   const [error, setError] = useState<string | null>(null)
+  const [pending, setPending] = useState<string | null>(null)
   const abort = useRef<AbortController | null>(null)
   const scroller = useRef<HTMLDivElement>(null)
   const input = useRef<HTMLTextAreaElement>(null)
@@ -46,6 +55,10 @@ export function AssistantChat({ pagina, compact }: { pagina?: string; compact?: 
   async function ask(q: string) {
     const question = q.trim()
     if (!question || busy) return
+    if (!consimtamantAcordat) {
+      setPending(question)
+      return
+    }
     setText('')
     setError(null)
     setBusy(true)
@@ -107,6 +120,12 @@ export function AssistantChat({ pagina, compact }: { pagina?: string; compact?: 
     }
   }
 
+  const accept = () => {
+    consimtamantAcordat = true
+    const q = pending
+    setPending(null)
+    if (q) void ask(q)
+  }
   const onSubmit = (e: FormEvent) => {
     e.preventDefault()
     void ask(text)
@@ -216,6 +235,23 @@ export function AssistantChat({ pagina, compact }: { pagina?: string; compact?: 
         </div>
         <p className="text-sm text-ink-soft">{m.asst_note()}</p>
       </form>
+      <Dialog
+        open={pending !== null}
+        onOpenChange={(open) => {
+          if (!open) setPending(null)
+        }}
+        title={m.ai_consent_title()}
+        description={m.ai_consent_body()}
+        closeLabel={m.ai_consent_cancel()}
+      >
+        <p className="text-sm text-ink-soft">
+          {m.ai_consent_more()} (<a href="/confidentialitate">{m.footer_privacy()}</a>,{' '}
+          <a href="/transparenta-ai">{m.ai_title()}</a>)
+        </p>
+        <Button variant="plin" onClick={accept} className="mt-4 px-5 font-bold">
+          {m.ai_consent_accept()}
+        </Button>
+      </Dialog>
     </div>
   )
 }

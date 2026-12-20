@@ -1,0 +1,2029 @@
+{
+  "$comment": "Politici de acquisition, utilizare și redistribuire pe resursă. Starea operațională (status) e decizia care se aplică în cod: allowed, conditional, link_only, quarantined, blocked. Nivelul de certitudine (A legea sau pagina oficială, B jurisprudență sau practică oficială, C interpretare sau decizie de proiect, D nedovedit) este separat de decizie. «unknown» nu înseamnă «allowed». Nu este un aviz juridic.",
+  "version": 1,
+  "resources": [
+    {
+      "id": "eurostat-cofog",
+      "sourceId": "eurostat-cofog",
+      "publisher": "Eurostat",
+      "status": "allowed",
+      "certainty": "A",
+      "termsUrl": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "robotsUrl": null,
+      "licenseId": "CC-BY-4.0",
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+          "quote": "for commercial or non-commercial purposes is authorised provided the source is acknowledged",
+          "consultedAt": "2026-12-20",
+          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+        }
+      ],
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "allowed",
+        "commercialUse": "allowed",
+        "archive": "allowed"
+      },
+      "conditions": [
+        "Se citează sursa (Eurostat) și codul setului de date.",
+        "Transformările se declară; se exclud logourile și materialele terților.",
+        "Acces automat moderat, cu User-Agent identificabil."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: Eurostat. Prelucrat de «Unde se duc banii noștri?»; Eurostat nu răspunde de prelucrare.",
+      "personalData": {
+        "present": "no",
+        "basis": null,
+        "sensitive": "no"
+      },
+      "access": {
+        "mode": "api",
+        "pollIntervalSeconds": 86400,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Indicatori agregați la nivel de țară; fără date personale."
+    },
+    {
+      "id": "eurostat-datorie",
+      "sourceId": "eurostat-datorie",
+      "publisher": "Eurostat",
+      "status": "allowed",
+      "certainty": "A",
+      "termsUrl": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "robotsUrl": null,
+      "licenseId": "CC-BY-4.0",
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+          "quote": "for commercial or non-commercial purposes is authorised provided the source is acknowledged",
+          "consultedAt": "2026-12-20",
+          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+        }
+      ],
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "allowed",
+        "commercialUse": "allowed",
+        "archive": "allowed"
+      },
+      "conditions": [
+        "Se citează sursa (Eurostat) și codul setului de date.",
+        "Transformările se declară; se exclud logourile și materialele terților.",
+        "Acces automat moderat, cu User-Agent identificabil."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: Eurostat. Prelucrat de «Unde se duc banii noștri?»; Eurostat nu răspunde de prelucrare.",
+      "personalData": {
+        "present": "no",
+        "basis": null,
+        "sensitive": "no"
+      },
+      "access": {
+        "mode": "api",
+        "pollIntervalSeconds": 86400,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Indicatori agregați la nivel de țară; fără date personale."
+    },
+    {
+      "id": "eurostat-indicatori",
+      "sourceId": "eurostat-indicatori",
+      "publisher": "Eurostat",
+      "status": "allowed",
+      "certainty": "A",
+      "termsUrl": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "robotsUrl": null,
+      "licenseId": "CC-BY-4.0",
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+          "quote": "for commercial or non-commercial purposes is authorised provided the source is acknowledged",
+          "consultedAt": "2026-12-20",
+          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+        }
+      ],
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "allowed",
+        "commercialUse": "allowed",
+        "archive": "allowed"
+      },
+      "conditions": [
+        "Se citează sursa (Eurostat) și codul setului de date.",
+        "Transformările se declară; se exclud logourile și materialele terților.",
+        "Acces automat moderat, cu User-Agent identificabil."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: Eurostat. Prelucrat de «Unde se duc banii noștri?»; Eurostat nu răspunde de prelucrare.",
+      "personalData": {
+        "present": "no",
+        "basis": null,
+        "sensitive": "no"
+      },
+      "access": {
+        "mode": "api",
+        "pollIntervalSeconds": 86400,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Indicatori agregați la nivel de țară; fără date personale."
+    },
+    {
+      "id": "eurostat-recente",
+      "sourceId": "eurostat-recente",
+      "publisher": "Eurostat",
+      "status": "allowed",
+      "certainty": "A",
+      "termsUrl": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "robotsUrl": null,
+      "licenseId": "CC-BY-4.0",
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+          "quote": "for commercial or non-commercial purposes is authorised provided the source is acknowledged",
+          "consultedAt": "2026-12-20",
+          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+        }
+      ],
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "allowed",
+        "commercialUse": "allowed",
+        "archive": "allowed"
+      },
+      "conditions": [
+        "Se citează sursa (Eurostat) și codul setului de date.",
+        "Transformările se declară; se exclud logourile și materialele terților.",
+        "Acces automat moderat, cu User-Agent identificabil."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: Eurostat. Prelucrat de «Unde se duc banii noștri?»; Eurostat nu răspunde de prelucrare.",
+      "personalData": {
+        "present": "no",
+        "basis": null,
+        "sensitive": "no"
+      },
+      "access": {
+        "mode": "api",
+        "pollIntervalSeconds": 86400,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Indicatori agregați la nivel de țară; fără date personale."
+    },
+    {
+      "id": "ted-ro",
+      "sourceId": "ted-ro",
+      "publisher": "Oficiul pentru Publicații al UE (TED)",
+      "status": "allowed",
+      "certainty": "A",
+      "termsUrl": "https://ted.europa.eu/it/legal-notice",
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://ted.europa.eu/it/legal-notice",
+          "quote": "possono essere liberamente riutilizzati, a fini commerciali o non commerciali",
+          "consultedAt": "2026-12-20",
+          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+        }
+      ],
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "conditional",
+        "commercialUse": "allowed",
+        "archive": "allowed"
+      },
+      "conditions": [
+        "Se menționează sursa (TED) și modificările.",
+        "Se păstrează identificatorii avizului și ai lotului.",
+        "Nu se includ materiale ale terților și nu se importă date personale ale persoanelor de contact din avize."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: TED (Uniunea Europeană). Prelucrat de «Unde se duc banii noștri?».",
+      "personalData": {
+        "present": "unknown",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": "api",
+        "pollIntervalSeconds": 86400,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "De auditat câmpurile importate: avizele pot conține persoane de contact; doar autoritatea contractantă, valoarea, CPV și datele se publică."
+    },
+    {
+      "id": "ted-csv",
+      "sourceId": "ted-csv",
+      "publisher": "Oficiul pentru Publicații al UE (TED)",
+      "status": "allowed",
+      "certainty": "A",
+      "termsUrl": "https://ted.europa.eu/it/legal-notice",
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://ted.europa.eu/it/legal-notice",
+          "quote": "possono essere liberamente riutilizzati, a fini commerciali o non commerciali",
+          "consultedAt": "2026-12-20",
+          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+        }
+      ],
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "conditional",
+        "commercialUse": "allowed",
+        "archive": "allowed"
+      },
+      "conditions": [
+        "Se menționează sursa (TED) și modificările.",
+        "Se păstrează identificatorii avizului și ai lotului.",
+        "Nu se includ materiale ale terților și nu se importă date personale ale persoanelor de contact din avize."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: TED (Uniunea Europeană). Prelucrat de «Unde se duc banii noștri?».",
+      "personalData": {
+        "present": "unknown",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": "bulk",
+        "pollIntervalSeconds": 86400,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "De auditat câmpurile importate: avizele pot conține persoane de contact; doar autoritatea contractantă, valoarea, CPV și datele se publică."
+    },
+    {
+      "id": "ue-coeziune",
+      "sourceId": "ue-coeziune",
+      "publisher": "Comisia Europeană (Cohesion Open Data)",
+      "status": "conditional",
+      "certainty": "C",
+      "termsUrl": "https://cohesiondata.ec.europa.eu/",
+      "robotsUrl": null,
+      "licenseId": "CC0-1.0",
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://cohesiondata.ec.europa.eu/stories/s/Cohesion-Open-Data-User-Guide/cf5w-2b26/",
+          "quote": null,
+          "consultedAt": "2026-12-20",
+          "note": "Documentație oficială a platformei; licența fiecărui set de date nu a fost verificată în dosar. Licența CC0 din registru este declarația adapterului existent."
+        }
+      ],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "conditional",
+        "commercialUse": "conditional",
+        "archive": "allowed"
+      },
+      "conditions": [
+        "Redistribuirea brută doar după verificarea licenței setului de date concret.",
+        "Se citează sursa."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: Comisia Europeană, Cohesion Open Data Platform.",
+      "personalData": {
+        "present": "no",
+        "basis": null,
+        "sensitive": "no"
+      },
+      "access": {
+        "mode": "api",
+        "pollIntervalSeconds": 604800,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Date agregate pe țară și program; licența setului nu este verificată în dosar (D)."
+    },
+    {
+      "id": "osm-autostrazi",
+      "sourceId": "osm-autostrazi",
+      "publisher": "OpenStreetMap (extras Geofabrik)",
+      "status": "conditional",
+      "certainty": "C",
+      "termsUrl": "https://www.openstreetmap.org/copyright",
+      "robotsUrl": null,
+      "licenseId": "ODbL-1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://www.openstreetmap.org/copyright",
+          "quote": null,
+          "consultedAt": null,
+          "note": "Licența ODbL declarată în registru; nu este acoperită de dosarul de cercetare (verificare proprie a adapterului)."
+        }
+      ],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "conditional",
+        "commercialUse": "allowed",
+        "archive": "allowed"
+      },
+      "conditions": [
+        "Atribuire: © contribuitorii OpenStreetMap.",
+        "Baza de date derivată se redistribuie sub ODbL 1.0 (share-alike).",
+        "Descărcare de pe extrasul Geofabrik cu verificare MD5, nu de la serverele API de editare."
+      ],
+      "allowedFields": [],
+      "attribution": "© contribuitorii OpenStreetMap, ODbL 1.0.",
+      "personalData": {
+        "present": "no",
+        "basis": null,
+        "sensitive": "no"
+      },
+      "access": {
+        "mode": "bulk",
+        "pollIntervalSeconds": 604800,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "OpenStreetMap este o bază de date, nu o autoritate: datele sunt verificate prin confruntare cu fișele oficiale CNIR (docs/DECIZII.md, decizia 14)."
+    },
+    {
+      "id": "gisco-nuts3",
+      "sourceId": "gisco-nuts3",
+      "publisher": "Eurostat GISCO / EuroGeographics",
+      "status": "conditional",
+      "certainty": "C",
+      "termsUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units",
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units",
+          "quote": null,
+          "consultedAt": null,
+          "note": "Condiția „reutilizare cu atribuire” este cea din registru; nu a fost verificată în dosar."
+        }
+      ],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "conditional",
+        "commercialUse": "conditional",
+        "archive": "allowed"
+      },
+      "conditions": ["© EuroGeographics, reutilizare cu atribuire, conform condițiilor GISCO."],
+      "allowedFields": [],
+      "attribution": "© EuroGeographics pentru limitele administrative.",
+      "personalData": {
+        "present": "no",
+        "basis": null,
+        "sensitive": "no"
+      },
+      "access": {
+        "mode": "bulk",
+        "pollIntervalSeconds": null,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Doar geometrii administrative."
+    },
+    {
+      "id": "mf-executie-bgc",
+      "sourceId": "mf-executie-bgc",
+      "publisher": "Ministerul Finanțelor",
+      "status": "conditional",
+      "certainty": "C",
+      "termsUrl": null,
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": "Legea 179/2022, art. 3",
+      "evidence": [
+        {
+          "url": "https://legislatie.just.ro/Public/DetaliiDocument/256414",
+          "quote": "sunt reutilizabile în scopuri comerciale sau necomerciale",
+          "consultedAt": "2026-12-20",
+          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+        },
+        {
+          "url": "https://data.gov.ro/",
+          "quote": null,
+          "consultedAt": null,
+          "note": "Condițiile fiecărui fișier nu au fost verificate (D). Se păstrează adapterul existent ca decizie prudențială."
+        }
+      ],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "conditional",
+        "commercialUse": "conditional",
+        "archive": "allowed"
+      },
+      "conditions": [
+        "Legea 179/2022 se aplică pe fiecare resursă (art. 1, art. 3): domeniu, excepții, drepturi ale terților, date personale.",
+        "Se citează instituția și data actualizării.",
+        "Redistribuirea brută se limitează la fapte și date agregate, fără date personale."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: Ministerul Finanțelor. Prelucrat de «Unde se duc banii noștri?».",
+      "personalData": {
+        "present": "no",
+        "basis": null,
+        "sensitive": "no"
+      },
+      "access": {
+        "mode": "bulk",
+        "pollIntervalSeconds": 86400,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Date agregate pe instituții și localități. Cererea oficială de reutilizare: docs/cereri/reutilizare-179-2022.md (netrimisă)."
+    },
+    {
+      "id": "mf-lista-entitati-publice",
+      "sourceId": "mf-lista-entitati-publice",
+      "publisher": "Ministerul Finanțelor",
+      "status": "conditional",
+      "certainty": "C",
+      "termsUrl": null,
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": "Legea 179/2022, art. 3",
+      "evidence": [
+        {
+          "url": "https://legislatie.just.ro/Public/DetaliiDocument/256414",
+          "quote": "sunt reutilizabile în scopuri comerciale sau necomerciale",
+          "consultedAt": "2026-12-20",
+          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+        },
+        {
+          "url": "https://data.gov.ro/",
+          "quote": null,
+          "consultedAt": null,
+          "note": "Condițiile fiecărui fișier nu au fost verificate (D). Se păstrează adapterul existent ca decizie prudențială."
+        }
+      ],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "conditional",
+        "commercialUse": "conditional",
+        "archive": "allowed"
+      },
+      "conditions": [
+        "Legea 179/2022 se aplică pe fiecare resursă (art. 1, art. 3): domeniu, excepții, drepturi ale terților, date personale.",
+        "Se citează instituția și data actualizării.",
+        "Redistribuirea brută se limitează la fapte și date agregate, fără date personale."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: Ministerul Finanțelor. Prelucrat de «Unde se duc banii noștri?».",
+      "personalData": {
+        "present": "no",
+        "basis": null,
+        "sensitive": "no"
+      },
+      "access": {
+        "mode": "bulk",
+        "pollIntervalSeconds": 86400,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Date agregate pe instituții și localități. Cererea oficială de reutilizare: docs/cereri/reutilizare-179-2022.md (netrimisă)."
+    },
+    {
+      "id": "mdlpa-bugete-locale-uat",
+      "sourceId": "mdlpa-bugete-locale-uat",
+      "publisher": "Ministerul Dezvoltării (MDLPA)",
+      "status": "conditional",
+      "certainty": "C",
+      "termsUrl": null,
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": "Legea 179/2022, art. 3",
+      "evidence": [
+        {
+          "url": "https://legislatie.just.ro/Public/DetaliiDocument/256414",
+          "quote": "sunt reutilizabile în scopuri comerciale sau necomerciale",
+          "consultedAt": "2026-12-20",
+          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+        },
+        {
+          "url": "https://data.gov.ro/",
+          "quote": null,
+          "consultedAt": null,
+          "note": "Condițiile fiecărui fișier nu au fost verificate (D). Se păstrează adapterul existent ca decizie prudențială."
+        }
+      ],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "conditional",
+        "commercialUse": "conditional",
+        "archive": "allowed"
+      },
+      "conditions": [
+        "Legea 179/2022 se aplică pe fiecare resursă (art. 1, art. 3): domeniu, excepții, drepturi ale terților, date personale.",
+        "Se citează instituția și data actualizării.",
+        "Redistribuirea brută se limitează la fapte și date agregate, fără date personale."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: Ministerul Dezvoltării (MDLPA). Prelucrat de «Unde se duc banii noștri?».",
+      "personalData": {
+        "present": "no",
+        "basis": null,
+        "sensitive": "no"
+      },
+      "access": {
+        "mode": "bulk",
+        "pollIntervalSeconds": 86400,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Date agregate pe instituții și localități. Cererea oficială de reutilizare: docs/cereri/reutilizare-179-2022.md (netrimisă)."
+    },
+    {
+      "id": "mdlpa-populatie-uat",
+      "sourceId": "mdlpa-populatie-uat",
+      "publisher": "MDLPA / INS",
+      "status": "conditional",
+      "certainty": "C",
+      "termsUrl": null,
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": "Legea 179/2022, art. 3",
+      "evidence": [
+        {
+          "url": "https://legislatie.just.ro/Public/DetaliiDocument/256414",
+          "quote": "sunt reutilizabile în scopuri comerciale sau necomerciale",
+          "consultedAt": "2026-12-20",
+          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+        },
+        {
+          "url": "https://data.gov.ro/",
+          "quote": null,
+          "consultedAt": null,
+          "note": "Condițiile fiecărui fișier nu au fost verificate (D). Se păstrează adapterul existent ca decizie prudențială."
+        }
+      ],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "conditional",
+        "commercialUse": "conditional",
+        "archive": "allowed"
+      },
+      "conditions": [
+        "Legea 179/2022 se aplică pe fiecare resursă (art. 1, art. 3): domeniu, excepții, drepturi ale terților, date personale.",
+        "Se citează instituția și data actualizării.",
+        "Redistribuirea brută se limitează la fapte și date agregate, fără date personale."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: MDLPA / INS. Prelucrat de «Unde se duc banii noștri?».",
+      "personalData": {
+        "present": "no",
+        "basis": null,
+        "sensitive": "no"
+      },
+      "access": {
+        "mode": "api",
+        "pollIntervalSeconds": 86400,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Date agregate pe instituții și localități. Cererea oficială de reutilizare: docs/cereri/reutilizare-179-2022.md (netrimisă)."
+    },
+    {
+      "id": "anap-sicap",
+      "sourceId": "anap-sicap",
+      "publisher": "Agenția pentru Digitalizarea României (ADR) / ANAP, prin data.gov.ro",
+      "status": "conditional",
+      "certainty": "C",
+      "termsUrl": "https://data.gov.ro/",
+      "robotsUrl": null,
+      "licenseId": "CC-BY-4.0",
+      "licenseUrl": null,
+      "statutoryBasis": "Legea 179/2022, art. 3",
+      "evidence": [
+        {
+          "url": "https://data.europa.eu/data/datasets/e8d22de4-f8ce-4b42-8561-98d2481ddef9?locale=ro",
+          "quote": "Informații publice din SEAP referitoare la achizițiile procesate în anul 2026",
+          "consultedAt": "2026-12-20",
+          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+        },
+        {
+          "url": "https://www.e-licitatie.ro/pub/staticpages/TermsAndConditions",
+          "quote": "Este interzisă accesarea platformei prin mijloace automate",
+          "consultedAt": "2026-12-20",
+          "note": "Interdicția vizează platforma, nu exportul oficial; vezi resursa sicap-portal."
+        },
+        {
+          "url": "https://data.gov.ro/robots.txt",
+          "quote": "Disallow: /api/",
+          "consultedAt": "2026-12-20",
+          "note": "Sonda din 20.12.2026: robots.txt interzice /api/ pentru toți roboții și cere Crawl-Delay: 10. Adapterul citește doar metadate CKAN (package_show) și respectă 10 secunde între cereri; robots nu este licență. Riscul rămâne de clarificat cu ADR."
+        }
+      ],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "conditional",
+        "commercialUse": "conditional",
+        "archive": "allowed"
+      },
+      "conditions": [
+        "Se folosesc doar exporturile oficiale publicate pe data.gov.ro; niciodată platforma e-licitatie.ro.",
+        "Licența și descărcarea fiecărei resurse se verifică (license_id, license_url, resource id).",
+        "Contractorii persoane fizice (PFA) nu se afișează ca persoane; doar firme.",
+        "Nu se însumează valori estimate, angajate și plătite."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: ADR / data.gov.ro, achiziții publice (SEAP). Prelucrat de «Unde se duc banii noștri?».",
+      "personalData": {
+        "present": "unknown",
+        "basis": null,
+        "sensitive": "no"
+      },
+      "access": {
+        "mode": "api",
+        "pollIntervalSeconds": 86400,
+        "minRequestIntervalSeconds": 10,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Adapterul citește API-ul CKAN al data.gov.ro. Licența fiecărei resurse trebuie confirmată (D)."
+    },
+    {
+      "id": "sicap-portal",
+      "sourceId": "anap-sicap",
+      "publisher": "e-licitatie.ro (SEAP/SICAP, portalul)",
+      "status": "blocked",
+      "certainty": "A",
+      "termsUrl": "https://www.e-licitatie.ro/pub/staticpages/TermsAndConditions",
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://www.e-licitatie.ro/pub/staticpages/TermsAndConditions",
+          "quote": "Este interzisă accesarea platformei prin mijloace automate",
+          "consultedAt": "2026-12-20",
+          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+        }
+      ],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "denied",
+        "automatedAccess": "denied",
+        "classify": "denied",
+        "display": "denied",
+        "redistribute": "denied",
+        "commercialUse": "denied",
+        "archive": "denied"
+      },
+      "conditions": [
+        "Nicio extragere automată din portal. Alternativa: exporturile ADR (resursa anap-sicap) și TED."
+      ],
+      "allowedFields": [],
+      "attribution": null,
+      "personalData": {
+        "present": "unknown",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": null,
+        "pollIntervalSeconds": null,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Resursă negativă: documentează interdicția. Testul de depozit verifică că nicio parte din ETL nu accesează domeniul."
+    },
+    {
+      "id": "senat-legis",
+      "sourceId": "senat-legis",
+      "publisher": "Senatul României",
+      "status": "conditional",
+      "certainty": "D",
+      "termsUrl": null,
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://legislatie.just.ro/Public/DetaliiDocument/259087",
+          "quote": "textele oficiale de natură politică, legislativă, administrativă, judiciară",
+          "consultedAt": "2026-12-20",
+          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+        },
+        {
+          "url": "https://www.senat.ro/robots.txt",
+          "quote": null,
+          "consultedAt": "2026-12-20",
+          "note": "Sonda din 20.12.2026: robots.txt a răspuns 404; absența lui nu este permisiune."
+        }
+      ],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "conditional",
+        "redistribute": "unknown",
+        "commercialUse": "unknown",
+        "archive": "conditional"
+      },
+      "conditions": [
+        "Se afișează doar fapte oficiale legate de mandat, cu sursa și data.",
+        "Fără fotografii, biografii, adrese private, CNP, familie sau inferențe.",
+        "Redistribuirea brută și uzul comercial rămân neautorizate până la răspunsul la cererea de reutilizare."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: Senatul României. Prelucrat de «Unde se duc banii noștri?».",
+      "personalData": {
+        "present": "yes",
+        "basis": "Interes public: date legate de mandatul public, din surse oficiale (decizie prudențială C).",
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": "bulk",
+        "pollIntervalSeconds": 86400,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Schițele fișelor legislative: texte oficiale legislative (art. 9 lit. b, Legea 8/1996), dar drepturile asupra metadatelor sunt neclare (D)."
+    },
+    {
+      "id": "cdep-componenta",
+      "sourceId": "cdep-componenta",
+      "publisher": "Camera Deputaților",
+      "status": "conditional",
+      "certainty": "D",
+      "termsUrl": null,
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://legislatie.just.ro/Public/DetaliiDocument/259087",
+          "quote": "textele oficiale de natură politică, legislativă, administrativă, judiciară",
+          "consultedAt": "2026-12-20",
+          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+        },
+        {
+          "url": "https://www.cdep.ro/robots.txt",
+          "quote": "Disallow: /declaratii/",
+          "consultedAt": "2026-12-20",
+          "note": "Sonda din 20.12.2026: singura restricție pentru roboți. Nu se accesează /declaratii/ (declarații de avere și de interese)."
+        }
+      ],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "conditional",
+        "redistribute": "unknown",
+        "commercialUse": "unknown",
+        "archive": "conditional"
+      },
+      "conditions": [
+        "Se afișează doar fapte oficiale legate de mandat, cu sursa și data.",
+        "Fără fotografii, biografii, adrese private, CNP, familie sau inferențe.",
+        "Redistribuirea brută și uzul comercial rămân neautorizate până la răspunsul la cererea de reutilizare."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: Camera Deputaților. Prelucrat de «Unde se duc banii noștri?».",
+      "personalData": {
+        "present": "yes",
+        "basis": "Interes public: date legate de mandatul public, din surse oficiale (decizie prudențială C).",
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": "bulk",
+        "pollIntervalSeconds": 86400,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Componența: nume, mandat, circumscripție. Fotografii și biografii nu se importă."
+    },
+    {
+      "id": "cdep-voturi",
+      "sourceId": "cdep-voturi",
+      "publisher": "Camera Deputaților",
+      "status": "conditional",
+      "certainty": "D",
+      "termsUrl": null,
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://legislatie.just.ro/Public/DetaliiDocument/259087",
+          "quote": "textele oficiale de natură politică, legislativă, administrativă, judiciară",
+          "consultedAt": "2026-12-20",
+          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+        },
+        {
+          "url": "https://www.cdep.ro/robots.txt",
+          "quote": "Disallow: /declaratii/",
+          "consultedAt": "2026-12-20",
+          "note": "Sonda din 20.12.2026: singura restricție pentru roboți. Nu se accesează /declaratii/."
+        }
+      ],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "conditional",
+        "redistribute": "unknown",
+        "commercialUse": "unknown",
+        "archive": "conditional"
+      },
+      "conditions": [
+        "Se afișează doar fapte oficiale legate de mandat, cu sursa și data.",
+        "Fără fotografii, biografii, adrese private, CNP, familie sau inferențe.",
+        "Redistribuirea brută și uzul comercial rămân neautorizate până la răspunsul la cererea de reutilizare."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: Camera Deputaților. Prelucrat de «Unde se duc banii noștri?».",
+      "personalData": {
+        "present": "yes",
+        "basis": "Interes public: date legate de mandatul public, din surse oficiale (decizie prudențială C).",
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": "bulk",
+        "pollIntervalSeconds": 86400,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Voturi nominale ale deputaților, din documente oficiale; fără fotografii sau biografii."
+    },
+    {
+      "id": "rezultatevot",
+      "sourceId": "rezultatevot",
+      "publisher": "Autoritatea Electorală Permanentă / BEC (rezultatevot.ro)",
+      "status": "conditional",
+      "certainty": "D",
+      "termsUrl": null,
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://legislatie.just.ro/Public/DetaliiDocument/259087",
+          "quote": "textele oficiale de natură politică, legislativă, administrativă, judiciară",
+          "consultedAt": "2026-12-20",
+          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+        }
+      ],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "conditional",
+        "redistribute": "unknown",
+        "commercialUse": "unknown",
+        "archive": "conditional"
+      },
+      "conditions": [
+        "Se afișează doar fapte oficiale legate de mandat, cu sursa și data.",
+        "Fără fotografii, biografii, adrese private, CNP, familie sau inferențe.",
+        "Redistribuirea brută și uzul comercial rămân neautorizate până la răspunsul la cererea de reutilizare."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: Autoritatea Electorală Permanentă / BEC (rezultatevot.ro). Prelucrat de «Unde se duc banii noștri?».",
+      "personalData": {
+        "present": "yes",
+        "basis": "Interes public: date legate de mandatul public, din surse oficiale (decizie prudențială C).",
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": "bulk",
+        "pollIntervalSeconds": 86400,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Rezultate electorale oficiale; condițiile de reutilizare nu sunt verificate (D)."
+    },
+    {
+      "id": "ue-buletin-petrolier",
+      "sourceId": "ue-buletin-petrolier",
+      "publisher": "Comisia Europeană (Weekly Oil Bulletin)",
+      "status": "conditional",
+      "certainty": "D",
+      "termsUrl": null,
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+          "quote": null,
+          "consultedAt": null,
+          "note": "Condițiile de reutilizare nu sunt acoperite de dosar (D)."
+        }
+      ],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "unknown",
+        "commercialUse": "unknown",
+        "archive": "allowed"
+      },
+      "conditions": [
+        "Redistribuirea brută și uzul comercial neautorizate până la verificarea condițiilor."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: Comisia Europeană, Weekly Oil Bulletin.",
+      "personalData": {
+        "present": "no",
+        "basis": null,
+        "sensitive": "no"
+      },
+      "access": {
+        "mode": "bulk",
+        "pollIntervalSeconds": 604800,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": ""
+    },
+    {
+      "id": "cnir-proiecte",
+      "sourceId": "cnir-proiecte",
+      "publisher": "CNIR (Compania Națională de Investiții Rutiere)",
+      "status": "conditional",
+      "certainty": "D",
+      "termsUrl": "https://www.cnir.ro/",
+      "robotsUrl": "https://www.cnir.ro/robots.txt",
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://www.cnir.ro/robots.txt",
+          "quote": null,
+          "consultedAt": null,
+          "note": "Probă rulată în decembrie 2026: robots.txt permite tot în afară de /wp-admin/. Robots nu este licență. Termenii de reutilizare nu au fost găsiți."
+        }
+      ],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "conditional",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "unknown",
+        "commercialUse": "unknown",
+        "archive": "allowed"
+      },
+      "conditions": [
+        "Doar fapte de contract (valoare, termen, executant) ale unei companii publice, cu sursa; fără imagini.",
+        "Acces cu rată moderată; fără ocolirea restricțiilor.",
+        "Se cere în scris clarificarea reutilizării (docs/cereri/reutilizare-179-2022.md)."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: CNIR, fișele oficiale de proiect.",
+      "personalData": {
+        "present": "no",
+        "basis": null,
+        "sensitive": "no"
+      },
+      "access": {
+        "mode": "scrape",
+        "pollIntervalSeconds": 604800,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Statut juridic al reutilizării neconfirmat (D); decizie prudențială C."
+    },
+    {
+      "id": "mf-transparenta-bugetara",
+      "sourceId": "mf-transparenta-bugetara",
+      "publisher": "Ministerul Finanțelor",
+      "status": "quarantined",
+      "certainty": "D",
+      "termsUrl": null,
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "unknown",
+        "automatedAccess": "unknown",
+        "classify": "unknown",
+        "display": "unknown",
+        "redistribute": "unknown",
+        "commercialUse": "unknown",
+        "archive": "unknown"
+      },
+      "conditions": [],
+      "allowedFields": [],
+      "attribution": null,
+      "personalData": {
+        "present": "unknown",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": null,
+        "pollIntervalSeconds": null,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Neimplementată; nu are adapter. Se activează doar după verificarea condițiilor de reutilizare și proba tehnică."
+    },
+    {
+      "id": "onrc-firme",
+      "sourceId": "onrc-firme",
+      "publisher": "ONRC",
+      "status": "quarantined",
+      "certainty": "D",
+      "termsUrl": null,
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "unknown",
+        "automatedAccess": "unknown",
+        "classify": "unknown",
+        "display": "unknown",
+        "redistribute": "unknown",
+        "commercialUse": "unknown",
+        "archive": "unknown"
+      },
+      "conditions": [],
+      "allowedFields": [],
+      "attribution": null,
+      "personalData": {
+        "present": "unknown",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": null,
+        "pollIntervalSeconds": null,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Neimplementată; nu are adapter. Se activează doar după verificarea condițiilor de reutilizare și proba tehnică."
+    },
+    {
+      "id": "anaf-ws",
+      "sourceId": "anaf-ws",
+      "publisher": "ANAF",
+      "status": "quarantined",
+      "certainty": "D",
+      "termsUrl": null,
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "unknown",
+        "automatedAccess": "unknown",
+        "classify": "unknown",
+        "display": "unknown",
+        "redistribute": "unknown",
+        "commercialUse": "unknown",
+        "archive": "unknown"
+      },
+      "conditions": [],
+      "allowedFields": [],
+      "attribution": null,
+      "personalData": {
+        "present": "unknown",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": null,
+        "pollIntervalSeconds": null,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Neimplementată; nu are adapter. Se activează doar după verificarea condițiilor de reutilizare și proba tehnică."
+    },
+    {
+      "id": "insse-tempo",
+      "sourceId": "insse-tempo",
+      "publisher": "INS (TEMPO)",
+      "status": "quarantined",
+      "certainty": "D",
+      "termsUrl": null,
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "unknown",
+        "automatedAccess": "unknown",
+        "classify": "unknown",
+        "display": "unknown",
+        "redistribute": "unknown",
+        "commercialUse": "unknown",
+        "archive": "unknown"
+      },
+      "conditions": [],
+      "allowedFields": [],
+      "attribution": null,
+      "personalData": {
+        "present": "unknown",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": null,
+        "pollIntervalSeconds": null,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Neimplementată; nu are adapter. Se activează doar după verificarea condițiilor de reutilizare și proba tehnică."
+    },
+    {
+      "id": "just-portal-legislativ",
+      "sourceId": "just-portal-legislativ",
+      "publisher": "Ministerul Justiției (Portal Legislativ)",
+      "status": "quarantined",
+      "certainty": "D",
+      "termsUrl": null,
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "unknown",
+        "automatedAccess": "unknown",
+        "classify": "unknown",
+        "display": "unknown",
+        "redistribute": "unknown",
+        "commercialUse": "unknown",
+        "archive": "unknown"
+      },
+      "conditions": [],
+      "allowedFields": [],
+      "attribution": null,
+      "personalData": {
+        "present": "unknown",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": null,
+        "pollIntervalSeconds": null,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Neimplementată; nu are adapter. Se activează doar după verificarea condițiilor de reutilizare și proba tehnică."
+    },
+    {
+      "id": "ccr-decizii",
+      "sourceId": "ccr-decizii",
+      "publisher": "Curtea Constituțională",
+      "status": "quarantined",
+      "certainty": "D",
+      "termsUrl": null,
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "unknown",
+        "automatedAccess": "unknown",
+        "classify": "unknown",
+        "display": "unknown",
+        "redistribute": "unknown",
+        "commercialUse": "unknown",
+        "archive": "unknown"
+      },
+      "conditions": [],
+      "allowedFields": [],
+      "attribution": null,
+      "personalData": {
+        "present": "unknown",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": null,
+        "pollIntervalSeconds": null,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Neimplementată; nu are adapter. Se activează doar după verificarea condițiilor de reutilizare și proba tehnică."
+    },
+    {
+      "id": "kohesio-ro",
+      "sourceId": "kohesio-ro",
+      "publisher": "Comisia Europeană (Kohesio)",
+      "status": "quarantined",
+      "certainty": "D",
+      "termsUrl": null,
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://data.europa.eu/en/publications/datastories/linking-data-kohesio-platform",
+          "quote": "available for download and free reuse both in CSV/XLSX and in RDF format",
+          "consultedAt": "2026-12-20",
+          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+        }
+      ],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "unknown",
+        "automatedAccess": "unknown",
+        "classify": "unknown",
+        "display": "unknown",
+        "redistribute": "unknown",
+        "commercialUse": "unknown",
+        "archive": "unknown"
+      },
+      "conditions": [],
+      "allowedFields": [],
+      "attribution": null,
+      "personalData": {
+        "present": "unknown",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": null,
+        "pollIntervalSeconds": null,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Declarație oficială de reutilizare. Descărcarea pentru România, licența setului și limitele de acces nu au fost testate (download_tested: false). Adapter după proba tehnică."
+    },
+    {
+      "id": "ani-declaratii",
+      "sourceId": "ani-declaratii",
+      "publisher": "Agenția Națională de Integritate (ANI)",
+      "status": "blocked",
+      "certainty": "B",
+      "termsUrl": "https://integritate.eu/",
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://integritate.eu/comunicat-privind-termenul-limita-de-depunere-a-declaratiilor-de-avere-si-de-interese-4/",
+          "quote": "nici pe portalul Agenției Naționale de Integritate",
+          "consultedAt": "2026-12-20",
+          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+        }
+      ],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "denied",
+        "automatedAccess": "denied",
+        "classify": "denied",
+        "display": "denied",
+        "redistribute": "denied",
+        "commercialUse": "denied",
+        "archive": "denied"
+      },
+      "conditions": [
+        "Nicio declarație individuală nu se achiziționează, nu se afișează și nu se arhivează (comunicat ANI din 11.05.2026, după Decizia CCR 297/2025)."
+      ],
+      "allowedFields": [],
+      "attribution": null,
+      "personalData": {
+        "present": "yes",
+        "basis": null,
+        "sensitive": "yes"
+      },
+      "access": {
+        "mode": null,
+        "pollIntervalSeconds": null,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Fără oglinzi, OCR sau extragere din arhive istorice. Dacă ar apărea date în cache, instantanee sau istoric Git, se întrerupe publicarea și se evaluează înainte de orice ștergere."
+    },
+    {
+      "id": "presa-digi24",
+      "sourceId": "presa-rss",
+      "publisher": "Digi24",
+      "status": "quarantined",
+      "certainty": "D",
+      "termsUrl": "https://www.digi24.ro/termeni-si-conditii",
+      "robotsUrl": "https://www.digi24.ro/robots.txt",
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://www.digi24.ro/termeni-si-conditii",
+          "quote": null,
+          "consultedAt": "2026-12-20",
+          "note": "Termeni din 24.01.2025: permit distribuirea prin rețele sociale și copierea linkului; limitează republicarea, alterarea și monetizarea; clauza 2.2 interzice traficul excesiv. Permisiunea pentru agregarea continuă a titlurilor nu este verificată. evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit; raport de cercetare juridică secundar din 20.12.2026; sinteză a termenilor, nu text verificat aici"
+        },
+        {
+          "url": "https://www.digi24.ro/robots.txt",
+          "quote": null,
+          "consultedAt": "2026-12-20",
+          "note": "robots.txt citit prin sonda din 20.12.2026: nu interzice generic feed-urile publice. Robots nu este licență și nu înlocuiește termenii."
+        }
+      ],
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "unknown",
+        "automatedAccess": "unknown",
+        "classify": "unknown",
+        "display": "unknown",
+        "redistribute": "denied",
+        "commercialUse": "unknown",
+        "archive": "denied"
+      },
+      "conditions": [
+        "Nu se afișează și nu se stochează titluri până la aprobarea scrisă sau verificarea condițiilor.",
+        "Fără text, descriere, imagine, logo sau înregistrare istorică de titluri."
+      ],
+      "allowedFields": [],
+      "attribution": null,
+      "personalData": {
+        "present": "yes",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": "api",
+        "pollIntervalSeconds": 3600,
+        "maxConcurrency": 1
+      },
+      "retentionDays": 7,
+      "notes": "Condiții restrictive; se cere clarificare pentru agregare continuă."
+    },
+    {
+      "id": "presa-hotnews",
+      "sourceId": "presa-rss",
+      "publisher": "HotNews",
+      "status": "blocked",
+      "certainty": "A",
+      "termsUrl": "https://hotnews.ro/termeni-si-conditii-de-utilizare-ale-site-ului-hotnews-ro",
+      "robotsUrl": "https://hotnews.ro/robots.txt",
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://hotnews.ro/termeni-si-conditii-de-utilizare-ale-site-ului-hotnews-ro",
+          "quote": "Utilizatorii nu pot prelua conținutul site-ului",
+          "consultedAt": "2026-12-20",
+          "note": "§3.3, versiunea din 03.06.2026; o versiune anterioară includea explicit conținutul RSS în definiția serviciilor. evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit; raport de cercetare juridică secundar din 20.12.2026; sinteză a termenilor, nu text verificat aici"
+        },
+        {
+          "url": "https://hotnews.ro/robots.txt",
+          "quote": null,
+          "consultedAt": "2026-12-20",
+          "note": "robots.txt citit prin sonda din 20.12.2026: nu interzice generic feed-urile publice. Robots nu este licență și nu înlocuiește termenii."
+        }
+      ],
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "denied",
+        "automatedAccess": "denied",
+        "classify": "unknown",
+        "display": "unknown",
+        "redistribute": "denied",
+        "commercialUse": "unknown",
+        "archive": "denied"
+      },
+      "conditions": [
+        "Nu se afișează și nu se stochează titluri până la aprobarea scrisă sau verificarea condițiilor.",
+        "Fără text, descriere, imagine, logo sau înregistrare istorică de titluri."
+      ],
+      "allowedFields": [],
+      "attribution": null,
+      "personalData": {
+        "present": "yes",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": "api",
+        "pollIntervalSeconds": 3600,
+        "maxConcurrency": 1
+      },
+      "retentionDays": 7,
+      "notes": "Ingestie automată blocată; se cere acord scris."
+    },
+    {
+      "id": "presa-g4media",
+      "sourceId": "presa-rss",
+      "publisher": "G4Media",
+      "status": "quarantined",
+      "certainty": "D",
+      "termsUrl": "https://www.g4media.ro/",
+      "robotsUrl": "https://www.g4media.ro/robots.txt",
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://www.g4media.ro/",
+          "quote": null,
+          "consultedAt": "2026-12-20",
+          "note": "Nu s-a găsit o politică care să autorizeze republicarea automată a titlurilor RSS (D). raport de cercetare juridică secundar din 20.12.2026; sinteză a termenilor, nu text verificat aici"
+        },
+        {
+          "url": "https://www.g4media.ro/robots.txt",
+          "quote": null,
+          "consultedAt": "2026-12-20",
+          "note": "robots.txt citit prin sonda din 20.12.2026: nu interzice generic feed-urile publice. Robots nu este licență și nu înlocuiește termenii."
+        }
+      ],
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "unknown",
+        "automatedAccess": "unknown",
+        "classify": "unknown",
+        "display": "unknown",
+        "redistribute": "denied",
+        "commercialUse": "unknown",
+        "archive": "denied"
+      },
+      "conditions": [
+        "Nu se afișează și nu se stochează titluri până la aprobarea scrisă sau verificarea condițiilor.",
+        "Fără text, descriere, imagine, logo sau înregistrare istorică de titluri."
+      ],
+      "allowedFields": [],
+      "attribution": null,
+      "personalData": {
+        "present": "yes",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": "api",
+        "pollIntervalSeconds": 3600,
+        "maxConcurrency": 1
+      },
+      "retentionDays": 7,
+      "notes": "Fără autorizare găsită."
+    },
+    {
+      "id": "presa-zf",
+      "sourceId": "presa-rss",
+      "publisher": "Ziarul Financiar",
+      "status": "conditional",
+      "certainty": "A",
+      "termsUrl": "https://www.zf.ro/termeni-si-conditii",
+      "robotsUrl": "https://www.zf.ro/robots.txt",
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://www.zf.ro/termeni-si-conditii",
+          "quote": "doar în limita a 250 de semne, spaţiile şi URL-ul/hyperlink-ul nu sunt luate în considerare",
+          "consultedAt": "2026-12-20",
+          "note": "Citat verificat prin sonda din 20.12.2026 (rulată de pe infrastructura din România). Cere sursă citată cu link în primul paragraf; preluarea peste limită cere acord. Nu este verificat dacă acoperă automatizarea continuă. Dosarul inițial dădea acești termeni ca NON TROVATO."
+        },
+        {
+          "url": "https://www.zf.ro/robots.txt",
+          "quote": null,
+          "consultedAt": "2026-12-20",
+          "note": "robots.txt citit prin sonda din 20.12.2026: nu interzice generic feed-urile publice. Robots nu este licență și nu înlocuiește termenii."
+        }
+      ],
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "unknown",
+        "automatedAccess": "unknown",
+        "classify": "unknown",
+        "display": "unknown",
+        "redistribute": "denied",
+        "commercialUse": "unknown",
+        "archive": "denied"
+      },
+      "conditions": [
+        "Nu se afișează și nu se stochează titluri până la aprobarea scrisă sau verificarea condițiilor.",
+        "Fără text, descriere, imagine, logo sau înregistrare istorică de titluri."
+      ],
+      "allowedFields": [],
+      "attribution": null,
+      "personalData": {
+        "present": "yes",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": "api",
+        "pollIntervalSeconds": 3600,
+        "maxConcurrency": 1
+      },
+      "retentionDays": 7,
+      "notes": "Concesiune parțială, condiționată de atribuire; neverificată pentru automatizare."
+    },
+    {
+      "id": "presa-economica",
+      "sourceId": "presa-rss",
+      "publisher": "Economica.net",
+      "status": "blocked",
+      "certainty": "A",
+      "termsUrl": "https://www.economica.net/termeni-si-conditii",
+      "robotsUrl": "https://www.economica.net/robots.txt",
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://www.economica.net/termeni-si-conditii",
+          "quote": "Este interzisa crearea de legaturi cu acest site ale altor site-uri sau invers, fara un acord prealabil scris.",
+          "consultedAt": "2026-12-20",
+          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit; raport de cercetare juridică secundar din 20.12.2026; sinteză a termenilor, nu text verificat aici"
+        },
+        {
+          "url": "https://www.economica.net/robots.txt",
+          "quote": null,
+          "consultedAt": "2026-12-20",
+          "note": "robots.txt a răspuns 404 la sonda din 20.12.2026; absența lui nu este permisiune."
+        }
+      ],
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "denied",
+        "automatedAccess": "denied",
+        "classify": "unknown",
+        "display": "unknown",
+        "redistribute": "denied",
+        "commercialUse": "unknown",
+        "archive": "denied"
+      },
+      "conditions": [
+        "Nu se afișează și nu se stochează titluri până la aprobarea scrisă sau verificarea condițiilor.",
+        "Fără text, descriere, imagine, logo sau înregistrare istorică de titluri."
+      ],
+      "allowedFields": [],
+      "attribution": null,
+      "personalData": {
+        "present": "yes",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": "api",
+        "pollIntervalSeconds": 3600,
+        "maxConcurrency": 1
+      },
+      "retentionDays": 7,
+      "notes": "Integrare automată blocată; se cere acord scris. Nu se afirmă că hyperlink-urile sunt interzise în general prin lege."
+    },
+    {
+      "id": "presa-profit",
+      "sourceId": "presa-rss",
+      "publisher": "Profit.ro",
+      "status": "quarantined",
+      "certainty": "D",
+      "termsUrl": "https://www.profit.ro/contact",
+      "robotsUrl": "https://www.profit.ro/robots.txt",
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://www.profit.ro/live/alexandru-debrezeni-la-profit-live-17372384",
+          "quote": null,
+          "consultedAt": "2026-12-20",
+          "note": "Clauză de reluare până la 500 de caractere, cu sursă în lead și link activ, găsită în articole istorice; nu este confirmată o licență generală pentru RSS în 2026. raport de cercetare juridică secundar din 20.12.2026; sinteză a termenilor, nu text verificat aici"
+        },
+        {
+          "url": "https://www.profit.ro/robots.txt",
+          "quote": null,
+          "consultedAt": "2026-12-20",
+          "note": "robots.txt citit prin sonda din 20.12.2026: nu interzice generic feed-urile publice. Robots nu este licență și nu înlocuiește termenii."
+        }
+      ],
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "unknown",
+        "automatedAccess": "unknown",
+        "classify": "unknown",
+        "display": "unknown",
+        "redistribute": "denied",
+        "commercialUse": "unknown",
+        "archive": "denied"
+      },
+      "conditions": [
+        "Nu se afișează și nu se stochează titluri până la aprobarea scrisă sau verificarea condițiilor.",
+        "Fără text, descriere, imagine, logo sau înregistrare istorică de titluri."
+      ],
+      "allowedFields": [],
+      "attribution": null,
+      "personalData": {
+        "present": "yes",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": "api",
+        "pollIntervalSeconds": 3600,
+        "maxConcurrency": 1
+      },
+      "retentionDays": 7,
+      "notes": "Clauză istorică de 500 de caractere; actualitatea și aplicarea la RSS neconfirmate."
+    },
+    {
+      "id": "presa-libertatea",
+      "sourceId": "presa-rss",
+      "publisher": "Libertatea",
+      "status": "blocked",
+      "certainty": "A",
+      "termsUrl": "https://www.libertatea.ro/confidentialitate",
+      "robotsUrl": "https://www.libertatea.ro/robots.txt",
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://www.libertatea.ro/confidentialitate",
+          "quote": "preluarea sistematica de continut sau de date de pe acest site web, precum si extragerea textului si a datelor",
+          "consultedAt": "2026-12-20",
+          "note": "Citat verificat prin sonda din 20.12.2026; clauza invocă art. 36¹ din Legea 8/1996 și vizează roboții, indexarea și colectarea conținutului."
+        },
+        {
+          "url": "https://www.libertatea.ro/robots.txt",
+          "quote": null,
+          "consultedAt": "2026-12-20",
+          "note": "robots.txt citit prin sonda din 20.12.2026: nu interzice generic feed-urile publice. Robots nu este licență și nu înlocuiește termenii."
+        }
+      ],
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "denied",
+        "automatedAccess": "denied",
+        "classify": "unknown",
+        "display": "unknown",
+        "redistribute": "denied",
+        "commercialUse": "unknown",
+        "archive": "denied"
+      },
+      "conditions": [
+        "Nu se afișează și nu se stochează titluri până la aprobarea scrisă sau verificarea condițiilor.",
+        "Fără text, descriere, imagine, logo sau înregistrare istorică de titluri."
+      ],
+      "allowedFields": [],
+      "attribution": null,
+      "personalData": {
+        "present": "yes",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": "api",
+        "pollIntervalSeconds": 3600,
+        "maxConcurrency": 1
+      },
+      "retentionDays": 7,
+      "notes": "Interdicție explicită de extragere sistematică; conectorul rămâne oprit."
+    },
+    {
+      "id": "presa-realitatea",
+      "sourceId": "presa-rss",
+      "publisher": "Realitatea.net",
+      "status": "conditional",
+      "certainty": "A",
+      "termsUrl": "https://www.realitatea.net/termeni-si-conditii",
+      "robotsUrl": "https://www.realitatea.net/robots.txt",
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://www.realitatea.net/termeni-si-conditii",
+          "quote": "Este permisă preluarea unui maxim de 200 de caractere",
+          "consultedAt": "2026-12-20",
+          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit. Raportul secundar nu a găsit nicio licență RSS și notează interdicții privind accesul prin căi neprevăzute; sursele se contrazic, se aplică lectura restrictivă."
+        },
+        {
+          "url": "https://www.realitatea.net/robots.txt",
+          "quote": null,
+          "consultedAt": "2026-12-20",
+          "note": "robots.txt citit prin sonda din 20.12.2026: nu interzice generic feed-urile publice. Robots nu este licență și nu înlocuiește termenii."
+        }
+      ],
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "unknown",
+        "automatedAccess": "unknown",
+        "classify": "unknown",
+        "display": "unknown",
+        "redistribute": "denied",
+        "commercialUse": "unknown",
+        "archive": "denied"
+      },
+      "conditions": [
+        "Nu se afișează și nu se stochează titluri până la aprobarea scrisă sau verificarea condițiilor.",
+        "Fără text, descriere, imagine, logo sau înregistrare istorică de titluri."
+      ],
+      "allowedFields": [],
+      "attribution": null,
+      "personalData": {
+        "present": "yes",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": "api",
+        "pollIntervalSeconds": 3600,
+        "maxConcurrency": 1
+      },
+      "retentionDays": 7,
+      "notes": "Surse contradictorii (200 de caractere permise vs. licență RSS negăsită); acces neautorizat până la clarificare."
+    },
+    {
+      "id": "presa-recorder",
+      "sourceId": "presa-rss",
+      "publisher": "Recorder",
+      "status": "blocked",
+      "certainty": "C",
+      "termsUrl": "https://recorder.ro/termene-si-conditii-pentru-vizitatori/",
+      "robotsUrl": "https://recorder.ro/robots.txt",
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://recorder.ro/termene-si-conditii-pentru-vizitatori/",
+          "quote": null,
+          "consultedAt": "2026-12-20",
+          "note": "Termeni din 23.02.2026: interzic reproducerea, chiar parțială, adaptarea, extrasele și distribuirea în afara utilizării personale, private și necomerciale, fără consimțământ. evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit; raport de cercetare juridică secundar din 20.12.2026; sinteză a termenilor, nu text verificat aici"
+        },
+        {
+          "url": "https://recorder.ro/robots.txt",
+          "quote": null,
+          "consultedAt": "2026-12-20",
+          "note": "robots.txt citit prin sonda din 20.12.2026: nu interzice generic feed-urile publice. Robots nu este licență și nu înlocuiește termenii."
+        }
+      ],
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "denied",
+        "automatedAccess": "denied",
+        "classify": "unknown",
+        "display": "unknown",
+        "redistribute": "denied",
+        "commercialUse": "unknown",
+        "archive": "denied"
+      },
+      "conditions": [
+        "Nu se afișează și nu se stochează titluri până la aprobarea scrisă sau verificarea condițiilor.",
+        "Fără text, descriere, imagine, logo sau înregistrare istorică de titluri."
+      ],
+      "allowedFields": [],
+      "attribution": null,
+      "personalData": {
+        "present": "yes",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": "api",
+        "pollIntervalSeconds": 3600,
+        "maxConcurrency": 1
+      },
+      "retentionDays": 7,
+      "notes": "Reproducere subordonată acordului; se propune colaborare civică."
+    },
+    {
+      "id": "factual-ro",
+      "sourceId": null,
+      "publisher": "Factual.ro",
+      "status": "quarantined",
+      "certainty": "D",
+      "termsUrl": "https://www.factual.ro/",
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://www.factual.ro/",
+          "quote": null,
+          "consultedAt": null,
+          "note": "Pagina indică „Toate drepturile rezervate”; o politică de reutilizare nu a fost găsită (D)."
+        }
+      ],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "denied",
+        "automatedAccess": "denied",
+        "classify": "denied",
+        "display": "denied",
+        "redistribute": "denied",
+        "commercialUse": "denied",
+        "archive": "denied"
+      },
+      "conditions": [
+        "Fără import în masă de verdicte; fără insigne de fact-checking asociate automat unor persoane.",
+        "Se cere permisiune explicită: câmpuri, frecvență, arhivă, licență comercială (docs/cereri/colaborari.md)."
+      ],
+      "allowedFields": [],
+      "attribution": null,
+      "personalData": {
+        "present": "unknown",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": null,
+        "pollIntervalSeconds": null,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Nu există adapter. Colaborarea se face prin acord, nu prin reutilizare."
+    },
+    {
+      "id": "leginoi-date",
+      "sourceId": null,
+      "publisher": "LegiNoi.ro",
+      "status": "quarantined",
+      "certainty": "D",
+      "termsUrl": "https://leginoi.ro/date-deschise/",
+      "robotsUrl": null,
+      "licenseId": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ro",
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://leginoi.ro/date-deschise/",
+          "quote": null,
+          "consultedAt": null,
+          "note": "Proiectul declară CC BY 4.0 cu atribuire „Sursa: leginoi.ro, din fișele oficiale senat.ro / cdep.ro”. Lanțul de drepturi spre senat.ro și cdep.ro nu a fost verificat (D). Raportul secundar îl consideră utilizabil cu atribuire; dosarul inițial cere verificarea lanțului. Se aplică lectura restrictivă."
+        },
+        {
+          "url": "https://leginoi.ro/robots.txt",
+          "quote": null,
+          "consultedAt": "2026-12-20",
+          "note": "Sonda din 20.12.2026: robots.txt permite accesul și declară semnale pentru conținut AI; nu verifică lanțul de drepturi din amonte."
+        }
+      ],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "denied",
+        "automatedAccess": "denied",
+        "classify": "denied",
+        "display": "denied",
+        "redistribute": "denied",
+        "commercialUse": "denied",
+        "archive": "denied"
+      },
+      "conditions": [
+        "Nu se importă și nu se atribuie CC BY 4.0 în amonte doar pentru că proiectul o declară. Se cer proveniența, sursa și drepturile (docs/cereri/colaborari.md)."
+      ],
+      "allowedFields": [],
+      "attribution": null,
+      "personalData": {
+        "present": "unknown",
+        "basis": null,
+        "sensitive": "unknown"
+      },
+      "access": {
+        "mode": null,
+        "pollIntervalSeconds": null,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Posibilă integrare după verificarea lanțului de licențiere."
+    }
+  ]
+}

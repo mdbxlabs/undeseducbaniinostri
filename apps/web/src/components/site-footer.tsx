@@ -18,6 +18,10 @@ export function SiteFooter() {
           <Link to="/de-verificat">{m.chk_footer()}</Link>
           <Link to="/date">{m.footer_data()}</Link>
           <Link to="/harta">{m.footer_map()}</Link>
+          <Link to="/despre">{m.footer_about_page()}</Link>
+          <Link to="/politica-editoriala">{m.footer_editorial()}</Link>
+          <Link to="/corecturi">{m.footer_corrections()}</Link>
+          <Link to="/licente">{m.footer_licenses()}</Link>
           <Link to="/confidentialitate">{m.footer_privacy()}</Link>
           <Link to="/termeni">{m.footer_terms()}</Link>
           <Link to="/credite">{m.footer_credits()}</Link>

@@ -33,11 +33,11 @@ export const getHomeMinis = createServerFn({ method: 'GET' }).handler(async () =
   const latest = news
     ? distinctStories(news.items, 5).map((i) => ({
         id: i.id,
-        title: i.title,
+        title: i.displayText,
         url: i.url,
-        outlet: news.feeds[i.feed]?.name ?? i.feed,
-        date: i.date,
-        topics: i.topics,
+        outlet: i.publisher,
+        date: i.publishedAt,
+        topics: i.themes,
       }))
     : []
 

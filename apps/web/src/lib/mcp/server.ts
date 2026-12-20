@@ -1,6 +1,7 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js'
 import { z } from 'zod'
-import { DATASETS, isVerified, PREVIEW } from './datasets'
+import { canExport, DATASETS, isVerified, PREVIEW } from './datasets'
+import { exportManifest } from './manifest'
 
 const MAX_LIMIT = 200
 
@@ -31,7 +32,7 @@ export function createMcpServer() {
     },
     async () => {
       const list = await Promise.all(
-        DATASETS.map(async (d) => ({
+        DATASETS.filter((d) => canExport(d.sourceId)).map(async (d) => ({
           name: d.name,
           description: d.description,
           sourceId: d.sourceId,
@@ -70,7 +71,7 @@ export function createMcpServer() {
     },
     async ({ dataset, filters, limit, offset }) => {
       const d = DATASETS.find((x) => x.name === dataset)
-      if (!d) {
+      if (!d || !canExport(d.sourceId)) {
         return { ...json({ error: `Set necunoscut: ${dataset}` }), isError: true }
       }
       const verified = d.sourceId === 'registru' || isVerified(d.sourceId)
@@ -96,6 +97,7 @@ export function createMcpServer() {
         dataset,
         sourceId: d.sourceId,
         verified,
+        manifest: exportManifest(d, all),
         total: matched.length,
         offset: start,
         rows: matched.slice(start, start + size),

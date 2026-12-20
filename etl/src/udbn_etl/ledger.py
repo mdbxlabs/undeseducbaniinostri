@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import time
 from dataclasses import asdict, dataclass, field
 from datetime import UTC, datetime
 from pathlib import Path
@@ -15,13 +16,18 @@ from typing import Literal
 
 import httpx
 
-from . import PARSER_VERSION
+from . import PARSER_VERSION, politici
 from .registry import load_registry
 
 DEFAULT_DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 USER_AGENT = "undeseducbaniinostri-etl/0.1 (+https://github.com/mdbxlabs/undeseducbaniinostri)"
 
 FetchStatus = Literal["ok", "eroare", "neschimbat"]
+
+# Ultima cerere reală către fiecare gazdă, pentru intervalul minim cerut de politica resursei
+# (de exemplu Crawl-Delay din robots.txt). Un fetch pe gazdă o dată, în ordine.
+_ULTIMA_CERERE: dict[str, float] = {}
+_SOMN = time.sleep
 
 
 @dataclass(frozen=True)
@@ -91,9 +97,31 @@ class Ledger:
         client: httpx.Client | None = None,
         timeout: float = 60.0,
         json_body: dict | None = None,
+        resource_id: str | None = None,
     ) -> tuple[FetchReceipt, bytes | None]:
-        """Descarcă `url` pentru sursa `source_id`. O eroare devine chitanță, nu excepție tăcută."""
+        """Descarcă `url` pentru sursa `source_id`. O eroare devine chitanță, nu excepție tăcută.
+
+        Înainte de orice cerere de rețea se verifică politica resursei (`resource_id`, implicit
+        sursa): o resursă blocată, în carantină sau fără politică nu se descarcă, iar refuzul
+        rămâne ca o chitanță `eroare` cu motivul, nu ca un zero.
+        """
         source = load_registry().get(source_id)
+        decision = (
+            politici.authorize_resource(resource_id, "acquire")
+            if resource_id
+            else politici.authorize_source(source_id, "acquire")
+        )
+        if not decision.ok:
+            return self.record(
+                FetchReceipt(
+                    source_id=source_id,
+                    url=url,
+                    status="eroare",
+                    license=source.license,
+                    parser_version=PARSER_VERSION,
+                    error=f"POLITICA: {decision.reason}",
+                )
+            ), None
         own = client is None
         http = client or httpx.Client(
             headers={"user-agent": USER_AGENT}, timeout=timeout, follow_redirects=True
@@ -111,7 +139,15 @@ class Ledger:
             "request_body": body,
         }
 
+        interval = politici.min_interval(resource_id or source_id) if own else 0.0
+
         def send(c: httpx.Client) -> httpx.Response:
+            if interval:
+                host = httpx.URL(url).host
+                wait = _ULTIMA_CERERE.get(host, 0.0) + interval - time.monotonic()
+                if wait > 0:
+                    _SOMN(wait)
+                _ULTIMA_CERERE[host] = time.monotonic()
             if body is None:
                 return c.get(url)
             return c.post(url, content=body, headers={"content-type": "application/json"})
