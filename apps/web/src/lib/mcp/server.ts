@@ -2,8 +2,11 @@ import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js'
 import { z } from 'zod'
 import { canExport, DATASETS, isVerified, PREVIEW } from './datasets'
 import { exportManifest } from './manifest'
+import { METODOLOGIE_MD, REGULI } from './metodologie'
 
 const MAX_LIMIT = 200
+const MAX_OFFSET = 1_000_000
+const MAX_FILTERS = 10
 
 const cache = new Map<string, Promise<Record<string, string | number | null>[]>>()
 const rowsOf = (name: string, load: () => Promise<Record<string, string | number | null>[]>) => {
@@ -20,7 +23,12 @@ const json = (value: unknown) => ({
 })
 
 export function createMcpServer() {
-  const server = new McpServer({ name: 'undeseducbaniinostri', version: '1.0.0-pre' })
+  const server = new McpServer(
+    { name: 'undeseducbaniinostri', version: '1.0.0-pre' },
+    {
+      instructions: `Date publice despre banii publici și legile României, doar pentru citire. Reguli: ${REGULI.join(' ')}`,
+    },
+  )
 
   server.registerTool(
     'list_datasets',
@@ -43,11 +51,7 @@ export function createMcpServer() {
       )
       return json({
         datasets: list,
-        rules: [
-          'Valorile sunt text zecimal exact; null înseamnă lipsă, nu zero.',
-          'Măsuri diferite (plăți, credite aprobate, estimări) nu se adună.',
-          'Un semnal sau o valoare neobișnuită nu dovedește risipă sau fraudă.',
-        ],
+        rules: REGULI,
       })
     },
   )
@@ -59,13 +63,14 @@ export function createMcpServer() {
       description:
         'Rânduri dintr-un set de date, filtrate prin egalitate pe coloane. Maximum 200 de rânduri pe cerere; folosește offset pentru paginare.',
       inputSchema: {
-        dataset: z.string().describe('numele setului, din list_datasets'),
+        dataset: z.string().max(64).describe('numele setului, din list_datasets'),
         filters: z
-          .record(z.string(), z.union([z.string(), z.number()]))
+          .record(z.string().max(64), z.union([z.string().max(200), z.number()]))
+          .refine((f) => Object.keys(f).length <= MAX_FILTERS, `cel mult ${MAX_FILTERS} filtre`)
           .optional()
           .describe('egalitate pe coloane, de ex. {"county": "Cluj", "year": 2025}'),
         limit: z.number().int().min(1).max(MAX_LIMIT).optional(),
-        offset: z.number().int().min(0).optional(),
+        offset: z.number().int().min(0).max(MAX_OFFSET).optional(),
       },
       annotations: { readOnlyHint: true, openWorldHint: false },
     },
@@ -103,6 +108,39 @@ export function createMcpServer() {
         rows: matched.slice(start, start + size),
       })
     },
+  )
+
+  server.registerResource(
+    'metodologie',
+    'udbn://metodologie',
+    {
+      title: 'Metodologie și reguli',
+      description: 'Cum se citesc și se compară datele; ce nu se poate concluziona din ele.',
+      mimeType: 'text/markdown',
+    },
+    async (uri) => ({
+      contents: [{ uri: uri.href, mimeType: 'text/markdown', text: METODOLOGIE_MD }],
+    }),
+  )
+
+  server.registerPrompt(
+    'intrebare_civica',
+    {
+      title: 'Întrebare despre bani publici sau legi',
+      description: 'Pregătește o întrebare cu regulile de metodă ale proiectului.',
+      argsSchema: { intrebare: z.string().max(1000).describe('întrebarea, în română') },
+    },
+    ({ intrebare }) => ({
+      messages: [
+        {
+          role: 'user',
+          content: {
+            type: 'text',
+            text: `${METODOLOGIE_MD}\nFolosește list_datasets, apoi query_dataset. Întrebarea: ${intrebare}`,
+          },
+        },
+      ],
+    }),
   )
 
   return server

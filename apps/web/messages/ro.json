@@ -1270,10 +1270,15 @@
   "mcp_vscode": "VS Code: comanda „MCP: Add Server”, tip HTTP.",
   "mcp_gemini": "Gemini: în documentația consultată, aplicațiile MCP personalizate nu sunt disponibile utilizatorilor din România în aplicația pentru public larg.",
   "mcp_tools_t": "Ce poate citi",
-  "mcp_tools_b": "Două unelte, ambele doar pentru citire: `list_datasets` (seturile de date, sursa și dacă sursa este verificată) și `query_dataset` (rânduri filtrate, cu manifest: sursă, licență, atribuire, amprentă). Seturile a căror sursă nu permite redistribuirea nu sunt oferite.",
+  "mcp_tools_b": "Două unelte, ambele doar pentru citire: `list_datasets` (seturile de date, sursa și dacă sursa este verificată) și `query_dataset` (rânduri filtrate, cu manifest: sursă, licență, atribuire, amprentă). Serverul oferă și metodologia ca resursă și un prompt cu regulile de metodă. Seturile a căror sursă nu permite redistribuirea nu sunt oferite; legislația și voturile nu sunt încă disponibile prin acest server.",
   "mcp_privacy_t": "Ce trebuie să știi",
   "mcp_privacy_b": "Conversația ta rămâne între tine și furnizorul aplicației tale; costurile sunt ale contului tău. Aplicația poate trimite serverului nostru termeni de căutare derivați din întrebare, deci nu scrie date personale în întrebări. Răspunsurile pot conține erori: verifică cifrele la sursa oficială.",
   "priv_mcp_t": "Serverul MCP",
   "priv_mcp_b": "Dacă îți conectezi asistentul prin serverul MCP, întrebările tale merg la furnizorul aplicației tale, nu la noi. Serverul primește doar parametrii interogării (set de date, filtre) și nu cere autentificare. Nu stocăm conținutul conversațiilor; păstrarea jurnalelor de acces nu este încă stabilită.",
-  "footer_mcp": "Conectează-ți asistentul"
+  "footer_mcp": "Conectează-ți asistentul",
+  "mcp_skills_t": "Competențe pentru asistent (Agent Skills)",
+  "mcp_skills_b": "Pentru aplicațiile care acceptă competențe, depozitul proiectului conține trei: una generală, una pentru finanțe publice și una pentru achiziții publice. Ele spun asistentului ce seturi să folosească, cum să le citească și ce nu poate concluziona. Nu conțin cifre: cifrele vin doar de la server.",
+  "mcp_skills_link": "Competențele pe GitHub",
+  "mcp_limits_t": "Limite de folosire",
+  "mcp_limits_b": "Serverul limitează numărul de cereri pe rețea și mărimea fiecărei cereri, ca accesul să rămână gratuit pentru toți. Nu cere cont și nu păstrează conținutul conversațiilor."
 }
