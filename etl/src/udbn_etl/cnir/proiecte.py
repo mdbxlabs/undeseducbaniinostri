@@ -9,7 +9,9 @@ chirilic, U+0410, în „Autostrada”, sau „o” grecesc, U+03BF). Textul se 
 latine echivalente înainte de orice căutare, ca „A8” să fie găsit oriunde.
 
 Sumele: „785.215.709,98 lei fără TVA” devine `785215709.98`, cu moneda și mențiunea TVA păstrate
-separat. O sumă care nu se poate citi exact rămâne lipsă (`None`), nu zero.
+separat. O sumă care nu se poate citi exact rămâne lipsă (`None`), nu zero. Valoarea contractului
+semnat („Valoare contract”) și valoarea estimată a unei licitații încă neatribuite („Valoarea
+estimata a contractului”) sunt măsuri diferite: se păstrează în câmpuri separate și nu se adună.
 """
 
 from __future__ import annotations
@@ -90,6 +92,23 @@ def cards(page_html: str) -> dict[str, str]:
     return out
 
 
+def _money(text: str | None) -> tuple[str | None, str | None, str | None]:
+    """(sumă, monedă, TVA) dintr-un text ca „785.215.709,98 lei fără TVA”."""
+    if not text or not (m := _MONEY.match(text)):
+        return None, None, None
+    amount = ro_decimal(m.group(1))
+    if amount is None:
+        return None, None, None
+    currency = "RON" if m.group(2).lower() in ("lei", "ron") else "EUR"
+    rest = m.group(3).lower()
+    vat = (
+        "fara_tva"
+        if "fără tva" in rest or "fara tva" in rest
+        else ("cu_tva" if "tva" in rest else None)
+    )
+    return amount, currency, vat
+
+
 def parse_page(page_html: str) -> dict[str, Any]:
     c = cards(page_html)
 
@@ -101,22 +120,14 @@ def parse_page(page_html: str) -> dict[str, Any]:
 
     status = pick("status")
     length_text = pick("lungime")
-    value_text = pick("valoare")
+    # Măsuri diferite: contractul semnat și valoarea estimată a unei licitații.
+    value_text = pick("valoare contract")
+    estimate_text = pick("valoarea estimat", "valoare estimat")
     km = None
     if length_text and (m := _KM.match(length_text)):
         km = ro_decimal(m.group(1))
-    amount = currency = vat = None
-    if value_text and (m := _MONEY.match(value_text)):
-        amount = ro_decimal(m.group(1))
-        currency = "RON" if m.group(2).lower() in ("lei", "ron") else "EUR"
-        rest = m.group(3).lower()
-        vat = (
-            "fara_tva"
-            if "fără tva" in rest or "fara tva" in rest
-            else ("cu_tva" if "tva" in rest else None)
-        )
-        if amount is None:
-            currency = vat = None
+    amount, currency, vat = _money(value_text)
+    estimate, estimate_currency, estimate_vat = _money(estimate_text)
     progress = None
     if status and (m := _PROGRESS.search(status)):
         p = int(m.group(1))
@@ -130,8 +141,12 @@ def parse_page(page_html: str) -> dict[str, Any]:
         "currency": currency,
         "vat": vat,
         "valueText": value_text,
-        "contractor": pick("antreprenor", "consultant", "prestator"),
-        "term": pick("termen"),
+        "estimatedValue": estimate,
+        "estimatedCurrency": estimate_currency,
+        "estimatedVat": estimate_vat,
+        "estimatedText": estimate_text,
+        "contractor": pick("antreprenor", "supervizor", "consultant", "prestator"),
+        "term": pick("termen", "durat"),
     }
 
 
