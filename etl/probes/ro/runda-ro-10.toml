@@ -1,0 +1,18 @@
+# Lungimea oficială a autostrăzilor: Eurostat (road_if_motorwa) și paginile CNAIR, pentru
+# comparația cu traseele din OpenStreetMap.
+
+[[probe]]
+id = "eurostat-road-if-motorwa"
+url = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_if_motorwa?format=JSON&lang=EN&geo=RO&sinceTimePeriod=2015"
+
+[[probe]]
+id = "cnair-acasa"
+url = "https://www.cnair.ro/"
+
+[[probe]]
+id = "cnair-retea"
+url = "https://www.cnair.ro/index.php/retea-de-drumuri"
+
+[[probe]]
+id = "cnir-acasa"
+url = "https://www.cnir.ro/"
