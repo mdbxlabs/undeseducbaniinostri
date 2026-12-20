@@ -1,21 +1,13 @@
-# CNIR: API-ul WordPress (tipurile de conținut, proiectele, segmentele); CNAIR: site-ul oficial.
+# CNIR: regulile pentru roboți și pagina de reglementări (condiții de reutilizare).
 
 [[probe]]
-id = "cnir-wp-types"
-url = "https://www.cnir.ro/wp-json/wp/v2/types"
+id = "cnir-robots"
+url = "https://www.cnir.ro/robots.txt"
 
 [[probe]]
-id = "cnir-wp-proiecte"
-url = "https://www.cnir.ro/wp-json/wp/v2/proiecte?per_page=100"
+id = "cnir-reglementari"
+url = "https://www.cnir.ro/reglementari/"
 
 [[probe]]
-id = "cnir-wp-segment"
-url = "https://www.cnir.ro/wp-json/wp/v2/segment?per_page=100"
-
-[[probe]]
-id = "cnir-harta"
-url = "https://www.cnir.ro/harta-interactiva/"
-
-[[probe]]
-id = "cnadnr-acasa"
-url = "https://www.cnadnr.ro/"
+id = "cnir-interes-public"
+url = "https://www.cnir.ro/legea-544/"
