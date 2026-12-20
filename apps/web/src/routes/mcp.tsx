@@ -54,8 +54,25 @@ function Page() {
           </h2>
           <p className="mt-2 text-ink-soft">{m.mcp_tools_b()}</p>
         </section>
-        <section aria-labelledby="stiri">
-          <h2 id="stiri" className="text-xl font-bold">
+        <section aria-labelledby="competente">
+          <h2 id="competente" className="text-xl font-bold">
+            {m.mcp_skills_t()}
+          </h2>
+          <p className="mt-2 text-ink-soft">{m.mcp_skills_b()}</p>
+          <p className="mt-2">
+            <a href="https://github.com/mdbxlabs/undeseducbaniinostri/tree/main/skills">
+              {m.mcp_skills_link()}
+            </a>
+          </p>
+        </section>
+        <section aria-labelledby="limite">
+          <h2 id="limite" className="text-xl font-bold">
+            {m.mcp_limits_t()}
+          </h2>
+          <p className="mt-2 text-ink-soft">{m.mcp_limits_b()}</p>
+        </section>
+        <section aria-labelledby="confidentialitate">
+          <h2 id="confidentialitate" className="text-xl font-bold">
             {m.mcp_privacy_t()}
           </h2>
           <p className="mt-2 text-ink-soft">{m.mcp_privacy_b()}</p>
