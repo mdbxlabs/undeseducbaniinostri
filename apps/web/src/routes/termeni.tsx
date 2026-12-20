@@ -14,6 +14,9 @@ const SECTIONS = [
   { title: m.terms_advice_t, body: m.terms_advice_b },
   { title: m.terms_sources_t, body: m.terms_sources_b },
   { title: m.terms_license_t, body: m.terms_license_b },
+  { title: m.terms_links_t, body: m.terms_links_b },
+  { title: m.terms_ip_t, body: m.terms_ip_b },
+  { title: m.terms_use_t, body: m.terms_use_b },
   { title: m.terms_changes_t, body: m.terms_changes_b },
 ] as const
 

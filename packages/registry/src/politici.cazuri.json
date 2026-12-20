@@ -1,0 +1,295 @@
+{
+  "$comment": "Cazuri comune pentru politici.ts și politici.py. Fiecare caz pornește de la `base` și aplică `patch` (politica se îmbină pe chei).",
+  "base": {
+    "id": "eurostat-cofog",
+    "sourceId": "eurostat-cofog",
+    "publisher": "Eurostat",
+    "status": "allowed",
+    "certainty": "A",
+    "termsUrl": "https://ec.europa.eu/eurostat/help/copyright-notice",
+    "robotsUrl": null,
+    "licenseId": "CC-BY-4.0",
+    "licenseUrl": null,
+    "statutoryBasis": null,
+    "evidence": [
+      {
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "quote": "for commercial or non-commercial purposes is authorised provided the source is acknowledged",
+        "consultedAt": "2026-12-20",
+        "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+      }
+    ],
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-03-20",
+    "policy": {
+      "acquire": "allowed",
+      "automatedAccess": "conditional",
+      "classify": "allowed",
+      "display": "allowed",
+      "redistribute": "allowed",
+      "commercialUse": "allowed",
+      "archive": "allowed"
+    },
+    "conditions": [
+      "Se citează sursa (Eurostat) și codul setului de date.",
+      "Transformările se declară; se exclud logourile și materialele terților.",
+      "Acces automat moderat, cu User-Agent identificabil."
+    ],
+    "allowedFields": [],
+    "attribution": "Sursa: Eurostat. Prelucrat de «Unde se duc banii noștri?»; Eurostat nu răspunde de prelucrare.",
+    "personalData": {
+      "present": "no",
+      "basis": null,
+      "sensitive": "no"
+    },
+    "access": {
+      "mode": "api",
+      "pollIntervalSeconds": 86400,
+      "maxConcurrency": 1
+    },
+    "retentionDays": null,
+    "notes": "Indicatori agregați la nivel de țară; fără date personale."
+  },
+  "cases": [
+    {
+      "name": "allowed: acquire permis",
+      "action": "acquire",
+      "patch": {
+        "policy": {
+          "automatedAccess": "allowed"
+        }
+      },
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "level": "allowed"
+      }
+    },
+    {
+      "name": "conditional pe acțiune întoarce nivelul conditional",
+      "action": "display",
+      "patch": {
+        "policy": {
+          "display": "conditional"
+        }
+      },
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "level": "conditional"
+      }
+    },
+    {
+      "name": "unknown nu este permisiune",
+      "action": "display",
+      "patch": {
+        "policy": {
+          "display": "unknown"
+        }
+      },
+      "opts": {},
+      "expect": {
+        "ok": false,
+        "level": "denied"
+      }
+    },
+    {
+      "name": "denied refuză",
+      "action": "redistribute",
+      "patch": {
+        "policy": {
+          "redistribute": "denied"
+        }
+      },
+      "opts": {},
+      "expect": {
+        "ok": false,
+        "level": "denied"
+      }
+    },
+    {
+      "name": "blocked refuză tot",
+      "action": "display",
+      "patch": {
+        "status": "blocked",
+        "policy": {
+          "acquire": "denied",
+          "display": "denied",
+          "redistribute": "denied"
+        }
+      },
+      "opts": {},
+      "expect": {
+        "ok": false,
+        "level": "denied"
+      }
+    },
+    {
+      "name": "quarantined refuză tot",
+      "action": "acquire",
+      "patch": {
+        "status": "quarantined",
+        "policy": {
+          "acquire": "unknown",
+          "display": "unknown",
+          "redistribute": "unknown"
+        }
+      },
+      "opts": {},
+      "expect": {
+        "ok": false,
+        "level": "denied"
+      }
+    },
+    {
+      "name": "link_only permite doar display",
+      "action": "acquire",
+      "patch": {
+        "status": "link_only",
+        "policy": {
+          "acquire": "denied",
+          "automatedAccess": "denied",
+          "display": "conditional"
+        }
+      },
+      "opts": {},
+      "expect": {
+        "ok": false,
+        "level": "denied"
+      }
+    },
+    {
+      "name": "link_only: display permis",
+      "action": "display",
+      "patch": {
+        "status": "link_only",
+        "policy": {
+          "acquire": "denied",
+          "automatedAccess": "denied",
+          "display": "conditional"
+        }
+      },
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "level": "conditional"
+      }
+    },
+    {
+      "name": "acces automat necunoscut blochează acquire",
+      "action": "acquire",
+      "patch": {
+        "policy": {
+          "automatedAccess": "unknown"
+        }
+      },
+      "opts": {},
+      "expect": {
+        "ok": false,
+        "level": "denied"
+      }
+    },
+    {
+      "name": "acces manual nu cere automatedAccess",
+      "action": "acquire",
+      "patch": {
+        "policy": {
+          "automatedAccess": "denied"
+        }
+      },
+      "opts": {
+        "automated": false
+      },
+      "expect": {
+        "ok": true,
+        "level": "allowed"
+      }
+    },
+    {
+      "name": "context comercial cu uz comercial necunoscut",
+      "action": "display",
+      "patch": {
+        "policy": {
+          "commercialUse": "unknown"
+        }
+      },
+      "opts": {
+        "commercialContext": true
+      },
+      "expect": {
+        "ok": false,
+        "level": "denied"
+      }
+    },
+    {
+      "name": "context comercial permis",
+      "action": "display",
+      "patch": {
+        "policy": {
+          "commercialUse": "allowed"
+        }
+      },
+      "opts": {
+        "commercialContext": true
+      },
+      "expect": {
+        "ok": true,
+        "level": "allowed"
+      }
+    },
+    {
+      "name": "câmp în afara listei",
+      "action": "display",
+      "patch": {
+        "allowedFields": ["title", "url"]
+      },
+      "opts": {
+        "fields": ["title", "body"]
+      },
+      "expect": {
+        "ok": false,
+        "level": "denied"
+      }
+    },
+    {
+      "name": "câmpuri din listă",
+      "action": "display",
+      "patch": {
+        "allowedFields": ["title", "url"]
+      },
+      "opts": {
+        "fields": ["title"]
+      },
+      "expect": {
+        "ok": true,
+        "level": "allowed"
+      }
+    },
+    {
+      "name": "lista goală nu restrânge câmpurile",
+      "action": "display",
+      "patch": {
+        "allowedFields": []
+      },
+      "opts": {
+        "fields": ["orice"]
+      },
+      "expect": {
+        "ok": true,
+        "level": "allowed"
+      }
+    },
+    {
+      "name": "status conditional coboară nivelul chiar dacă acțiunea e allowed",
+      "action": "display",
+      "patch": {
+        "status": "conditional"
+      },
+      "opts": {},
+      "expect": {
+        "ok": true,
+        "level": "conditional"
+      }
+    }
+  ]
+}

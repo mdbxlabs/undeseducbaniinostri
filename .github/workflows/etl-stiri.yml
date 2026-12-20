@@ -1,10 +1,11 @@
 name: ETL titlurile presei (RSS)
 
-# Titlurile presei din fluxurile RSS publice, de trei ori pe zi. Doar titlu, legătură, dată.
+# Referințe către presă din fluxurile RSS ale publicațiilor aprobate în packages/registry/politici.json.
+# La lansare nicio publicație nu e aprobată, deci rularea nu descarcă nimic. Programarea e oprită
+# și se reactivează (cron "13 5,12,18 * * *") după aprobarea scrisă sau verificată a cel puțin unei
+# publicații; până atunci rămâne doar rularea manuală.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "13 5,12,18 * * *"
 
 permissions:
   contents: write

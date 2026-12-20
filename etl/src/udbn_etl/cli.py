@@ -799,6 +799,7 @@ def _cmd_drumuri_regiuni(args: argparse.Namespace) -> int:
 
 
 def _cmd_stiri(args: argparse.Namespace) -> int:
+    from . import politici
     from .stiri import rss
 
     ledger = Ledger(Path(args.data_dir))
@@ -812,8 +813,16 @@ def _cmd_stiri(args: argparse.Namespace) -> int:
     fresh: list[dict] = []
     feeds: dict[str, dict] = {}
     for f in rss.FEEDS:
-        r, body = ledger.fetch(rss.SOURCE_ID, f.url, suffix=".xml", timeout=30.0)
-        info = {"name": f.name, "url": f.url, "fetchedAt": r.fetched_at}
+        info = {"name": f.name, "url": f.url}
+        decision = politici.authorize_resource(f.resource_id, "acquire")
+        if not decision.ok:
+            feeds[f.id] = {**info, "status": "blocat", "error": decision.reason}
+            print(f"OMIS {f.id}: {decision.reason}")
+            continue
+        r, body = ledger.fetch(
+            rss.SOURCE_ID, f.url, suffix=".xml", timeout=30.0, resource_id=f.resource_id
+        )
+        info["fetchedAt"] = r.fetched_at
         if body is None:
             feeds[f.id] = {**info, "status": "eroare", "error": r.error}
             print(f"EROARE {f.id}: {r.error}", file=sys.stderr)
@@ -825,18 +834,18 @@ def _cmd_stiri(args: argparse.Namespace) -> int:
             print(f"EROARE {f.id}: XML {exc}", file=sys.stderr)
             continue
         fresh += items
-        with_topic = sum(1 for i in items if i["topics"])
-        feeds[f.id] = {**info, "status": "ok", "items": len(items), "withTopic": with_topic}
-        print(f"{f.id}: {len(items)} articole, {with_topic} pe temele site-ului")
+        feeds[f.id] = {**info, "status": "ok", "items": len(items)}
+        print(f"{f.id}: {len(items)} referințe pe temele site-ului")
     if not any(v["status"] == "ok" for v in feeds.values()):
-        print("EROARE: niciun flux citit", file=sys.stderr)
-        return 2
+        # Nicio publicație aprobată sau citită: nu se scrie nimic (fără instantanee zilnice goale).
+        print("Nicio publicație aprobată de politica resurselor; nu se publică nimic.")
+        return 0
     now = datetime.now(UTC)
     merged = rss.merge(previous, fresh, now)
     snap = rss.web_snapshot(merged, feeds, now.isoformat(timespec="seconds"))
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
-    print(f"{len(merged)} titluri păstrate; {out}")
+    print(f"{len(merged)} referințe păstrate; {out}")
     return 0
 
 
