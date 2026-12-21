@@ -184,7 +184,7 @@ este o vină.
 - **Nu spune:** „valoare” sau „plată” pentru plafon.
 - **Sursă:** `ro.json` `proc_summary_framework`, `method_p_procurement`.
 
-## Definiții publicate pe site (de confirmat de un jurist)
+## Definiții publicate pe site
 
 Textele de mai jos sunt cele afișate în `/glosar`, scrise după Legea 500/2002 privind finanțele publice
 (art. 2) și revizuite de un model mai puternic, fără acces la textul consolidat al legii. Un om trebuie
