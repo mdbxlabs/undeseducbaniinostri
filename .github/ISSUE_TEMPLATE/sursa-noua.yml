@@ -1,0 +1,42 @@
+name: Sursă nouă de date
+description: Propune o sursă oficială pe care să o adăugăm în registru
+title: "Sursă nouă: "
+labels: ["sursa-noua"]
+body:
+  - type: input
+    id: institutia
+    attributes:
+      label: Instituția
+    validations:
+      required: true
+  - type: input
+    id: adresa
+    attributes:
+      label: Adresa oficială a datelor
+      description: Pagina sau API-ul instituției, nu o copie.
+    validations:
+      required: true
+  - type: input
+    id: licenta
+    attributes:
+      label: Licența sau condițiile de reutilizare
+      description: Dacă nu se știe, scrie „nu știu”. Nu presupunem o licență.
+    validations:
+      required: true
+  - type: input
+    id: format
+    attributes:
+      label: Formatul și frecvența
+      description: De exemplu CSV, lunar.
+  - type: textarea
+    id: identificatori
+    attributes:
+      label: Identificatorii folosiți
+      description: CUI, SIRUTA, cod CPV, cod fiscal etc.
+  - type: textarea
+    id: nu-masoara
+    attributes:
+      label: Ce NU măsoară sursa
+      description: Orice cifră are limite (angajamente față de plăți, cifre estimate, perioade lipsă).
+    validations:
+      required: true

@@ -1,0 +1,285 @@
+{
+  "source_id": "ue-buletin-petrolier",
+  "licenta": "de verificat",
+  "url_sursa": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+  "samanta": 20261218,
+  "instantaneu_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+  "instantaneu_fetched_at": "2026-12-17T14:27:02.853442+00:00",
+  "probe": [
+    {
+      "eticheta": "$.rows[r=2019-07-29][#3]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "0.2114746",
+      "oficial": "0.2114746",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2006-03-20][#4]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1207.76",
+      "oficial": "1207.76",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2025-09-22][#2]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1533.63",
+      "oficial": "1533.63",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2015-09-07][#5]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1187.11",
+      "oficial": "1187.11",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2016-02-01][#1]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1062.90",
+      "oficial": "1062.90",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2007-10-29][#5]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1132.91",
+      "oficial": "1132.91",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2016-05-16][#4]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1310.84",
+      "oficial": "1310.84",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2021-08-09][#5]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1372.87",
+      "oficial": "1372.87",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2022-04-25][#2]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1699.24",
+      "oficial": "1699.24",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2011-10-17][#4]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1504.41",
+      "oficial": "1504.41",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2015-04-20][#1]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1250.02",
+      "oficial": "1250.02",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2019-09-02][#2]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1184.67",
+      "oficial": "1184.67",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2022-11-07][#1]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1558.03",
+      "oficial": "1558.03",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2020-07-06][#3]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "0.2067183",
+      "oficial": "0.2067183",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2013-06-17][#1]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1279.59",
+      "oficial": "1279.59",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2024-05-27][#5]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1609.18",
+      "oficial": "1609.18",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2006-06-05][#4]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1281.70",
+      "oficial": "1281.70",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2011-01-10][#3]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "0.2345326",
+      "oficial": "0.2345326",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2016-04-18][#4]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1287.63",
+      "oficial": "1287.63",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2016-09-19][#1]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1095.67",
+      "oficial": "1095.67",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2012-08-27][#1]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1334.94",
+      "oficial": "1334.94",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2016-10-10][#1]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1098.03",
+      "oficial": "1098.03",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2020-03-23][#1]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "945.53",
+      "oficial": "945.53",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2015-07-06][#1]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1286.39",
+      "oficial": "1286.39",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2022-02-28][#4]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1735.44",
+      "oficial": "1735.44",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2026-02-02][#1]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1527.03",
+      "oficial": "1527.03",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2017-05-08][#3]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "0.2198382",
+      "oficial": "0.2198382",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2013-09-23][#3]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "0.2237988",
+      "oficial": "0.2237988",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2011-06-06][#2]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "1254.04",
+      "oficial": "1254.04",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2024-03-25][#3]",
+      "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "pe_site": "0.2011587",
+      "oficial": "0.2011587",
+      "stare": "identic",
+      "fetch_sha256": "e87a99afc44d598f622aae6e689dd4959bd12d2f5e87b0c0e88ec66c05008d5f",
+      "detaliu": null
+    }
+  ],
+  "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
+  "nivel": "verde",
+  "motive": [
+    "30 celule identice cu sursa oficială"
+  ]
+}

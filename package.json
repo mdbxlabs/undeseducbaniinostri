@@ -1,0 +1,27 @@
+{
+  "name": "undeseducbaniinostri",
+  "version": "1.0.0-pre",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-or-later",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @udbn/web dev",
+    "build": "pnpm -r --if-present build",
+    "lint": "biome check .",
+    "unused": "knip --no-progress --no-config-hints",
+    "format": "biome format --write .",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "pnpm -r --if-present test",
+    "verify": "pnpm lint && pnpm unused && pnpm typecheck && pnpm test && pnpm build",
+    "lansare": "node tools/lansare/verifica.mjs"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.10",
+    "knip": "^6.57.0",
+    "typescript": "^7.0.2"
+  }
+}

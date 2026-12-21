@@ -1,0 +1,178 @@
+name: Verificarea surselor
+
+# Verificarea automată cu punctaj (docs/VERIFICARE.md): pentru fiecare sursă cu verificator,
+# compară un eșantion de celule de pe site cu sursa oficială, cerute una câte una.
+#   verde → sursa devine activă (verifiedBy: automat), publicat direct pe main;
+#   gri   → nimic nu se schimbă; o problemă „de-verificat-om” spune ce trebuie decis;
+#   roșu  → o sursă activă revine în lucru (cifrele dispar de pe site) și se deschide o problemă.
+# Majoritatea surselor se verifică pe runner-ele GitHub. Reproducerea SICAP descarcă de pe
+# data.gov.ro și cdep.ro, care nu răspund din afara României: se rulează pe runner-ul din România
+# (job separat, fără `gh`), iar rezultatul se îmbină în job-ul principal.
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+    inputs:
+      sursa:
+        description: "Id-ul unei surse (gol: toate cele verificabile)"
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verificare-surse
+  cancel-in-progress: false
+
+jobs:
+  verifica-ro:
+    name: Verifică sursele cu acces din România
+    if: >-
+      github.repository == 'mdbxlabs/undeseducbaniinostri' && github.ref == 'refs/heads/main' &&
+      (inputs.sursa == '' || inputs.sursa == 'anap-sicap' || inputs.sursa == 'cdep-componenta' || inputs.sursa == 'cdep-voturi' || inputs.sursa == 'cnir-proiecte' || inputs.sursa == 'osm-autostrazi')
+    runs-on: [self-hosted, ro]
+    timeout-minutes: 120
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - name: Reproduce SICAP
+        working-directory: etl
+        run: |
+          uv sync --locked
+          mkdir -p "$RUNNER_TEMP/ro"
+          uv run udbn-etl --data-dir "$RUNNER_TEMP/ro/ledger" verifica \
+            --sursa anap-sicap --sursa cdep-componenta --sursa cdep-voturi --sursa cnir-proiecte --sursa osm-autostrazi --out "$RUNNER_TEMP/ro/rapoarte"
+          # Fișierele mari nu intră pe ramura date; chitanțele păstrează hash-ul lor.
+          find "$RUNNER_TEMP/ro" -type f \( -name '*.xlsx' -o -name '*.xls' -o -name '*.ods' \) -delete
+      - name: Încarcă rezultatul
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: verificare-ro
+          path: ${{ runner.temp }}/ro
+          if-no-files-found: ignore
+          retention-days: 3
+
+  verifica:
+    name: Verifică sursele
+    needs: verifica-ro
+    # Rulează și dacă runner-ul din România lipsește: sursa SICAP rămâne atunci neschimbată.
+    if: >-
+      ${{ !cancelled() && github.repository == 'mdbxlabs/undeseducbaniinostri' &&
+      github.ref == 'refs/heads/main' }}
+    # Unde rulează și ETL-urile: verificarea prin reproducere descarcă din aceleași surse.
+    runs-on: ${{ fromJSON(vars.ETL_RUNS_ON || '"ubuntu-latest"') }}
+    timeout-minutes: 180
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+
+      - name: Rulează verificatorii
+        working-directory: etl
+        env:
+          SURSA: ${{ inputs.sursa }}
+        run: |
+          uv sync --locked
+          args=(--fara anap-sicap --fara cdep-componenta --fara cdep-voturi --fara cnir-proiecte --fara osm-autostrazi)
+          [ -n "$SURSA" ] && args+=(--sursa "$SURSA")
+          uv run udbn-etl --data-dir "$RUNNER_TEMP/ledger" verifica "${args[@]}" \
+            --out ../docs/verificari --aplica
+
+      - name: Preia rezultatul din România
+        if: ${{ !cancelled() && needs.verifica-ro.result == 'success' }}
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: verificare-ro
+          path: ${{ runner.temp }}/ro
+
+      - name: Îmbină rezultatul din România
+        if: ${{ !cancelled() && needs.verifica-ro.result == 'success' }}
+        run: |
+          find "$RUNNER_TEMP/ro/rapoarte" -name '*.json' ! -name sumar.json -exec cp {} docs/verificari/ \;
+          jq -s 'add' docs/verificari/sumar.json "$RUNNER_TEMP/ro/rapoarte/sumar.json" > "$RUNNER_TEMP/sumar-comun.json"
+          mv "$RUNNER_TEMP/sumar-comun.json" docs/verificari/sumar.json
+          mkdir -p "$RUNNER_TEMP/ledger"
+          cp -R "$RUNNER_TEMP"/ro/ledger/. "$RUNNER_TEMP/ledger/"
+
+      # Chitanțele fiecărei celule descărcate (adresă, dată, SHA-256, licență) și răspunsurile brute
+      # merg pe ramura `date`, ca la ETL-uri: hash-ul din raport duce la fișierul exact.
+      - name: Publică chitanțele pe ramura date
+        # Și după o întrerupere: rezultatele scrise până atunci se publică.
+        if: ${{ !cancelled() }}
+        env:
+          RUN_ID: ${{ github.run_id }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/chitante"
+          cp -R "$RUNNER_TEMP/ledger/." "$RUNNER_TEMP/chitante/"
+          cp docs/verificari/*.json "$RUNNER_TEMP/chitante/"
+          bash .github/scripts/publish-date.sh "$RUNNER_TEMP/chitante" "verificari/latest" "verificare $RUN_ID"
+
+      - name: Rezumat
+        if: ${{ !cancelled() }}
+        run: |
+          {
+            echo "## Verificarea surselor"
+            echo
+            echo "| Sursă | Nivel | Motive |"
+            echo "| --- | --- | --- |"
+            jq -r '.[] | "| \(.sursa) | \(.nivel) | \(.motive | join("; ")) |"' docs/verificari/sumar.json
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Publică registrul și rapoartele
+        if: ${{ !cancelled() }}
+        env:
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          git config user.name "udbn-bot"
+          git config user.email "udbn-bot@users.noreply.github.com"
+          rez="$RUNNER_TEMP/rezultate"
+          mkdir -p "$rez" && cp docs/verificari/*.json "$rez/"
+          # Fiecare încercare pornește de la main-ul curent și reaplică rezultatele acestei rulări:
+          # alte rulări (ETL, verificări) pot fi publicat între timp.
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            find "$rez" -name '*.json' ! -name sumar.json -exec cp {} docs/verificari/ \;
+            schimbari=$(cd etl && uv run --locked udbn-etl aplica-verificare \
+              --sumar "$rez/sumar.json" --out ../docs/verificari)
+            git add packages/registry/sources.json docs/verificari
+            if git diff --cached --quiet; then
+              echo "Nicio schimbare de publicat." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            git commit -q -m "Verificare: ${schimbari} (rularea ${RUN_ID})"
+            if git push -q origin HEAD:main; then exit 0; fi
+            sleep $((i * 10))
+          done
+          echo "Nu am putut publica pe main după 5 încercări." >&2
+          exit 1
+
+      - name: Probleme pentru gri și roșu
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh label create de-verificat-om --color fbca04 --description "Verificare automată în zona gri: decide un om" 2>/dev/null || true
+          gh label create date-gresite --color b60205 --description "Verificare automată: cifre diferite de sursa oficială" 2>/dev/null || true
+          jq -c '.[] | select(.nivel != "verde")' "$RUNNER_TEMP/rezultate/sumar.json" | while read -r r; do
+            sursa=$(jq -r .sursa <<<"$r")
+            nivel=$(jq -r .nivel <<<"$r")
+            if [ "$nivel" = "rosu" ]; then eticheta=date-gresite; titlu="Cifre diferite de sursa oficială: $sursa"
+            else eticheta=de-verificat-om; titlu="De decis de un om: $sursa"; fi
+            # shellcheck disable=SC2016 # backtick-urile sunt markdown, nu substituții
+            corp=$(printf 'Verificarea automată a dat **%s** pentru `%s`.\n\n%s\n\nRaportul: `docs/verificari/%s.json`. Rularea: %s\n' \
+              "$nivel" "$sursa" "$(jq -r '.motive | map("- " + .) | join("\n")' <<<"$r")" "$sursa" "$RUN_URL")
+            existent=$(gh issue list --state open --label "$eticheta" --search "\"$sursa\" in:title" --json number -q '.[0].number')
+            if [ -n "$existent" ]; then
+              gh issue comment "$existent" --body "$corp"
+            else
+              gh issue create --title "$titlu" --label "$eticheta" --body "$corp"
+            fi
+          done

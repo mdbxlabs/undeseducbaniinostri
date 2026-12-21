@@ -1,0 +1,56 @@
+name: ETL hartă UAT-uri (GISCO LAU)
+
+# Contururile UAT-urilor, simplificate, pentru harta pe comune. Se schimbă rar:
+# pornit manual când GISCO publică un an nou de LAU.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  harta:
+    runs-on: ${{ fromJSON(vars.ETL_RUNS_ON || '"ubuntu-latest"') }}
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: etl
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --locked
+      - name: Descarcă și simplifică
+        run: |
+          set -o pipefail
+          mkdir -p data
+          uv run udbn-etl harta-comune --bugete ../apps/web/src/data/bugete-locale.json --output ../apps/web/src/data/comune.geo.json 2>&1 | tee data/run.log | tail -30 >> "$GITHUB_STEP_SUMMARY"
+          rm -rf data/raw
+      - name: Arhivează fișierele originale (dacă stocarea e configurată)
+        if: always()
+        continue-on-error: true
+        working-directory: etl
+        env:
+          ARHIVA_S3_ENDPOINT: ${{ secrets.ARHIVA_S3_ENDPOINT }}
+          ARHIVA_S3_BUCKET: ${{ secrets.ARHIVA_S3_BUCKET }}
+          ARHIVA_S3_KEY_ID: ${{ secrets.ARHIVA_S3_KEY_ID }}
+          ARHIVA_S3_SECRET: ${{ secrets.ARHIVA_S3_SECRET }}
+        run: uv run udbn-etl arhiva --originale
+      - name: Publică chitanțele și jurnalul pe ramura date
+        if: always()
+        working-directory: .
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash .github/scripts/publish-date.sh etl/data "surse/gisco-lau" "GISCO LAU ${{ github.run_id }}"
+      - name: Publică instantaneul (clasificare de risc)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        uses: ./.github/actions/publica-instantaneu
+        with:
+          file: apps/web/src/data/comune.geo.json
+          title: "contururile UAT-urilor (GISCO LAU)"

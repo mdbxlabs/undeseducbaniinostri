@@ -1,0 +1,22 @@
+name: Publică instantaneul
+description: Clasifică riscul (verde / risc / blocat) și publică pe main, deschide un PR de aprobat sau o problemă.
+inputs:
+  file:
+    description: Fișierul instantaneului, relativ la rădăcina depozitului
+    required: true
+  title:
+    description: Ce conține instantaneul
+    required: true
+runs:
+  using: composite
+  steps:
+    - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      with:
+        node-version-file: .nvmrc
+        cache: pnpm
+    - shell: bash
+      env:
+        FILE: ${{ inputs.file }}
+        TITLE: ${{ inputs.title }}
+      run: bash .github/scripts/publica-instantaneu.sh "$FILE" "$TITLE"

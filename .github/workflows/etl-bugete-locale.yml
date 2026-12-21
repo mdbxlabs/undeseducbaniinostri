@@ -1,0 +1,68 @@
+name: ETL MDLPA bugete locale pe UAT
+
+# Veniturile și cheltuielile bugetelor locale pe UAT (MDLPA/DPFBL) + populația pe UAT.
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "Primul an (fișierele .xlsx există din 2015)"
+        default: "2021"
+  schedule:
+    - cron: "7 4 9 * *" # lunar; datele sunt anuale, dar se publică pe parcurs
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  bugete-locale:
+    runs-on: ${{ fromJSON(vars.ETL_RUNS_ON || '"ubuntu-latest"') }}
+    defaults:
+      run:
+        working-directory: etl
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --locked
+      - name: Populația pe ani (INS TEMPO); dacă pică, rămâne populația MDLPA
+        continue-on-error: true
+        env:
+          START: ${{ inputs.start || '2021' }}
+        run: |
+          mkdir -p data/out
+          uv run udbn-etl populatie-tempo --years "$START-2030" --output data/out/populatie-tempo.json 2>&1 | tee data/tempo.log
+      - name: Descarcă și verifică
+        env:
+          START: ${{ inputs.start || '2021' }}
+        run: |
+          set -o pipefail
+          mkdir -p data
+          uv run udbn-etl bugete-locale --years "$START-2030" --populatie-tempo data/out/populatie-tempo.json --web ../apps/web/src/data/bugete-locale.json 2>&1 | tee data/run.log | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Arhivează fișierele originale (dacă stocarea e configurată)
+        if: always()
+        continue-on-error: true
+        working-directory: etl
+        env:
+          ARHIVA_S3_ENDPOINT: ${{ secrets.ARHIVA_S3_ENDPOINT }}
+          ARHIVA_S3_BUCKET: ${{ secrets.ARHIVA_S3_BUCKET }}
+          ARHIVA_S3_KEY_ID: ${{ secrets.ARHIVA_S3_KEY_ID }}
+          ARHIVA_S3_SECRET: ${{ secrets.ARHIVA_S3_SECRET }}
+        run: uv run udbn-etl arhiva --originale
+      - name: Publică pe ramura date (și jurnalul, chiar dacă rularea a eșuat)
+        if: always()
+        working-directory: .
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash .github/scripts/publish-date.sh etl/data "surse/mdlpa-bugete-locale-uat" "Bugete locale ${{ github.run_id }}"
+      - name: Publică instantaneul (clasificare de risc)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        uses: ./.github/actions/publica-instantaneu
+        with:
+          file: apps/web/src/data/bugete-locale.json
+          title: "bugete locale pe UAT (MDLPA)"

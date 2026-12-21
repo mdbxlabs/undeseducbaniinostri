@@ -1,0 +1,35 @@
+// Contractul instantaneelor: fiecare set de date publicat trebuie să treacă schema (zod)
+// și să aibă rânduri. Rulează în CI și înainte de publicarea automată a unui instantaneu nou.
+import { describe, expect, it } from 'vitest'
+import { DATASETS } from './mcp/datasets'
+
+describe('instantaneele de date respectă schema', () => {
+  for (const d of DATASETS) {
+    it(d.name, async () => {
+      const rows = await d.rows()
+      expect(rows.length).toBeGreaterThan(0)
+    }, 60_000)
+  }
+})
+
+describe('încărcătoarele paginilor acceptă instantaneele', () => {
+  const loaders: [string, () => Promise<unknown>][] = [
+    ['recente', async () => (await import('./recent')).loadRecent()],
+    ['datorie', async () => (await import('./debt')).loadDebt()],
+    ['fonduri', async () => (await import('./funds')).loadFunds()],
+    ['indicatori', async () => (await import('./indicators')).loadIndicators()],
+    ['cofog', async () => (await import('./cofog')).loadCofog()],
+    ['sicap', async () => (await import('./sicap')).loadSicap()],
+    ['cdep', async () => (await import('./cdep')).loadCdep()],
+    ['cdep-voturi', async () => (await import('./cdep-voturi')).loadVoturi()],
+  ]
+  for (const [name, load] of loaders) {
+    it(name, async () => {
+      await expect(load()).resolves.toBeTruthy()
+    })
+  }
+  it('alegeri', async () => {
+    const raw = (await import('../data/alegeri.json')).default as { elections: unknown[] }
+    expect(raw.elections.length).toBeGreaterThan(0)
+  })
+})

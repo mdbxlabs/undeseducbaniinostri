@@ -1,0 +1,40 @@
+name: Aprobă date
+
+# „/aproba” sau „/respinge <motiv>” pe un PR `date-de-verificat`, de la un mentenant.
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  decide:
+    if: >-
+      github.event.issue.pull_request &&
+      contains(github.event.issue.labels.*.name, 'date-de-verificat') &&
+      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association) &&
+      (startsWith(github.event.comment.body, '/aproba') || startsWith(github.event.comment.body, '/respinge'))
+    runs-on: ubuntu-latest # public: niciodată runner propriu pentru codul din PR-uri
+    steps:
+      - name: Aplică decizia
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          PR: ${{ github.event.issue.number }}
+          BODY: ${{ github.event.comment.body }}
+          WHO: ${{ github.event.comment.user.login }}
+        run: |
+          head=$(gh pr view "$PR" --json headRefName -q .headRefName)
+          case "$head" in date-site/*) ;; *) echo "::error::Nu e un PR de date ($head)"; exit 1 ;; esac
+          files=$(gh pr view "$PR" --json files -q '[.files[].path] | join(" ")')
+          for f in $files; do
+            case "$f" in apps/web/src/data/*.json) ;; *) echo "::error::PR-ul atinge și $f: doar date se aprobă așa"; exit 1 ;; esac
+          done
+          if [ "${BODY#/aproba}" != "$BODY" ]; then
+            gh pr merge "$PR" --squash --delete-branch
+            gh pr comment "$PR" --body "Publicat după aprobarea lui @$WHO."
+          else
+            gh pr close "$PR" --delete-branch --comment "Respins de @$WHO: ${BODY#/respinge}"
+          fi

@@ -1,0 +1,287 @@
+{
+  "source_id": "anap-sicap",
+  "licenta": "CC BY 4.0",
+  "url_sursa": "https://data.gov.ro/dataset/achizitii-publice-2026",
+  "samanta": 20261220,
+  "instantaneu_sha256": null,
+  "instantaneu_fetched_at": "2026-12-18T14:00:28+00:00",
+  "probe": [
+    {
+      "eticheta": "$.winners[cui=36438584].contract.valoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "79832242",
+      "oficial": "79832242",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.authorities[cui=32537534].acord-cadru.faraValoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.winners[cui=27343230].contract.faraValoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.authorities[cui=33949746].contract.contracte",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.authorities[cui=5390656].acord-cadru.valoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.winners[cui=1199107].acord-cadru.faraValoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.winners[cui=3024756].contract.valoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "8462200",
+      "oficial": "8462200",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.authorities[cui=566787].subsecvent.faraValoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.authorities[cui=4485715].subsecvent.faraValoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.winners[cui=3118800].contract.valoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "235257785",
+      "oficial": "235257785",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.largest[#442].valoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "70358600",
+      "oficial": "70358600",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.winners[cui=36158690].acord-cadru.valoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "32775683",
+      "oficial": "32775683",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.authorities[cui=13574005].subsecvent.valoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "534971736",
+      "oficial": "534971736",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.winners[cui=35895545].subsecvent.faraValoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.authorities[cui=4288012].subsecvent.faraValoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.winners[cui=28185863].subsecvent.contracte",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.authorities[cui=14816433].acord-cadru.valoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.largest[#119].valoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "221972340",
+      "oficial": "221972340",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.authorities[cui=4539912].acord-cadru.valoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.authorities[cui=4323462].subsecvent.contracte",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.winners[cui=18452769].acord-cadru.contracte",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.winners[cui=2854220213].cui",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "2854220213",
+      "oficial": "2854220213",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.authorities[cui=4602041].contract.faraValoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.authorities[cui=4505359].contract.valoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "122618131",
+      "oficial": "122618131",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.authorities[cui=4298059].subsecvent.valoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.winners[cui=201900].contract.contracte",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "12",
+      "oficial": "12",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.authorities[cui=2843213].subsecvent.faraValoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.authorities[cui=4554092].contract.valoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "28389172",
+      "oficial": "28389172",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.authorities[cui=4192545].contract.valoare",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "542727620",
+      "oficial": "542727620",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.winners[cui=28615235].cui",
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "pe_site": "28615235",
+      "oficial": "28615235",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    }
+  ],
+  "temei": "CC BY 4.0",
+  "editor_propriu": false,
+  "referinta_oficiala": null,
+  "nivel": "verde",
+  "motive": [
+    "30 celule identice cu sursa oficială"
+  ]
+}

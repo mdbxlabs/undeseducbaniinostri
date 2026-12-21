@@ -1,0 +1,29 @@
+name: Paznicul datelor
+
+# Ține deschisă o singură problemă cât timp un ETL programat nu a reușit pe main de mai mult
+# de trei intervale (minimum 7 zile). Ideea vine de la DoveVannoINostriSoldi (refresh-watchdog).
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: read
+  issues: write
+
+concurrency:
+  group: paznic-date
+  cancel-in-progress: false
+
+jobs:
+  paznic:
+    runs-on: ${{ fromJSON(vars.ETL_RUNS_ON || '"ubuntu-latest"') }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Verifică ultimele rulări reușite
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: node tools/paznic/paznic.mjs

@@ -1,0 +1,70 @@
+# Sursele rămase în registru: pagina oficială a fiecăreia, un singur GET, user agent declarat.
+# Scop: formatul real, pagina de licență sau de condiții și ce lipsește pentru integrare (issue #14).
+
+[[probe]]
+id = "mf-transparenta-bugetara"
+url = "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA"
+
+[[probe]]
+id = "mf-executie-bgc"
+url = "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara"
+
+[[probe]]
+id = "mf-lista-entitati-publice"
+url = "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006"
+
+[[probe]]
+id = "mdlpa-populatie-uat"
+url = "https://dpfbl.mdlpa.ro/populatie_uat-uri.html"
+
+[[probe]]
+id = "mdlpa-bugete-locale-uat"
+url = "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html"
+
+[[probe]]
+id = "anaf-ws"
+url = "https://static.anaf.ro/static/10/Anaf/Informatii_R/index_webservice.htm"
+
+[[probe]]
+id = "insse-tempo"
+url = "http://statistici.insse.ro:8077/tempo-online/"
+
+[[probe]]
+id = "ccr-decizii"
+url = "https://www.ccr.ro"
+
+[[probe]]
+id = "senat-legis"
+url = "https://www.senat.ro/legis/lista.aspx"
+
+[[probe]]
+id = "rezultatevot"
+url = "https://rezultatevot.ro"
+
+[[probe]]
+id = "cdep-voturi"
+url = "https://www.cdep.ro"
+
+[[probe]]
+id = "ani-declaratii"
+url = "https://declaratii.integritate.eu"
+
+[[probe]]
+id = "datagov-sicap"
+url = "https://data.gov.ro/api/3/action/package_search?q=sicap&rows=20"
+
+[[probe]]
+id = "datagov-onrc"
+url = "https://data.gov.ro/api/3/action/package_search?q=onrc&rows=20"
+
+[[probe]]
+id = "datagov-licente"
+url = "https://data.gov.ro/api/3/action/license_list"
+
+[[probe]]
+id = "cdep-radacina"
+url = "https://www.cdep.ro/"
+
+[[probe]]
+id = "cnair-radacina"
+url = "https://www.cnair.ro/"

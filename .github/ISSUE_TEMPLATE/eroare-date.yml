@@ -1,0 +1,36 @@
+name: Cifră sau text greșit
+description: O cifră care nu coincide cu sursa oficială, un text neclar sau o pagină stricată
+title: "Problemă pe pagina "
+labels: ["date"]
+body:
+  - type: input
+    id: pagina
+    attributes:
+      label: Pagina
+      description: Adresa paginii unde ai văzut problema.
+    validations:
+      required: true
+  - type: input
+    id: element
+    attributes:
+      label: Graficul, tabelul sau secțiunea
+      description: Completat automat când folosești butonul de sub grafic.
+  - type: textarea
+    id: valori
+    attributes:
+      label: Valorile afișate pe site
+      description: Completat automat cu ultimele valori din grafic. Poți corecta sau adăuga.
+  - type: textarea
+    id: problema
+    attributes:
+      label: Ce nu e în regulă
+      description: Ce scrie site-ul și ce ar trebui să scrie.
+    validations:
+      required: true
+  - type: textarea
+    id: sursa
+    attributes:
+      label: Unde arată sursa oficială altceva
+      description: Link sau document oficial. Fără sursă nu putem corecta o cifră.
+    validations:
+      required: true

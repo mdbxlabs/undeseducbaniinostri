@@ -1,0 +1,4481 @@
+{
+  "source_id": "cdep-voturi",
+  "licenta": "de verificat",
+  "url_sursa": "https://www.cdep.ro/ords/pls/steno/evot2015.data?idl=1",
+  "samanta": 20261220,
+  "instantaneu_sha256": null,
+  "instantaneu_fetched_at": "2026-12-18T18:51:00+00:00",
+  "probe": [
+    {
+      "eticheta": "$.votes[id=35080].present",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "311",
+      "oficial": "311",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "273",
+      "oficial": "273",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "38",
+      "oficial": "38",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.AUR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "59",
+      "oficial": "59",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.AUR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.AUR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.AUR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.Minoritati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "16",
+      "oficial": "16",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.Minoritati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.Minoritati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.Minoritati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.Neafiliati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "5",
+      "oficial": "5",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.Neafiliati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.Neafiliati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.Neafiliati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.PNL.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "47",
+      "oficial": "47",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.PNL.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.PNL.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.PNL.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.POT.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "21",
+      "oficial": "21",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.POT.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.POT.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.POT.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.PSD.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "84",
+      "oficial": "84",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.PSD.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.PSD.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.PSD.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.SOS RO.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "20",
+      "oficial": "20",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.SOS RO.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.SOS RO.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.SOS RO.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.UDMR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "21",
+      "oficial": "21",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.UDMR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.UDMR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.UDMR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.USR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.USR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.USR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "37",
+      "oficial": "37",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35080].groups.USR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35080&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "99a69d2c2afcb1b663306017603fc98fdc86215a015071a24776cbf6df17f1cf",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].present",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "268",
+      "oficial": "268",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "154",
+      "oficial": "154",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "91",
+      "oficial": "91",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "17",
+      "oficial": "17",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "6",
+      "oficial": "6",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.AUR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "57",
+      "oficial": "57",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.AUR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.AUR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.AUR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.Minoritati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.Minoritati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.Minoritati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.Minoritati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "6",
+      "oficial": "6",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.Neafiliati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.Neafiliati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "4",
+      "oficial": "4",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.Neafiliati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.Neafiliati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.PNL.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "48",
+      "oficial": "48",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.PNL.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.PNL.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.PNL.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.PSD.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.PSD.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "86",
+      "oficial": "86",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.PSD.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.PSD.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.SOS RO.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "9",
+      "oficial": "9",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.SOS RO.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.SOS RO.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.SOS RO.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.UDMR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.UDMR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.UDMR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "16",
+      "oficial": "16",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.UDMR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.UPR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.UPR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.UPR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.UPR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.USR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "37",
+      "oficial": "37",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.USR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.USR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37540].groups.USR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37540&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "13d9a9002e69d3d29755609d887245295e35536deb73d0e866dd2ffb103a4fca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].present",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "299",
+      "oficial": "299",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "299",
+      "oficial": "299",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.AUR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "53",
+      "oficial": "53",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.AUR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.AUR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.AUR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.Minoritati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "15",
+      "oficial": "15",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.Minoritati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.Minoritati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.Minoritati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.Neafiliati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "5",
+      "oficial": "5",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.Neafiliati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.Neafiliati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.Neafiliati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.PNL.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "45",
+      "oficial": "45",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.PNL.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.PNL.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.PNL.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.POT.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "22",
+      "oficial": "22",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.POT.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.POT.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.POT.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.PSD.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "81",
+      "oficial": "81",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.PSD.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.PSD.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.PSD.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.SOS RO.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "23",
+      "oficial": "23",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.SOS RO.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.SOS RO.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.SOS RO.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.UDMR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "19",
+      "oficial": "19",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.UDMR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.UDMR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.UDMR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.USR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "36",
+      "oficial": "36",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.USR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.USR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35102].groups.USR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "2f2712633e8b9b9cec03528b6ef8afe67b4a3fbff868bb968fe581734065c1e5",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].present",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "288",
+      "oficial": "288",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "285",
+      "oficial": "285",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.AUR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "57",
+      "oficial": "57",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.AUR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.AUR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.AUR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.Minoritati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "10",
+      "oficial": "10",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.Minoritati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.Minoritati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.Minoritati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.Neafiliati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "12",
+      "oficial": "12",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.Neafiliati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.Neafiliati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.Neafiliati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.PNL.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "45",
+      "oficial": "45",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.PNL.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.PNL.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.PNL.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.POT.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "14",
+      "oficial": "14",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.POT.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.POT.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.POT.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.PSD.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "82",
+      "oficial": "82",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.PSD.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.PSD.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.PSD.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.SOS RO.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "11",
+      "oficial": "11",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.SOS RO.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.SOS RO.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.SOS RO.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.UDMR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "19",
+      "oficial": "19",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.UDMR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.UDMR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.UDMR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.USR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "35",
+      "oficial": "35",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.USR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.USR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36086].groups.USR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36086&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "c2f7db3ccce9f464f0556b46bb773dcc88b25cbfd25209d8ef6120ed4012f72c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].present",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "209",
+      "oficial": "209",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "69",
+      "oficial": "69",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "136",
+      "oficial": "136",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.AUR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "36",
+      "oficial": "36",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.AUR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.AUR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.AUR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.Minoritati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.Minoritati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "8",
+      "oficial": "8",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.Minoritati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.Minoritati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.Neafiliati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "12",
+      "oficial": "12",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.Neafiliati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.Neafiliati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.Neafiliati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.PNL.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.PNL.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "21",
+      "oficial": "21",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.PNL.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.PNL.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.POT.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "9",
+      "oficial": "9",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.POT.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.POT.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.POT.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.PSD.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.PSD.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "62",
+      "oficial": "62",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.PSD.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.PSD.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.SOS RO.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "7",
+      "oficial": "7",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.SOS RO.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.SOS RO.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.SOS RO.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.UDMR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.UDMR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "15",
+      "oficial": "15",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.UDMR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.UDMR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.USR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.USR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "30",
+      "oficial": "30",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.USR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36830].groups.USR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36830&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "90db31e3cc40c10c9ae17fd3f365c11e6656ace1cbbc2de789466d032f34a5be",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].present",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "285",
+      "oficial": "285",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "263",
+      "oficial": "263",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "20",
+      "oficial": "20",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.AUR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "51",
+      "oficial": "51",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.AUR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.AUR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.AUR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.Minoritati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "14",
+      "oficial": "14",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.Minoritati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.Minoritati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.Minoritati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.Neafiliati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "11",
+      "oficial": "11",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.Neafiliati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.Neafiliati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.Neafiliati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.PNL.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "44",
+      "oficial": "44",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.PNL.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.PNL.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.PNL.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.POT.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "14",
+      "oficial": "14",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.POT.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.POT.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.POT.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.PSD.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "84",
+      "oficial": "84",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.PSD.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.PSD.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.PSD.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.SOS RO.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "11",
+      "oficial": "11",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.SOS RO.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.SOS RO.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.SOS RO.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.UDMR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.UDMR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.UDMR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "19",
+      "oficial": "19",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.UDMR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.USR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "34",
+      "oficial": "34",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.USR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.USR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36102].groups.USR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36102&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "29df5cb37435d9b2267b2d88901db258b7d2c514f33d32454e114ce03d271097",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].present",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "226",
+      "oficial": "226",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "104",
+      "oficial": "104",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "122",
+      "oficial": "122",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.AUR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "6",
+      "oficial": "6",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.AUR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.AUR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.AUR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "36",
+      "oficial": "36",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.Minoritati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "4",
+      "oficial": "4",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.Minoritati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.Minoritati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.Minoritati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "9",
+      "oficial": "9",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.Neafiliati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.Neafiliati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.Neafiliati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.Neafiliati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "8",
+      "oficial": "8",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.PNL.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "32",
+      "oficial": "32",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.PNL.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.PNL.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.PNL.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "6",
+      "oficial": "6",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.POT.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.POT.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.POT.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.POT.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "6",
+      "oficial": "6",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.PSD.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "35",
+      "oficial": "35",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.PSD.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.PSD.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.PSD.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "37",
+      "oficial": "37",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.SOS RO.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.SOS RO.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.SOS RO.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.SOS RO.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "9",
+      "oficial": "9",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.UDMR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "12",
+      "oficial": "12",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.UDMR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.UDMR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.UDMR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "4",
+      "oficial": "4",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.USR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "11",
+      "oficial": "11",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.USR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.USR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35826].groups.USR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35826&idl=1",
+      "pe_site": "7",
+      "oficial": "7",
+      "stare": "identic",
+      "fetch_sha256": "a265d4d79a04a2d90aab65276b34df04bdb484bc007c0dd5b0279366676ff79b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].present",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "381",
+      "oficial": "381",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "118",
+      "oficial": "118",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "259",
+      "oficial": "259",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.AUR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "68",
+      "oficial": "68",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.AUR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.AUR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.AUR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.Minoritati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.Minoritati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "13",
+      "oficial": "13",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.Minoritati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.Minoritati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.Neafiliati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "14",
+      "oficial": "14",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.Neafiliati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.Neafiliati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.Neafiliati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.PACE.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "5",
+      "oficial": "5",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.PACE.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.PACE.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.PACE.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.PNL.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "4",
+      "oficial": "4",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.PNL.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "57",
+      "oficial": "57",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.PNL.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.PNL.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.POT.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "13",
+      "oficial": "13",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.POT.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.POT.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.POT.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.PSD.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "4",
+      "oficial": "4",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.PSD.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "109",
+      "oficial": "109",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.PSD.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.PSD.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.SOS RO.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "7",
+      "oficial": "7",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.SOS RO.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.SOS RO.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.SOS RO.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.UDMR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.UDMR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "27",
+      "oficial": "27",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.UDMR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.UDMR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.USR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.USR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "48",
+      "oficial": "48",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.USR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=36691].groups.USR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=36691&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "f8052e161ee25d080dec4bfd791be6f80d0b89c8aeb4b8b8cdb7cfb72a5080b2",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].present",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "383",
+      "oficial": "383",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "167",
+      "oficial": "167",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "214",
+      "oficial": "214",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.AUR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "71",
+      "oficial": "71",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.AUR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.AUR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.AUR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.Minoritati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.Minoritati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "16",
+      "oficial": "16",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.Minoritati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.Minoritati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.Neafiliati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.Neafiliati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "3",
+      "oficial": "3",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.Neafiliati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.Neafiliati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.PNL.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.PNL.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "51",
+      "oficial": "51",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.PNL.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.PNL.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.POT.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "27",
+      "oficial": "27",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.POT.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.POT.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.POT.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.PSD.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.PSD.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "104",
+      "oficial": "104",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.PSD.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.PSD.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.SOS RO.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "18",
+      "oficial": "18",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.SOS RO.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "15",
+      "oficial": "15",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.SOS RO.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.SOS RO.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.UDMR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.UDMR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "24",
+      "oficial": "24",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.UDMR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.UDMR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.USR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "49",
+      "oficial": "49",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.USR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.USR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34663].groups.USR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34663&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "bb1ffa2ac18c959b00284d0775da0d030b250b1b1f72c1584a32a11571eb06d3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].present",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "250",
+      "oficial": "250",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "250",
+      "oficial": "250",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.AUR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "39",
+      "oficial": "39",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.AUR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.AUR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.AUR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.Minoritati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "15",
+      "oficial": "15",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.Minoritati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.Minoritati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.Minoritati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.Neafiliati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "6",
+      "oficial": "6",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.Neafiliati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.Neafiliati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.Neafiliati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.PNL.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "34",
+      "oficial": "34",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.PNL.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.PNL.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.PNL.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.POT.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "7",
+      "oficial": "7",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.POT.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.POT.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.POT.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.PSD.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "85",
+      "oficial": "85",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.PSD.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.PSD.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.PSD.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.SOS RO.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "15",
+      "oficial": "15",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.SOS RO.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.SOS RO.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.SOS RO.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.UDMR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "20",
+      "oficial": "20",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.UDMR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.UDMR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.UDMR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.USR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "29",
+      "oficial": "29",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.USR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.USR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=35388].groups.USR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=35388&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "a7d29fed7c8b3c7cdd900451ec51f269e3c2fad788bd8e9478edaa47babdadd3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].present",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "273",
+      "oficial": "273",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "207",
+      "oficial": "207",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "9",
+      "oficial": "9",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "57",
+      "oficial": "57",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.AUR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.AUR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.AUR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.AUR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "56",
+      "oficial": "56",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.Minoritati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "12",
+      "oficial": "12",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.Minoritati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.Minoritati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.Minoritati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.Neafiliati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "13",
+      "oficial": "13",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.Neafiliati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.Neafiliati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.Neafiliati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.PNL.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "31",
+      "oficial": "31",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.PNL.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.PNL.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.PNL.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.PSD.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "87",
+      "oficial": "87",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.PSD.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.PSD.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.PSD.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.SOS RO.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "6",
+      "oficial": "6",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.SOS RO.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.SOS RO.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "4",
+      "oficial": "4",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.SOS RO.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.UDMR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "14",
+      "oficial": "14",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.UDMR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.UDMR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.UDMR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.UPR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "7",
+      "oficial": "7",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.UPR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.UPR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "4",
+      "oficial": "4",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.UPR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.USR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "37",
+      "oficial": "37",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.USR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.USR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=37576].groups.USR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=37576&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "d1afcedb0a32da74f466ab7f2d79da07c09a655e2574f1d731936477b6a66cea",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].present",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "381",
+      "oficial": "381",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "214",
+      "oficial": "214",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "166",
+      "oficial": "166",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.AUR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.AUR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "67",
+      "oficial": "67",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.AUR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.AUR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.Minoritati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "16",
+      "oficial": "16",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.Minoritati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.Minoritati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.Minoritati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.Neafiliati.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "3",
+      "oficial": "3",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.Neafiliati.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.Neafiliati.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.Neafiliati.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.PNL.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "59",
+      "oficial": "59",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.PNL.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "3",
+      "oficial": "3",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.PNL.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.PNL.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.POT.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.POT.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "29",
+      "oficial": "29",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.POT.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.POT.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.PSD.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "106",
+      "oficial": "106",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.PSD.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "3",
+      "oficial": "3",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.PSD.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.PSD.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.SOS RO.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "13",
+      "oficial": "13",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.SOS RO.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "16",
+      "oficial": "16",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.SOS RO.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.SOS RO.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.UDMR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "15",
+      "oficial": "15",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.UDMR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "3",
+      "oficial": "3",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.UDMR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.UDMR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.USR.da",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.USR.nu",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "45",
+      "oficial": "45",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.USR.ab",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.votes[id=34699].groups.USR.nevot",
+      "url": "https://www.cdep.ro/ords/pls/steno/evot2015.nominal?idv=34699&idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": "08ef1813e96f7dcdbe1823740b24972f572ff8d6880fb511e10130990eccc151",
+      "detaliu": null
+    }
+  ],
+  "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+  "editor_propriu": false,
+  "referinta_oficiala": null,
+  "nivel": "verde",
+  "motive": [
+    "496 celule identice cu sursa oficială"
+  ]
+}
