@@ -2,69 +2,42 @@
   "source_id": "mf-lista-entitati-publice",
   "licenta": "de verificat",
   "url_sursa": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-  "samanta": 20261218,
+  "samanta": 20261221,
   "instantaneu_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
   "instantaneu_fetched_at": "2026-12-18T08:41:51.261419+00:00",
   "probe": [
     {
-      "eticheta": "$.rows[r=3520024][#4]",
+      "eticheta": "$.rows[r=14153101][#4]",
       "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "3519925",
-      "oficial": "3519925",
+      "pe_site": "4541394",
+      "oficial": "4541394",
       "stare": "identic",
       "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=12402290][#0]",
+      "eticheta": "$.rows[r=5123616][#0]",
       "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "12402290",
-      "oficial": "12402290",
+      "pe_site": "5123616",
+      "oficial": "5123616",
       "stare": "identic",
       "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=4480246][#0]",
+      "eticheta": "$.rows[r=16038486][#4]",
       "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "4480246",
-      "oficial": "4480246",
+      "pe_site": "4540712",
+      "oficial": "4540712",
       "stare": "identic",
       "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=29015905][#0]",
+      "eticheta": "$.rows[r=5172600][#0]",
       "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "29015905",
-      "oficial": "29015905",
-      "stare": "identic",
-      "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=29045000][#0]",
-      "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "29045000",
-      "oficial": "29045000",
-      "stare": "identic",
-      "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=13630920][#0]",
-      "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "13630920",
-      "oficial": "13630920",
-      "stare": "identic",
-      "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=29075532][#4]",
-      "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "2845710",
-      "oficial": "2845710",
+      "pe_site": "5172600",
+      "oficial": "5172600",
       "stare": "identic",
       "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
       "detaliu": null
@@ -79,97 +52,43 @@
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=48852457][#4]",
+      "eticheta": "$.rows[r=4426778][#4]",
       "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "4716763",
-      "oficial": "4716763",
+      "pe_site": "4364748",
+      "oficial": "4364748",
       "stare": "identic",
       "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=4245461][#0]",
+      "eticheta": "$.rows[r=15626402][#0]",
       "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "4245461",
-      "oficial": "4245461",
+      "pe_site": "15626402",
+      "oficial": "15626402",
       "stare": "identic",
       "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=53095338][#4]",
+      "eticheta": "$.rows[r=28179640][#4]",
       "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "3520245",
-      "oficial": "3520245",
+      "pe_site": "4852455",
+      "oficial": "4852455",
       "stare": "identic",
       "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=19235369][#0]",
+      "eticheta": "$.rows[r=28301097][#0]",
       "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "19235369",
-      "oficial": "19235369",
+      "pe_site": "28301097",
+      "oficial": "28301097",
       "stare": "identic",
       "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=28854267][#0]",
-      "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "28854267",
-      "oficial": "28854267",
-      "stare": "identic",
-      "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=35651907][#0]",
-      "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "35651907",
-      "oficial": "35651907",
-      "stare": "identic",
-      "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=4280388][#4]",
-      "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "4344597",
-      "oficial": "4344597",
-      "stare": "identic",
-      "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=38099697][#0]",
-      "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "38099697",
-      "oficial": "38099697",
-      "stare": "identic",
-      "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=25345587][#4]",
-      "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "4244512",
-      "oficial": "4244512",
-      "stare": "identic",
-      "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=4364632][#0]",
-      "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "4364632",
-      "oficial": "4364632",
-      "stare": "identic",
-      "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=12574082][#4]",
+      "eticheta": "$.rows[r=18272040][#4]",
       "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
       "pe_site": "4358029",
       "oficial": "4358029",
@@ -178,106 +97,188 @@
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=18115577][#0]",
+      "eticheta": "$.rows[r=14839496][#0]",
       "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "18115577",
-      "oficial": "18115577",
+      "pe_site": "14839496",
+      "oficial": "14839496",
       "stare": "identic",
       "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=29061243][#0]",
+      "eticheta": "$.rows[r=25094019][#0]",
       "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "29061243",
-      "oficial": "29061243",
+      "pe_site": "25094019",
+      "oficial": "25094019",
       "stare": "identic",
       "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=29134744][#0]",
+      "eticheta": "$.rows[r=29001489][#0]",
       "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "29134744",
-      "oficial": "29134744",
+      "pe_site": "29001489",
+      "oficial": "29001489",
       "stare": "identic",
       "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=23590202][#4]",
+      "eticheta": "$.rows[r=47373162][#4]",
       "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "13729380",
-      "oficial": "13729380",
+      "pe_site": "4340587",
+      "oficial": "4340587",
       "stare": "identic",
       "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=29143351][#0]",
+      "eticheta": "$.rows[r=48788982][#0]",
       "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "29143351",
-      "oficial": "29143351",
+      "pe_site": "48788982",
+      "oficial": "48788982",
       "stare": "identic",
       "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=36985956][#0]",
+      "eticheta": "$.rows[r=4316678][#0]",
       "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "36985956",
-      "oficial": "36985956",
+      "pe_site": "4316678",
+      "oficial": "4316678",
       "stare": "identic",
       "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=28982746][#4]",
+      "eticheta": "$.rows[r=4343176][#0]",
       "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "4484434",
-      "oficial": "4484434",
+      "pe_site": "4343176",
+      "oficial": "4343176",
       "stare": "identic",
       "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=4243932][#4]",
+      "eticheta": "$.rows[r=26309426][#0]",
       "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "13729380",
-      "oficial": "13729380",
+      "pe_site": "26309426",
+      "oficial": "26309426",
       "stare": "identic",
       "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=4514527][#0]",
+      "eticheta": "$.rows[r=45978109][#4]",
       "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "4514527",
-      "oficial": "4514527",
+      "pe_site": "4340730",
+      "oficial": "4340730",
       "stare": "identic",
       "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=29261160][#0]",
+      "eticheta": "$.rows[r=17442872][#4]",
       "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "29261160",
-      "oficial": "29261160",
+      "pe_site": "2613761",
+      "oficial": "2613761",
       "stare": "identic",
       "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=2574093][#0]",
+      "eticheta": "$.rows[r=19198953][#0]",
       "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
-      "pe_site": "2574093",
-      "oficial": "2574093",
+      "pe_site": "19198953",
+      "oficial": "19198953",
+      "stare": "identic",
+      "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=4323470][#0]",
+      "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
+      "pe_site": "4323470",
+      "oficial": "4323470",
+      "stare": "identic",
+      "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=40771586][#0]",
+      "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
+      "pe_site": "40771586",
+      "oficial": "40771586",
+      "stare": "identic",
+      "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=12803259][#4]",
+      "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
+      "pe_site": "2613583",
+      "oficial": "2613583",
+      "stare": "identic",
+      "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=4652775][#0]",
+      "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
+      "pe_site": "4652775",
+      "oficial": "4652775",
+      "stare": "identic",
+      "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=3627501][#0]",
+      "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
+      "pe_site": "3627501",
+      "oficial": "3627501",
+      "stare": "identic",
+      "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=4323071][#4]",
+      "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
+      "pe_site": "4267095",
+      "oficial": "4267095",
+      "stare": "identic",
+      "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=29032930][#0]",
+      "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
+      "pe_site": "29032930",
+      "oficial": "29032930",
+      "stare": "identic",
+      "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=24702177][#4]",
+      "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
+      "pe_site": "4266669",
+      "oficial": "4266669",
+      "stare": "identic",
+      "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=5002240][#0]",
+      "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J8Q440AB5K8CJN1006",
+      "pe_site": "5002240",
+      "oficial": "5002240",
       "stare": "identic",
       "fetch_sha256": "22303935a052959bd4c1cd280dbbb5ed5c2fb77a711c84a303022c7c82e365db",
       "detaliu": null
     }
   ],
   "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+  "referinta_oficiala": null,
   "nivel": "verde",
   "motive": [
     "30 celule identice cu sursa oficială"

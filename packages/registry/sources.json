@@ -49,7 +49,7 @@
       "format": ["xlsx"],
       "license": "de verificat",
       "frequency": "lunar",
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
     },
     {
@@ -75,7 +75,7 @@
       "format": ["xlsx"],
       "license": "de verificat",
       "frequency": "lunar",
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
     },
     {
@@ -126,7 +126,7 @@
       "format": ["xlsx"],
       "license": "Legea 179/2022 (de verificat)",
       "frequency": "anual",
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
     },
     {
@@ -152,7 +152,7 @@
       "format": ["json-stat", "sdmx"],
       "license": "CC BY 4.0",
       "frequency": "anual",
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
     },
     {
@@ -178,7 +178,7 @@
       "format": ["json"],
       "license": "CC BY 4.0 (Eurostat)",
       "frequency": "anual",
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
     },
     {
@@ -204,7 +204,7 @@
       "format": ["csv", "xlsx"],
       "license": "CC BY 4.0",
       "frequency": "trimestrial",
-      "verifiedAt": "2026-12-20",
+      "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
     },
     {
@@ -230,7 +230,7 @@
       "format": ["json", "xml"],
       "license": "reutilizare liberă cu atribuire",
       "frequency": "zilnic",
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
     },
     {
@@ -256,7 +256,7 @@
       "format": ["csv"],
       "license": "de verificat",
       "frequency": "anual",
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
     },
     {
@@ -282,7 +282,7 @@
       "format": ["xlsx"],
       "license": "de verificat",
       "frequency": "săptămânal",
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
     },
     {
@@ -459,7 +459,7 @@
       "format": ["html"],
       "license": "de verificat",
       "frequency": "săptămânal",
-      "verifiedAt": "2026-12-20",
+      "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
     },
     {
@@ -485,7 +485,7 @@
       "format": ["json"],
       "license": "de verificat",
       "frequency": "anual",
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
     },
     {
@@ -511,7 +511,7 @@
       "format": ["html"],
       "license": "de verificat",
       "frequency": "săptămânal",
-      "verifiedAt": "2026-12-20",
+      "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
     },
     {
@@ -612,7 +612,7 @@
       "format": ["json"],
       "license": "CC BY 4.0 (Eurostat)",
       "frequency": "anual",
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
     },
     {
@@ -638,7 +638,7 @@
       "format": ["json"],
       "license": "CC0 1.0 (domeniu public, Comisia Europeană)",
       "frequency": "anual",
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
     },
     {
@@ -664,7 +664,7 @@
       "format": ["json"],
       "license": "CC BY 4.0 (Eurostat)",
       "frequency": "lunar",
-      "verifiedAt": "2026-12-18",
+      "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
     },
     {
@@ -690,7 +690,7 @@
       "format": ["osm.pbf"],
       "license": "ODbL 1.0, © contribuitorii OpenStreetMap",
       "frequency": "săptămânal",
-      "verifiedAt": "2026-12-20",
+      "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
     },
     {
@@ -716,7 +716,7 @@
       "format": ["json", "html"],
       "license": "de verificat",
       "frequency": "săptămânal",
-      "verifiedAt": "2026-12-20",
+      "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
     }
   ]

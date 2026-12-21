@@ -2,69 +2,24 @@
   "source_id": "ted-csv",
   "licenta": "de verificat",
   "url_sursa": "https://data.europa.eu/data/datasets/ted-csv",
-  "samanta": 20261218,
+  "samanta": 20261221,
   "instantaneu_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
   "instantaneu_fetched_at": "2026-12-18T08:41:31.999643+00:00",
   "probe": [
     {
-      "eticheta": "$.rows[r=2021535193~2][#8]",
+      "eticheta": "$.rows[r=2013132144~4][#0]",
       "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "406",
-      "oficial": "406",
+      "pe_site": "2013132144",
+      "oficial": "2013132144",
       "stare": "identic",
       "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=2009326759][#8]",
+      "eticheta": "$.rows[r=2015318788][#5]",
       "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "54",
-      "oficial": "54",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.winners[r=2377063725329026][#0]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "2377063725329026",
-      "oficial": "2377063725329026",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=2021158937~1][#8]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "404",
-      "oficial": "404",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=2021237460~18][#10]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "1",
-      "oficial": "1",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=201184859][#10]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "8",
-      "oficial": "8",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=2021283793~1][#1]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "2021",
-      "oficial": "2021",
+      "pe_site": "45233139",
+      "oficial": "45233139",
       "stare": "identic",
       "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
       "detaliu": null
@@ -79,187 +34,7 @@
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=2022351741][#10]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "5",
-      "oficial": "5",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=2020181389~11][#1]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "2020",
-      "oficial": "2020",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=2020542604~2][#8]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "448",
-      "oficial": "448",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=2021557960~3][#5]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "45233139",
-      "oficial": "45233139",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=2022546044~1][#10]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "3",
-      "oficial": "3",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=2022126556~29][#10]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "3",
-      "oficial": "3",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=202024428][#8]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "419",
-      "oficial": "419",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=2023350984][#5]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "45233139",
-      "oficial": "45233139",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=20096100][#1]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "2009",
-      "oficial": "2009",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=201951910][#9]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "5747593.20",
-      "oficial": "5747593.20",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=2021270129~1][#0]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "2021270129",
-      "oficial": "2021270129",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=202135475][#9]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "24161.33",
-      "oficial": "24161.33",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=2020200417~18][#1]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "2020",
-      "oficial": "2020",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=2021379360][#9]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "246875.95",
-      "oficial": "246875.95",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=2021643073~23][#1]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "2021",
-      "oficial": "2021",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=202110599~1][#9]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "119407530.73",
-      "oficial": "119407530.73",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=2022295402~1][#8]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "425",
-      "oficial": "425",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=2021466609~1][#10]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "5",
-      "oficial": "5",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=2020288389~8][#0]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "2020288389",
-      "oficial": "2020288389",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=2020176810][#5]",
-      "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "71322500",
-      "oficial": "71322500",
-      "stare": "identic",
-      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.rows[r=2023320754][#1]",
+      "eticheta": "$.rows[r=2023593435~1][#1]",
       "url": "https://data.europa.eu/data/datasets/ted-csv",
       "pe_site": "2023",
       "oficial": "2023",
@@ -268,16 +43,242 @@
       "detaliu": null
     },
     {
-      "eticheta": "$.rows[r=2020181388~36][#9]",
+      "eticheta": "$.rows[r=2015240042][#8]",
       "url": "https://data.europa.eu/data/datasets/ted-csv",
-      "pe_site": "226926.81",
-      "oficial": "226926.81",
+      "pe_site": "271",
+      "oficial": "271",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2020397847][#8]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "405",
+      "oficial": "405",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2020408506~16][#8]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "482",
+      "oficial": "482",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2020175735~15][#5]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "45233139",
+      "oficial": "45233139",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2013269827][#0]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "2013269827",
+      "oficial": "2013269827",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2020225996~14][#5]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "45233139",
+      "oficial": "45233139",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2021153590][#5]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "45233139",
+      "oficial": "45233139",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2023135482~3][#9]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "4068858.11",
+      "oficial": "4068858.11",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2023290735~1][#8]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "425",
+      "oficial": "425",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2020312371~27][#9]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "83359.86",
+      "oficial": "83359.86",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2018425817~1][#0]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "2018425817",
+      "oficial": "2018425817",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2020181388~58][#8]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "447",
+      "oficial": "447",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2023207007~7][#0]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "2023207007",
+      "oficial": "2023207007",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2022164912~31][#0]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "2022164912",
+      "oficial": "2022164912",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=200973051~7][#0]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "200973051",
+      "oficial": "200973051",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2021567638~17][#0]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "2021567638",
+      "oficial": "2021567638",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2023206846~1][#5]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "45233139",
+      "oficial": "45233139",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2021206659~1][#9]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "8533.98",
+      "oficial": "8533.98",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2020213827~11][#9]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "213386.63",
+      "oficial": "213386.63",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2015326284][#0]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "2015326284",
+      "oficial": "2015326284",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2020200417~26][#5]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "45233139",
+      "oficial": "45233139",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2022159558~2][#0]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "2022159558",
+      "oficial": "2022159558",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2020211391~3][#1]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "2020",
+      "oficial": "2020",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2012.rows",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "508241",
+      "oficial": "508241",
+      "stare": "identic",
+      "fetch_sha256": "8c822e960df86f16dabab66fda20a6d440d8ab2c384db8ebac19bfe00b1beccc",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2021669198~1][#1]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "2021",
+      "oficial": "2021",
+      "stare": "identic",
+      "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.rows[r=2023306869][#0]",
+      "url": "https://data.europa.eu/data/datasets/ted-csv",
+      "pe_site": "2023306869",
+      "oficial": "2023306869",
       "stare": "identic",
       "fetch_sha256": "15dd691468d32b9efdedd4e2aa0b32b656548116ee710736e24abb488ce4a9a8",
       "detaliu": null
     }
   ],
   "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
+  "referinta_oficiala": null,
   "nivel": "verde",
   "motive": [
     "30 celule identice cu sursa oficială"
