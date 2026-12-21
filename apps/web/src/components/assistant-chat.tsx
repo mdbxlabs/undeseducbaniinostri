@@ -245,8 +245,7 @@ export function AssistantChat({ pagina, compact }: { pagina?: string; compact?: 
         closeLabel={m.ai_consent_cancel()}
       >
         <p className="text-sm text-ink-soft">
-          {m.ai_consent_more()} (<a href="/confidentialitate">{m.footer_privacy()}</a>,{' '}
-          <a href="/transparenta-ai">{m.ai_title()}</a>)
+          {m.ai_consent_more()} <a href="/confidentialitate">{m.footer_privacy()}</a>.
         </p>
         <Button variant="plin" onClick={accept} className="mt-4 px-5 font-bold">
           {m.ai_consent_accept()}

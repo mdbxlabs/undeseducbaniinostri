@@ -26,6 +26,7 @@ ${REGULI.map((r) => `- ${r}`).join('\n')}
 
 ## Pagini de verificat
 
-- Surse și licențe: https://undeseducbaniinostri.ro/surse, https://undeseducbaniinostri.ro/licente
-- Corecturi: https://undeseducbaniinostri.ro/corecturi
+- Surse și licențe: https://undeseducbaniinostri.ro/surse
+- Metodologie: https://undeseducbaniinostri.ro/metodologie
+- Suport și corecturi: https://undeseducbaniinostri.ro/suport
 `

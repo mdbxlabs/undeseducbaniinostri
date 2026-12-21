@@ -34,7 +34,7 @@ Cifrele rămân „Previzualizare” până la verificarea surselor.
 
 - Securitate: Content-Security-Policy și Strict-Transport-Security pe toate răspunsurile;
   restul header-elor (nosniff, referrer-policy, x-frame-options, permissions-policy) rămân.
-- Semnătură: „un proiect mdbxlabs” în subsol și pe pagina de credite.
+- Semnătură: „un proiect mdbxlabs” în subsol.
 - Control: secțiunea are pagină de prezentare (`/control`), cu cifra anunțurilor de atribuire.
 - Legi și politică: cifra legilor adoptate din ultimul an complet.
 - Fișa localității pe file: Sinteză, Buget, Comparație, Contracte; alegerea e în adresă (`?fila=`).

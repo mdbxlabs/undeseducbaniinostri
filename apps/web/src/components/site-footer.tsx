@@ -14,17 +14,15 @@ export function SiteFooter() {
         <p className="flex flex-wrap gap-5">
           <ShareButton />
           <ReportProblem />
-          <Link to="/sustine">{m.footer_support()}</Link>
+          <Link to="/surse">{m.nav_sources()}</Link>
+          <Link to="/metodologie">{m.nav_method()}</Link>
+          <Link to="/confidentialitate">{m.footer_privacy()}</Link>
+          <Link to="/termeni">{m.footer_terms()}</Link>
+          <Link to="/suport">{m.sup_title()}</Link>
+          <Link to="/mcp">{m.footer_mcp()}</Link>
           <Link to="/de-verificat">{m.chk_footer()}</Link>
           <Link to="/date">{m.footer_data()}</Link>
           <Link to="/harta">{m.footer_map()}</Link>
-          <Link to="/despre">{m.footer_about_page()}</Link>
-          <Link to="/politica-editoriala">{m.footer_editorial()}</Link>
-          <Link to="/corecturi">{m.footer_corrections()}</Link>
-          <Link to="/licente">{m.footer_licenses()}</Link>
-          <Link to="/confidentialitate">{m.footer_privacy()}</Link>
-          <Link to="/termeni">{m.footer_terms()}</Link>
-          <Link to="/credite">{m.footer_credits()}</Link>
           <a href={REPO_URL}>{m.footer_code()}</a>
           <a href={`${REPO_URL}/blob/main/LICENSE`}>{m.footer_license()}</a>
         </p>

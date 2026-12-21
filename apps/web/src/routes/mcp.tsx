@@ -80,8 +80,6 @@ function Page() {
       </div>
       <p className="mt-8">
         <Link to="/confidentialitate">{m.footer_privacy()}</Link>
-        {' · '}
-        <Link to="/transparenta-ai">{m.ai_title()}</Link>
       </p>
     </Shell>
   )

@@ -1,22 +1,8 @@
-import { createFileRoute } from '@tanstack/react-router'
 import { authorizeSource, resources, resourcesOf, sources } from '@udbn/registry'
-import { LegalSections } from '../components/legal-sections'
-import { REPO_URL } from '../components/site-footer'
-import { Shell } from '../components/theme-page'
-import {
-  Table,
-  TableBody,
-  TableCell,
-  TableHead,
-  TableHeader,
-  TableRow,
-} from '../components/ui/table'
 import { m } from '../paraglide/messages.js'
-
-export const Route = createFileRoute('/licente')({
-  head: () => ({ meta: [{ title: `${m.lic_title()} | ${m.site_name()}` }] }),
-  component: Page,
-})
+import { LegalSections } from './legal-sections'
+import { REPO_URL } from './site-footer'
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from './ui/table'
 
 const level = {
   allowed: m.lic_level_allowed,
@@ -24,21 +10,27 @@ const level = {
   denied: m.lic_level_denied,
 } as const
 
-function Page() {
+/** Licența codului, regimul datelor și condițiile de redistribuire ale fiecărei surse. */
+export function LicenteSurse() {
   const rows = sources.map((s) => ({
     s,
     d: authorizeSource(resources, s.id, 'redistribute'),
     attribution: resourcesOf(resources, s.id)[0]?.attribution ?? null,
   }))
   return (
-    <Shell heading={m.lic_title()} lede={m.lic_lede()}>
+    <section aria-labelledby="licente" className="mt-16">
+      <h2 id="licente" className="text-2xl font-bold">
+        {m.lic_title()}
+      </h2>
+      <p className="mt-2 max-w-prose text-ink-soft">{m.lic_lede()}</p>
       <LegalSections
+        level={3}
         items={[
-          { id: 'cod', title: m.lic_code_t, body: m.lic_code_b },
-          { id: 'date', title: m.lic_data_t, body: m.lic_data_b },
-          { id: 'export', title: m.lic_export_t, body: m.lic_export_b },
+          { id: 'licenta-cod', title: m.lic_code_t, body: m.lic_code_b },
+          { id: 'licenta-date', title: m.lic_data_t, body: m.lic_data_b },
+          { id: 'licenta-export', title: m.lic_export_t, body: m.lic_export_b },
           {
-            id: 'terte',
+            id: 'licenta-terte',
             title: m.lic_third_t,
             body: m.lic_third_b,
             extra: (
@@ -51,7 +43,7 @@ function Page() {
           },
         ]}
       />
-      <h2 className="mt-12 text-xl font-bold">{m.lic_table_title()}</h2>
+      <h3 className="mt-10 text-xl font-bold">{m.lic_table_title()}</h3>
       <Table className="mt-3">
         <TableHeader className="max-md:sr-only">
           <TableRow className="border-b-2 border-ink">
@@ -74,6 +66,6 @@ function Page() {
           ))}
         </TableBody>
       </Table>
-    </Shell>
+    </section>
   )
 }
