@@ -1,7 +1,7 @@
 import { Client } from '@modelcontextprotocol/sdk/client/index.js'
 import { InMemoryTransport } from '@modelcontextprotocol/sdk/inMemory.js'
 import { describe, expect, it } from 'vitest'
-import { allowedOrigins, createLimiter, MAX_BODY_BYTES, respinge } from './garda'
+import { allowedOrigins, createLimiter, limiteazaCorpul, MAX_BODY_BYTES, respinge } from './garda'
 import { REGULI } from './metodologie'
 import { createMcpServer } from './server'
 
@@ -113,5 +113,43 @@ describe('garda serverului MCP', () => {
     const r = respinge(req(h), l)
     expect(r?.status).toBe(429)
     expect(r?.headers.get('retry-after')).toBe('3600')
+  })
+})
+
+describe('limiteazaCorpul', () => {
+  const post = (body: BodyInit) =>
+    new Request('https://exemplu.test/api/mcp', {
+      method: 'POST',
+      body,
+      headers: { 'content-type': 'application/json' },
+    })
+
+  it('respinge un corp peste plafon chiar fără Content-Length', async () => {
+    const stream = new ReadableStream<Uint8Array>({
+      start(c) {
+        c.enqueue(new Uint8Array(MAX_BODY_BYTES))
+        c.enqueue(new Uint8Array(1))
+        c.close()
+      },
+    })
+    const r = await limiteazaCorpul(
+      new Request('https://exemplu.test/api/mcp', {
+        method: 'POST',
+        body: stream,
+        duplex: 'half',
+      } as RequestInit),
+    )
+    expect(r instanceof Response && r.status).toBe(413)
+  })
+
+  it('păstrează un corp în limită, nealterat', async () => {
+    const r = await limiteazaCorpul(post('{"a":1}'))
+    expect(r instanceof Request).toBe(true)
+    expect(await (r as Request).text()).toBe('{"a":1}')
+  })
+
+  it('lasă trecut o cerere fără corp', async () => {
+    const r = await limiteazaCorpul(new Request('https://exemplu.test/api/mcp'))
+    expect(r instanceof Request).toBe(true)
   })
 })

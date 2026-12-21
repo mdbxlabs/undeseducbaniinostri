@@ -40,6 +40,17 @@ trece verificările din [CONTRIBUTING.md](../.github/CONTRIBUTING.md). Integrare
 verificările automate verzi. Verificările verzi sunt necesare, dar nu dovedesc că datele sau
 interfața sunt corecte: se verifică și ce se vede pe site.
 
+## Incidente
+
+Un incident de securitate sau de disponibilitate permite mentenantului un revert sau o corecție
+limitată, fără așteptarea verificărilor obișnuite. Se păstrează dovezile și, cât mai curând, o
+cerere de modificare sau o notă explică cauza, schimbarea și verificarea. Rollbackul obișnuit este
+revertul unei singure cereri; istoricul lui `main` nu se rescrie.
+
+Când un incident poate afecta datele personale ale unor persoane, ANSPDCP se notifică în cel mult 72
+de ore de la luarea la cunoștință (art. 33 din GDPR), dacă riscul nu este improbabil. Secretele,
+credențialele și detaliile exploatabile nu se scriu în probleme sau jurnale publice.
+
 ## Contribuții cu ajutor AI
 
 Sunt binevenite, cu aceleași reguli ca orice contribuție. Cine trimite codul răspunde de el,
