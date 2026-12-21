@@ -2,201 +2,21 @@
   "source_id": "ted-ro",
   "licenta": "reutilizare liberă cu atribuire",
   "url_sursa": "https://ted.europa.eu/",
-  "samanta": 20261218,
+  "samanta": 20261221,
   "instantaneu_sha256": null,
   "instantaneu_fetched_at": "2026-12-18T09:46:10+00:00",
   "probe": [
     {
-      "eticheta": "$.notices[r=777595-2026][#6]",
+      "eticheta": "$.notices[r=677544-2026][r=30][#0]",
       "url": "https://ted.europa.eu/",
-      "pe_site": "392125.39",
-      "oficial": "392125.39",
+      "pe_site": "30",
+      "oficial": "30",
       "stare": "identic",
       "fetch_sha256": null,
       "detaliu": null
     },
     {
-      "eticheta": "$.buyers[r=4183270][#0]",
-      "url": "https://ted.europa.eu/",
-      "pe_site": "4183270",
-      "oficial": "4183270",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.notices[r=848004-2026][r=45][#0]",
-      "url": "https://ted.europa.eu/",
-      "pe_site": "45",
-      "oficial": "45",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.notices[r=742228-2026][#11]",
-      "url": "https://ted.europa.eu/",
-      "pe_site": "298",
-      "oficial": "7",
-      "stare": "revizuit",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.notices[r=745593-2026][#8]",
-      "url": "https://ted.europa.eu/",
-      "pe_site": "8419200",
-      "oficial": "8419200",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.notices[r=674320-2026][r=34][#1]",
-      "url": "https://ted.europa.eu/",
-      "pe_site": "45",
-      "oficial": "45",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.winners[r=9672080][#0]",
-      "url": "https://ted.europa.eu/",
-      "pe_site": "9672080",
-      "oficial": "9672080",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.notices[r=749758-2026][#8]",
-      "url": "https://ted.europa.eu/",
-      "pe_site": "5088340",
-      "oficial": "5088340",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.notices[r=798329-2026][#11]",
-      "url": "https://ted.europa.eu/",
-      "pe_site": "304",
-      "oficial": "13",
-      "stare": "revizuit",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.notices[r=878844-2026][r=71][#0]",
-      "url": "https://ted.europa.eu/",
-      "pe_site": "71",
-      "oficial": "71",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.notices[r=804794-2026][#8]",
-      "url": "https://ted.europa.eu/",
-      "pe_site": "3797340",
-      "oficial": "3797340",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.winners[r=11331727][#0]",
-      "url": "https://ted.europa.eu/",
-      "pe_site": "11331727",
-      "oficial": "11331727",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.notices[r=705202-2026][r=24][#0]",
-      "url": "https://ted.europa.eu/",
-      "pe_site": "24",
-      "oficial": "24",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.notices[r=737563-2026][#11]",
-      "url": "https://ted.europa.eu/",
-      "pe_site": "298",
-      "oficial": "7",
-      "stare": "revizuit",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.notices[r=778771-2026][r=30][#5]",
-      "url": "https://ted.europa.eu/",
-      "pe_site": "73",
-      "oficial": "73",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.notices[r=811989-2026][r=18][#1]",
-      "url": "https://ted.europa.eu/",
-      "pe_site": "19",
-      "oficial": "19",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.notices[r=787549-2026][r=14][#0]",
-      "url": "https://ted.europa.eu/",
-      "pe_site": "14",
-      "oficial": "14",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.winners[r=43294252][#0]",
-      "url": "https://ted.europa.eu/",
-      "pe_site": "43294252",
-      "oficial": "43294252",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.notices[r=718040-2026][#8]",
-      "url": "https://ted.europa.eu/",
-      "pe_site": "54288509.04",
-      "oficial": "54288509.04",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.notices[r=828506-2026][r=24][#0]",
-      "url": "https://ted.europa.eu/",
-      "pe_site": "24",
-      "oficial": "24",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.buyers[r=4240871][#0]",
-      "url": "https://ted.europa.eu/",
-      "pe_site": "4240871",
-      "oficial": "4240871",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.notices[r=697947-2026][r=33][#0]",
+      "eticheta": "$.notices[r=883265-2026][r=33][#0]",
       "url": "https://ted.europa.eu/",
       "pe_site": "33",
       "oficial": "33",
@@ -205,52 +25,133 @@
       "detaliu": null
     },
     {
-      "eticheta": "$.notices[r=749217-2026][r=19][#3]",
+      "eticheta": "$.notices[r=683693-2026][#6]",
       "url": "https://ted.europa.eu/",
-      "pe_site": "34",
-      "oficial": "34",
+      "pe_site": "653854.26",
+      "oficial": "653854.26",
       "stare": "identic",
       "fetch_sha256": null,
       "detaliu": null
     },
     {
-      "eticheta": "$.notices[r=751820-2026][#11]",
+      "eticheta": "$.notices[r=884200-2026][r=03][#1]",
       "url": "https://ted.europa.eu/",
-      "pe_site": "299",
-      "oficial": "8",
+      "pe_site": "15",
+      "oficial": "15",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.notices[r=798319-2026][#6]",
+      "url": "https://ted.europa.eu/",
+      "pe_site": "893043.86",
+      "oficial": "893043.86",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.notices[r=844035-2026][#11]",
+      "url": "https://ted.europa.eu/",
+      "pe_site": "308",
+      "oficial": "17",
       "stare": "revizuit",
       "fetch_sha256": null,
       "detaliu": null
     },
     {
-      "eticheta": "$.notices[r=711378-2026][#8]",
+      "eticheta": "$.notices[r=683233-2026][r=31][#0]",
       "url": "https://ted.europa.eu/",
-      "pe_site": "31753847.88",
-      "oficial": "31753847.88",
+      "pe_site": "31",
+      "oficial": "31",
       "stare": "identic",
       "fetch_sha256": null,
       "detaliu": null
     },
     {
-      "eticheta": "$.notices[r=752112-2026][r=34][#0]",
+      "eticheta": "$.notices[r=730581-2026][#6]",
       "url": "https://ted.europa.eu/",
-      "pe_site": "34",
-      "oficial": "34",
+      "pe_site": "1181595.10",
+      "oficial": "1181595.10",
       "stare": "identic",
       "fetch_sha256": null,
       "detaliu": null
     },
     {
-      "eticheta": "$.notices[r=784458-2026][#8]",
+      "eticheta": "$.notices[r=731433-2026][r=03][#0]",
       "url": "https://ted.europa.eu/",
-      "pe_site": "3578430",
-      "oficial": "3578430",
+      "pe_site": "03",
+      "oficial": "03",
       "stare": "identic",
       "fetch_sha256": null,
       "detaliu": null
     },
     {
-      "eticheta": "$.notices[r=740727-2026][r=77][#0]",
+      "eticheta": "$.notices[r=699442-2026][#6]",
+      "url": "https://ted.europa.eu/",
+      "pe_site": "48464.56",
+      "oficial": "48464.56",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.winners[r=35211337][#0]",
+      "url": "https://ted.europa.eu/",
+      "pe_site": "35211337",
+      "oficial": "35211337",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.notices[r=681560-2026][r=33][#1]",
+      "url": "https://ted.europa.eu/",
+      "pe_site": "38",
+      "oficial": "38",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.notices[r=716605-2026][#6]",
+      "url": "https://ted.europa.eu/",
+      "pe_site": "33202400",
+      "oficial": "33202400",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.notices[r=741491-2026][r=23][#0]",
+      "url": "https://ted.europa.eu/",
+      "pe_site": "23",
+      "oficial": "23",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.notices[r=875260-2026][#6]",
+      "url": "https://ted.europa.eu/",
+      "pe_site": "282260",
+      "oficial": "282260",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.notices[r=878724-2026][r=45][#0]",
+      "url": "https://ted.europa.eu/",
+      "pe_site": "45",
+      "oficial": "45",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.notices[r=817413-2026][r=77][#0]",
       "url": "https://ted.europa.eu/",
       "pe_site": "77",
       "oficial": "77",
@@ -259,28 +160,127 @@
       "detaliu": null
     },
     {
-      "eticheta": "$.notices[r=803522-2026][#8]",
+      "eticheta": "$.notices[r=823943-2026][#8]",
       "url": "https://ted.europa.eu/",
-      "pe_site": "10701804.40",
-      "oficial": "10701804.40",
+      "pe_site": "23574189.54",
+      "oficial": "23574189.54",
       "stare": "identic",
       "fetch_sha256": null,
       "detaliu": null
     },
     {
-      "eticheta": "$.winners[r=45058860][#0]",
+      "eticheta": "$.winners[r=46844610][#0]",
       "url": "https://ted.europa.eu/",
-      "pe_site": "45058860",
-      "oficial": "45058860",
+      "pe_site": "46844610",
+      "oficial": "46844610",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.notices[r=724049-2026][#11]",
+      "url": "https://ted.europa.eu/",
+      "pe_site": "296",
+      "oficial": "5",
+      "stare": "revizuit",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.notices[r=856537-2026][#8]",
+      "url": "https://ted.europa.eu/",
+      "pe_site": "1852018",
+      "oficial": "1852018",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.notices[r=691750-2026][#8]",
+      "url": "https://ted.europa.eu/",
+      "pe_site": "1060512",
+      "oficial": "1060512",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.notices[r=704641-2026][#6]",
+      "url": "https://ted.europa.eu/",
+      "pe_site": "1828917",
+      "oficial": "1828917",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.notices[r=819435-2026][r=33][#1]",
+      "url": "https://ted.europa.eu/",
+      "pe_site": "39",
+      "oficial": "39",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.notices[r=794859-2026][r=50][#0]",
+      "url": "https://ted.europa.eu/",
+      "pe_site": "50",
+      "oficial": "50",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.buyers[r=4266863][#0]",
+      "url": "https://ted.europa.eu/",
+      "pe_site": "4266863",
+      "oficial": "4266863",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.notices[r=859367-2026][r=03][#1]",
+      "url": "https://ted.europa.eu/",
+      "pe_site": "15",
+      "oficial": "15",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.notices[r=780250-2026][#11]",
+      "url": "https://ted.europa.eu/",
+      "pe_site": "302",
+      "oficial": "11",
+      "stare": "revizuit",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.notices[r=819023-2026][r=33][#0]",
+      "url": "https://ted.europa.eu/",
+      "pe_site": "33",
+      "oficial": "33",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.notices[r=743868-2026][#6]",
+      "url": "https://ted.europa.eu/",
+      "pe_site": "4019000",
+      "oficial": "4019000",
       "stare": "identic",
       "fetch_sha256": null,
       "detaliu": null
     }
   ],
   "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
-  "editor_propriu": false,
+  "referinta_oficiala": null,
   "nivel": "verde",
   "motive": [
-    "26 celule identice cu sursa oficială; 4 actualizate de sursă după instantaneu"
+    "27 celule identice cu sursa oficială; 3 actualizate de sursă după instantaneu"
   ]
 }

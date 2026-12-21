@@ -2,9 +2,9 @@
   "source_id": "osm-autostrazi",
   "licenta": "ODbL 1.0, © contribuitorii OpenStreetMap",
   "url_sursa": "https://download.geofabrik.de/europe/romania.html",
-  "samanta": 20261220,
-  "instantaneu_sha256": "77b99cc8fde88d542afac8f94ae8dbc3899681afcb5a6260fdd72680f9c8ad2d",
-  "instantaneu_fetched_at": "2026-12-20T00:16:02.418910+00:00",
+  "samanta": 20261221,
+  "instantaneu_sha256": "62345e76bee194f82e1a20d6e25a60bb401a348bc7352c977c14277b813f1c2c",
+  "instantaneu_fetched_at": "2026-12-21T11:01:59.238052+00:00",
   "probe": [
     {
       "eticheta": "cnir[id=5268].stare",
@@ -135,7 +135,7 @@
     {
       "eticheta": "$.totals.autostrada.exploatare",
       "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_if_motorwa?format=JSON&lang=EN&geo=RO&tra_infr=MWAY&unit=KM",
-      "pe_site": "1416.8",
+      "pe_site": "1427.3",
       "oficial": "1268 km la sfârșitul lui 2025; interval plauzibil între 1268 și 1518",
       "stare": "identic",
       "fetch_sha256": null,
@@ -143,7 +143,6 @@
     }
   ],
   "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-  "editor_propriu": false,
   "referinta_oficiala": "https://www.cnir.ro/proiecte/",
   "nivel": "verde",
   "motive": [
