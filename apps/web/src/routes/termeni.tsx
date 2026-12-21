@@ -16,6 +16,7 @@ const SECTIONS = [
   { title: m.terms_links_t, body: m.terms_links_b },
   { title: m.terms_ip_t, body: m.terms_ip_b },
   { title: m.terms_use_t, body: m.terms_use_b },
+  { title: m.terms_mcp_t, body: m.terms_mcp_b },
   { title: m.terms_changes_t, body: m.terms_changes_b },
 ] as const
 
