@@ -20,7 +20,10 @@ from . import PARSER_VERSION, politici
 from .registry import load_registry
 
 DEFAULT_DATA_DIR = Path(__file__).resolve().parents[2] / "data"
-USER_AGENT = "undeseducbaniinostri-etl/0.1 (+https://github.com/mdbxlabs/undeseducbaniinostri)"
+USER_AGENT = (
+    "undeseducbaniinostri-etl/0.1 "
+    "(+https://github.com/mdbxlabs/undeseducbaniinostri; contact@undeseducbaniinostri.ro)"
+)
 
 FetchStatus = Literal["ok", "eroare", "neschimbat"]
 

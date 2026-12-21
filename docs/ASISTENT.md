@@ -23,6 +23,9 @@ cifrele pe care le primește de la unelte de citire ale site-ului. Nu are acces 
 - **Contextul paginii** se trimite prin opțiunea `context` a Mastra (nu ca mesaj de sistem),
   doar pentru răspunsul curent.
 - **Erori:** în jurnalul serverului apare doar tipul și mesajul erorii, niciodată întrebarea.
+- **Public și consimțământ:** Ban este destinat persoanelor de peste 18 ani; înainte de primul mesaj
+  se cere un consimțământ explicit, care include confirmarea vârstei și avertizarea să nu se scrie
+  date personale, informații confidențiale sau date despre alte persoane.
 - **CopilotKit:** nu este folosit deocamdată. Runtime-ul lui cere o grămadă de dependențe
   (express, langchain etc.) pentru ce acoperă deja uneltele Mastra și componentele noastre.
   Se poate adăuga mai târziu peste același agent (`@ag-ui/mastra`) dacă vrem funcții în plus.
