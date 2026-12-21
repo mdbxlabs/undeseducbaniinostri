@@ -7,7 +7,6 @@ const cerinte = [
   ['VITE_TITULAR_NUME', 'numele titularului site-ului'],
   ['VITE_TITULAR_FORMA', 'forma juridică a titularului'],
   ['VITE_CONTACT_EMAIL', 'adresa de contact pentru corecturi și date personale'],
-  ['VITE_RESPONSABIL_EDITORIAL', 'responsabilul editorial'],
 ]
 const probleme = []
 for (const [k, d] of cerinte) if (!env[k]?.trim()) probleme.push(`lipsește ${k}: ${d}`)

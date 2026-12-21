@@ -86,7 +86,6 @@ jobs:
             VITE_TITULAR_FORMA=${{ vars.VITE_TITULAR_FORMA }}
             VITE_TITULAR_ADRESA=${{ vars.VITE_TITULAR_ADRESA }}
             VITE_CONTACT_EMAIL=${{ vars.VITE_CONTACT_EMAIL }}
-            VITE_RESPONSABIL_EDITORIAL=${{ vars.VITE_RESPONSABIL_EDITORIAL }}
           cache-from: type=gha
           cache-to: type=gha,mode=max,ignore-error=true
 
