@@ -1,0 +1,31 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "release-type": "node",
+  "include-component-in-tag": false,
+  "pull-request-title-pattern": "chore(versiune): publică ${version}",
+  "pull-request-header": "Versiune nouă, pregătită automat din mesajele commit-urilor unite în `main`.",
+  "pull-request-footer": "Se unește doar după verificarea condițiilor de lansare din `docs/RELEASE.md`.",
+  "changelog-path": "docs/CHANGELOG.md",
+  "changelog-sections": [
+    { "type": "feat", "section": "Funcționalități" },
+    { "type": "fix", "section": "Corecturi" },
+    { "type": "perf", "section": "Performanță" },
+    { "type": "revert", "section": "Anulări" },
+    { "type": "docs", "section": "Documentație", "hidden": true },
+    { "type": "refactor", "section": "Restructurări", "hidden": true },
+    { "type": "test", "section": "Teste", "hidden": true },
+    { "type": "chore", "section": "Întreținere", "hidden": true },
+    { "type": "ci", "section": "Integrare continuă", "hidden": true },
+    { "type": "build", "section": "Construire", "hidden": true }
+  ],
+  "packages": {
+    ".": {
+      "package-name": "undeseducbaniinostri",
+      "release-as": "1.0.0",
+      "extra-files": [
+        { "type": "generic", "path": "CITATION.cff" },
+        { "type": "generic", "path": "apps/web/src/lib/mcp/server.ts" }
+      ]
+    }
+  }
+}

@@ -29,4 +29,4 @@ creează o problemă **publică**: nu-l folosi pentru vulnerabilități.
 
 ## Versiuni
 
-Se corectează doar ramura `main`. Versiunea actuală e `1.0.0-pre`.
+Se corectează doar ramura `main`. Versiunea actuală este cea din `package.json`.
