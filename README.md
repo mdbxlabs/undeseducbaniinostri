@@ -59,7 +59,6 @@ Toate regulile: [docs/PRINCIPII.md](docs/PRINCIPII.md). Cuvintele folosite pe si
   și declarațiile de avere nu sunt încă încărcate.
 - Voturile sunt doar cele electronice ale Camerei Deputaților, din legislatura care a început în
   decembrie 2024.
-- Textele `/confidentialitate` și `/termeni` așteaptă revizia unui jurist.
 
 ## Pentru dezvoltatori
 
