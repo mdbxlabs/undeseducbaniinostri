@@ -12,7 +12,8 @@
       "!etl",
       "!**/*.gen.*",
       "!**/src/data",
-      "!docs/verificari"
+      "!docs/verificari",
+      "!docs/CHANGELOG.md"
     ]
   },
   "formatter": {
