@@ -15,7 +15,6 @@ function Page() {
         items={[
           { id: 'neutralitate', title: m.editorial_neutral_t, body: m.editorial_neutral_b },
           { id: 'separare', title: m.editorial_separate_t, body: m.editorial_separate_b },
-          { id: 'asociere', title: m.editorial_assoc_t, body: m.editorial_assoc_b },
           { id: 'persoane', title: m.editorial_people_t, body: m.editorial_people_b },
           { id: 'alegeri', title: m.editorial_elections_t, body: m.editorial_elections_b },
           { id: 'bani', title: m.editorial_money_t, body: m.editorial_money_b },

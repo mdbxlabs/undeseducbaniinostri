@@ -13,13 +13,13 @@ testele din browser.
 
 ## Criterii pentru `v1.0.0`
 
-| Criteriu                                       | Stare la 18.12.2026                                      | Ce mai trebuie                                  |
-| ---------------------------------------------- | -------------------------------------------------------- | ----------------------------------------------- |
-| Sursele principale verificate                  | 17 din 27 surse `activ`, toate prin verificarea automată | —                                               |
-| `/confidentialitate` și `/termeni` revizuite   | redactate, nerevizuite                                   | revizia unui jurist; operatorul și contactul    |
-| Domeniu, server, DNS                           | în funcțiune pe serverul din România                     | Cloudflare (#16); secretul `DOKPLOY_DEPLOY_URL` |
-| Ban                                            | fără cheie la 17.12.2026                                 | `ANTHROPIC_API_KEY` și plafonul de cheltuială   |
-| `pnpm verify` și testele din browser pe `main` | verzi                                                    | —                                               |
+| Criteriu                                       | Stare la 18.12.2026                                                            | Ce mai trebuie                                                                                  |
+| ---------------------------------------------- | ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
+| Sursele principale verificate                  | 17 din 27 surse `activ`, toate prin verificarea automată                       | —                                                                                               |
+| `/confidentialitate` și `/termeni` revizuite   | redactate, nerevizuite                                                         | revizia unui jurist; variabilele de identitate (`VITE_TITULAR_*`, `VITE_RESPONSABIL_EDITORIAL`) |
+| Domeniu, server, DNS                           | la 21.12.2026: prin Cloudflare (SSL strict, HTTPS forțat, `www` redirecționat) | secretul `DOKPLOY_DEPLOY_URL`                                                                   |
+| Ban                                            | fără cheie la 17.12.2026                                                       | `ANTHROPIC_API_KEY` și plafonul de cheltuială                                                   |
+| `pnpm verify` și testele din browser pe `main` | verzi                                                                          | —                                                                                               |
 
 ## Cum se face o versiune
 

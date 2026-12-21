@@ -1,5 +1,15 @@
 # Istoricul versiunilor
 
+## Pregătirea lansării (21.12.2026)
+
+- Infrastructură: domeniul trece prin Cloudflare, cu SSL în modul Full (strict), HTTPS forțat și
+  redirecționarea `www` spre domeniul fără prefix. Adresa `contact@undeseducbaniinostri.ro`
+  primește mesaje prin redirecționare.
+- Configurare: identitatea titularului și adresa de contact ajung în construirea imaginii prin
+  variabilele `VITE_TITULAR_*`, `VITE_CONTACT_EMAIL` și `VITE_RESPONSABIL_EDITORIAL`; până atunci
+  păreau definite, dar nu intrau în imagine.
+- Politica editorială nu mai descrie o funcție retrasă.
+
 ## 1.0.0-pre (17.12.2026): pre-lansare, cod public
 
 Depozit nou, `undeseducbaniinostri`, cu numele corect, și domeniul `undeseducbaniinostri.ro`.
@@ -11,7 +21,6 @@ Cifrele rămân „Previzualizare” până la verificarea surselor.
   câștigători și oferte unice.
 - Mobilitate: kilometri de autostradă pe regiuni, decese rutiere, autoturisme; prețul
   carburanților din Buletinul petrolier al UE, cu un calculator anual exact.
-- Știri: titlurile din nouă redacții, pe teme, puse lângă paginile cu date.
 - Comparații cu oricare dintre cele 27 de țări ale UE (până la trei alese de tine) și profil
   radar al localității față de localitățile similare.
 - Pagina principală și paginile de secțiune refăcute: hărți și atlase, întrebări cu răspuns
