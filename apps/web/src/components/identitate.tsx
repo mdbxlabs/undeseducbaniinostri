@@ -6,7 +6,7 @@ export function Identitate() {
   const rows: [string, string | null][] = [
     [m.identity_l_owner(), IDENTITATE.titular],
     [m.identity_l_form(), IDENTITATE.forma],
-    [m.identity_l_address(), IDENTITATE.adresa],
+    ...(IDENTITATE.adresa ? [[m.identity_l_address(), IDENTITATE.adresa] as [string, string]] : []),
     [m.identity_l_editor(), IDENTITATE.responsabilEditorial],
     [m.identity_l_contact(), IDENTITATE.contact],
   ]

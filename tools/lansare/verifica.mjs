@@ -6,7 +6,6 @@ const env = process.env
 const cerinte = [
   ['VITE_TITULAR_NUME', 'numele titularului site-ului'],
   ['VITE_TITULAR_FORMA', 'forma juridică a titularului'],
-  ['VITE_TITULAR_ADRESA', 'adresa titularului'],
   ['VITE_CONTACT_EMAIL', 'adresa de contact pentru corecturi și date personale'],
   ['VITE_RESPONSABIL_EDITORIAL', 'responsabilul editorial'],
 ]

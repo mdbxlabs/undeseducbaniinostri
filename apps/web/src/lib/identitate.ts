@@ -12,4 +12,6 @@ export const IDENTITATE = {
   responsabilEditorial: v(import.meta.env.VITE_RESPONSABIL_EDITORIAL),
 }
 
-export const identitateCompleta = Object.values(IDENTITATE).every((x) => x !== null)
+// Adresa poștală este facultativă: contactul public este adresa de e-mail.
+const { adresa: _adresa, ...obligatorii } = IDENTITATE
+export const identitateCompleta = Object.values(obligatorii).every((x) => x !== null)
