@@ -1,0 +1,287 @@
+{
+  "source_id": "cdep-componenta",
+  "licenta": "de verificat",
+  "url_sursa": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+  "samanta": 20261220,
+  "instantaneu_sha256": null,
+  "instantaneu_fetched_at": "2026-12-18T14:41:09+00:00",
+  "probe": [
+    {
+      "eticheta": "$.deputies[id=295].id",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "295",
+      "oficial": "295",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=12].id",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "12",
+      "oficial": "12",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=272].groupId",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "3",
+      "oficial": "3",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.ended[id=197].circumscription.number",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "9",
+      "oficial": "9",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=131].id",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "131",
+      "oficial": "131",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=194].circumscription.number",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "30",
+      "oficial": "30",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=225].id",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "225",
+      "oficial": "225",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=279].groupId",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=195].groupId",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "7",
+      "oficial": "7",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=174].circumscription.number",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "10",
+      "oficial": "10",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=281].circumscription.number",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "39",
+      "oficial": "39",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=214].circumscription.number",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "24",
+      "oficial": "24",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=295].circumscription.number",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "31",
+      "oficial": "31",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=82].circumscription.number",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "26",
+      "oficial": "26",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=105].groupId",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "8",
+      "oficial": "8",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=294].circumscription.number",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "29",
+      "oficial": "29",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=154].groupId",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=274].id",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "274",
+      "oficial": "274",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=108].id",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "108",
+      "oficial": "108",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=333].groupId",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=1].groupId",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=177].circumscription.number",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "42",
+      "oficial": "42",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=159].id",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "159",
+      "oficial": "159",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.groups[id=0].listed",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "25",
+      "oficial": "25",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.groups[id=2].listed",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "62",
+      "oficial": "62",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=33].id",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "33",
+      "oficial": "33",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=253].groupId",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=276].groupId",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=4].id",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "4",
+      "oficial": "4",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.deputies[id=182].id",
+      "url": "https://www.cdep.ro/ords/pls/parlam/structura2015.de?idl=1",
+      "pe_site": "182",
+      "oficial": "182",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    }
+  ],
+  "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+  "editor_propriu": false,
+  "referinta_oficiala": null,
+  "nivel": "verde",
+  "motive": [
+    "30 celule identice cu sursa oficială"
+  ]
+}

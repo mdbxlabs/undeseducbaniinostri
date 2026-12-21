@@ -1,0 +1,21 @@
+{
+  "id": "fxb-instructiuni-pdf",
+  "url": "https://extranet.anaf.mfinante.gov.ro/anaf/wcm/connect/0a9fcce3-5b6e-4c13-9e11-cd34190bae9d/Instructiuni+de+utilizare+a+portalului+de+afisare+a+rapoartelor+2019.pdf?MOD=AJPERES&CACHEID=0a9fcce3-5b6e-4c13-9e11-cd34190bae9d",
+  "method": "GET",
+  "status": 200,
+  "final_url": "https://extranet.anaf.mfinante.gov.ro/anaf/wcm/connect/0a9fcce3-5b6e-4c13-9e11-cd34190bae9d/Instructiuni+de+utilizare+a+portalului+de+afisare+a+rapoartelor+2019.pdf?MOD=AJPERES&CACHEID=0a9fcce3-5b6e-4c13-9e11-cd34190bae9d",
+  "headers": {
+    "accept-ranges": "bytes",
+    "content-language": "en-US",
+    "content-type": "application/pdf",
+    "date": "Sun, 20 Dec 2026 01:46:55 GMT",
+    "etag": "\"1306955711\"",
+    "p3p": "CP=\"NON CUR OTPi OUR NOR UNI\"",
+    "cache-control": "public",
+    "expires": "Sun, 20 Dec 2026 01:56:55 GMT",
+    "set-cookie": "BIGipServerSF_EXT_ANAF_GOV_TCP_83=!Hgz/h//Hi+w/1CkXtGtmyV3eZQsXPKSl0zmJVwmq5GqvtS6tyZkRLUdvvDhPwSnoq/wu7wqjpLnm1RI=; path=/; Httponly; Secure, TS0148a966=01a05af4ae78b1df0e9db517d708322985534ede59fbb50a1794a1b4fb2a1f0ba12483eeaeeac12711da6459ac23d787a868f067c3; Path=/; Domain=.extranet.anaf.mfinante.gov.ro",
+    "transfer-encoding": "chunked"
+  },
+  "bytes": 699610,
+  "sha256": "a702f8fc51d815f40dad7a8d59aa8f3d21bcde9401cf0efe01f13e5014fd95ef"
+}

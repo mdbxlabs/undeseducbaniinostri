@@ -1,0 +1,21 @@
+{
+  "id": "fxb-prezentare-rapoarte-pdf",
+  "url": "https://extranet.anaf.mfinante.gov.ro/anaf/wcm/connect/ff1ec2dd-1766-4fce-9e52-0f8be59a96ff/prezentare_structura_rapoartelor_executie_bugetara_08.05.2024.pdf?MOD=AJPERES&CACHEID=ff1ec2dd-1766-4fce-9e52-0f8be59a96ff",
+  "method": "GET",
+  "status": 200,
+  "final_url": "https://extranet.anaf.mfinante.gov.ro/anaf/wcm/connect/ff1ec2dd-1766-4fce-9e52-0f8be59a96ff/prezentare_structura_rapoartelor_executie_bugetara_08.05.2024.pdf?MOD=AJPERES&CACHEID=ff1ec2dd-1766-4fce-9e52-0f8be59a96ff",
+  "headers": {
+    "accept-ranges": "bytes",
+    "content-language": "en-US",
+    "content-type": "application/pdf",
+    "date": "Sun, 20 Dec 2026 01:46:58 GMT",
+    "etag": "\"1565668997\"",
+    "p3p": "CP=\"NON CUR OTPi OUR NOR UNI\"",
+    "cache-control": "public",
+    "expires": "Sun, 20 Dec 2026 01:56:58 GMT",
+    "set-cookie": "BIGipServerSF_EXT_ANAF_GOV_TCP_83=!8mn3hBk8q4+PC/8XtGtmyV3eZQsXPBNriNL9udCmLyJZIKEq4VpxANMIHtNtMh6rjnFEy6t454n8KdM=; path=/; Httponly; Secure, TS0148a966=01a05af4ae78b1df0e9db517d708322985534ede59fbb50a1794a1b4fb2a1f0ba12483eeaeeac12711da6459ac23d787a868f067c3; Path=/; Domain=.extranet.anaf.mfinante.gov.ro",
+    "transfer-encoding": "chunked"
+  },
+  "bytes": 603474,
+  "sha256": "4dcdb83a8f0cf0d64874ea3a641db4fa83ba4a1ab3b0ab6ee28cc69c1982991c"
+}

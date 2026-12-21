@@ -1,0 +1,285 @@
+{
+  "source_id": "mf-executie-bgc",
+  "licenta": "de verificat",
+  "url_sursa": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+  "samanta": 20261218,
+  "instantaneu_sha256": null,
+  "instantaneu_fetched_at": null,
+  "probe": [
+    {
+      "eticheta": "$.periods[end=2026-04-30].lines[r=venituri.venituri_fiscale][#2]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "117563.239746",
+      "oficial": "117563.239746",
+      "stare": "identic",
+      "fetch_sha256": "a1cfc85ab292f7cbd73f0a508dce78d3460bb2402ab5b513f45a364668ef691a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2025-01-31].lines[r=venituri.donatii][#2]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "0.045200",
+      "oficial": "0.045200",
+      "stare": "identic",
+      "fetch_sha256": "9004825d6f56386c6ba1a16ddbd31b1b20cf7dfc8d259cecac77fcceb5f75e27",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2025-12-31].lines[r=cheltuieli.alte_cheltuieli][#3]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "0.854532",
+      "oficial": "0.854532",
+      "stare": "identic",
+      "fetch_sha256": "41f67ec6394f9cf69964a88e58a6dbf34ac4916e57ea26715c0e36574b117c5e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2025-12-31].lines[r=venituri.alte_impozite_si_taxe_pe_bunuri_si_servicii][#2]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "11652.155000",
+      "oficial": "11652.155000",
+      "stare": "identic",
+      "fetch_sha256": "41f67ec6394f9cf69964a88e58a6dbf34ac4916e57ea26715c0e36574b117c5e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2025-02-28].lines[r=cheltuieli.rambursari_de_credite][#3]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "0.000000",
+      "oficial": "0.000000",
+      "stare": "identic",
+      "fetch_sha256": "eb1c00a32d66776c58f7d1724805f1a54110ba007f6a948a0eafddd5dcaca8ca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2025-12-31].lines[r=venituri.venituri_curente][#2]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "584976.438664",
+      "oficial": "584976.438664",
+      "stare": "identic",
+      "fetch_sha256": "41f67ec6394f9cf69964a88e58a6dbf34ac4916e57ea26715c0e36574b117c5e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2026-07-31].lines[r=venituri.accize][#2]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "28371.634000",
+      "oficial": "28371.634000",
+      "stare": "identic",
+      "fetch_sha256": "c8755df318f6d26d9f382295573713b18db1b8d8a741933a6152f84856bb29d4",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2026-08-31].lines[r=cheltuieli.proiecte_cu_finantare_din_sumele_aferente_componentei_de_imprumut_a_pnrr][#3]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "0.572595",
+      "oficial": "0.572595",
+      "stare": "identic",
+      "fetch_sha256": "a3631d4c5d68d54463e58def751dbaa866564f158909834ed0b516f0f6e7dba7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2025-07-31].lines[r=cheltuieli.cheltuieli_totale][#2]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "447209.724685",
+      "oficial": "447209.724685",
+      "stare": "identic",
+      "fetch_sha256": "7e744c0749d8549bca6dce02f751a37784336b6857f703aa5bc271a5457389fb",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2025-11-30].lines[r=venituri.alte_impozite_si_taxe_pe_bunuri_si_servicii][#3]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "0.600491",
+      "oficial": "0.600491",
+      "stare": "identic",
+      "fetch_sha256": "b57c4a4a5c834ee798974125ec77c39242a0ec83e2fe84cea836cee8b74c5468",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2026-05-31].lines[r=cheltuieli.alte_cheltuieli][#2]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "5196.863535",
+      "oficial": "5196.863535",
+      "stare": "identic",
+      "fetch_sha256": "4d9f7d7503d34515d4d6f9d206210a720efe715b230cffd8c59f5ba0226a88c6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2026-09-30].lines[r=cheltuieli.alte_cheltuieli][#2]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "10293.785158",
+      "oficial": "10293.785158",
+      "stare": "identic",
+      "fetch_sha256": "ba7b57ca8d7089efef734b6f99339901a519755c7435e5d9c435116fad090919",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2026-06-30].lines[r=cheltuieli.asistenta_sociala][#2]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "125999.336096",
+      "oficial": "125999.336096",
+      "stare": "identic",
+      "fetch_sha256": "48a4acf25c79a6c6ead05ecf3eb720227db0676b4f7a69b3b8cd6812bc1f3361",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2025-09-30].lines[r=cheltuieli.operatiuni_financiare][#2]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "0.000000",
+      "oficial": "0.000000",
+      "stare": "identic",
+      "fetch_sha256": "c143d56ea632fb315ddd2e541730d6b5a9de51b0017853f88edca13407446d67",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2025-01-31].lines[r=venituri.impozitul_pe_profit_salarii_venit_si_castiguri_din_capital][#2]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "7620.146547",
+      "oficial": "7620.146547",
+      "stare": "identic",
+      "fetch_sha256": "9004825d6f56386c6ba1a16ddbd31b1b20cf7dfc8d259cecac77fcceb5f75e27",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2025-06-30].lines[r=cheltuieli.dobanzi][#3]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "1.331915",
+      "oficial": "1.331915",
+      "stare": "identic",
+      "fetch_sha256": "7fe0b8bbdc8b5a39dc27736246f39a457cbd190d54d9cd0ef2b104bbbb895f55",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2025-12-31].lines[r=venituri.sume_in_curs_de_distribuire][#2]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "185.085000",
+      "oficial": "185.085000",
+      "stare": "identic",
+      "fetch_sha256": "41f67ec6394f9cf69964a88e58a6dbf34ac4916e57ea26715c0e36574b117c5e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2026-01-31].lines[r=cheltuieli.proiecte_cu_finantare_din_fonduri_externe_nerambursabile_aferente_cadrului_finan][#3]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "0.001955",
+      "oficial": "0.001955",
+      "stare": "identic",
+      "fetch_sha256": "0ae0c3e71cf0a4ecf8665d701a07c847102d8fe63f8a7c56eb8a7cb23c0a011a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2025-08-31].lines[r=cheltuieli.imprumuturi][#3]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "0.000000",
+      "oficial": "0.000000",
+      "stare": "identic",
+      "fetch_sha256": "fb63f29d8f195f37c0f11852978ffadd02a13758ff0227ac102333ce95d29f20",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2026-01-31].lines[r=cheltuieli.subventii][#2]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "706.896698",
+      "oficial": "706.896698",
+      "stare": "identic",
+      "fetch_sha256": "0ae0c3e71cf0a4ecf8665d701a07c847102d8fe63f8a7c56eb8a7cb23c0a011a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2026-05-31].lines[r=venituri.operatiuni_financiare][#2]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "0.000000",
+      "oficial": "0.000000",
+      "stare": "identic",
+      "fetch_sha256": "4d9f7d7503d34515d4d6f9d206210a720efe715b230cffd8c59f5ba0226a88c6",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2025-11-30].lines[r=venituri.sume_primite_de_la_ue_alti_donatori_in_contul_platilor_efectuate_si_prefinantari][#3]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "1.663101",
+      "oficial": "1.663101",
+      "stare": "identic",
+      "fetch_sha256": "b57c4a4a5c834ee798974125ec77c39242a0ec83e2fe84cea836cee8b74c5468",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2026-08-31].lines[r=cheltuieli.cheltuieli_de_capital][#3]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "1.671918",
+      "oficial": "1.671918",
+      "stare": "identic",
+      "fetch_sha256": "a3631d4c5d68d54463e58def751dbaa866564f158909834ed0b516f0f6e7dba7",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2026-02-28].lines[r=cheltuieli.bunuri_si_servicii][#3]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "0.705434",
+      "oficial": "0.705434",
+      "stare": "identic",
+      "fetch_sha256": "2109263ecf902f10c249d90e5cdb3b9289c2da12a3e37b66b41881e5d2efd991",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2025-09-30].lines[r=venituri.impozite_si_taxe_pe_bunuri_si_servicii][#2]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "146519.680549",
+      "oficial": "146519.680549",
+      "stare": "identic",
+      "fetch_sha256": "c143d56ea632fb315ddd2e541730d6b5a9de51b0017853f88edca13407446d67",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2025-06-30].lines[r=venituri.subventii][#2]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "0.000000",
+      "oficial": "0.000000",
+      "stare": "identic",
+      "fetch_sha256": "7fe0b8bbdc8b5a39dc27736246f39a457cbd190d54d9cd0ef2b104bbbb895f55",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2026-10-31].lines[r=venituri.sume_primite_de_la_ue_alti_donatori_in_contul_platilor_efectuate_si_prefinantari_2][#3]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "0.001147",
+      "oficial": "0.001147",
+      "stare": "identic",
+      "fetch_sha256": "a390644eef18172601f6d749da66c544b5ed74d1933fad10f8fa555e47c3e73f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2025-06-30].lines[r=venituri.venituri_totale][#2]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "310520.639939",
+      "oficial": "310520.639939",
+      "stare": "identic",
+      "fetch_sha256": "7fe0b8bbdc8b5a39dc27736246f39a457cbd190d54d9cd0ef2b104bbbb895f55",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2025-02-28].lines[r=venituri.impozit_pe_comertul_exterior_si_tranzactiile_internationale_taxe_vamale][#2]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "412.904000",
+      "oficial": "412.904000",
+      "stare": "identic",
+      "fetch_sha256": "eb1c00a32d66776c58f7d1724805f1a54110ba007f6a948a0eafddd5dcaca8ca",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.periods[end=2026-05-31].lines[r=venituri.alte_impozite_pe_venit_profit_si_castiguri_din_capital][#3]",
+      "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+      "pe_site": "0.043610",
+      "oficial": "0.043610",
+      "stare": "identic",
+      "fetch_sha256": "4d9f7d7503d34515d4d6f9d206210a720efe715b230cffd8c59f5ba0226a88c6",
+      "detaliu": null
+    }
+  ],
+  "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+  "nivel": "verde",
+  "motive": [
+    "30 celule identice cu sursa oficială"
+  ]
+}

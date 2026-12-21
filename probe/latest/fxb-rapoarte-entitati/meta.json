@@ -1,0 +1,6 @@
+{
+  "id": "fxb-rapoarte-entitati",
+  "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA?uri=nm:oid:Z6_G8H019S0J06O80AP0BH6NK2080",
+  "method": "GET",
+  "error": "ReadTimeout('The read operation timed out')"
+}

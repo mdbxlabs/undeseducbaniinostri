@@ -1,0 +1,22 @@
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
+Sitemap: https://leginoi.ro/wp-sitemap.xml
+
+# leginoi.ro: conținutul legislativ e liber de citit, de oameni, motoare de căutare și asistenți AI (date CC BY 4.0).
+# Paginile legale sunt marcate noindex în pagină (nu sunt blocate aici, ca motoarele să vadă marcajul).
+# Harta pentru asistenții AI: https://leginoi.ro/llms.txt · pe larg: https://leginoi.ro/llms-full.txt
+
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+Allow: /

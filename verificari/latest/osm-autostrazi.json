@@ -1,0 +1,152 @@
+{
+  "source_id": "osm-autostrazi",
+  "licenta": "ODbL 1.0, © contribuitorii OpenStreetMap",
+  "url_sursa": "https://download.geofabrik.de/europe/romania.html",
+  "samanta": 20261220,
+  "instantaneu_sha256": "77b99cc8fde88d542afac8f94ae8dbc3899681afcb5a6260fdd72680f9c8ad2d",
+  "instantaneu_fetched_at": "2026-12-20T00:16:02.418910+00:00",
+  "probe": [
+    {
+      "eticheta": "cnir[id=5268].stare",
+      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-transilvania-a3-sectiunea-3c-suplacu-de-barcau-bors-subsectiunea-3c2-chiribis-biharia/",
+      "pe_site": "exploatare 2%, constructie 100%",
+      "oficial": "în execuție: În derulare activități specifice etapei de execuție pentru întreg contractul / Stadiu lucrări execuție - 85%",
+      "stare": "identic",
+      "fetch_sha256": "7545eb5905a4a94dc3ae8e7c702146883a5abd41b3fd266349619d4d233b58ed",
+      "detaliu": "Proiectare și Execuție Autostrada Transilvania A3, Secțiunea 3C Suplacu de Barcău – Borș, Subsecțiunea 3C2 Chiribiș – Biharia"
+    },
+    {
+      "eticheta": "cnir[id=5283].stare",
+      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-a8-targu-mures-targu-neamt-lot-2b-grinties-pipirig/",
+      "pe_site": "constructie 100%",
+      "oficial": "neînceput: Ordin începere activitate proiectare: 30.03.2026",
+      "stare": "identic",
+      "fetch_sha256": "bef0a41458584228ab1c756433ec52feb71a2fdfe2c9efe020dfd4a58ca7d738",
+      "detaliu": "Proiectare și Execuție Autostrada A8 Târgu Mureș – Târgu Neamț, Lot 2B Grințieș – Pipirig"
+    },
+    {
+      "eticheta": "cnir[id=5286].stare",
+      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-a8-targu-mures-targu-neamt-lot-2a-ditrau-grinties/",
+      "pe_site": "constructie 97%",
+      "oficial": "neînceput: Ordin începere activitate proiectare: 30.06.2025 / Amplasament predat antreprenorului",
+      "stare": "identic",
+      "fetch_sha256": "7cc1ef8f0fd38924b80dd61578101568d88c136ff93be2c44c3db5f0886e56b0",
+      "detaliu": "Proiectare și Execuție Autostrada A8 Târgu Mureș – Târgu Neamț, Lot 2A Ditrău – Grințieș"
+    },
+    {
+      "eticheta": "cnir[id=5290].stare",
+      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-a8-targu-mures-targu-neamt-lot-1d-joseni-ditrau/",
+      "pe_site": "constructie 87%",
+      "oficial": "în execuție: Ordin Începere Lucrări (OIL) 17.08.2026 / Stadiu lucrări execuție - 16%",
+      "stare": "identic",
+      "fetch_sha256": "d4c8fb915041d7b3375215b6c8a7a277b623ff5769a4e69c698249df6818b15d",
+      "detaliu": "Proiectare și Execuție Autostrada A8 Târgu Mureș – Târgu Neamț, Lot 1D Joseni – Ditrău"
+    },
+    {
+      "eticheta": "cnir[id=5293].stare",
+      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-a8-targu-mures-targu-neamt-lot-1c-sarateni-joseni/",
+      "pe_site": "constructie 99%",
+      "oficial": "neînceput: Ordin începere activitate proiectare: 30.03.2026",
+      "stare": "identic",
+      "fetch_sha256": "f245db2cd047f72a1fa55b01b2cc2cdd8d62ec4c46a38699957904c12da5c94c",
+      "detaliu": "Proiectare și Execuție Autostrada A8 Târgu Mureș – Târgu Neamț, Lot 1C Sărățeni – Joseni"
+    },
+    {
+      "eticheta": "cnir[id=5308].stare",
+      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-a8-tronson-4-dn24-iasi-vama-pod-peste-prut-la-ungheni/",
+      "pe_site": "constructie 100%",
+      "oficial": "neînceput: Contract semnat 02.07.2026",
+      "stare": "identic",
+      "fetch_sha256": "8ff052d344c7b9d0c06503f209677bce8cd29343a4011dc23ab3db255efde6b2",
+      "detaliu": "Proiectare și Execuție Autostrada A8 Tronson 4 DN24 (Iași) – Vamă (Pod peste Prut la Ungheni)"
+    },
+    {
+      "eticheta": "cnir[id=5312].stare",
+      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-a8-tronson-3-letcani-dn28-dn24-iasi/",
+      "pe_site": "constructie 96%",
+      "oficial": "neînceput: Contract semnat 29.05.2026",
+      "stare": "identic",
+      "fetch_sha256": "1e617baa18e368ec0ab241793905fa4033875b6589813604aa554043811bffc9",
+      "detaliu": "Proiectare și Execuție Autostrada A8 Tronson 3 Lețcani (DN28) – DN24 (Iași)"
+    },
+    {
+      "eticheta": "cnir[id=5315].stare",
+      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-a8-tronson-2-targu-frumos-letcani-dn28/",
+      "pe_site": "constructie 4%, planificat 66%",
+      "oficial": "neînceput: Procedură finalizată, contestată la C.N.S.C.",
+      "stare": "identic",
+      "fetch_sha256": "c12c497b363acf92c86b0c0381f5c7add25844624fd0db699ef478e24d65aa09",
+      "detaliu": "Proiectare și Execuție Autostrada A8 Tronson 2 Târgu Frumos – Lețcani (DN28)"
+    },
+    {
+      "eticheta": "cnir[id=5318].stare",
+      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-a8-tronson-1-targu-neamt-motca-targu-frumos/",
+      "pe_site": "constructie 93%, planificat 2%",
+      "oficial": "neînceput: Contract semnat 28.05.2026",
+      "stare": "identic",
+      "fetch_sha256": "3e947a605d558697c410dcbd95981519247a401676a11ea04c1192e15d2a458b",
+      "detaliu": "Proiectare și Execuție Autostrada A8 Tronson 1 Târgu Neamț (Moțca) – Târgu Frumos"
+    },
+    {
+      "eticheta": "cnir[id=5328].stare",
+      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-drum-expres-bacau-piatra-neamt/",
+      "pe_site": "constructie 7%",
+      "oficial": "neînceput: Procedura finalizată, contenstată la C.N.S.C.",
+      "stare": "identic",
+      "fetch_sha256": "0b5bbf29bfb1b6d09ed9ce1063b2389fba8283be765e4d2663d3ad9e4603e596",
+      "detaliu": "Proiectare și Execuție Drum expres Bacău – Piatra Neamț"
+    },
+    {
+      "eticheta": "cnir[id=5334].stare",
+      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-drum-expres-filiasi-targu-jiu-lot-5/",
+      "pe_site": "absent",
+      "oficial": "neînceput: Licitație lansată în SEAP",
+      "stare": "identic",
+      "fetch_sha256": "3a3a7d60e9a4a5cca315ff39b73d37600b6b358532b1d2b896d77f0e0c7b034d",
+      "detaliu": "Proiectare și Execuție Drum expres Filiaşi – Târgu Jiu (Lot 5)"
+    },
+    {
+      "eticheta": "cnir[id=5337].stare",
+      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-drum-expres-filiasi-targu-jiu-lot-4/",
+      "pe_site": "planificat 20%",
+      "oficial": "neînceput: Licitație lansată în SEAP",
+      "stare": "identic",
+      "fetch_sha256": "772417662790e5db33f2db5d32389a45f286b22f14a42efd1412907b9070cdcb",
+      "detaliu": "Proiectare și Execuție Drum expres Filiaşi – Târgu Jiu (Lot 4)"
+    },
+    {
+      "eticheta": "cnir[id=5341].stare",
+      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-drum-expres-focsani-braila/",
+      "pe_site": "exploatare 6%, constructie 81%",
+      "oficial": "neînceput: În derulare activități specifice etapei de proiectare",
+      "stare": "identic",
+      "fetch_sha256": "d37f2a438dc095c2277f7bf23472d1440c7fe9f2d06dae70fb31458e7f8adabd",
+      "detaliu": "Proiectare și Execuție Drum expres Focșani-Brăila"
+    },
+    {
+      "eticheta": "cnir[id=929].stare",
+      "url": "https://www.cnir.ro/proiecte/drum-expres-filiasi-targu-jiu-lot-6/",
+      "pe_site": "absent",
+      "oficial": "neînceput: Licitație lansată în SEAP",
+      "stare": "identic",
+      "fetch_sha256": "69dad88f49d8525747575e201384102b7e4df6f02c19bdaaf7dfb66bc036ab0c",
+      "detaliu": "Proiectare și Execuție Drum expres Filiaşi – Târgu Jiu (Lot 6)"
+    },
+    {
+      "eticheta": "$.totals.autostrada.exploatare",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_if_motorwa?format=JSON&lang=EN&geo=RO&tra_infr=MWAY&unit=KM",
+      "pe_site": "1416.8",
+      "oficial": "1268 km la sfârșitul lui 2025; interval plauzibil între 1268 și 1518",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    }
+  ],
+  "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+  "editor_propriu": false,
+  "referinta_oficiala": "https://www.cnir.ro/proiecte/",
+  "nivel": "verde",
+  "motive": [
+    "15 celule identice cu sursa oficială"
+  ]
+}

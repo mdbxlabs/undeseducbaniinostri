@@ -1,0 +1,21 @@
+{
+  "id": "robots-senat",
+  "url": "https://www.senat.ro/robots.txt",
+  "method": "GET",
+  "status": 404,
+  "final_url": "https://www.senat.ro/robots.txt",
+  "headers": {
+    "content-type": "text/html",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "vary": "Accept-Encoding",
+    "server": "WTF!!",
+    "date": "Sun, 20 Dec 2026 15:38:17 GMT",
+    "cache-control": "no-cache, no-store, must-revalidate, max-age=0",
+    "pragma": "no-cache",
+    "x-cache-status": "HIT",
+    "content-encoding": "gzip"
+  },
+  "bytes": 1245,
+  "sha256": "dc1d54dab6ec8c00f70137927504e4f222c8395f10760b6beecfcfa94e08249f"
+}

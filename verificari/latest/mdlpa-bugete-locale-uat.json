@@ -1,0 +1,285 @@
+{
+  "source_id": "mdlpa-bugete-locale-uat",
+  "licenta": "Legea 179/2022 (de verificat)",
+  "url_sursa": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+  "samanta": 20261218,
+  "instantaneu_sha256": null,
+  "instantaneu_fetched_at": null,
+  "probe": [
+    {
+      "eticheta": "$.years.2025.20466[#9]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "5291743.24",
+      "oficial": "5291743.24",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.entities[id=123371].cui",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "2614201",
+      "oficial": "2614201",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.80677[#15]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "1666094.42",
+      "oficial": "1666094.42",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.149101[#2]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "1312038",
+      "oficial": "1312038",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.151576[#8]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "3513431",
+      "oficial": "3513431",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.entities[id=153240].id",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "153240",
+      "oficial": "153240",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.153507[#14]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "326267.53",
+      "oficial": "326267.53",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.40955[#13]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "4563777.60",
+      "oficial": "4563777.60",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.47079[#18]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "2174258",
+      "oficial": "2174258",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.11502[#4]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "8933093.41",
+      "oficial": "8933093.41",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.145499[#8]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "4629785",
+      "oficial": "4629785",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.21506[#23]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.53069[#10]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.30773[#25]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.129460[#5]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "0",
+      "oficial": "0",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.68048[#11]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "2588161",
+      "oficial": "2588161",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.entities[id=127019].siruta",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "127019",
+      "oficial": "127019",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.107403[#5]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "630700",
+      "oficial": "630700",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.153026[#2]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "414966.51",
+      "oficial": "414966.51",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.155797[#20]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "1787777.50",
+      "oficial": "1787777.50",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.123013[#2]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "715797.81",
+      "oficial": "715797.81",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.156437[#13]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "2967060.61",
+      "oficial": "2967060.61",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.27846[#11]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "1022607",
+      "oficial": "1022607",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.147205[#19]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "28945.24",
+      "oficial": "28945.24",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.45389[#7]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "4470640.58",
+      "oficial": "4470640.58",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.84754[#12]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "644848.19",
+      "oficial": "644848.19",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.160724[#20]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "907639.91",
+      "oficial": "907639.91",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.13187[#19]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "4619280.75",
+      "oficial": "4619280.75",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.111220[#11]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "330941",
+      "oficial": "330941",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.years.2025.66152[#15]",
+      "url": "https://dpfbl.mdlpa.ro/sit_ven_si_chelt_uat.html",
+      "pe_site": "2462702.55",
+      "oficial": "2462702.55",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    }
+  ],
+  "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+  "nivel": "verde",
+  "motive": [
+    "30 celule identice cu sursa oficială"
+  ]
+}

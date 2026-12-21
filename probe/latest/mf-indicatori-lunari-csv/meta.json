@@ -1,0 +1,22 @@
+{
+  "id": "mf-indicatori-lunari-csv",
+  "url": "https://mfinante.gov.ro/documents/35673/326738/indicatori+lunari.csv",
+  "method": "GET",
+  "status": 200,
+  "final_url": "https://mfinante.gov.ro/documents/35673/326738/indicatori+lunari.csv",
+  "headers": {
+    "cache-control": "private",
+    "set-cookie": "JSESSIONID=FzPHMwnpRx4jB_6NyzH26qEhZP7TY6Wt2_RTmoIf.IN4159; path=/; HttpOnly, TS017cfbf2=01a05af4aebe5ecc80c3f0eb2af69c2dbb72fa050d7ad861406809414077404fac803b7c4020a6065756c31493a79d9a4c08d2ac7449849754d64a24e733f041025bb37d64; Path=/; Domain=.mfinante.gov.ro",
+    "x-xss-protection": "1",
+    "x-frame-options": "SAMEORIGIN",
+    "content-disposition": "attachment; filename=\"indicatori lunari.csv\"",
+    "date": "Sun, 20 Dec 2026 01:47:00 GMT",
+    "connection": "keep-alive",
+    "last-modified": "Thu, 19 Nov 2020 09:01:54 GMT",
+    "x-content-type-options": "nosniff",
+    "content-type": "text/csv",
+    "transfer-encoding": "chunked"
+  },
+  "bytes": 13721,
+  "sha256": "4bf5dbb3b50120c0e6a01a911f3657acaedb32d7df177d5657972bfc9b0bd888"
+}

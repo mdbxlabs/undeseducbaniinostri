@@ -1,0 +1,123 @@
+{
+  "source_id": "eurostat-recente",
+  "licenta": "CC BY 4.0 (Eurostat)",
+  "url_sursa": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_manr/default/table",
+  "samanta": 20261218,
+  "instantaneu_sha256": null,
+  "instantaneu_fetched_at": null,
+  "probe": [
+    {
+      "eticheta": "inflatie_lunara CZ 2025-08",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_manr?format=JSON&lang=EN&unit=RCH_A&coicop=CP00&geo=CZ&time=2025-08",
+      "pe_site": "2.4",
+      "oficial": "2.4",
+      "stare": "identic",
+      "fetch_sha256": "c8f760ad77cc46a7f0a033fe672a7f842db2c9135409ff19824cb38eb4f951fc",
+      "detaliu": null
+    },
+    {
+      "eticheta": "inflatie_lunara RO 2023-02",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_manr?format=JSON&lang=EN&unit=RCH_A&coicop=CP00&geo=RO&time=2023-02",
+      "pe_site": "13.4",
+      "oficial": "13.4",
+      "stare": "identic",
+      "fetch_sha256": "57718c0fdda86890f263700e61fd98e637605bf047178863d80ca878a0455e11",
+      "detaliu": null
+    },
+    {
+      "eticheta": "inflatie_lunara RO 2025-11",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_manr?format=JSON&lang=EN&unit=RCH_A&coicop=CP00&geo=RO&time=2025-11",
+      "pe_site": "8.6",
+      "oficial": "8.6",
+      "stare": "identic",
+      "fetch_sha256": "f8287450cf6127c567b65f840e7991d2bcad386718d8664ec18c8d2a75d5ad17",
+      "detaliu": null
+    },
+    {
+      "eticheta": "inflatie_lunara RO 2025-12",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_manr?format=JSON&lang=EN&unit=RCH_A&coicop=CP00&geo=RO&time=2025-12",
+      "pe_site": "8.6",
+      "oficial": "8.6",
+      "stare": "identic",
+      "fetch_sha256": "25c63516c03680f4ba5187825a58e08e4ee6bee2974a6585added2c9740cd0b0",
+      "detaliu": null
+    },
+    {
+      "eticheta": "salarii_pe_ora IE 2024-Q4",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_r2_q?format=JSON&lang=EN&unit=PCH_SM&s_adj=NSA&nace_r2=B-S&lcstruct=D11&geo=IE&time=2024-Q4",
+      "pe_site": "5.4",
+      "oficial": "5.4",
+      "stare": "identic",
+      "fetch_sha256": "b62b643f507827a876578432c07e562deb372b04198b2743c91466bf5b73b07b",
+      "detaliu": null
+    },
+    {
+      "eticheta": "salarii_pe_ora LT 2025-Q1",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_r2_q?format=JSON&lang=EN&unit=PCH_SM&s_adj=NSA&nace_r2=B-S&lcstruct=D11&geo=LT&time=2025-Q1",
+      "pe_site": "9.6",
+      "oficial": "9.6",
+      "stare": "identic",
+      "fetch_sha256": "5fac86a542720866314f936ec1f1d4f349af508f1bcbab2e5437cfefd21b2191",
+      "detaliu": null
+    },
+    {
+      "eticheta": "salarii_pe_ora RO 2025-Q4",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_r2_q?format=JSON&lang=EN&unit=PCH_SM&s_adj=NSA&nace_r2=B-S&lcstruct=D11&geo=RO&time=2025-Q4",
+      "pe_site": "8.2",
+      "oficial": "8.2",
+      "stare": "identic",
+      "fetch_sha256": "dd31a59da53ff866eef955a04e1d20359e94f8cbf2b87cc1a43e13782a82fb0d",
+      "detaliu": null
+    },
+    {
+      "eticheta": "somaj_lunar AT 2024-12",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&lang=EN&unit=PC_ACT&s_adj=SA&age=TOTAL&sex=T&geo=AT&time=2024-12",
+      "pe_site": "5.4",
+      "oficial": "5.4",
+      "stare": "identic",
+      "fetch_sha256": "ce6f5b8e3107fb3aa052a56b77cea179abc7f4e3bb05f07e929e216ae816eb59",
+      "detaliu": null
+    },
+    {
+      "eticheta": "somaj_lunar DK 2024-11",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&lang=EN&unit=PC_ACT&s_adj=SA&age=TOTAL&sex=T&geo=DK&time=2024-11",
+      "pe_site": "6.8",
+      "oficial": "6.8",
+      "stare": "identic",
+      "fetch_sha256": "e4c346257c922e1a67197289e3fdbfdf4d6cc3e26e994897aa58dc74211d475c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "somaj_lunar MT 2025-06",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&lang=EN&unit=PC_ACT&s_adj=SA&age=TOTAL&sex=T&geo=MT&time=2025-06",
+      "pe_site": "2.7",
+      "oficial": "2.7",
+      "stare": "identic",
+      "fetch_sha256": "a3c081ea52288ed3c085f9c21f81c5dbdd5a737eb545866cb38d8c9e82bbef7c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "somaj_lunar RO 2024-02",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&lang=EN&unit=PC_ACT&s_adj=SA&age=TOTAL&sex=T&geo=RO&time=2024-02",
+      "pe_site": "5.2",
+      "oficial": "5.2",
+      "stare": "identic",
+      "fetch_sha256": "37f6aed3676600297ed8aeba612f323691e7e27d2594e9d45db24f84658913bc",
+      "detaliu": null
+    },
+    {
+      "eticheta": "somaj_lunar RO 2026-02",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?format=JSON&lang=EN&unit=PC_ACT&s_adj=SA&age=TOTAL&sex=T&geo=RO&time=2026-02",
+      "pe_site": "6.3",
+      "oficial": "6.3",
+      "stare": "identic",
+      "fetch_sha256": "c921f9c4b75ff19707f2cef5806c834135e74cd87eb37b6b5bb2a50235845159",
+      "detaliu": null
+    }
+  ],
+  "temei": "CC BY 4.0 (Eurostat)",
+  "nivel": "verde",
+  "motive": [
+    "12 celule identice cu sursa oficială"
+  ]
+}

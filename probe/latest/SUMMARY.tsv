@@ -1,0 +1,10 @@
+fxb-rapoarte-entitati	ERR	0		ReadTimeout('The read operation timed out')
+fxb-instructiuni-pdf	200	699610	application/pdf	
+fxb-900-structura-pdf	200	223276	application/pdf	
+fxb-prezentare-rapoarte-pdf	200	603474	application/pdf	
+mf-bgc-2026-10-xlsx	200	373117	application/vnd.openxmlformats-officedocument.spreadsheetml.sheet	
+mf-bgc-anexa2-2026-10-xlsx	200	372996	application/vnd.openxmlformats-officedocument.spreadsheetml.sheet	
+mf-indicatori-lunari-csv	200	13721	text/csv	
+tempo-pivot-cod	200	8	application/vnd.ms-excel;charset=UTF-8	
+tempo-pivot-fara-detalii	200	8	application/vnd.ms-excel;charset=UTF-8	
+tempo-pivot-o-localitate	200	8	application/vnd.ms-excel;charset=UTF-8	

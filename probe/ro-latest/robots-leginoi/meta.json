@@ -1,0 +1,26 @@
+{
+  "id": "robots-leginoi",
+  "url": "https://leginoi.ro/robots.txt",
+  "method": "GET",
+  "status": 200,
+  "final_url": "https://leginoi.ro/robots.txt",
+  "headers": {
+    "connection": "Keep-Alive",
+    "keep-alive": "timeout=5, max=100",
+    "x-powered-by": "PHP/8.5.13",
+    "x-dns-prefetch-control": "on",
+    "link": "<https://leginoi.ro/wp-json/>; rel=\"https://api.w.org/\"",
+    "content-type": "text/plain; charset=utf-8",
+    "etag": "\"108638-1797383949;gz\"",
+    "x-litespeed-cache": "hit",
+    "content-encoding": "gzip",
+    "vary": "Accept-Encoding",
+    "content-length": "402",
+    "date": "Sun, 20 Dec 2026 15:39:03 GMT",
+    "server": "LiteSpeed",
+    "strict-transport-security": "max-age=31536000",
+    "alt-svc": "h3=\":443\"; ma=2592000, h3-29=\":443\"; ma=2592000"
+  },
+  "bytes": 775,
+  "sha256": "233fb9d8baf23cdf0c51327141e442bb16de9b86f9aabeed51255792256b1327"
+}

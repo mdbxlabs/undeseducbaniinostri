@@ -1,0 +1,21 @@
+{
+  "id": "fxb-900-structura-pdf",
+  "url": "https://extranet.anaf.mfinante.gov.ro/anaf/wcm/connect/dd57bcbd-3b79-4d40-a1a9-e54c824898b9/Structura+fisier+XML+raport+FXB-900.pdf?MOD=AJPERES&CACHEID=dd57bcbd-3b79-4d40-a1a9-e54c824898b9",
+  "method": "GET",
+  "status": 200,
+  "final_url": "https://extranet.anaf.mfinante.gov.ro/anaf/wcm/connect/dd57bcbd-3b79-4d40-a1a9-e54c824898b9/Structura+fisier+XML+raport+FXB-900.pdf?MOD=AJPERES&CACHEID=dd57bcbd-3b79-4d40-a1a9-e54c824898b9",
+  "headers": {
+    "accept-ranges": "bytes",
+    "content-language": "en-US",
+    "content-type": "application/pdf",
+    "date": "Sun, 20 Dec 2026 01:46:57 GMT",
+    "etag": "\"1565157530\"",
+    "p3p": "CP=\"NON CUR OTPi OUR NOR UNI\"",
+    "cache-control": "public,max-age=600,post-check=300,pre-check=600",
+    "expires": "Sun, 20 Dec 2026 01:56:57 GMT",
+    "set-cookie": "BIGipServerSF_EXT_ANAF_GOV_TCP_83=!5m6pos9HLhJRHs8XtGtmyV3eZQsXPHcj2TwFZMYbFhfycFmXRN8cCrfIFwpei2j9LJjXx68Er0CVITM=; path=/; Httponly; Secure, TS0148a966=01a05af4ae78b1df0e9db517d708322985534ede59fbb50a1794a1b4fb2a1f0ba12483eeaeeac12711da6459ac23d787a868f067c3; Path=/; Domain=.extranet.anaf.mfinante.gov.ro",
+    "transfer-encoding": "chunked"
+  },
+  "bytes": 223276,
+  "sha256": "3e9dc295e1e30b88902d1f2b457f8ee77968702cdca0431e12aecc4263806bc7"
+}
