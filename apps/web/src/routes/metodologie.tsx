@@ -15,6 +15,12 @@ function MethodPage() {
     { id: 'achizitii', h: m.method_h_procurement(), p: m.method_p_procurement() },
     { id: 'legi', h: m.method_h_legislative(), p: m.method_p_legislative() },
     { id: 'semnale', h: m.method_h_signals(), p: m.method_p_signals() },
+    { id: 'reguli', h: m.method_h_neutral(), p: m.method_p_neutral() },
+    { id: 'analiza', h: m.method_h_analysis(), p: m.method_p_analysis() },
+    { id: 'persoane', h: m.method_h_people(), p: m.method_p_people() },
+    { id: 'alegeri', h: m.method_h_elections(), p: m.method_p_elections() },
+    { id: 'independenta', h: m.method_h_independence(), p: m.method_p_independence() },
+    { id: 'automat', h: m.method_h_generated(), p: m.method_p_generated() },
     { id: 'greseli', h: m.method_h_errors(), p: m.method_p_errors() },
   ]
   return (

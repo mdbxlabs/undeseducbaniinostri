@@ -12,16 +12,12 @@ COPY . .
 # Opțiuni de build (Dokploy: „Build Args”). VITE_PREVIEW=1 arată și datele încă
 # neverificate, cu banda „Previzualizare”; pentru publicul larg rămâne gol.
 ARG VITE_PREVIEW=""
-ARG VITE_NEWSLETTER_ACTION=""
-ARG VITE_DONATE_URL=""
 # Identitatea titularului, afișată în /despre, /confidentialitate și /termeni.
 ARG VITE_TITULAR_NUME=""
 ARG VITE_TITULAR_FORMA=""
 ARG VITE_TITULAR_ADRESA=""
 ARG VITE_CONTACT_EMAIL=""
 ENV VITE_PREVIEW=$VITE_PREVIEW \
-    VITE_NEWSLETTER_ACTION=$VITE_NEWSLETTER_ACTION \
-    VITE_DONATE_URL=$VITE_DONATE_URL \
     VITE_TITULAR_NUME=$VITE_TITULAR_NUME \
     VITE_TITULAR_FORMA=$VITE_TITULAR_FORMA \
     VITE_TITULAR_ADRESA=$VITE_TITULAR_ADRESA \

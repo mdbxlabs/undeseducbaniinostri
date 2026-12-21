@@ -80,8 +80,6 @@ jobs:
           # Opțiuni publice de build (Settings → Variables), nu secrete.
           build-args: |
             VITE_PREVIEW=${{ vars.VITE_PREVIEW }}
-            VITE_NEWSLETTER_ACTION=${{ vars.VITE_NEWSLETTER_ACTION }}
-            VITE_DONATE_URL=${{ vars.VITE_DONATE_URL }}
             VITE_TITULAR_NUME=${{ vars.VITE_TITULAR_NUME }}
             VITE_TITULAR_FORMA=${{ vars.VITE_TITULAR_FORMA }}
             VITE_TITULAR_ADRESA=${{ vars.VITE_TITULAR_ADRESA }}

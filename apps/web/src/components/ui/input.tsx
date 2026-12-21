@@ -33,18 +33,3 @@ export function TextField({
     </Field.Root>
   )
 }
-
-/** Câmp de e-mail pentru formulare trimise direct (fără stare în React). */
-export function EmailField({ label, name = 'email' }: { label: string; name?: string }) {
-  return (
-    <Field.Root name={name} className="grid flex-1 gap-1">
-      <Field.Label className="text-sm font-bold">{label}</Field.Label>
-      <Field.Control
-        type="email"
-        required
-        autoComplete="email"
-        className="min-h-11 border border-ink bg-paper px-3 py-2 text-base font-normal focus:outline-2 focus:-outline-offset-1 focus:outline-ink"
-      />
-    </Field.Root>
-  )
-}

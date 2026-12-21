@@ -80,11 +80,13 @@ Un volum pe `/data` păstrează contoarele zilnice ale asistentului.
 Opțiunile de build se setează în GitHub → Settings → Variables → Actions. Nu sunt secrete: ajung
 în JavaScript-ul public.
 
-| Variabilă de build       | Rol                                                                            |
-| ------------------------ | ------------------------------------------------------------------------------ |
-| `VITE_PREVIEW`           | `1` arată și sursele neverificate, cu banda „Previzualizare”; gol în producție |
-| `VITE_NEWSLETTER_ACTION` | adresa formularului de abonare de pe `/sustine`                                |
-| `VITE_DONATE_URL`        | pagina de donații de pe `/sustine`                                             |
+| Variabilă de build    | Rol                                                                            |
+| --------------------- | ------------------------------------------------------------------------------ |
+| `VITE_PREVIEW`        | `1` arată și sursele neverificate, cu banda „Previzualizare”; gol în producție |
+| `VITE_TITULAR_NUME`   | titularul site-ului, afișat pe `/confidentialitate`                            |
+| `VITE_TITULAR_FORMA`  | forma de organizare a titularului                                              |
+| `VITE_TITULAR_ADRESA` | adresa poștală, facultativă                                                    |
+| `VITE_CONTACT_EMAIL`  | adresa de contact pentru date personale și cereri private                      |
 
 Secretul `DOKPLOY_DEPLOY_URL`, dacă există, pornește imaginea nouă pe server după fiecare build.
 

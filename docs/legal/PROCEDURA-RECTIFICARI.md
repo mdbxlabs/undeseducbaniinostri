@@ -2,7 +2,7 @@
 
 Canal: formularul „Eroare de date" din depozit (`.github/ISSUE_TEMPLATE/eroare-date.yml`) și, după configurare, adresa de contact din `VITE_CONTACT_EMAIL`.
 
-Registrul public: `apps/web/src/data/rectificari.json`, afișat la `/corecturi`. Pornește gol.
+Registrul public: `apps/web/src/data/rectificari.json`, afișat la `/suport`. Pornește gol.
 
 | Câmp            | Descriere                                                    |
 | --------------- | ------------------------------------------------------------ |

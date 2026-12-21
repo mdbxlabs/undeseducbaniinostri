@@ -42,7 +42,7 @@ jobs:
           corp=$(curl -fsS --max-time 20 "$SITE/api/health" || true)
           if echo "$corp" | grep -q '"ok":true'; then rand "/api/health" "ok"; else rand "/api/health" "**eșec**"; esec=1; fi
 
-          for p in / /bani /politica /alegeri /localitati /credite /sitemap.xml; do
+          for p in / /bani /politica /alegeri /localitati /surse /sitemap.xml; do
             cod=$(curl -sS -o /dev/null -w '%{http_code}' --max-time 30 "$SITE$p" || echo 000)
             if [ "$cod" = 200 ]; then rand "$p" "200"; else rand "$p" "**$cod**"; esec=1; fi
           done

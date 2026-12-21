@@ -20,13 +20,10 @@ import { Route as CameraRouteImport } from './routes/camera'
 import { Route as ConfidentialitateRouteImport } from './routes/confidentialitate'
 import { Route as ContracteRouteImport } from './routes/contracte'
 import { Route as ControlRouteImport } from './routes/control'
-import { Route as CorecturiRouteImport } from './routes/corecturi'
-import { Route as CrediteRouteImport } from './routes/credite'
 import { Route as CumCitestiRouteImport } from './routes/cum-citesti'
 import { Route as DateRouteImport } from './routes/date'
 import { Route as DatorieRouteImport } from './routes/datorie'
 import { Route as DeVerificatRouteImport } from './routes/de-verificat'
-import { Route as DespreRouteImport } from './routes/despre'
 import { Route as DrumuriRouteImport } from './routes/drumuri'
 import { Route as EconomieRouteImport } from './routes/economie'
 import { Route as EducatieRouteImport } from './routes/educatie'
@@ -35,14 +32,12 @@ import { Route as FonduriRouteImport } from './routes/fonduri'
 import { Route as GlosarRouteImport } from './routes/glosar'
 import { Route as HartaRouteImport } from './routes/harta'
 import { Route as LegislativRouteImport } from './routes/legislativ'
-import { Route as LicenteRouteImport } from './routes/licente'
 import { Route as McpRouteImport } from './routes/mcp'
 import { Route as MetodologieRouteImport } from './routes/metodologie'
 import { Route as MobilitateRouteImport } from './routes/mobilitate'
 import { Route as PartideRouteImport } from './routes/partide'
 import { Route as PensiiRouteImport } from './routes/pensii'
 import { Route as PoliticaRouteImport } from './routes/politica'
-import { Route as PoliticaEditorialaRouteImport } from './routes/politica-editoriala'
 import { Route as RecenteRouteImport } from './routes/recente'
 import { Route as RobotsDottxtRouteImport } from './routes/robots[.]txt'
 import { Route as SanatateRouteImport } from './routes/sanatate'
@@ -50,11 +45,9 @@ import { Route as SaracieRouteImport } from './routes/saracie'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SocietateRouteImport } from './routes/societate'
 import { Route as StareaSurselorRouteImport } from './routes/starea-surselor'
+import { Route as SuportRouteImport } from './routes/suport'
 import { Route as SurseRouteImport } from './routes/surse'
-import { Route as SustineRouteImport } from './routes/sustine'
 import { Route as TermeniRouteImport } from './routes/termeni'
-import { Route as TransparentaAiRouteImport } from './routes/transparenta-ai'
-import { Route as TransparentaFinantariiRouteImport } from './routes/transparenta-finantarii'
 import { Route as VoturiRouteImport } from './routes/voturi'
 import { Route as ApiAsistentRouteImport } from './routes/api/asistent'
 import { Route as ApiHealthRouteImport } from './routes/api/health'
@@ -124,16 +117,6 @@ const ControlRoute = ControlRouteImport.update({
   path: '/control',
   getParentRoute: () => rootRouteImport,
 } as any)
-const CorecturiRoute = CorecturiRouteImport.update({
-  id: '/corecturi',
-  path: '/corecturi',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CrediteRoute = CrediteRouteImport.update({
-  id: '/credite',
-  path: '/credite',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const CumCitestiRoute = CumCitestiRouteImport.update({
   id: '/cum-citesti',
   path: '/cum-citesti',
@@ -152,11 +135,6 @@ const DatorieRoute = DatorieRouteImport.update({
 const DeVerificatRoute = DeVerificatRouteImport.update({
   id: '/de-verificat',
   path: '/de-verificat',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DespreRoute = DespreRouteImport.update({
-  id: '/despre',
-  path: '/despre',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DrumuriRoute = DrumuriRouteImport.update({
@@ -199,11 +177,6 @@ const LegislativRoute = LegislativRouteImport.update({
   path: '/legislativ',
   getParentRoute: () => rootRouteImport,
 } as any)
-const LicenteRoute = LicenteRouteImport.update({
-  id: '/licente',
-  path: '/licente',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const McpRoute = McpRouteImport.update({
   id: '/mcp',
   path: '/mcp',
@@ -232,11 +205,6 @@ const PensiiRoute = PensiiRouteImport.update({
 const PoliticaRoute = PoliticaRouteImport.update({
   id: '/politica',
   path: '/politica',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PoliticaEditorialaRoute = PoliticaEditorialaRouteImport.update({
-  id: '/politica-editoriala',
-  path: '/politica-editoriala',
   getParentRoute: () => rootRouteImport,
 } as any)
 const RecenteRoute = RecenteRouteImport.update({
@@ -274,29 +242,19 @@ const StareaSurselorRoute = StareaSurselorRouteImport.update({
   path: '/starea-surselor',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SuportRoute = SuportRouteImport.update({
+  id: '/suport',
+  path: '/suport',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SurseRoute = SurseRouteImport.update({
   id: '/surse',
   path: '/surse',
   getParentRoute: () => rootRouteImport,
 } as any)
-const SustineRoute = SustineRouteImport.update({
-  id: '/sustine',
-  path: '/sustine',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const TermeniRoute = TermeniRouteImport.update({
   id: '/termeni',
   path: '/termeni',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const TransparentaAiRoute = TransparentaAiRouteImport.update({
-  id: '/transparenta-ai',
-  path: '/transparenta-ai',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const TransparentaFinantariiRoute = TransparentaFinantariiRouteImport.update({
-  id: '/transparenta-finantarii',
-  path: '/transparenta-finantarii',
   getParentRoute: () => rootRouteImport,
 } as any)
 const VoturiRoute = VoturiRouteImport.update({
@@ -377,13 +335,10 @@ export interface FileRoutesByFullPath {
   '/confidentialitate': typeof ConfidentialitateRoute
   '/contracte': typeof ContracteRoute
   '/control': typeof ControlRoute
-  '/corecturi': typeof CorecturiRoute
-  '/credite': typeof CrediteRoute
   '/cum-citesti': typeof CumCitestiRoute
   '/date': typeof DateRoute
   '/datorie': typeof DatorieRoute
   '/de-verificat': typeof DeVerificatRoute
-  '/despre': typeof DespreRoute
   '/drumuri': typeof DrumuriRoute
   '/economie': typeof EconomieRoute
   '/educatie': typeof EducatieRoute
@@ -392,14 +347,12 @@ export interface FileRoutesByFullPath {
   '/glosar': typeof GlosarRoute
   '/harta': typeof HartaRoute
   '/legislativ': typeof LegislativRoute
-  '/licente': typeof LicenteRoute
   '/mcp': typeof McpRoute
   '/metodologie': typeof MetodologieRoute
   '/mobilitate': typeof MobilitateRoute
   '/partide': typeof PartideRoute
   '/pensii': typeof PensiiRoute
   '/politica': typeof PoliticaRoute
-  '/politica-editoriala': typeof PoliticaEditorialaRoute
   '/recente': typeof RecenteRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/sanatate': typeof SanatateRoute
@@ -407,11 +360,9 @@ export interface FileRoutesByFullPath {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/societate': typeof SocietateRoute
   '/starea-surselor': typeof StareaSurselorRoute
+  '/suport': typeof SuportRoute
   '/surse': typeof SurseRoute
-  '/sustine': typeof SustineRoute
   '/termeni': typeof TermeniRoute
-  '/transparenta-ai': typeof TransparentaAiRoute
-  '/transparenta-finantarii': typeof TransparentaFinantariiRoute
   '/voturi': typeof VoturiRoute
   '/api/asistent': typeof ApiAsistentRoute
   '/api/health': typeof ApiHealthRoute
@@ -438,13 +389,10 @@ export interface FileRoutesByTo {
   '/confidentialitate': typeof ConfidentialitateRoute
   '/contracte': typeof ContracteRoute
   '/control': typeof ControlRoute
-  '/corecturi': typeof CorecturiRoute
-  '/credite': typeof CrediteRoute
   '/cum-citesti': typeof CumCitestiRoute
   '/date': typeof DateRoute
   '/datorie': typeof DatorieRoute
   '/de-verificat': typeof DeVerificatRoute
-  '/despre': typeof DespreRoute
   '/drumuri': typeof DrumuriRoute
   '/economie': typeof EconomieRoute
   '/educatie': typeof EducatieRoute
@@ -453,14 +401,12 @@ export interface FileRoutesByTo {
   '/glosar': typeof GlosarRoute
   '/harta': typeof HartaRoute
   '/legislativ': typeof LegislativRoute
-  '/licente': typeof LicenteRoute
   '/mcp': typeof McpRoute
   '/metodologie': typeof MetodologieRoute
   '/mobilitate': typeof MobilitateRoute
   '/partide': typeof PartideRoute
   '/pensii': typeof PensiiRoute
   '/politica': typeof PoliticaRoute
-  '/politica-editoriala': typeof PoliticaEditorialaRoute
   '/recente': typeof RecenteRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/sanatate': typeof SanatateRoute
@@ -468,11 +414,9 @@ export interface FileRoutesByTo {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/societate': typeof SocietateRoute
   '/starea-surselor': typeof StareaSurselorRoute
+  '/suport': typeof SuportRoute
   '/surse': typeof SurseRoute
-  '/sustine': typeof SustineRoute
   '/termeni': typeof TermeniRoute
-  '/transparenta-ai': typeof TransparentaAiRoute
-  '/transparenta-finantarii': typeof TransparentaFinantariiRoute
   '/voturi': typeof VoturiRoute
   '/api/asistent': typeof ApiAsistentRoute
   '/api/health': typeof ApiHealthRoute
@@ -500,13 +444,10 @@ export interface FileRoutesById {
   '/confidentialitate': typeof ConfidentialitateRoute
   '/contracte': typeof ContracteRoute
   '/control': typeof ControlRoute
-  '/corecturi': typeof CorecturiRoute
-  '/credite': typeof CrediteRoute
   '/cum-citesti': typeof CumCitestiRoute
   '/date': typeof DateRoute
   '/datorie': typeof DatorieRoute
   '/de-verificat': typeof DeVerificatRoute
-  '/despre': typeof DespreRoute
   '/drumuri': typeof DrumuriRoute
   '/economie': typeof EconomieRoute
   '/educatie': typeof EducatieRoute
@@ -515,14 +456,12 @@ export interface FileRoutesById {
   '/glosar': typeof GlosarRoute
   '/harta': typeof HartaRoute
   '/legislativ': typeof LegislativRoute
-  '/licente': typeof LicenteRoute
   '/mcp': typeof McpRoute
   '/metodologie': typeof MetodologieRoute
   '/mobilitate': typeof MobilitateRoute
   '/partide': typeof PartideRoute
   '/pensii': typeof PensiiRoute
   '/politica': typeof PoliticaRoute
-  '/politica-editoriala': typeof PoliticaEditorialaRoute
   '/recente': typeof RecenteRoute
   '/robots.txt': typeof RobotsDottxtRoute
   '/sanatate': typeof SanatateRoute
@@ -530,11 +469,9 @@ export interface FileRoutesById {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/societate': typeof SocietateRoute
   '/starea-surselor': typeof StareaSurselorRoute
+  '/suport': typeof SuportRoute
   '/surse': typeof SurseRoute
-  '/sustine': typeof SustineRoute
   '/termeni': typeof TermeniRoute
-  '/transparenta-ai': typeof TransparentaAiRoute
-  '/transparenta-finantarii': typeof TransparentaFinantariiRoute
   '/voturi': typeof VoturiRoute
   '/api/asistent': typeof ApiAsistentRoute
   '/api/health': typeof ApiHealthRoute
@@ -563,13 +500,10 @@ export interface FileRouteTypes {
     | '/confidentialitate'
     | '/contracte'
     | '/control'
-    | '/corecturi'
-    | '/credite'
     | '/cum-citesti'
     | '/date'
     | '/datorie'
     | '/de-verificat'
-    | '/despre'
     | '/drumuri'
     | '/economie'
     | '/educatie'
@@ -578,14 +512,12 @@ export interface FileRouteTypes {
     | '/glosar'
     | '/harta'
     | '/legislativ'
-    | '/licente'
     | '/mcp'
     | '/metodologie'
     | '/mobilitate'
     | '/partide'
     | '/pensii'
     | '/politica'
-    | '/politica-editoriala'
     | '/recente'
     | '/robots.txt'
     | '/sanatate'
@@ -593,11 +525,9 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/societate'
     | '/starea-surselor'
+    | '/suport'
     | '/surse'
-    | '/sustine'
     | '/termeni'
-    | '/transparenta-ai'
-    | '/transparenta-finantarii'
     | '/voturi'
     | '/api/asistent'
     | '/api/health'
@@ -624,13 +554,10 @@ export interface FileRouteTypes {
     | '/confidentialitate'
     | '/contracte'
     | '/control'
-    | '/corecturi'
-    | '/credite'
     | '/cum-citesti'
     | '/date'
     | '/datorie'
     | '/de-verificat'
-    | '/despre'
     | '/drumuri'
     | '/economie'
     | '/educatie'
@@ -639,14 +566,12 @@ export interface FileRouteTypes {
     | '/glosar'
     | '/harta'
     | '/legislativ'
-    | '/licente'
     | '/mcp'
     | '/metodologie'
     | '/mobilitate'
     | '/partide'
     | '/pensii'
     | '/politica'
-    | '/politica-editoriala'
     | '/recente'
     | '/robots.txt'
     | '/sanatate'
@@ -654,11 +579,9 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/societate'
     | '/starea-surselor'
+    | '/suport'
     | '/surse'
-    | '/sustine'
     | '/termeni'
-    | '/transparenta-ai'
-    | '/transparenta-finantarii'
     | '/voturi'
     | '/api/asistent'
     | '/api/health'
@@ -685,13 +608,10 @@ export interface FileRouteTypes {
     | '/confidentialitate'
     | '/contracte'
     | '/control'
-    | '/corecturi'
-    | '/credite'
     | '/cum-citesti'
     | '/date'
     | '/datorie'
     | '/de-verificat'
-    | '/despre'
     | '/drumuri'
     | '/economie'
     | '/educatie'
@@ -700,14 +620,12 @@ export interface FileRouteTypes {
     | '/glosar'
     | '/harta'
     | '/legislativ'
-    | '/licente'
     | '/mcp'
     | '/metodologie'
     | '/mobilitate'
     | '/partide'
     | '/pensii'
     | '/politica'
-    | '/politica-editoriala'
     | '/recente'
     | '/robots.txt'
     | '/sanatate'
@@ -715,11 +633,9 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/societate'
     | '/starea-surselor'
+    | '/suport'
     | '/surse'
-    | '/sustine'
     | '/termeni'
-    | '/transparenta-ai'
-    | '/transparenta-finantarii'
     | '/voturi'
     | '/api/asistent'
     | '/api/health'
@@ -747,13 +663,10 @@ export interface RootRouteChildren {
   ConfidentialitateRoute: typeof ConfidentialitateRoute
   ContracteRoute: typeof ContracteRoute
   ControlRoute: typeof ControlRoute
-  CorecturiRoute: typeof CorecturiRoute
-  CrediteRoute: typeof CrediteRoute
   CumCitestiRoute: typeof CumCitestiRoute
   DateRoute: typeof DateRoute
   DatorieRoute: typeof DatorieRoute
   DeVerificatRoute: typeof DeVerificatRoute
-  DespreRoute: typeof DespreRoute
   DrumuriRoute: typeof DrumuriRoute
   EconomieRoute: typeof EconomieRoute
   EducatieRoute: typeof EducatieRoute
@@ -762,14 +675,12 @@ export interface RootRouteChildren {
   GlosarRoute: typeof GlosarRoute
   HartaRoute: typeof HartaRoute
   LegislativRoute: typeof LegislativRoute
-  LicenteRoute: typeof LicenteRoute
   McpRoute: typeof McpRoute
   MetodologieRoute: typeof MetodologieRoute
   MobilitateRoute: typeof MobilitateRoute
   PartideRoute: typeof PartideRoute
   PensiiRoute: typeof PensiiRoute
   PoliticaRoute: typeof PoliticaRoute
-  PoliticaEditorialaRoute: typeof PoliticaEditorialaRoute
   RecenteRoute: typeof RecenteRoute
   RobotsDottxtRoute: typeof RobotsDottxtRoute
   SanatateRoute: typeof SanatateRoute
@@ -777,11 +688,9 @@ export interface RootRouteChildren {
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SocietateRoute: typeof SocietateRoute
   StareaSurselorRoute: typeof StareaSurselorRoute
+  SuportRoute: typeof SuportRoute
   SurseRoute: typeof SurseRoute
-  SustineRoute: typeof SustineRoute
   TermeniRoute: typeof TermeniRoute
-  TransparentaAiRoute: typeof TransparentaAiRoute
-  TransparentaFinantariiRoute: typeof TransparentaFinantariiRoute
   VoturiRoute: typeof VoturiRoute
   ApiAsistentRoute: typeof ApiAsistentRoute
   ApiHealthRoute: typeof ApiHealthRoute
@@ -876,20 +785,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ControlRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/corecturi': {
-      id: '/corecturi'
-      path: '/corecturi'
-      fullPath: '/corecturi'
-      preLoaderRoute: typeof CorecturiRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/credite': {
-      id: '/credite'
-      path: '/credite'
-      fullPath: '/credite'
-      preLoaderRoute: typeof CrediteRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/cum-citesti': {
       id: '/cum-citesti'
       path: '/cum-citesti'
@@ -916,13 +811,6 @@ declare module '@tanstack/react-router' {
       path: '/de-verificat'
       fullPath: '/de-verificat'
       preLoaderRoute: typeof DeVerificatRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/despre': {
-      id: '/despre'
-      path: '/despre'
-      fullPath: '/despre'
-      preLoaderRoute: typeof DespreRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/drumuri': {
@@ -981,13 +869,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LegislativRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/licente': {
-      id: '/licente'
-      path: '/licente'
-      fullPath: '/licente'
-      preLoaderRoute: typeof LicenteRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/mcp': {
       id: '/mcp'
       path: '/mcp'
@@ -1028,13 +909,6 @@ declare module '@tanstack/react-router' {
       path: '/politica'
       fullPath: '/politica'
       preLoaderRoute: typeof PoliticaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/politica-editoriala': {
-      id: '/politica-editoriala'
-      path: '/politica-editoriala'
-      fullPath: '/politica-editoriala'
-      preLoaderRoute: typeof PoliticaEditorialaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/recente': {
@@ -1086,6 +960,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof StareaSurselorRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/suport': {
+      id: '/suport'
+      path: '/suport'
+      fullPath: '/suport'
+      preLoaderRoute: typeof SuportRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/surse': {
       id: '/surse'
       path: '/surse'
@@ -1093,32 +974,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SurseRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/sustine': {
-      id: '/sustine'
-      path: '/sustine'
-      fullPath: '/sustine'
-      preLoaderRoute: typeof SustineRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/termeni': {
       id: '/termeni'
       path: '/termeni'
       fullPath: '/termeni'
       preLoaderRoute: typeof TermeniRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/transparenta-ai': {
-      id: '/transparenta-ai'
-      path: '/transparenta-ai'
-      fullPath: '/transparenta-ai'
-      preLoaderRoute: typeof TransparentaAiRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/transparenta-finantarii': {
-      id: '/transparenta-finantarii'
-      path: '/transparenta-finantarii'
-      fullPath: '/transparenta-finantarii'
-      preLoaderRoute: typeof TransparentaFinantariiRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/voturi': {
@@ -1227,13 +1087,10 @@ const rootRouteChildren: RootRouteChildren = {
   ConfidentialitateRoute: ConfidentialitateRoute,
   ContracteRoute: ContracteRoute,
   ControlRoute: ControlRoute,
-  CorecturiRoute: CorecturiRoute,
-  CrediteRoute: CrediteRoute,
   CumCitestiRoute: CumCitestiRoute,
   DateRoute: DateRoute,
   DatorieRoute: DatorieRoute,
   DeVerificatRoute: DeVerificatRoute,
-  DespreRoute: DespreRoute,
   DrumuriRoute: DrumuriRoute,
   EconomieRoute: EconomieRoute,
   EducatieRoute: EducatieRoute,
@@ -1242,14 +1099,12 @@ const rootRouteChildren: RootRouteChildren = {
   GlosarRoute: GlosarRoute,
   HartaRoute: HartaRoute,
   LegislativRoute: LegislativRoute,
-  LicenteRoute: LicenteRoute,
   McpRoute: McpRoute,
   MetodologieRoute: MetodologieRoute,
   MobilitateRoute: MobilitateRoute,
   PartideRoute: PartideRoute,
   PensiiRoute: PensiiRoute,
   PoliticaRoute: PoliticaRoute,
-  PoliticaEditorialaRoute: PoliticaEditorialaRoute,
   RecenteRoute: RecenteRoute,
   RobotsDottxtRoute: RobotsDottxtRoute,
   SanatateRoute: SanatateRoute,
@@ -1257,11 +1112,9 @@ const rootRouteChildren: RootRouteChildren = {
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SocietateRoute: SocietateRoute,
   StareaSurselorRoute: StareaSurselorRoute,
+  SuportRoute: SuportRoute,
   SurseRoute: SurseRoute,
-  SustineRoute: SustineRoute,
   TermeniRoute: TermeniRoute,
-  TransparentaAiRoute: TransparentaAiRoute,
-  TransparentaFinantariiRoute: TransparentaFinantariiRoute,
   VoturiRoute: VoturiRoute,
   ApiAsistentRoute: ApiAsistentRoute,
   ApiHealthRoute: ApiHealthRoute,
