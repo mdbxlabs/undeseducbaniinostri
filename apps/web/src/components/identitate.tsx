@@ -16,11 +16,11 @@ export function Identitate() {
           {m.identity_missing()}
         </p>
       )}
-      <dl className="grid grid-cols-[max-content_1fr] gap-x-6 gap-y-1">
+      <dl className="grid gap-x-6 gap-y-1 sm:grid-cols-[max-content_1fr]">
         {rows.map(([k, val]) => (
           <div key={k} className="contents">
-            <dt className="text-ink-soft">{k}</dt>
-            <dd>{val ?? m.identity_pending()}</dd>
+            <dt className="text-ink-soft max-sm:mt-2">{k}</dt>
+            <dd className="[overflow-wrap:anywhere]">{val ?? m.identity_pending()}</dd>
           </div>
         ))}
       </dl>

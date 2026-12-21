@@ -1,5 +1,4 @@
-import { createFileRoute } from '@tanstack/react-router'
-import { REPO_URL } from '../components/site-footer'
+import { createFileRoute, Link } from '@tanstack/react-router'
 import { Shell } from '../components/theme-page'
 import { m } from '../paraglide/messages.js'
 
@@ -32,7 +31,7 @@ function Page() {
         ))}
       </div>
       <p className="mt-10 max-w-prose">
-        {m.legal_contact()} <a href={`${REPO_URL}/issues`}>{REPO_URL}/issues</a>
+        {m.legal_contact()} <Link to="/suport">{m.sup_title()}</Link>.
       </p>
     </Shell>
   )
