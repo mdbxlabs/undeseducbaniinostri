@@ -29,7 +29,7 @@ ${rows}
 ## Atribuiri cerute
 
 - Limitele administrative (hărți): © EuroGeographics, Eurostat (GISCO). Reutilizare cu atribuire.
-- Date Eurostat: CC BY 4.0, © Uniunea Europeană.
+- Date Eurostat: reutilizare autorizată cu menționarea sursei, © Uniunea Europeană.
 - Fonduri de coeziune: Comisia Europeană, CC0 1.0.
 - Rezultatele alegerilor: Autoritatea Electorală Permanentă, prin Code for Romania.
 - Trasee de autostrăzi: © contribuitorii OpenStreetMap, licența ODbL 1.0. Baza de date derivată (\`apps/web/src/data/autostrazi.json\`) se redistribuie sub ODbL 1.0 (share-alike) și rămâne separată de datele oficiale.

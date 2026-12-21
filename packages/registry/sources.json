@@ -47,7 +47,7 @@
       },
       "access": "bulk",
       "format": ["xlsx"],
-      "license": "de verificat",
+      "license": "nicio licență afișată; Legea 179/2022 art. 11 alin. (1)",
       "frequency": "lunar",
       "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
@@ -73,7 +73,7 @@
       },
       "access": "bulk",
       "format": ["xlsx"],
-      "license": "de verificat",
+      "license": "nicio licență afișată; Legea 179/2022 art. 11 alin. (1)",
       "frequency": "lunar",
       "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
@@ -99,7 +99,7 @@
       },
       "access": "bulk",
       "format": ["xlsx"],
-      "license": "de verificat",
+      "license": "nicio licență afișată; Legea 179/2022 art. 11 alin. (1)",
       "frequency": "anual",
       "verifiedAt": null
     },
@@ -124,7 +124,7 @@
       },
       "access": "bulk",
       "format": ["xlsx"],
-      "license": "Legea 179/2022 (de verificat)",
+      "license": "nicio licență afișată; Legea 179/2022 art. 11 alin. (1)",
       "frequency": "anual",
       "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
@@ -150,7 +150,7 @@
       },
       "access": "api",
       "format": ["json-stat", "sdmx"],
-      "license": "CC BY 4.0",
+      "license": "reutilizare autorizată cu menționarea sursei (Eurostat)",
       "frequency": "anual",
       "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
@@ -176,7 +176,7 @@
       },
       "access": "api",
       "format": ["json"],
-      "license": "CC BY 4.0 (Eurostat)",
+      "license": "reutilizare autorizată cu menționarea sursei (Eurostat)",
       "frequency": "anual",
       "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
@@ -202,7 +202,7 @@
       },
       "access": "bulk",
       "format": ["csv", "xlsx"],
-      "license": "CC BY 4.0",
+      "license": "nicio licență afișată; Legea 179/2022 art. 11 alin. (1)",
       "frequency": "trimestrial",
       "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
@@ -254,7 +254,7 @@
       },
       "access": "bulk",
       "format": ["csv"],
-      "license": "de verificat",
+      "license": "reutilizare liberă cu atribuire",
       "frequency": "anual",
       "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
@@ -280,7 +280,7 @@
       },
       "access": "bulk",
       "format": ["xlsx"],
-      "license": "de verificat",
+      "license": "CC BY 4.0 (nota juridică a Comisiei Europene)",
       "frequency": "săptămânal",
       "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
@@ -610,7 +610,7 @@
       },
       "access": "api",
       "format": ["json"],
-      "license": "CC BY 4.0 (Eurostat)",
+      "license": "reutilizare autorizată cu menționarea sursei (Eurostat)",
       "frequency": "anual",
       "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
@@ -662,7 +662,7 @@
       },
       "access": "api",
       "format": ["json"],
-      "license": "CC BY 4.0 (Eurostat)",
+      "license": "reutilizare autorizată cu menționarea sursei (Eurostat)",
       "frequency": "lunar",
       "verifiedAt": "2026-12-21",
       "verifiedBy": "automat"
