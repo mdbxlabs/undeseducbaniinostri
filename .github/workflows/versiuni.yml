@@ -1,0 +1,52 @@
+name: Versiuni
+
+# La fiecare unire în `main`, ține la zi un PR „chore(versiune): publică X.Y.Z” cu versiunea
+# următoare și cu istoricul din `docs/CHANGELOG.md`, calculate din titlurile commit-urilor
+# (`feat` crește versiunea minoră, `fix` și `perf` patch-ul, `!` sau „BREAKING CHANGE” pe cea
+# majoră). La unirea acelui PR se creează eticheta `vX.Y.Z` și release-ul pe GitHub.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: versiuni
+  cancel-in-progress: false
+
+jobs:
+  versiune:
+    name: Pregătește versiunea
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+      actions: write
+    steps:
+      - uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # v5.0.4
+        id: rp
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          config-file: release-please-config.json
+          manifest-file: .release-please-manifest.json
+
+      # PR-urile actualizate cu GITHUB_TOKEN nu pornesc CI singure: îl pornim explicit pe ramură,
+      # ca verificările cerute de regula ramurii `main` să existe pe PR-ul de versiune.
+      - name: CI pe PR-ul de versiune
+        if: steps.rp.outputs.prs_created == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_JSON: ${{ steps.rp.outputs.pr }}
+          REPO: ${{ github.repository }}
+        run: |
+          branch=$(jq -r '.headBranchName // empty' <<<"$PR_JSON")
+          if [ -z "$branch" ]; then
+            echo "Fără ramură în rezultatul pasului anterior; CI nu a fost pornit."
+            exit 0
+          fi
+          gh workflow run ci.yml --repo "$REPO" --ref "$branch" \
+            || echo "::warning::Nu am putut porni CI pe $branch."
