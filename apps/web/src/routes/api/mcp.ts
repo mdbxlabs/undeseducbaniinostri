@@ -1,15 +1,18 @@
 import { WebStandardStreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js'
 import { createFileRoute } from '@tanstack/react-router'
-import { createLimiter, respinge } from '../../lib/mcp/garda'
+import { createLimiter, limiteazaCorpul, respinge } from '../../lib/mcp/garda'
 import { createMcpServer } from '../../lib/mcp/server'
 
 const limiter = createLimiter()
 const TIMEOUT_MS = 15_000
 
 /** Server MCP public, doar citire, fără sesiuni (un server nou pentru fiecare cerere). */
-async function handle(request: Request): Promise<Response> {
-  const refuz = respinge(request, limiter)
+async function handle(received: Request): Promise<Response> {
+  const refuz = respinge(received, limiter)
   if (refuz) return refuz
+  const limitat = await limiteazaCorpul(received)
+  if (limitat instanceof Response) return limitat
+  const request = limitat
   const server = createMcpServer()
   const transport = new WebStandardStreamableHTTPServerTransport({
     sessionIdGenerator: undefined,

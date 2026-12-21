@@ -48,3 +48,34 @@ export function respinge(
   }
   return null
 }
+
+/**
+ * Citește corpul cererii cu plafon real: antetul `Content-Length` poate lipsi (transfer fragmentat)
+ * sau poate minți. Întoarce cererea cu corpul deja citit sau un răspuns 413.
+ */
+export async function limiteazaCorpul(
+  request: Request,
+  max = MAX_BODY_BYTES,
+): Promise<Request | Response> {
+  if (!request.body) return request
+  const reader = request.body.getReader()
+  const chunks: Uint8Array[] = []
+  let total = 0
+  for (;;) {
+    const { done, value } = await reader.read()
+    if (done) break
+    total += value.byteLength
+    if (total > max) {
+      void reader.cancel()
+      return eroare(413, 'Cerere prea mare.')
+    }
+    chunks.push(value)
+  }
+  const body = new Uint8Array(total)
+  let offset = 0
+  for (const c of chunks) {
+    body.set(c, offset)
+    offset += c.byteLength
+  }
+  return new Request(request.url, { method: request.method, headers: request.headers, body })
+}

@@ -33,6 +33,22 @@ Acestea sunt reguli de produs, nu sugestii. Un PR care le încalcă nu intră.
     depășite se verifică determinist. Dublurile și contradicțiile propuse de un model
     sunt doar candidați până când un om le confirmă.
 
+## Persoane și corectare
+
+15. **Persoane doar când sursa și mandatul o justifică.** Publicăm date despre persoane fizice
+    numai pentru funcții publice, legate de mandat, din surse oficiale. Când valoarea civică se
+    obține prin agregare, se preferă agregarea. Nu deducem orientări politice și nu publicăm
+    adrese, date de familie sau averi.
+16. **Perioada de publicare a sursei contează.** Când o sursă publică un fapt doar o perioadă
+    limitată, arhitectura trebuie să poată aplica aceeași păstrare, chiar dacă faptele istorice au
+    fost descărcate.
+17. **Dreptul la replică.** Orice persoană poate semnala o eroare de analiză, o legătură greșită
+    sau o sursă mai nouă ([docs/legal/PROCEDURA-RECTIFICARI.md](legal/PROCEDURA-RECTIFICARI.md)).
+    Corecturile sunt înregistrate și explicate public.
+18. **Procedura legală aparține autorităților.** Sancțiunile, răspunderea disciplinară, civilă sau
+    penală sunt ale instituțiilor competente. Site-ul ușurează găsirea și verificarea faptelor
+    publice; nu înlocuiește procesul.
+
 ## Interfață
 
 13. Accesibilitate WCAG 2.2 AA, navigare din tastatură, mișcare redusă respectată.
