@@ -7,7 +7,7 @@ export function Identitate() {
     [m.identity_l_owner(), IDENTITATE.titular],
     [m.identity_l_form(), IDENTITATE.forma],
     ...(IDENTITATE.adresa ? [[m.identity_l_address(), IDENTITATE.adresa] as [string, string]] : []),
-    [m.identity_l_editor(), IDENTITATE.responsabilEditorial],
+    [m.identity_l_editor(), IDENTITATE.titular],
     [m.identity_l_contact(), IDENTITATE.contact],
   ]
   return (

@@ -11,8 +11,8 @@ const variabile = [
 ]
 
 describe('identitatea titularului în imagine', () => {
-  it('citește cinci variabile', () => {
-    expect(variabile).toHaveLength(5)
+  it('citește patru variabile', () => {
+    expect(variabile).toHaveLength(4)
   })
 
   it.each(variabile)('%s este argument de build în Dockerfile', (nume) => {
