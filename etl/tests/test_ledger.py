@@ -16,7 +16,7 @@ def test_ok_apoi_neschimbat(tmp_path):
     assert r1.status == "ok" and content == b'{"a":1}'
     assert r1.sha256 == hashlib.sha256(b'{"a":1}').hexdigest()
     assert (tmp_path / r1.storage_path).read_bytes() == b'{"a":1}'
-    assert r1.license == "CC BY 4.0"
+    assert r1.license == "reutilizare autorizată cu menționarea sursei (Eurostat)"
 
     r2, _ = ledger.fetch("eurostat-cofog", URL, suffix=".json")
     assert r2.status == "neschimbat"

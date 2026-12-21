@@ -10,15 +10,15 @@
       "certainty": "A",
       "termsUrl": "https://ec.europa.eu/eurostat/help/copyright-notice",
       "robotsUrl": null,
-      "licenseId": "CC-BY-4.0",
+      "licenseId": null,
       "licenseUrl": null,
       "statutoryBasis": null,
       "evidence": [
         {
           "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
-          "quote": "for commercial or non-commercial purposes is authorised provided the source is acknowledged",
-          "consultedAt": "2026-12-20",
-          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+          "quote": "Reuse of statistical data, metadata, publications, and other dissemination tools published on this website for commercial or non-commercial purposes is authorised provided the source is acknowledged.",
+          "consultedAt": "2026-12-21",
+          "note": "citat verificat direct pe pagina oficială la 21.12.2026; pagina nu denumește o licență Creative Commons, iar materialele terților pot avea notificări proprii"
         }
       ],
       "reviewedAt": "2026-12-20",
@@ -60,15 +60,15 @@
       "certainty": "A",
       "termsUrl": "https://ec.europa.eu/eurostat/help/copyright-notice",
       "robotsUrl": null,
-      "licenseId": "CC-BY-4.0",
+      "licenseId": null,
       "licenseUrl": null,
       "statutoryBasis": null,
       "evidence": [
         {
           "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
-          "quote": "for commercial or non-commercial purposes is authorised provided the source is acknowledged",
-          "consultedAt": "2026-12-20",
-          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+          "quote": "Reuse of statistical data, metadata, publications, and other dissemination tools published on this website for commercial or non-commercial purposes is authorised provided the source is acknowledged.",
+          "consultedAt": "2026-12-21",
+          "note": "citat verificat direct pe pagina oficială la 21.12.2026; pagina nu denumește o licență Creative Commons, iar materialele terților pot avea notificări proprii"
         }
       ],
       "reviewedAt": "2026-12-20",
@@ -110,15 +110,15 @@
       "certainty": "A",
       "termsUrl": "https://ec.europa.eu/eurostat/help/copyright-notice",
       "robotsUrl": null,
-      "licenseId": "CC-BY-4.0",
+      "licenseId": null,
       "licenseUrl": null,
       "statutoryBasis": null,
       "evidence": [
         {
           "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
-          "quote": "for commercial or non-commercial purposes is authorised provided the source is acknowledged",
-          "consultedAt": "2026-12-20",
-          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+          "quote": "Reuse of statistical data, metadata, publications, and other dissemination tools published on this website for commercial or non-commercial purposes is authorised provided the source is acknowledged.",
+          "consultedAt": "2026-12-21",
+          "note": "citat verificat direct pe pagina oficială la 21.12.2026; pagina nu denumește o licență Creative Commons, iar materialele terților pot avea notificări proprii"
         }
       ],
       "reviewedAt": "2026-12-20",
@@ -160,15 +160,15 @@
       "certainty": "A",
       "termsUrl": "https://ec.europa.eu/eurostat/help/copyright-notice",
       "robotsUrl": null,
-      "licenseId": "CC-BY-4.0",
+      "licenseId": null,
       "licenseUrl": null,
       "statutoryBasis": null,
       "evidence": [
         {
           "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
-          "quote": "for commercial or non-commercial purposes is authorised provided the source is acknowledged",
-          "consultedAt": "2026-12-20",
-          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+          "quote": "Reuse of statistical data, metadata, publications, and other dissemination tools published on this website for commercial or non-commercial purposes is authorised provided the source is acknowledged.",
+          "consultedAt": "2026-12-21",
+          "note": "citat verificat direct pe pagina oficială la 21.12.2026; pagina nu denumește o licență Creative Commons, iar materialele terților pot avea notificări proprii"
         }
       ],
       "reviewedAt": "2026-12-20",
@@ -215,10 +215,10 @@
       "statutoryBasis": null,
       "evidence": [
         {
-          "url": "https://ted.europa.eu/it/legal-notice",
-          "quote": "possono essere liberamente riutilizzati, a fini commerciali o non commerciali",
-          "consultedAt": "2026-12-20",
-          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+          "url": "https://ted.europa.eu/en/legal-notice",
+          "quote": "Unless otherwise noted, the procurement notices published in the Supplement to the Official Journal of the European Union can be freely reused, for commercial or non-commercial purposes.",
+          "consultedAt": "2026-12-21",
+          "note": "citat verificat direct pe pagina oficială la 21.12.2026"
         }
       ],
       "reviewedAt": "2026-12-20",
@@ -265,10 +265,10 @@
       "statutoryBasis": null,
       "evidence": [
         {
-          "url": "https://ted.europa.eu/it/legal-notice",
-          "quote": "possono essere liberamente riutilizzati, a fini commerciali o non commerciali",
-          "consultedAt": "2026-12-20",
-          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+          "url": "https://ted.europa.eu/en/legal-notice",
+          "quote": "Unless otherwise noted, the procurement notices published in the Supplement to the Official Journal of the European Union can be freely reused, for commercial or non-commercial purposes.",
+          "consultedAt": "2026-12-21",
+          "note": "citat verificat direct pe pagina oficială la 21.12.2026"
         }
       ],
       "reviewedAt": "2026-12-20",
@@ -319,6 +319,12 @@
           "quote": null,
           "consultedAt": "2026-12-20",
           "note": "Documentație oficială a platformei; licența fiecărui set de date nu a fost verificată în dosar. Licența CC0 din registru este declarația adapterului existent."
+        },
+        {
+          "url": "https://cohesiondata.ec.europa.eu/d/99js-gm52",
+          "quote": null,
+          "consultedAt": "2026-12-21",
+          "note": "licența afișată în secțiunea „Licensing and Attribution”: Creative Commons 1.0 Universal (Public Domain Dedication); verificat la 21.12.2026 pe un set al portalului"
         }
       ],
       "reviewedAt": null,
@@ -418,6 +424,12 @@
           "quote": null,
           "consultedAt": null,
           "note": "Condiția „reutilizare cu atribuire” este cea din registru; nu a fost verificată în dosar."
+        },
+        {
+          "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+          "quote": null,
+          "consultedAt": "2026-12-21",
+          "note": "pagina GISCO NUTS trimite la nota de copyright Eurostat; pagina nu conține alt text de licență; verificat la 21.12.2026"
         }
       ],
       "reviewedAt": null,
@@ -463,13 +475,19 @@
           "url": "https://legislatie.just.ro/Public/DetaliiDocument/256414",
           "quote": "sunt reutilizabile în scopuri comerciale sau necomerciale",
           "consultedAt": "2026-12-20",
-          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+          "note": "textul legii nu a putut fi citit direct pe portalul legislativ la 21.12.2026 (eroare 502); art. 11 alin. (1) este citat de portalul data.gov.ro; neverificat în textul oficial"
         },
         {
           "url": "https://data.gov.ro/",
           "quote": null,
           "consultedAt": null,
           "note": "Condițiile fiecărui fișier nu au fost verificate (D). Se păstrează adapterul existent ca decizie prudențială."
+        },
+        {
+          "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+          "quote": null,
+          "consultedAt": "2026-12-21",
+          "note": "pagina nu conține text de licență, de drepturi de autor sau de condiții de reutilizare; verificat la 21.12.2026"
         }
       ],
       "reviewedAt": null,
@@ -519,13 +537,19 @@
           "url": "https://legislatie.just.ro/Public/DetaliiDocument/256414",
           "quote": "sunt reutilizabile în scopuri comerciale sau necomerciale",
           "consultedAt": "2026-12-20",
-          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+          "note": "textul legii nu a putut fi citit direct pe portalul legislativ la 21.12.2026 (eroare 502); art. 11 alin. (1) este citat de portalul data.gov.ro; neverificat în textul oficial"
         },
         {
           "url": "https://data.gov.ro/",
           "quote": null,
           "consultedAt": null,
           "note": "Condițiile fiecărui fișier nu au fost verificate (D). Se păstrează adapterul existent ca decizie prudențială."
+        },
+        {
+          "url": "https://mfinante.gov.ro/domenii/bugetul-de-stat/informatii-executie-bugetara",
+          "quote": null,
+          "consultedAt": "2026-12-21",
+          "note": "pagina ministerului nu conține text de licență sau de condiții de reutilizare; verificat la 21.12.2026"
         }
       ],
       "reviewedAt": null,
@@ -575,13 +599,19 @@
           "url": "https://legislatie.just.ro/Public/DetaliiDocument/256414",
           "quote": "sunt reutilizabile în scopuri comerciale sau necomerciale",
           "consultedAt": "2026-12-20",
-          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+          "note": "textul legii nu a putut fi citit direct pe portalul legislativ la 21.12.2026 (eroare 502); art. 11 alin. (1) este citat de portalul data.gov.ro; neverificat în textul oficial"
         },
         {
           "url": "https://data.gov.ro/",
           "quote": null,
           "consultedAt": null,
           "note": "Condițiile fiecărui fișier nu au fost verificate (D). Se păstrează adapterul existent ca decizie prudențială."
+        },
+        {
+          "url": "https://dpfbl.mdlpa.ro/termeni.html",
+          "quote": null,
+          "consultedAt": "2026-12-21",
+          "note": "subsol: „Copyright © 2009 – Direcția pentru Politici Fiscale și Bugetare Locale – Toate drepturile rezervate”; pagina de termeni nu conține dispoziții de reutilizare sau interdicții; verificat la 21.12.2026"
         }
       ],
       "reviewedAt": null,
@@ -631,13 +661,19 @@
           "url": "https://legislatie.just.ro/Public/DetaliiDocument/256414",
           "quote": "sunt reutilizabile în scopuri comerciale sau necomerciale",
           "consultedAt": "2026-12-20",
-          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+          "note": "textul legii nu a putut fi citit direct pe portalul legislativ la 21.12.2026 (eroare 502); art. 11 alin. (1) este citat de portalul data.gov.ro; neverificat în textul oficial"
         },
         {
           "url": "https://data.gov.ro/",
           "quote": null,
           "consultedAt": null,
           "note": "Condițiile fiecărui fișier nu au fost verificate (D). Se păstrează adapterul existent ca decizie prudențială."
+        },
+        {
+          "url": "https://dpfbl.mdlpa.ro/termeni.html",
+          "quote": null,
+          "consultedAt": "2026-12-21",
+          "note": "subsol: „Copyright © 2009 – Direcția pentru Politici Fiscale și Bugetare Locale – Toate drepturile rezervate”; pagina de termeni nu conține dispoziții de reutilizare sau interdicții; verificat la 21.12.2026"
         }
       ],
       "reviewedAt": null,
@@ -679,7 +715,7 @@
       "certainty": "C",
       "termsUrl": "https://data.gov.ro/",
       "robotsUrl": null,
-      "licenseId": "CC-BY-4.0",
+      "licenseId": null,
       "licenseUrl": null,
       "statutoryBasis": "Legea 179/2022, art. 3",
       "evidence": [
@@ -687,7 +723,7 @@
           "url": "https://data.europa.eu/data/datasets/e8d22de4-f8ce-4b42-8561-98d2481ddef9?locale=ro",
           "quote": "Informații publice din SEAP referitoare la achizițiile procesate în anul 2026",
           "consultedAt": "2026-12-20",
-          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+          "note": "textul legii nu a putut fi citit direct pe portalul legislativ la 21.12.2026 (eroare 502); art. 11 alin. (1) este citat de portalul data.gov.ro; neverificat în textul oficial"
         },
         {
           "url": "https://www.e-licitatie.ro/pub/staticpages/TermsAndConditions",
@@ -700,6 +736,12 @@
           "quote": "Disallow: /api/",
           "consultedAt": "2026-12-20",
           "note": "Sonda din 20.12.2026: robots.txt interzice /api/ pentru toți roboții și cere Crawl-Delay: 10. Adapterul citește doar metadate CKAN (package_show) și respectă 10 secunde între cereri; robots nu este licență. Riscul rămâne de clarificat cu ADR."
+        },
+        {
+          "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+          "quote": null,
+          "consultedAt": "2026-12-21",
+          "note": "pagina setului nu afișează nicio licență; licența CC BY 4.0 nu este susținută de pagină; verificat la 21.12.2026. Portalul recomandă CC BY 4.0 (https://data.gov.ro/pages/licence)"
         }
       ],
       "reviewedAt": null,
@@ -806,6 +848,12 @@
           "quote": null,
           "consultedAt": "2026-12-20",
           "note": "Sonda din 20.12.2026: robots.txt a răspuns 404; absența lui nu este permisiune."
+        },
+        {
+          "url": "https://www.senat.ro/legis/lista.aspx",
+          "quote": null,
+          "consultedAt": "2026-12-21",
+          "note": "subsol: „Copyright © Parlamentul României SENAT.”; fără termeni de reutilizare; verificat la 21.12.2026"
         }
       ],
       "reviewedAt": null,
@@ -862,6 +910,12 @@
           "quote": "Disallow: /declaratii/",
           "consultedAt": "2026-12-20",
           "note": "Sonda din 20.12.2026: singura restricție pentru roboți. Nu se accesează /declaratii/ (declarații de avere și de interese)."
+        },
+        {
+          "url": "https://www.cdep.ro/",
+          "quote": null,
+          "consultedAt": "2026-12-21",
+          "note": "subsol: „Copyright © Camera Deputaţilor”; fără termeni de reutilizare; verificat la 21.12.2026"
         }
       ],
       "reviewedAt": null,
@@ -918,6 +972,12 @@
           "quote": "Disallow: /declaratii/",
           "consultedAt": "2026-12-20",
           "note": "Sonda din 20.12.2026: singura restricție pentru roboți. Nu se accesează /declaratii/."
+        },
+        {
+          "url": "https://www.cdep.ro/",
+          "quote": null,
+          "consultedAt": "2026-12-21",
+          "note": "subsol: „Copyright © Camera Deputaţilor”; fără termeni de reutilizare; verificat la 21.12.2026"
         }
       ],
       "reviewedAt": null,
@@ -968,6 +1028,12 @@
           "quote": "textele oficiale de natură politică, legislativă, administrativă, judiciară",
           "consultedAt": "2026-12-20",
           "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+        },
+        {
+          "url": "https://rezultatevot.ro/",
+          "quote": null,
+          "consultedAt": "2026-12-21",
+          "note": "subsol: „© 2026 Code for Romania.”; nicio licență afișată; verificat la 21.12.2026"
         }
       ],
       "reviewedAt": null,
@@ -1018,6 +1084,12 @@
           "quote": null,
           "consultedAt": null,
           "note": "Condițiile de reutilizare nu sunt acoperite de dosar (D)."
+        },
+        {
+          "url": "https://commission.europa.eu/legal-notice_en",
+          "quote": "content owned by the EU on this website is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence",
+          "consultedAt": "2026-12-21",
+          "note": "nota juridică a Comisiei Europene, la care trimit paginile energy.ec.europa.eu; se aplică „unless otherwise indicated”; verificat la 21.12.2026"
         }
       ],
       "reviewedAt": null,
@@ -1066,6 +1138,12 @@
           "quote": null,
           "consultedAt": null,
           "note": "Probă rulată în decembrie 2026: robots.txt permite tot în afară de /wp-admin/. Robots nu este licență. Termenii de reutilizare nu au fost găsiți."
+        },
+        {
+          "url": "https://www.cnir.ro/",
+          "quote": null,
+          "consultedAt": "2026-12-21",
+          "note": "accesul la site este precedat de o verificare anti-robot („Verifying your browser...”); verificarea nu a fost ocolită; licența și condițiile rămân neverificate"
         }
       ],
       "reviewedAt": null,
