@@ -13,7 +13,7 @@ export type Series = {
 
 const W = 720
 const H = 280
-const PAD = { top: 16, right: 120, bottom: 28, left: 40 }
+const PAD = { top: 16, right: 120, bottom: 28, left: 56 }
 
 /** Grafic liniar cu reticul și etichete la capătul fiecărei linii. Valorile sunt procente. */
 export function TrendLine({

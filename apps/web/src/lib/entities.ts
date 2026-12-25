@@ -3,6 +3,7 @@ import { createServerFn } from '@tanstack/react-start'
 import { sources } from '@udbn/registry'
 import { z } from 'zod'
 import { localityByCui } from './local-budgets'
+import { isSourceActive } from './preview'
 import { buyerActivity, buyerWinners, latestYearCountsByCui } from './procurement'
 import { fold } from './text'
 
@@ -188,4 +189,15 @@ export async function findEntities(q: string, limit: number) {
     )
     .slice(0, limit)
     .map((e) => ({ cui: e.cui, name: e.name, county: e.county }))
+}
+
+/** Instituțiile subordonate unui ordonator; doar din sursa verificată (sau în previzualizare). */
+export async function subordinates(cui: string) {
+  if (!isSourceActive('mf-lista-entitati-publice')) return null
+  const { entities } = await load()
+  const children = entities.filter((x) => x.parentCui === cui && x.cui !== cui)
+  return {
+    total: children.length,
+    items: children.slice(0, 20).map((x) => ({ cui: x.cui, name: x.name })),
+  }
 }

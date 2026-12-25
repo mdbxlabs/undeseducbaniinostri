@@ -3,6 +3,7 @@ import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 import judeteGeo from '../data/judete.geo.json'
 import { localityResults } from './elections'
+import { subordinates } from './entities'
 import { compareDecimal, divRound, median, perCapita, percent, toBani } from './money'
 import { nearestByPopulation, type Summary, summarize } from './peers'
 import { isSourceActive } from './preview'
@@ -265,8 +266,15 @@ export async function loadLocality(data: z.infer<typeof detailInput>) {
     const file = l.snap.files[year]
     const procurement = e.cui ? await buyerActivity(e.cui) : []
     const elections = e.siruta ? await localityResults(e.siruta) : []
+    const institutions = e.cui ? await subordinates(e.cui) : null
+    const countyCouncil =
+      e.kind === 'judet'
+        ? null
+        : (l.snap.entities.find((x) => x.kind === 'judet' && x.county === e.county)?.id ?? null)
     return {
       elections,
+      institutions,
+      countyCouncil,
       procurement,
       entity: e,
       year,

@@ -4,7 +4,7 @@ import { MiniBars, MiniLine, MiniMap } from '../components/minis'
 import { SiteSearch } from '../components/site-search'
 import { Stamp } from '../components/stamp'
 import { assistantStatusQuery } from '../lib/assistant/status'
-import { formatDecimal, shiftDecimal } from '../lib/decimal'
+import { formatDecimal, formatPercent, shiftDecimal } from '../lib/decimal'
 import { highlightsQuery } from '../lib/highlights'
 import { homeMinisQuery } from '../lib/home'
 import { PREVIEW } from '../lib/preview'
@@ -69,6 +69,11 @@ function HomePage() {
         }
       : null,
   ].filter((f) => f !== null)
+
+  const spending = mini.spending && (mini.spending.verified || PREVIEW) ? mini.spending : null
+  // Milioane de lei → miliarde: mută doar virgula.
+  const bnFromMil = (v: string) => formatDecimal(shiftDecimal(v, 3), 1, locale)
+  const maxShare = Math.max(1, ...(spending?.top.map((d) => Number(d.share ?? 0)) ?? []))
 
   const sections = NAV.filter((s) => s.id !== 'ban' && s.id !== 'surse')
   const quick = [
@@ -144,7 +149,40 @@ function HomePage() {
               ))}
             </ul>
           </div>
-          <Stamp className="pointer-events-none mx-auto w-48 md:mt-4 md:w-72" />
+          {spending ? (
+            <section aria-labelledby="cheltuieli" className="w-full self-end md:w-[26rem]">
+              <h2 id="cheltuieli" className="font-bold">
+                {m.home_spending_title({ year: String(spending.year) })}
+              </h2>
+              <p className="font-display text-6xl font-extrabold tabular-nums [font-stretch:78%]">
+                {m.hl_bn({ value: bnFromMil(spending.total) })}
+              </p>
+              <ul className="mt-4 grid list-none gap-3 p-0">
+                {spending.top.map((d) => (
+                  <li key={d.code}>
+                    <p className="flex justify-between gap-4 text-sm">
+                      <span>{m[`cofog_${d.code}`]()}</span>
+                      <span className="whitespace-nowrap font-bold tabular-nums">
+                        {d.amount ? m.hl_bn({ value: bnFromMil(d.amount) }) : '–'}
+                        {d.share ? ` · ${formatPercent(d.share, locale, 1)}` : ''}
+                      </span>
+                    </p>
+                    <span className="mt-1 block h-2 bg-ink/10" aria-hidden="true">
+                      <span
+                        className="block h-full rounded-r bg-stamp"
+                        style={{ width: `${(Number(d.share ?? 0) / maxShare) * 100}%` }}
+                      />
+                    </span>
+                  </li>
+                ))}
+              </ul>
+              <Link to="/buget" className="mt-4 inline-block font-bold">
+                {m.home_spending_more()}
+              </Link>
+            </section>
+          ) : (
+            <Stamp className="pointer-events-none mx-auto w-48 md:mt-4 md:w-72" />
+          )}
         </div>
       </section>
 
