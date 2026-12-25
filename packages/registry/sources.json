@@ -543,7 +543,7 @@
       "id": "kohesio-ro",
       "domain": "fonduri",
       "phase": 3,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Comisia Europeană",
       "name": {
         "ro": "Proiecte cu fonduri UE (Kohesio)",
@@ -562,7 +562,8 @@
       "format": ["json"],
       "license": "CC0 1.0",
       "frequency": "lunar",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-25",
+      "verifiedBy": "automat"
     },
     {
       "id": "gisco-nuts3",
