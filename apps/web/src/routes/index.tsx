@@ -37,6 +37,18 @@ function HomePage() {
       year: 'numeric',
     })
   const figures = [
+    show(hl.localities) && hl.localities.total
+      ? {
+          key: 'primarii',
+          big: nf.format(hl.localities.count),
+          text: m.hl_local_own({
+            total: nf.format(hl.localities.total),
+            year: String(hl.localities.year),
+          }),
+          to: '/localitati' as const,
+          search: { indicator: 'pondere_proprii', ordine: 'asc' },
+        }
+      : null,
     show(hl.deficit) && hl.deficit
       ? {
           key: 'deficit',
@@ -192,14 +204,18 @@ function HomePage() {
             <h2 id="cifre" className="text-2xl font-extrabold">
               {m.hl_title()}
             </h2>
-            <ul className="mt-6 grid gap-8 md:grid-cols-3">
+            <ul className="mt-6 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
               {figures.map((f) => (
                 <li key={f.key} className="border-t-2 border-ink pt-3">
                   <p className="font-display text-5xl font-extrabold tabular-nums [font-stretch:78%]">
                     {f.big}
                   </p>
                   <p className="mt-2 text-ink-soft">{f.text}</p>
-                  <Link to={f.to} className="mt-2 inline-block text-sm">
+                  <Link
+                    to={f.to}
+                    search={('search' in f ? f.search : {}) as never}
+                    className="mt-2 inline-block text-sm"
+                  >
                     {m.hl_more()}
                   </Link>
                 </li>

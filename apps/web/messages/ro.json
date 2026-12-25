@@ -377,6 +377,7 @@
   "hl_procurement": "anunțuri de atribuire peste pragurile UE în {year}; contractele au o valoare anunțată de {value} mld. lei.",
   "hl_procurement_novalue": "anunțuri de atribuire peste pragurile UE în {year}.",
   "hl_laws": "inițiative înregistrate la Senat în {year} au devenit lege; {ordinances} dintre ele aprobă ordonanțe ale Guvernului.",
+  "hl_local_own": "dintre cele {total} de primării au acoperit din venituri proprii mai puțin de 30% din încasările din {year}.",
   "hl_more": "Vezi detaliile",
   "firm_title_generic": "Firmă",
   "firm_not_found": "Nu am găsit niciun anunț de atribuire TED în care firma cu CUI {cui} să apară printre câștigători.",
