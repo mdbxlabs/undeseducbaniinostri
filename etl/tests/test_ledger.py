@@ -30,3 +30,28 @@ def test_eroarea_devine_chitanta(tmp_path):
     assert r.status == "eroare" and r.http_status == 503 and r.error
     assert content is None
     assert ledger.receipts_path.read_text().count("\n") == 1
+
+
+@respx.mock
+def test_eroarea_de_retea_se_reincearca(tmp_path, monkeypatch):
+    from udbn_etl import ledger as lg
+
+    pauze: list[float] = []
+    monkeypatch.setattr(lg, "_SOMN", pauze.append)
+    ruta = respx.get(URL).mock(
+        side_effect=[httpx.ConnectError("x"), httpx.ReadTimeout("x"), httpx.Response(200)]
+    )
+    r, _ = Ledger(tmp_path).fetch("eurostat-cofog", URL)
+    assert r.status == "ok" and ruta.call_count == 3
+    assert pauze == list(lg._REINCERCARI[:2])
+
+
+@respx.mock
+def test_eroarea_de_retea_persistenta_devine_chitanta(tmp_path, monkeypatch):
+    from udbn_etl import ledger as lg
+
+    monkeypatch.setattr(lg, "_SOMN", lambda _: None)
+    ruta = respx.get(URL).mock(side_effect=httpx.ConnectError("x"))
+    r, content = Ledger(tmp_path).fetch("eurostat-cofog", URL)
+    assert r.status == "eroare" and content is None
+    assert ruta.call_count == len(lg._REINCERCARI) + 1
