@@ -1,0 +1,286 @@
+{
+  "source_id": "kohesio-ro",
+  "licenta": "CC0 1.0",
+  "url_sursa": "https://kohesio.ec.europa.eu/",
+  "samanta": 20261225,
+  "instantaneu_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+  "instantaneu_fetched_at": "2026-12-25T23:49:16.127855+00:00",
+  "probe": [
+    {
+      "eticheta": "$.byUat.179775.top[id=https://linkedopendata.eu/entity/Q3098760].eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "1147500",
+      "oficial": "1147500",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.94795.top[id=https://linkedopendata.eu/entity/Q2743340].eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "259846",
+      "oficial": "259846",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.118799.top[id=https://linkedopendata.eu/entity/Q6846253].eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "216726.73",
+      "oficial": "216726.73",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.15108.count",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "3",
+      "oficial": "3",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.97394.count",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.1348.top[id=https://linkedopendata.eu/entity/Q3099896].eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "82703.1625",
+      "oficial": "82703.1625",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.160476.count",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.134096.top[id=https://linkedopendata.eu/entity/Q3099020].eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "941948.9",
+      "oficial": "941948.9",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.71199.eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "190004.3",
+      "oficial": "190004.3",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.116723.eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "885854.51875000001",
+      "oficial": "885854.51875000001",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.168675.top[id=https://linkedopendata.eu/entity/Q2744346].eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "3410624.8000000003",
+      "oficial": "3410624.8000000003",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.59764.eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "174178.93625",
+      "oficial": "174178.93625",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.150356.count",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "3",
+      "oficial": "3",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.70094.top[id=https://linkedopendata.eu/entity/Q6846299].eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "414146.72",
+      "oficial": "414146.72",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.100004.top[id=https://linkedopendata.eu/entity/Q6846523].eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "388884.16",
+      "oficial": "388884.16",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.25692.top[id=https://linkedopendata.eu/entity/Q4610968].eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "105666.3",
+      "oficial": "105666.3",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.30416.eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "82796.282500000006",
+      "oficial": "82796.282500000006",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.21506.top[id=https://linkedopendata.eu/entity/Q4611008].eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "11869.96015625",
+      "oficial": "11869.96015625",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.118995.top[id=https://linkedopendata.eu/entity/Q6846354].eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "225447.75",
+      "oficial": "225447.75",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.147072.eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "130709.625",
+      "oficial": "130709.625",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.60507.count",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "24",
+      "oficial": "24",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.96593.count",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.97517.top[id=https://linkedopendata.eu/entity/Q4611618].eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "38876.975",
+      "oficial": "38876.975",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.84415.top[id=https://linkedopendata.eu/entity/Q3131692].eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "98822.3375",
+      "oficial": "98822.3375",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.139811.top[id=https://linkedopendata.eu/entity/Q2746231].eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "1677532.1",
+      "oficial": "1677532.1",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.64238.count",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.140501.top[id=https://linkedopendata.eu/entity/Q2746228].eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "675194",
+      "oficial": "675194",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.155261.count",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "6",
+      "oficial": "6",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.179980.top[id=https://linkedopendata.eu/entity/Q4610969].eu",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "18542.9546875",
+      "oficial": "18542.9546875",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byUat.84175.count",
+      "url": "https://kohesio.ec.europa.eu/",
+      "pe_site": "2",
+      "oficial": "2",
+      "stare": "identic",
+      "fetch_sha256": "418d506502583222d45723f1363c5b75ef3dffda852aa6a1051ad43451aadc1c",
+      "detaliu": null
+    }
+  ],
+  "temei": "CC0 1.0",
+  "referinta_oficiala": null,
+  "nivel": "verde",
+  "motive": [
+    "30 celule identice cu sursa oficială"
+  ]
+}
