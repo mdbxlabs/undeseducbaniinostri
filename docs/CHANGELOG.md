@@ -1,5 +1,22 @@
 # Istoricul versiunilor
 
+## [1.0.0](https://github.com/mdbxlabs/undeseducbaniinostri/compare/v1.0.0-pre...v1.0.0) (2026-12-25)
+
+
+### Funcționalități
+
+* prima versiune publică ([a149bf4](https://github.com/mdbxlabs/undeseducbaniinostri/commit/a149bf4aae86609ba7feb79be03333931455b507))
+
+
+### Corecturi
+
+* **etl:** reîncearcă descărcările întrerupte de erori de rețea ([#124](https://github.com/mdbxlabs/undeseducbaniinostri/issues/124)) ([8e3bb09](https://github.com/mdbxlabs/undeseducbaniinostri/commit/8e3bb09ff256819e374be64a34a7a081472a2797))
+* **identitate:** adresa poștală devine facultativă ([#112](https://github.com/mdbxlabs/undeseducbaniinostri/issues/112)) ([1c24559](https://github.com/mdbxlabs/undeseducbaniinostri/commit/1c245599b0afbf5ff6f3c08f2b1f9a7901b38ef7))
+* **mcp:** plafon real pentru corpul cererii și documente aliniate la practică ([#120](https://github.com/mdbxlabs/undeseducbaniinostri/issues/120)) ([6ba6699](https://github.com/mdbxlabs/undeseducbaniinostri/commit/6ba669977205e5b0dcf6d4feb6518013afd68167))
+* **registru:** aliniază evidențele și licențele surselor la paginile oficiale ([#121](https://github.com/mdbxlabs/undeseducbaniinostri/issues/121)) ([f015528](https://github.com/mdbxlabs/undeseducbaniinostri/commit/f015528d00ac81d40d1b05985b381407066d79ed))
+* **web:** blocul de identitate pe telefon și cererile private trimise la Suport ([#116](https://github.com/mdbxlabs/undeseducbaniinostri/issues/116)) ([8259b86](https://github.com/mdbxlabs/undeseducbaniinostri/commit/8259b86ea4629f98d92aedc5c8febf8dd2d1c455))
+* **web:** informarea privind Cloudflare, jurnalele, Ban și accesul prin MCP ([#118](https://github.com/mdbxlabs/undeseducbaniinostri/issues/118)) ([7124299](https://github.com/mdbxlabs/undeseducbaniinostri/commit/7124299ecfbde45764d61bec1d9dd036e3d816a7))
+
 ## 1.0.0-pre (17.12.2026): pre-lansare, cod public
 
 Depozit nou, `undeseducbaniinostri`, cu numele corect, și domeniul `undeseducbaniinostri.ro`.
