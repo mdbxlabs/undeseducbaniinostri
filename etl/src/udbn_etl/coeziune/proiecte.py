@@ -1,9 +1,11 @@
 """Proiectele politicii de coeziune 2014-2020 din România, pe localitate (Kohesio, CC0).
 
 Sursa publică pentru fiecare operațiune denumirea, bugetul UE, fondul și coordonatele
-declarate. Localitatea este UAT-ul în al cărui contur (GISCO LAU) cade punctul declarat;
+declarate. Localitatea este UAT-ul în al cărui contur (GISCO LAU) cade punctul declarat
+(Bucureștiul, din conturul județului, sub cheia `PMB-Bucuresti`);
 pentru proiecte mari, punctul este adesea sediul beneficiarului, nu locul lucrării.
-Proiectele fără coordonate sau în afara contururilor se numără separat, nu se repartizează.
+Proiectele fără coordonate, în afara contururilor sau cu puncte în mai multe localități se
+numără separat și nu se repartizează: suma lor nu se poate împărți fără a inventa.
 """
 
 from __future__ import annotations
@@ -53,31 +55,48 @@ def _euro(v: Any) -> Decimal | None:
     return d
 
 
-def _point(v: Any) -> Point | None:
-    """„latitudine,longitudine” → punct (x=longitudine)."""
-    try:
-        lat, lon = (float(x) for x in str(v).split(",")[:2])
-    except ValueError:
-        return None
-    return Point(lon, lat)
+def _points(v: Any) -> list[Point]:
+    """„latitudine,longitudine|latitudine,longitudine…” → puncte (x=longitudine)."""
+    out = []
+    for part in str(v or "").split("|"):
+        try:
+            lat, lon = (float(x) for x in part.split(","))
+        except ValueError:
+            continue
+        out.append(Point(lon, lat))
+    return out
 
 
-def web_snapshot(content: bytes, contururi: dict, meta: dict) -> dict:
+BUCURESTI = "PMB-Bucuresti"
+
+
+def web_snapshot(content: bytes, contururi: dict, judete: dict, meta: dict) -> dict:
     raw = json.loads(content)
     if not isinstance(raw, list) or not raw:
         raise ProiecteError("răspuns gol sau neașteptat")
-    features = contururi["features"]
-    tree = STRtree([shape(f["geometry"]) for f in features])
+    keys = [f["properties"]["siruta"] for f in contururi["features"]]
+    shapes = [shape(f["geometry"]) for f in contururi["features"]]
+    for f in judete["features"]:
+        if f["properties"]["county"] == "Bucuresti":
+            keys.append(BUCURESTI)
+            shapes.append(shape(f["geometry"]))
+    tree = STRtree(shapes)
     uat: dict[str, list[dict]] = {}
     located = 0
+    several = 0
     for r in raw:
-        point = _point(r.get("location_indicator_latitude_longitude"))
-        hits = [] if point is None else tree.query(point, predicate="intersects")
-        if len(hits) == 0:
+        found = set()
+        for point in _points(r.get("location_indicator_latitude_longitude")):
+            hits = tree.query(point, predicate="intersects")
+            if len(hits):
+                # La frontieră punctul atinge două contururi: primul din fișier, determinist.
+                found.add(keys[int(min(hits))])
+        if len(found) > 1:
+            several += 1
+        if len(found) != 1:
             continue
         located += 1
-        # La frontieră punctul atinge două contururi: se ia primul din fișier, determinist.
-        siruta = features[int(min(hits))]["properties"]["siruta"]
+        siruta = found.pop()
         ident = r.get("operation_unique_identifier") or {}
         eu = _euro(r.get("project_eu_budget"))
         uat.setdefault(siruta, []).append(
@@ -108,5 +127,6 @@ def web_snapshot(content: bytes, contururi: dict, meta: dict) -> dict:
         "currency": "EUR",
         "total": len(raw),
         "located": located,
+        "several": several,
         "byUat": by_uat,
     }

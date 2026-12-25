@@ -29,7 +29,7 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p data
-          uv run udbn-etl proiecte-ue --contururi ../apps/web/src/data/comune.geo.json --web ../apps/web/src/data/proiecte-ue.json 2>&1 | tee data/run.log | tee -a "$GITHUB_STEP_SUMMARY"
+          uv run udbn-etl proiecte-ue --contururi ../apps/web/src/data/comune.geo.json --judete ../apps/web/src/data/judete.geo.json --web ../apps/web/src/data/proiecte-ue.json 2>&1 | tee data/run.log | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Arhivează fișierele originale (dacă stocarea e configurată)
         if: always()
         continue-on-error: true
