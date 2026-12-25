@@ -31,6 +31,8 @@ FetchStatus = Literal["ok", "eroare", "neschimbat"]
 # (de exemplu Crawl-Delay din robots.txt). Un fetch pe gazdă o dată, în ordine.
 _ULTIMA_CERERE: dict[str, float] = {}
 _SOMN = time.sleep
+# Pauze între reîncercări după o eroare de rețea (nu și după un răspuns HTTP).
+_REINCERCARI = (2.0, 10.0, 30.0)
 
 
 @dataclass(frozen=True)
@@ -155,9 +157,19 @@ class Ledger:
                 return c.get(url)
             return c.post(url, content=body, headers={"content-type": "application/json"})
 
+        def send_with_retry(c: httpx.Client) -> httpx.Response:
+            for pauza in _REINCERCARI:
+                try:
+                    return send(c)
+                except httpx.TransportError as exc:
+                    if "CERTIFICATE_VERIFY_FAILED" in str(exc):
+                        raise
+                    _SOMN(pauza)
+            return send(c)
+
         try:
             try:
-                resp = send(http)
+                resp = send_with_retry(http)
             except httpx.ConnectError as exc:
                 if "CERTIFICATE_VERIFY_FAILED" not in str(exc):
                     raise
@@ -171,7 +183,7 @@ class Ledger:
                     follow_redirects=True,
                     verify=context_with_intermediates(url),
                 ) as strict:
-                    resp = send(strict)
+                    resp = send_with_retry(strict)
             resp.raise_for_status()
         except httpx.HTTPError as exc:
             status = getattr(getattr(exc, "response", None), "status_code", None)
