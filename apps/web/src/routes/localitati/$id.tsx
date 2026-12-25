@@ -424,6 +424,49 @@ function LocalityPage() {
         ) : null}
       </div>
 
+      <section aria-labelledby="mai-departe" className="mt-16">
+        <h2 id="mai-departe" className="text-xl font-bold">
+          {m.loc_next_title()}
+        </h2>
+        <ul className="mt-4 flex list-none flex-wrap gap-x-8 gap-y-2 p-0 font-bold">
+          {e.cui ? (
+            <li>
+              <Link to="/institutii/$cui" params={{ cui: e.cui }}>
+                {m.loc_city_hall()}
+              </Link>
+            </li>
+          ) : null}
+          {data.countyCouncil ? (
+            <li>
+              <Link to="/localitati/$id" params={{ id: data.countyCouncil }}>
+                {m.loc_next_county_council({ county: e.county })}
+              </Link>
+            </li>
+          ) : null}
+          <li>
+            <Link to="/localitati" search={{ judet: e.county, nivel: 'localitati' }}>
+              {m.loc_next_county_list({ county: e.county })}
+            </Link>
+          </li>
+        </ul>
+        {data.institutions?.total ? (
+          <>
+            <h3 className="mt-8 font-bold">
+              {m.loc_next_institutions({ count: nf.format(data.institutions.total) })}
+            </h3>
+            <ul className="mt-3 grid list-none gap-x-10 p-0 md:grid-cols-2">
+              {data.institutions.items.map((x) => (
+                <li key={x.cui} className="border-b border-rule py-2">
+                  <Link to="/institutii/$cui" params={{ cui: x.cui }}>
+                    {x.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </>
+        ) : null}
+      </section>
+
       <aside className="mt-16 grid gap-8 border-t-2 border-ink pt-6 md:grid-cols-2">
         <div>
           <h2 className="text-lg font-bold">{m.exec_source_title()}</h2>
@@ -442,11 +485,6 @@ function LocalityPage() {
               </p>
               <p className="mt-2 flex flex-wrap gap-x-5">
                 <a href={data.file.url}>{m.exec_source_file()}</a>
-                {e.cui ? (
-                  <Link to="/institutii/$cui" params={{ cui: e.cui }}>
-                    {m.loc_city_hall()}
-                  </Link>
-                ) : null}
               </p>
             </>
           ) : null}
