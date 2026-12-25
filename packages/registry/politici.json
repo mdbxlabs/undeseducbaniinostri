@@ -1181,79 +1181,98 @@
       "id": "mf-transparenta-bugetara",
       "sourceId": "mf-transparenta-bugetara",
       "publisher": "Ministerul Finanțelor",
-      "status": "quarantined",
-      "certainty": "D",
-      "termsUrl": null,
+      "status": "conditional",
+      "certainty": "B",
+      "termsUrl": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA",
       "robotsUrl": null,
       "licenseId": null,
       "licenseUrl": null,
-      "statutoryBasis": null,
-      "evidence": [],
-      "reviewedAt": null,
+      "statutoryBasis": "Legea 179/2022, art. 11 alin. (1)",
+      "evidence": [
+        {
+          "url": "https://extranet.anaf.mfinante.gov.ro/anaf/extranet/EXECUTIEBUGETARA",
+          "quote": "Conţinutul acestui site este proprietatea Agenţiei Naţionale de Administrare Fiscală. Modificarea neautorizată a acestui site web constituie infracţiune",
+          "consultedAt": "2026-12-26",
+          "note": "rapoarte publice fără autentificare; nu există licență sau interdicție de reutilizare a datelor; robots.txt nu este accesibil"
+        }
+      ],
+      "reviewedAt": "2026-12-26",
       "reviewDueAt": "2027-03-20",
       "policy": {
-        "acquire": "unknown",
-        "automatedAccess": "unknown",
-        "classify": "unknown",
-        "display": "unknown",
-        "redistribute": "unknown",
-        "commercialUse": "unknown",
-        "archive": "unknown"
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "conditional",
+        "commercialUse": "conditional",
+        "archive": "allowed"
       },
-      "conditions": [],
+      "conditions": [
+        "Ritm redus: cel mult o cerere la 2 secunde.",
+        "Se publică cifre pe instituție, fără date personale."
+      ],
       "allowedFields": [],
-      "attribution": null,
+      "attribution": "Sursa: Ministerul Finanțelor, Sistemul național de raportare.",
       "personalData": {
-        "present": "unknown",
+        "present": "no",
         "basis": null,
-        "sensitive": "unknown"
+        "sensitive": "no"
       },
       "access": {
-        "mode": null,
-        "pollIntervalSeconds": null,
+        "mode": "bulk",
+        "pollIntervalSeconds": 86400,
         "maxConcurrency": 1
       },
       "retentionDays": null,
-      "notes": "Neimplementată; nu are adapter. Se activează doar după verificarea condițiilor de reutilizare și proba tehnică."
+      "notes": "Execuția pe entitate publică, inclusiv impozite locale și amenzi."
     },
     {
       "id": "onrc-firme",
       "sourceId": "onrc-firme",
       "publisher": "ONRC",
-      "status": "quarantined",
-      "certainty": "D",
-      "termsUrl": null,
+      "status": "conditional",
+      "certainty": "B",
+      "termsUrl": "https://data.gov.ro/organization/onrc",
       "robotsUrl": null,
       "licenseId": null,
       "licenseUrl": null,
-      "statutoryBasis": null,
-      "evidence": [],
-      "reviewedAt": null,
+      "statutoryBasis": "Legea 179/2022, art. 11 alin. (1)",
+      "evidence": [
+        {
+          "url": "https://data.gov.ro/dataset/firme-03-12-2026",
+          "quote": null,
+          "consultedAt": "2026-12-26",
+          "note": "set public publicat de ONRC; pagina și metadatele nu indică o licență"
+        }
+      ],
+      "reviewedAt": "2026-12-26",
       "reviewDueAt": "2027-03-20",
       "policy": {
-        "acquire": "unknown",
-        "automatedAccess": "unknown",
-        "classify": "unknown",
-        "display": "unknown",
-        "redistribute": "unknown",
-        "commercialUse": "unknown",
-        "archive": "unknown"
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "conditional",
+        "redistribute": "conditional",
+        "commercialUse": "conditional",
+        "archive": "allowed"
       },
-      "conditions": [],
+      "conditions": [
+        "Doar persoane juridice; PFA, întreprinderile individuale și reprezentanții persoane fizice se elimină la ingestie."
+      ],
       "allowedFields": [],
-      "attribution": null,
+      "attribution": "Sursa: Oficiul Național al Registrului Comerțului, data.gov.ro.",
       "personalData": {
-        "present": "unknown",
-        "basis": null,
-        "sensitive": "unknown"
+        "present": "yes",
+        "basis": "registru public; persoanele fizice se elimină",
+        "sensitive": "no"
       },
       "access": {
-        "mode": null,
-        "pollIntervalSeconds": null,
+        "mode": "bulk",
+        "pollIntervalSeconds": 86400,
         "maxConcurrency": 1
       },
       "retentionDays": null,
-      "notes": "Neimplementată; nu are adapter. Se activează doar după verificarea condițiilor de reutilizare și proba tehnică."
+      "notes": "Registrul firmelor."
     },
     {
       "id": "anaf-ws",
@@ -1298,164 +1317,190 @@
       "id": "insse-tempo",
       "sourceId": "insse-tempo",
       "publisher": "INS (TEMPO)",
-      "status": "quarantined",
-      "certainty": "D",
-      "termsUrl": null,
+      "status": "conditional",
+      "certainty": "B",
+      "termsUrl": "https://insse.ro/cms/ro/content/copyrightro-0",
       "robotsUrl": null,
-      "licenseId": null,
+      "licenseId": "OGL-ROU-1.0",
       "licenseUrl": null,
       "statutoryBasis": null,
-      "evidence": [],
-      "reviewedAt": null,
+      "evidence": [
+        {
+          "url": "https://insse.ro/cms/ro/content/copyrightro-0",
+          "quote": "Reutilizarea conţinutului acestui website, integral sau parţial, în formă originală sau modificată, precum şi stocarea într-un sistem de regăsire sau transmiterea sub orice formă şi prin orice mijloace se fac numai conform licentei pentru o guvernare deschisa.",
+          "consultedAt": "2026-12-26",
+          "note": "citit direct pe site-ul INS"
+        }
+      ],
+      "reviewedAt": "2026-12-26",
       "reviewDueAt": "2027-03-20",
       "policy": {
-        "acquire": "unknown",
-        "automatedAccess": "unknown",
-        "classify": "unknown",
-        "display": "unknown",
-        "redistribute": "unknown",
-        "commercialUse": "unknown",
-        "archive": "unknown"
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "allowed",
+        "commercialUse": "allowed",
+        "archive": "allowed"
       },
-      "conditions": [],
+      "conditions": [
+        "Se citează INS și data actualizării.",
+        "Cel mult o cerere odată către TEMPO."
+      ],
       "allowedFields": [],
-      "attribution": null,
+      "attribution": "Sursa: Institutul Național de Statistică, TEMPO-Online (licența pentru o guvernare deschisă).",
       "personalData": {
-        "present": "unknown",
+        "present": "no",
         "basis": null,
-        "sensitive": "unknown"
+        "sensitive": "no"
       },
       "access": {
-        "mode": null,
-        "pollIntervalSeconds": null,
+        "mode": "bulk",
+        "pollIntervalSeconds": 86400,
         "maxConcurrency": 1
       },
       "retentionDays": null,
-      "notes": "Neimplementată; nu are adapter. Se activează doar după verificarea condițiilor de reutilizare și proba tehnică."
+      "notes": "Populația pe localități (POP107D)."
     },
     {
       "id": "just-portal-legislativ",
       "sourceId": "just-portal-legislativ",
       "publisher": "Ministerul Justiției (Portal Legislativ)",
-      "status": "quarantined",
-      "certainty": "D",
-      "termsUrl": null,
+      "status": "conditional",
+      "certainty": "B",
+      "termsUrl": "https://legislatie.just.ro/Public/Termeni",
       "robotsUrl": null,
       "licenseId": null,
       "licenseUrl": null,
-      "statutoryBasis": null,
-      "evidence": [],
-      "reviewedAt": null,
+      "statutoryBasis": "Legea 8/1996 (textele oficiale legislative nu sunt protejate)",
+      "evidence": [
+        {
+          "url": "https://legislatie.just.ro/Public/Termeni",
+          "quote": "textele oficiale de natură legislativă nu beneficiază de protecţia legală a dreptului de autor, conform Legii nr. 8/1996 privind dreptul de autor şi drepturile conexe, este posibila reutilizarea textelor legale",
+          "consultedAt": "2026-12-26",
+          "note": "citit direct pe portal"
+        }
+      ],
+      "reviewedAt": "2026-12-26",
       "reviewDueAt": "2027-03-20",
       "policy": {
-        "acquire": "unknown",
-        "automatedAccess": "unknown",
-        "classify": "unknown",
-        "display": "unknown",
-        "redistribute": "unknown",
-        "commercialUse": "unknown",
-        "archive": "unknown"
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "conditional",
+        "commercialUse": "conditional",
+        "archive": "allowed"
       },
-      "conditions": [],
+      "conditions": [
+        "Se spune că versiunile consolidate sunt neoficiale și că autentic este textul din Monitorul Oficial."
+      ],
       "allowedFields": [],
-      "attribution": null,
+      "attribution": "Sursa: Portalul Legislativ, Ministerul Justiției.",
       "personalData": {
-        "present": "unknown",
-        "basis": null,
+        "present": "yes",
+        "basis": "acte oficiale publice",
         "sensitive": "unknown"
       },
       "access": {
-        "mode": null,
-        "pollIntervalSeconds": null,
+        "mode": "bulk",
+        "pollIntervalSeconds": 86400,
         "maxConcurrency": 1
       },
       "retentionDays": null,
-      "notes": "Neimplementată; nu are adapter. Se activează doar după verificarea condițiilor de reutilizare și proba tehnică."
+      "notes": "Texte legislative. Actele cu caracter individual pot numi persoane și nu se indexează după nume."
     },
     {
       "id": "ccr-decizii",
       "sourceId": "ccr-decizii",
       "publisher": "Curtea Constituțională",
-      "status": "quarantined",
-      "certainty": "D",
-      "termsUrl": null,
+      "status": "conditional",
+      "certainty": "B",
+      "termsUrl": "https://www.ccr.ro/",
       "robotsUrl": null,
       "licenseId": null,
       "licenseUrl": null,
-      "statutoryBasis": null,
-      "evidence": [],
-      "reviewedAt": null,
+      "statutoryBasis": "Legea 8/1996 (textele oficiale judiciare nu sunt protejate)",
+      "evidence": [
+        {
+          "url": "https://www.ccr.ro/",
+          "quote": null,
+          "consultedAt": "2026-12-26",
+          "note": "deciziile sunt publicate ca PDF pe site; nu a fost găsită o pagină de termeni care să restrângă reutilizarea"
+        }
+      ],
+      "reviewedAt": "2026-12-26",
       "reviewDueAt": "2027-03-20",
       "policy": {
-        "acquire": "unknown",
-        "automatedAccess": "unknown",
-        "classify": "unknown",
-        "display": "unknown",
-        "redistribute": "unknown",
-        "commercialUse": "unknown",
-        "archive": "unknown"
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "conditional",
+        "commercialUse": "conditional",
+        "archive": "allowed"
       },
-      "conditions": [],
+      "conditions": ["Se publică date despre decizie și legătura la textul oficial."],
       "allowedFields": [],
-      "attribution": null,
+      "attribution": "Sursa: Curtea Constituțională a României.",
       "personalData": {
-        "present": "unknown",
-        "basis": null,
+        "present": "yes",
+        "basis": "hotărâri publice",
         "sensitive": "unknown"
       },
       "access": {
-        "mode": null,
-        "pollIntervalSeconds": null,
+        "mode": "bulk",
+        "pollIntervalSeconds": 86400,
         "maxConcurrency": 1
       },
       "retentionDays": null,
-      "notes": "Neimplementată; nu are adapter. Se activează doar după verificarea condițiilor de reutilizare și proba tehnică."
+      "notes": "Decizii CCR."
     },
     {
       "id": "kohesio-ro",
       "sourceId": "kohesio-ro",
       "publisher": "Comisia Europeană (Kohesio)",
-      "status": "quarantined",
-      "certainty": "D",
-      "termsUrl": null,
+      "status": "conditional",
+      "certainty": "B",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
       "robotsUrl": null,
-      "licenseId": null,
+      "licenseId": "CC0-1.0",
       "licenseUrl": null,
       "statutoryBasis": null,
       "evidence": [
         {
-          "url": "https://data.europa.eu/en/publications/datastories/linking-data-kohesio-platform",
-          "quote": "available for download and free reuse both in CSV/XLSX and in RDF format",
-          "consultedAt": "2026-12-20",
-          "note": "evidență din dosarul de cercetare normativă din 20.12.2026; nereverificată independent în acest depozit"
+          "url": "https://data.europa.eu/data/datasets/557j-pmg8?locale=en",
+          "quote": null,
+          "consultedAt": "2026-12-26",
+          "note": "metadatele setului „2014-2020 Kohesio projects” indică Creative Commons 1.0 Universal (Public Domain Dedication) pentru distribuții"
         }
       ],
-      "reviewedAt": null,
+      "reviewedAt": "2026-12-26",
       "reviewDueAt": "2027-03-20",
       "policy": {
-        "acquire": "unknown",
-        "automatedAccess": "unknown",
-        "classify": "unknown",
-        "display": "unknown",
-        "redistribute": "unknown",
-        "commercialUse": "unknown",
-        "archive": "unknown"
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "allowed",
+        "commercialUse": "allowed",
+        "archive": "allowed"
       },
-      "conditions": [],
+      "conditions": ["Beneficiarii persoane fizice nu se afișează."],
       "allowedFields": [],
-      "attribution": null,
+      "attribution": "Sursa: Comisia Europeană, Kohesio.",
       "personalData": {
-        "present": "unknown",
-        "basis": null,
-        "sensitive": "unknown"
+        "present": "yes",
+        "basis": "lista operațiunilor, publicată potrivit regulamentului UE",
+        "sensitive": "no"
       },
       "access": {
-        "mode": null,
-        "pollIntervalSeconds": null,
+        "mode": "bulk",
+        "pollIntervalSeconds": 86400,
         "maxConcurrency": 1
       },
       "retentionDays": null,
-      "notes": "Declarație oficială de reutilizare. Descărcarea pentru România, licența setului și limitele de acces nu au fost testate (download_tested: false). Adapter după proba tehnică."
+      "notes": "Proiecte de coeziune 2014-2020, pe beneficiar și localizare."
     },
     {
       "id": "ani-declaratii",
