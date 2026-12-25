@@ -2,6 +2,7 @@ import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
 import { balance, getBgc } from './bgc'
 import { getLegislative } from './legislative'
+import { lowOwnRevenue } from './local-budgets'
 import { getProcurement } from './procurement'
 
 /**
@@ -22,6 +23,7 @@ export const getHighlights = createServerFn({ method: 'GET' }).handler(async () 
   const legYear = leg.years.filter((y) => y < leg.fetchedAt.slice(0, 4)).at(-1)
   const legFull = legYear ? await getLegislative({ data: { an: legYear } }) : null
   return {
+    localities: await lowOwnRevenue(),
     deficit:
       last && bal?.amount
         ? { end: last.end, amount: bal.amount, pib: bal.pib, verified: bgc.verified }

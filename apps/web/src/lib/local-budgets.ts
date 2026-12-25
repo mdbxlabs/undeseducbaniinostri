@@ -297,6 +297,22 @@ export async function loadLocality(data: z.infer<typeof detailInput>) {
   }
 }
 
+/** Câte primării acoperă din venituri proprii mai puțin de 30% din încasări, în ultimul an. */
+export async function lowOwnRevenue() {
+  const l = await load()
+  const year = l.years.at(-1) as string
+  const shares = l.snap.entities
+    .filter((e) => e.kind !== 'judet')
+    .map((e) => indicator(l, year, e, 'pondere_proprii'))
+    .filter((v): v is string => v !== null)
+  return {
+    year,
+    count: shares.filter((v) => compareDecimal(v, '30') < 0).length,
+    total: shares.length,
+    verified: isSourceActive('mdlpa-bugete-locale-uat'),
+  }
+}
+
 export const PEER_GROUP_SIZE = 30
 export const PEER_MIN = 8
 
