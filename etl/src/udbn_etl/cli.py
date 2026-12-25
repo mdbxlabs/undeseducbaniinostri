@@ -490,6 +490,32 @@ def _cmd_fonduri(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_proiecte_ue(args: argparse.Namespace) -> int:
+    from .coeziune import proiecte
+
+    ledger = Ledger(Path(args.data_dir))
+    receipt, content = ledger.fetch(proiecte.SOURCE_ID, proiecte.build_url(), suffix=".json")
+    if content is None:
+        print(f"EROARE: {receipt.error}", file=sys.stderr)
+        return 2
+    try:
+        snap = proiecte.web_snapshot(
+            content,
+            json.loads(Path(args.contururi).read_text("utf-8")),
+            {"url": receipt.url, "sha256": receipt.sha256, "fetchedAt": receipt.fetched_at},
+        )
+    except ValueError as exc:
+        print(f"EROARE: {exc}", file=sys.stderr)
+        return 2
+    out = Path(args.web)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(
+        f"{snap['located']} din {snap['total']} proiecte localizate în {len(snap['byUat'])} UAT-uri"
+    )
+    return 0
+
+
 def _cmd_sicap(args: argparse.Namespace) -> int:
     from .sicap import contracte as sc
 
@@ -962,6 +988,16 @@ _REPRODUCIBILE: dict[str, tuple[str, Callable[[Path, dict], list[str]]]] = {
         lambda o, s: ["bugete-locale", "--years", _ultimul_an(s), "--web", str(o)],
     ),
     "ue-coeziune": ("fonduri.json", lambda o, s: ["fonduri", "--web", str(o)]),
+    "kohesio-ro": (
+        "proiecte-ue.json",
+        lambda o, s: [
+            "proiecte-ue",
+            "--contururi",
+            str(_WEB_DATA / "comune.geo.json"),
+            "--web",
+            str(o),
+        ],
+    ),
     "ted-csv": ("drumuri-ted.json", lambda o, s: ["drumuri-ted", "--web", str(o)]),
     "ted-ro": (
         "achizitii-ted.json",
@@ -1531,6 +1567,11 @@ def main(argv: list[str] | None = None) -> int:
     fon = sub.add_parser("fonduri", help="Fonduri UE de coeziune 2014-2020 (date deschise CE)")
     fon.add_argument("--web", required=True)
     fon.set_defaults(func=_cmd_fonduri)
+
+    pu = sub.add_parser("proiecte-ue", help="proiectele de coeziune din România, pe localitate")
+    pu.add_argument("--web", required=True)
+    pu.add_argument("--contururi", required=True, help="contururile UAT (comune.geo.json)")
+    pu.set_defaults(func=_cmd_proiecte_ue)
 
     hr = sub.add_parser("harta-regiuni", help="regiunile NUTS 2 din contururile județelor")
     hr.add_argument("--judete", required=True)
