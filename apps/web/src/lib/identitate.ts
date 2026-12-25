@@ -1,6 +1,6 @@
 /**
  * Identitatea titularului, din variabile de build. Nu se inventează: lipsa unei valori se vede pe
- * pagini ca „document în pregătire”, iar `pnpm lansare` refuză lansarea publică până la completare.
+ * pagini ca „document în pregătire”.
  */
 const v = (x: unknown): string | null => (typeof x === 'string' && x.trim() ? x.trim() : null)
 

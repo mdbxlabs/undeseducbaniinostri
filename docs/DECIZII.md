@@ -29,7 +29,7 @@ Starea la 18.12.2026.
 - Politica fiecărei surse stă în `packages/registry/politici.json`; ETL-ul și site-ul o aplică la fel. O sursă fără politică este refuzată, iar `unknown` se tratează ca interzis.
 - Fără cookie-uri și fără analiză de trafic. Consimțământul explicit se cere înainte de prima întrebare către asistent și se ține doar în memoria paginii.
 - Exporturile de date (API, MCP) respectă permisiunea `redistribute` și poartă manifest cu licență și amprentă.
-- Identitatea titularului vine din configurare (`VITE_TITULAR_*`); `pnpm lansare` blochează lansarea cât timp lipsește.
+- Identitatea titularului vine din configurare (`VITE_TITULAR_*`).
 - Cele de mai sus sunt decizii prudențiale, nu aviz juridic.
 - Asistentul propriu al utilizatorului prin serverul MCP este canalul principal. Site-ul nu plătește inferența și nu primește abonamentul sau cheia utilizatorului.
 - Furnizorii de modele sunt evidențiați în `packages/registry/ai-furnizori.json`; niciunul nu este activat. Un furnizor se activează doar cu verificare completă (acces din browser, păstrare, antrenare, regiune, adrese oficiale, dată). Abonamentele personale nu se folosesc prin autentificări neautorizate. Nu se adaugă un server intermediar dacă accesul din browser este blocat.

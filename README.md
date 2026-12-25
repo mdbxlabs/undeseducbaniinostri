@@ -96,14 +96,14 @@ Datele din surse neverificate nu se servesc în producție, nici pe site, nici p
 
 ### Documentație
 
-| Subiect                                | Document                                                                                                  |
-| -------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| Arhitectura, fluxul datelor, rularea   | [docs/ARHITECTURA.md](docs/ARHITECTURA.md)                                                                |
-| Automatizarea și agenții de verificare | [docs/AUTOMATIZARE.md](docs/AUTOMATIZARE.md)                                                              |
-| Verificarea surselor                   | [docs/VERIFICARE.md](docs/VERIFICARE.md)                                                                  |
-| Asistentul Ban                         | [docs/ASISTENT.md](docs/ASISTENT.md)                                                                      |
-| Modulul de legi                        | [docs/LEGI.md](docs/LEGI.md)                                                                              |
-| Decizii și versiuni                    | [docs/DECIZII.md](docs/DECIZII.md), [docs/RELEASE.md](docs/RELEASE.md), [CHANGELOG.md](docs/CHANGELOG.md) |
+| Subiect                                | Document                                                               |
+| -------------------------------------- | ---------------------------------------------------------------------- |
+| Arhitectura, fluxul datelor, rularea   | [docs/ARHITECTURA.md](docs/ARHITECTURA.md)                             |
+| Automatizarea și agenții de verificare | [docs/AUTOMATIZARE.md](docs/AUTOMATIZARE.md)                           |
+| Verificarea surselor                   | [docs/VERIFICARE.md](docs/VERIFICARE.md)                               |
+| Asistentul Ban                         | [docs/ASISTENT.md](docs/ASISTENT.md)                                   |
+| Modulul de legi                        | [docs/LEGI.md](docs/LEGI.md)                                           |
+| Decizii și versiuni                    | [docs/DECIZII.md](docs/DECIZII.md), [docs/RELEASE.md](docs/RELEASE.md) |
 
 Nicio cheie sau parolă nu stă în depozit: cheile (de exemplu `ANTHROPIC_API_KEY` pentru Ban) se
 pun doar în variabilele de mediu ale serverului.
