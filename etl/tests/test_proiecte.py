@@ -19,6 +19,9 @@ def _patrat(siruta, x):
 
 
 CONTURURI = {"features": [_patrat("1", 0), _patrat("2", 2)]}
+_B = _patrat("", 4)
+_B["properties"] = {"county": "Bucuresti"}
+JUDETE = {"features": [_B]}
 
 
 def _rand(i, loc, eu):
@@ -37,9 +40,12 @@ def test_proiectele_se_leaga_de_uat_fara_sa_inventeze():
         _rand(3, "0.5,2.5", None),
         _rand(4, "9,9", "1"),
         _rand(5, None, "1"),
+        _rand(6, "0.5,4.5", "7"),
+        _rand(7, "0.5,0.5|0.5,2.5", "100"),
     ]
-    s = p.web_snapshot(json.dumps(rows).encode(), CONTURURI, META)
-    assert (s["total"], s["located"]) == (5, 3)
+    s = p.web_snapshot(json.dumps(rows).encode(), CONTURURI, JUDETE, META)
+    assert (s["total"], s["located"], s["several"]) == (7, 4, 1)
+    assert s["byUat"]["PMB-Bucuresti"]["eu"] == "7"
     assert s["byUat"]["1"]["count"] == 2 and s["byUat"]["1"]["eu"] == "10.50"
     # Fără nicio sumă publicată: lipsă, nu zero.
     assert s["byUat"]["2"]["eu"] is None
@@ -47,7 +53,7 @@ def test_proiectele_se_leaga_de_uat_fara_sa_inventeze():
 
 def test_raspuns_gol():
     with pytest.raises(p.ProiecteError):
-        p.web_snapshot(b"[]", CONTURURI, META)
+        p.web_snapshot(b"[]", CONTURURI, JUDETE, META)
 
 
 def test_url_filtreaza_romania():

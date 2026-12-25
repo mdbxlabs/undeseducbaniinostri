@@ -502,6 +502,7 @@ def _cmd_proiecte_ue(args: argparse.Namespace) -> int:
         snap = proiecte.web_snapshot(
             content,
             json.loads(Path(args.contururi).read_text("utf-8")),
+            json.loads(Path(args.judete).read_text("utf-8")),
             {"url": receipt.url, "sha256": receipt.sha256, "fetchedAt": receipt.fetched_at},
         )
     except ValueError as exc:
@@ -994,6 +995,8 @@ _REPRODUCIBILE: dict[str, tuple[str, Callable[[Path, dict], list[str]]]] = {
             "proiecte-ue",
             "--contururi",
             str(_WEB_DATA / "comune.geo.json"),
+            "--judete",
+            str(_WEB_DATA / "judete.geo.json"),
             "--web",
             str(o),
         ],
@@ -1571,6 +1574,7 @@ def main(argv: list[str] | None = None) -> int:
     pu = sub.add_parser("proiecte-ue", help="proiectele de coeziune din România, pe localitate")
     pu.add_argument("--web", required=True)
     pu.add_argument("--contururi", required=True, help="contururile UAT (comune.geo.json)")
+    pu.add_argument("--judete", required=True, help="contururile județelor (București)")
     pu.set_defaults(func=_cmd_proiecte_ue)
 
     hr = sub.add_parser("harta-regiuni", help="regiunile NUTS 2 din contururile județelor")
