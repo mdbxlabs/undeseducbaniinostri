@@ -81,6 +81,7 @@ function LocalityPage() {
     (lei.replace('-', '').split('.')[0] ?? '').length > 9
       ? m.bn_lei({ value: formatDecimal(shiftDecimal(lei, 9), 2, locale) })
       : m.mil_lei({ value: formatDecimal(shiftDecimal(lei, 6), 1, locale) })
+  const euro = (v: string) => m.loc_euro({ value: formatDecimal(v, 0, locale) })
   const perCap = (v: string) => m.loc_lei({ value: formatDecimal(v, 0, locale) })
   const spendingPc = data.trend.find((t) => t.year === data.year)?.spendingPerCapita ?? null
 
@@ -423,6 +424,39 @@ function LocalityPage() {
           ) : null
         ) : null}
       </div>
+
+      {data.projects ? (
+        <section aria-labelledby="proiecte-ue" className="mt-16">
+          <h2 id="proiecte-ue" className="text-xl font-bold">
+            {m.loc_eu_title()}
+          </h2>
+          <p className="mt-2">
+            {m.loc_eu_summary({
+              count: nf.format(data.projects.count),
+              value: data.projects.eu ? euro(data.projects.eu) : m.budget_missing(),
+            })}
+          </p>
+          <p className="mt-1 text-sm text-ink-soft">{m.loc_eu_note()}</p>
+          <Table className="mt-4">
+            <TableHeader>
+              <TableRow className="border-b-2 border-ink text-sm">
+                <TableHead>{m.loc_eu_col_project()}</TableHead>
+                <TableHead align="right">{m.loc_eu_col_value()}</TableHead>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
+              {data.projects.top.map((p) => (
+                <TableRow key={p.id} className="border-b border-rule">
+                  <TableHead scope="row" className="font-normal">
+                    <a href={p.id}>{p.name}</a>
+                  </TableHead>
+                  <TableCell align="right">{p.eu ? euro(p.eu) : '–'}</TableCell>
+                </TableRow>
+              ))}
+            </TableBody>
+          </Table>
+        </section>
+      ) : null}
 
       <section aria-labelledby="mai-departe" className="mt-16">
         <h2 id="mai-departe" className="text-xl font-bold">
