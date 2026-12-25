@@ -7,7 +7,6 @@ authors:
     given-names: Marius Daniel
 license: AGPL-3.0-or-later
 repository-code: "https://github.com/mdbxlabs/undeseducbaniinostri"
-version: 1.0.0-pre # x-release-please-version
 date-released: 2026-12-17
 keywords:
   - transparență

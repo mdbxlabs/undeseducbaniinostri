@@ -24,7 +24,7 @@ const json = (value: unknown) => ({
 
 export function createMcpServer() {
   const server = new McpServer(
-    { name: 'undeseducbaniinostri', version: '1.0.0-pre' }, // x-release-please-version
+    { name: 'undeseducbaniinostri', version: '1' },
     {
       instructions: `Date publice despre banii publici și legile României, doar pentru citire. Reguli: ${REGULI.join(' ')}`,
     },

@@ -1,6 +1,5 @@
 {
   "name": "undeseducbaniinostri",
-  "version": "1.0.0-pre",
   "private": true,
   "type": "module",
   "license": "AGPL-3.0-or-later",
@@ -16,8 +15,7 @@
     "format": "biome format --write .",
     "typecheck": "pnpm -r --if-present typecheck",
     "test": "pnpm -r --if-present test",
-    "verify": "pnpm lint && pnpm unused && pnpm typecheck && pnpm test && pnpm build",
-    "lansare": "node tools/lansare/verifica.mjs"
+    "verify": "pnpm lint && pnpm unused && pnpm typecheck && pnpm test && pnpm build"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.10",
