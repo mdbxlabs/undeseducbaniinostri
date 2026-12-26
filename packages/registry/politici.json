@@ -153,6 +153,56 @@
       "notes": "Indicatori agregați la nivel de țară; fără date personale."
     },
     {
+      "id": "eurostat-paine",
+      "sourceId": "eurostat-paine",
+      "publisher": "Eurostat",
+      "status": "allowed",
+      "certainty": "A",
+      "termsUrl": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+          "quote": "Reuse of statistical data, metadata, publications, and other dissemination tools published on this website for commercial or non-commercial purposes is authorised provided the source is acknowledged.",
+          "consultedAt": "2026-12-21",
+          "note": "citat verificat direct pe pagina oficială la 21.12.2026; pagina nu denumește o licență Creative Commons, iar materialele terților pot avea notificări proprii"
+        }
+      ],
+      "reviewedAt": "2026-12-26",
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "allowed",
+        "commercialUse": "allowed",
+        "archive": "allowed"
+      },
+      "conditions": [
+        "Se citează sursa (Eurostat) și codul setului de date.",
+        "Transformările se declară; se exclud logourile și materialele terților.",
+        "Acces automat moderat, cu User-Agent identificabil."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: Eurostat. Prelucrat de «Unde se duc banii noștri?»; Eurostat nu răspunde de prelucrare.",
+      "personalData": {
+        "present": "no",
+        "basis": null,
+        "sensitive": "no"
+      },
+      "access": {
+        "mode": "api",
+        "pollIntervalSeconds": 86400,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Lanțul pâinii: seturile apro_cpsh1, DS-045409, apri_pi_outa, sts_inpp_a, prc_hicp_aind."
+    },
+    {
       "id": "eurostat-recente",
       "sourceId": "eurostat-recente",
       "publisher": "Eurostat",
