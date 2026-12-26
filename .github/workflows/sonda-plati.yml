@@ -1,0 +1,37 @@
+name: Sondă temporară plăți
+on:
+  push:
+    branches: [feat/plati-mdlpa]
+permissions:
+  contents: read
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: |
+          cat > s.py <<'P'
+          import io, json, urllib.request, xlrd, openpyxl
+          UA = {"user-agent": "undeseducbaniinostri.ro (+https://github.com/mdbxlabs/undeseducbaniinostri)"}
+          get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120).read()
+          q = json.loads(get("https://data.gov.ro/api/3/action/package_search?rows=60&sort=metadata_modified+desc&q=plati+PNRR"))["result"]
+          print("seturi", q["count"])
+          for p in q["results"]:
+              rs = p["resources"]
+              print(p["name"], "|", p["license_id"], "|", p["metadata_modified"][:10], "|", len(rs), "|", rs[-1]["name"] if rs else "-")
+          for p in q["results"][:4]:
+              r = p["resources"][-1]
+              b = get(r["url"])
+              print("\n##", p["name"], r["name"], len(b))
+              if b[:2] == b"PK":
+                  wb = openpyxl.load_workbook(io.BytesIO(b), read_only=True, data_only=True)
+                  sheets = [(s.title, [list(x) for x in s.iter_rows(values_only=True)]) for s in wb.worksheets]
+              else:
+                  wb = xlrd.open_workbook(file_contents=b)
+                  sheets = [(s.name, [s.row_values(i) for i in range(s.nrows)]) for s in wb.sheets()]
+              for name, rows in sheets:
+                  print("--", repr(name), len(rows))
+                  for x in rows[:6] + rows[-3:]:
+                      print("   ", [str(c)[:34] for c in x[:9]])
+          P
+          uv run --no-project --with xlrd --with openpyxl python s.py
