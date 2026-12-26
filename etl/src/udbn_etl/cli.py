@@ -972,6 +972,11 @@ def _luni_recente(_snap: dict) -> str:
     return f"{an}-{(luna - 1) % 12 + 1:02d}"
 
 
+def _ani_populatie(snap: dict) -> str:
+    ani = sorted({a for v in snap["population"].values() for a in v})
+    return f"{ani[0]}-{ani[-1]}"
+
+
 _LIMITA_REPRODUCERE = 40 * 60
 
 # Sursele verificate prin reproducere: instantaneul publicat și comanda ETL care îl reface
@@ -1030,6 +1035,34 @@ _REPRODUCIBILE: dict[str, tuple[str, Callable[[Path, dict], list[str]]]] = {
         ],
     ),
 }
+
+
+def _populatie_din_bugete(snap: dict) -> dict:
+    """Populația INS din instantaneul bugetelor locale, în forma comenzii populatie-tempo."""
+    meta = snap["population"]["byYear"]
+    return {
+        "sha256": meta["sha256"],
+        "fetchedAt": meta["fetchedAt"],
+        "population": {
+            e["siruta"]: e["populationByYear"]
+            for e in snap["entities"]
+            if e.get("siruta") and e.get("populationByYear")
+        },
+    }
+
+
+# Surse ale căror valori sunt publicate în instantaneul altei surse.
+_REPRODUCIBILE["insse-tempo"] = (
+    "bugete-locale.json",
+    lambda o, s: [
+        "populatie-tempo",
+        "--years",
+        _ani_populatie(s),
+        "--output",
+        str(o),
+    ],
+)
+_EXTRAGERE: dict[str, Callable[[dict], dict]] = {"insse-tempo": _populatie_din_bugete}
 _REGISTRY = Path(__file__).resolve().parents[3] / "packages" / "registry" / "sources.json"
 
 
@@ -1043,6 +1076,7 @@ def _reproduce(sid: str, sursa: Any, data_dir: str, samanta: int) -> Any:
 
     fisier, comanda = _REPRODUCIBILE[sid]
     publicat = json.loads((_WEB_DATA / fisier).read_text("utf-8"))
+    publicat = _EXTRAGERE.get(sid, lambda s: s)(publicat)
     with tempfile.TemporaryDirectory() as tmp:
         iesire = Path(tmp) / fisier
         argv = ["--data-dir", data_dir, *comanda(iesire, publicat)]

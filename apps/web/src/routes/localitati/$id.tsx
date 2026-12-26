@@ -82,6 +82,12 @@ function LocalityPage() {
       ? m.bn_lei({ value: formatDecimal(shiftDecimal(lei, 9), 2, locale) })
       : m.mil_lei({ value: formatDecimal(shiftDecimal(lei, 6), 1, locale) })
   const euro = (v: string) => m.loc_euro({ value: formatDecimal(v, 0, locale) })
+  const popByYear = data.trend.flatMap((t) =>
+    t.population?.source === 'tempo' ? [t.population] : [],
+  )
+  const popFirst = popByYear[0]
+  const popLast = popByYear.at(-1)
+  const pct = new Intl.NumberFormat(locale, { style: 'percent', maximumFractionDigits: 1 })
   const perCap = (v: string) => m.loc_lei({ value: formatDecimal(v, 0, locale) })
   const spendingPc = data.trend.find((t) => t.year === data.year)?.spendingPerCapita ?? null
 
@@ -149,6 +155,17 @@ function LocalityPage() {
             })
           : m.loc_detail_lede_nopop({ kind: kindLabel[e.kind](), county: e.county })}
       </p>
+      {popFirst && popLast && popFirst.year !== popLast.year ? (
+        <p className="mt-1 text-ink-soft">
+          {m.loc_pop_change({
+            from: nf.format(popFirst.value),
+            fromYear: popFirst.year,
+            to: nf.format(popLast.value),
+            toYear: popLast.year,
+            change: `${popLast.value > popFirst.value ? '+' : ''}${pct.format(popLast.value / popFirst.value - 1)}`,
+          })}
+        </p>
+      ) : null}
       {!data.verified ? (
         <p className="mt-6 inline-block bg-caution px-3 py-1 text-sm font-bold text-paper">
           {m.budget_preview_banner()}

@@ -92,6 +92,10 @@ let cache: Promise<Loaded> | undefined
 function load(): Promise<Loaded> {
   cache ??= import('../data/bugete-locale.json').then(({ default: raw }) => {
     const snap = snapshotSchema.parse(raw)
+    // Populația pe ani (INS TEMPO) apare numai după verificarea sursei.
+    if (!isSourceActive('insse-tempo')) {
+      for (const e of snap.entities) e.populationByYear = undefined
+    }
     return {
       snap,
       byId: new Map(snap.entities.map((e) => [e.id, e])),
