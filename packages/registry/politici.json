@@ -200,7 +200,7 @@
         "maxConcurrency": 1
       },
       "retentionDays": null,
-      "notes": "Lanțul pâinii: seturile apro_cpsh1, DS-045409, apri_pi_outa, sts_inpp_a, prc_hicp_aind."
+      "notes": "Lanțul pâinii: seturile apro_cpsh1, DS-045409, apri_pi_outa, sts_inpp_a, prc_hicp_ainr."
     },
     {
       "id": "eurostat-recente",

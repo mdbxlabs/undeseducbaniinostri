@@ -704,7 +704,7 @@
         "ro": "Cele mai recente cifre: inflație, șomaj, PIB, salarii",
         "en": "Latest figures: inflation, unemployment, GDP, wages"
       },
-      "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_manr/default/table",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
       "measures": {
         "ro": "Inflația anuală lunară (IPCA), rata șomajului lunară, creșterea trimestrială a PIB și creșterea anuală a salariilor pe oră, pentru România, UE și vecini.",
         "en": "Monthly annual inflation (HICP), monthly unemployment rate, quarterly GDP growth and yearly growth of hourly wages, for Romania, the EU and neighbours."

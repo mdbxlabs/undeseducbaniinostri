@@ -32,10 +32,10 @@ class Series:
 SERIES: tuple[Series, ...] = (
     Series(
         "inflatie_lunara",
-        "prc_hicp_manr",
+        "prc_hicp_minr",
         "lunar",
         "2023-01",
-        (("unit", "RCH_A"), ("coicop", "CP00")),
+        (("unit", "RCH_A"), ("coicop18", "TOTAL")),
         "%",
     ),
     Series(

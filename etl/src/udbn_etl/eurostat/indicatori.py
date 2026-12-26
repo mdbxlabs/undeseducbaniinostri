@@ -113,8 +113,8 @@ INDICATORS: tuple[Indicator, ...] = (
     Indicator(
         "inflatie",
         "economie",
-        "prc_hicp_aind",
-        (("unit", "RCH_A_AVG"), ("coicop", "CP00")),
+        "prc_hicp_ainr",
+        (("unit", "RCH_A_AVG"), ("coicop18", "TOTAL")),
         "%",
     ),
     Indicator(
@@ -394,16 +394,16 @@ INDICATORS: tuple[Indicator, ...] = (
         ),
         "%",
     ),
-    # Structura consumului gospodăriilor: toate cele 12 grupe, ca părțile să dea întregul.
+    # Structura consumului gospodăriilor: toate cele 13 grupe, ca părțile să dea întregul.
     *(
         Indicator(
             f"cos_{code.lower()}",
             "saracie",
-            "nama_10_co3_p3",
-            (("unit", "PC_TOT"), ("coicop", code)),
+            "nama_10_cp18",
+            (("unit", "PC_TOT"), ("coicop18", code)),
             "%",
         )
-        for code in (f"CP{n:02d}" for n in range(1, 13))
+        for code in (f"CP{n:02d}" for n in range(1, 14))
     ),
 )
 
