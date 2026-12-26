@@ -43,3 +43,13 @@ def test_leaga_doar_numele_unice_si_nu_aduna_aceeasi_zi_de_doua_ori():
     assert snap["byEntity"]["1"]["total"] == "10.50"
     assert snap["byEntity"]["CJ-Alfa"]["count"] == 1
     assert snap["unmatched"] == {"count": 1, "amount": "4.00"}
+
+
+@pytest.mark.parametrize(
+    "rand",
+    [["", "", 16.5, "", "", ""], ["", "Total C10:", 16.5, "", "", ""]],
+)
+def test_accepta_totalul_fara_eticheta_sau_pe_componente(rand):
+    sheets = foaie(16.5)
+    sheets[1][-1] = rand
+    assert len(plati.plati(sheets)) == 3
