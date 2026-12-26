@@ -5,6 +5,7 @@ import { Figure, SectionHub } from '../components/section-hub'
 import { formatDecimal, shiftDecimal } from '../lib/decimal'
 import { highlightsQuery } from '../lib/highlights'
 import { homeMinisQuery } from '../lib/home'
+import { hubFiguresQuery } from '../lib/hub-figures'
 import { PREVIEW } from '../lib/preview'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
@@ -14,6 +15,7 @@ export const Route = createFileRoute('/bani')({
     Promise.all([
       context.queryClient.ensureQueryData(homeMinisQuery),
       context.queryClient.ensureQueryData(highlightsQuery),
+      context.queryClient.ensureQueryData(hubFiguresQuery),
     ]),
   head: () => ({ meta: [{ title: `${m.navs_money()} | ${m.site_name()}` }] }),
   component: MoneyHub,
@@ -23,6 +25,7 @@ function MoneyHub() {
   const { data: mini } = useSuspenseQuery(homeMinisQuery)
   const { data: hl } = useSuspenseQuery(highlightsQuery)
   const locale = getLocale()
+  const { data: figs } = useSuspenseQuery(hubFiguresQuery)
   const debtOk = mini.debt.verified || PREVIEW
   const roads = mini.roads && (mini.roads.verified || PREVIEW) ? mini.roads : null
   const deficit = hl.deficit && (hl.deficit.verified || PREVIEW) ? hl.deficit : null
@@ -32,6 +35,15 @@ function MoneyHub() {
     <SectionHub
       id="bani"
       extra={{
+        '/autostrazi':
+          figs.motorways && (figs.motorways.verified || PREVIEW) ? (
+            <Figure
+              text={m.hub_motorway_fig({
+                value: formatDecimal(figs.motorways.km, 0, locale),
+                year: figs.motorways.year,
+              })}
+            />
+          ) : undefined,
         '/executie': deficit ? (
           <Figure
             text={m.hub_deficit_fig({
