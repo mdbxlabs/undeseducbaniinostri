@@ -517,6 +517,51 @@ def _cmd_proiecte_ue(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_plati_pnrr(args: argparse.Namespace) -> int:
+    from .mdlpa import plati
+
+    ledger = Ledger(Path(args.data_dir))
+    receipt, content = ledger.fetch(plati.SOURCE_ID, plati.build_url(), suffix=".json")
+    if content is None:
+        print(f"EROARE: {receipt.error}", file=sys.stderr)
+        return 2
+    urls = plati.resurse(content)
+    fisiere: list[list] = []
+    respinse: list[dict] = []
+    for url in urls:
+        r, data = ledger.fetch(plati.SOURCE_ID, url, suffix=Path(url).suffix.lower())
+        try:
+            if data is None:
+                raise ValueError(r.error)
+            fisiere.append(plati.plati(plati.foi(data)))
+        except Exception as exc:  # fișier defect: se notează, nu se presupune zero
+            respinse.append({"url": url, "motiv": str(exc)[:120]})
+            print(f"RESPINS {url.rsplit('/', 1)[-1]}: {str(exc)[:120]}", file=sys.stderr)
+    if not fisiere or len(respinse) > len(urls) // 5:
+        print(f"EROARE: {len(respinse)} din {len(urls)} fișiere respinse", file=sys.stderr)
+        return 2
+    entities = json.loads(Path(args.entitati).read_text("utf-8"))["entities"]
+    snap = plati.web_snapshot(
+        fisiere,
+        entities,
+        {
+            "url": "https://data.gov.ro/organization/mdrap",
+            "fetchedAt": receipt.fetched_at,
+            "files": len(fisiere),
+            "rejected": len(respinse),
+        },
+    )
+    out = Path(args.web)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(
+        f"{len(fisiere)} fișiere, {len(respinse)} respinse; {snap['from']} - {snap['to']}; "
+        f"total {snap['total']} lei; {len(snap['byEntity'])} localități; "
+        f"nelegate {snap['unmatched']['count']} plăți ({snap['unmatched']['amount']} lei)"
+    )
+    return 0
+
+
 def _cmd_sicap(args: argparse.Namespace) -> int:
     from .sicap import contracte as sc
 
@@ -1063,6 +1108,16 @@ _REPRODUCIBILE["insse-tempo"] = (
     ],
 )
 _EXTRAGERE: dict[str, Callable[[dict], dict]] = {"insse-tempo": _populatie_din_bugete}
+_REPRODUCIBILE["mdlpa-plati-pnrr"] = (
+    "plati-pnrr.json",
+    lambda o, s: [
+        "plati-pnrr",
+        "--entitati",
+        str(_WEB_DATA / "bugete-locale.json"),
+        "--web",
+        str(o),
+    ],
+)
 _REGISTRY = Path(__file__).resolve().parents[3] / "packages" / "registry" / "sources.json"
 
 
@@ -1610,6 +1665,11 @@ def main(argv: list[str] | None = None) -> int:
     pu.add_argument("--contururi", required=True, help="contururile UAT (comune.geo.json)")
     pu.add_argument("--judete", required=True, help="contururile județelor (București)")
     pu.set_defaults(func=_cmd_proiecte_ue)
+
+    pp = sub.add_parser("plati-pnrr", help="plățile PNRR ale MDLPA către localități")
+    pp.add_argument("--web", required=True)
+    pp.add_argument("--entitati", required=True, help="instantaneul bugetelor locale (numele)")
+    pp.set_defaults(func=_cmd_plati_pnrr)
 
     hr = sub.add_parser("harta-regiuni", help="regiunile NUTS 2 din contururile județelor")
     hr.add_argument("--judete", required=True)

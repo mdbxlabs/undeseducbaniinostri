@@ -566,6 +566,31 @@
       "verifiedBy": "automat"
     },
     {
+      "id": "mdlpa-plati-pnrr",
+      "domain": "fonduri",
+      "phase": 3,
+      "status": "in-lucru",
+      "institution": "Ministerul Dezvoltării, Lucrărilor Publice și Administrației",
+      "name": {
+        "ro": "Plăți PNRR către localități",
+        "en": "Recovery plan payments to localities"
+      },
+      "url": "https://data.gov.ro/organization/mdrap",
+      "measures": {
+        "ro": "Plățile PNRR virate zilnic de minister către primării și consilii județene.",
+        "en": "Daily recovery plan payments from the ministry to local and county councils."
+      },
+      "notMeasured": {
+        "ro": "Numai plățile acestui minister; beneficiarii cu nume care se repetă nu sunt atribuiți unei localități.",
+        "en": "Only this ministry; beneficiaries with ambiguous names are not assigned to a locality."
+      },
+      "access": "bulk",
+      "format": ["xlsx"],
+      "license": "CC BY 4.0",
+      "frequency": "săptămânal",
+      "verifiedAt": null
+    },
+    {
       "id": "gisco-nuts3",
       "domain": "statistici",
       "phase": 1,

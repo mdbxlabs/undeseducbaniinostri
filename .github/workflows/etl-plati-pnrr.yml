@@ -1,0 +1,49 @@
+name: ETL plăți PNRR către localități
+
+# Plățile zilnice PNRR ale Ministerului Dezvoltării (data.gov.ro). data.gov.ro nu răspunde din
+# afara României: rulează pe runner-ul din România, numai cod din main.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 6 * * 2"
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  plati:
+    if: github.repository == 'mdbxlabs/undeseducbaniinostri' && github.ref == 'refs/heads/main'
+    runs-on: [self-hosted, ro]
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: etl
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --locked
+      - name: Descarcă și verifică
+        run: |
+          set -o pipefail
+          rm -rf data && mkdir -p data
+          uv run udbn-etl plati-pnrr --entitati ../apps/web/src/data/bugete-locale.json --web ../apps/web/src/data/plati-pnrr.json 2>&1 | tee data/run.log | tee -a "$GITHUB_STEP_SUMMARY"
+          find data -type f \( -name '*.xlsx' -o -name '*.xls' \) -delete
+      - name: Publică pe ramura date (și jurnalul, chiar dacă rularea a eșuat)
+        if: always()
+        working-directory: .
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash .github/scripts/publish-date.sh etl/data "surse/mdlpa-plati-pnrr" "Plăți PNRR ${{ github.run_id }}"
+      - name: Publică instantaneul (clasificare de risc)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        uses: ./.github/actions/publica-instantaneu
+        with:
+          file: apps/web/src/data/plati-pnrr.json
+          title: "plățile PNRR către localități"

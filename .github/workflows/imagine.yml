@@ -21,6 +21,7 @@ on:
       - ETL MF lista entităților publice
       - ETL fonduri UE de coeziune
       - ETL proiecte UE pe localitate
+      - ETL plăți PNRR către localități
       - ETL hartă UAT-uri (GISCO LAU)
       - ETL Eurostat indicatori sociali
       - ETL INS populația pe localitate (TEMPO)
