@@ -141,6 +141,7 @@ export const getLegislative = createServerFn({ method: 'GET' })
       urgent: count((b) => b.urgent === true),
       laws: laws.length,
       lawsFromGovernment: laws.filter((b) => b.initiator === 'guvern').length,
+      lawsFromParliament: laws.filter((b) => b.initiator === 'parlamentari').length,
       lawsApprovingOrdinances: laws.filter((b) => b.ordinance !== null).length,
       medianDaysToLaw: medianDays(laws.map(daysToLaw).filter((d): d is number => d !== null)),
       stopped: count((b) => outcome(b) === 'oprita'),

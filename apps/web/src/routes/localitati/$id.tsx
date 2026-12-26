@@ -494,6 +494,13 @@ function LocalityPage() {
               </Link>
             </li>
           ) : null}
+          {e.kind !== 'judet' ? (
+            <li>
+              <Link to="/compara" search={{ a: e.id }}>
+                {m.cmp_with()}
+              </Link>
+            </li>
+          ) : null}
           <li>
             <Link to="/localitati" search={{ judet: e.county, nivel: 'localitati' }}>
               {m.loc_next_county_list({ county: e.county })}
