@@ -2,7 +2,7 @@
 
 Fiecare fișier zilnic are o foaie cu data plății, cu rândurile Nr. crt., Beneficiar, Suma,
 Explicații, Componenta, Data și totaluri (general sau pe componente, uneori fără etichetă).
-Fișierul se acceptă numai dacă suma rândurilor este egală cu totalul scris în el.
+Un fișier al cărui total nu iese este respins; unul fără total se acceptă și se numără separat.
 Fișierele conțin și foi vechi (2014), ignorate.
 
 Beneficiarul e scris doar cu numele („CL Poian”), fără județ: plata se leagă de o localitate
@@ -100,8 +100,11 @@ def _data(v: object) -> date | None:
     return None
 
 
-def plati(sheets: list[list[list]]) -> list[Plata]:
-    """Plățile PNRR dintr-un fișier; `ValueError` dacă foaia lipsește sau totalul nu iese."""
+def plati(sheets: list[list[list]]) -> tuple[list[Plata], bool]:
+    """Plățile PNRR dintr-un fișier și dacă au putut fi controlate cu un total.
+
+    `ValueError` dacă foaia lipsește sau totalul scris în fișier nu iese.
+    """
     for rows in sheets:
         antet = next(
             (
@@ -138,14 +141,16 @@ def plati(sheets: list[list[list]]) -> list[Plata]:
                     zi, str(r[col["Beneficiar"]]).strip(), suma, str(r[col["Componenta"]]).strip()
                 )
             )
-        if total is None:
-            if not pe_componente:
-                raise ValueError("lipsește rândul TOTAL")
+        if total is None and pe_componente:
             total = sum(pe_componente, Decimal(0))
+        if total is None:
+            if not out:
+                raise ValueError("nicio plată și niciun total")
+            return out, False
         suma_randuri = sum((p.suma for p in out), Decimal(0))
         if abs(suma_randuri - total) > Decimal("0.05"):
             raise ValueError(f"suma rândurilor {suma_randuri} ≠ total {total}")
-        return out
+        return out, True
     raise ValueError("nicio foaie cu plăți PNRR")
 
 

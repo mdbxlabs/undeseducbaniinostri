@@ -37,7 +37,8 @@ def test_total_nepotrivit_respinge_fisierul():
 
 
 def test_leaga_doar_numele_unice_si_nu_aduna_aceeasi_zi_de_doua_ori():
-    randuri = plati.plati(foaie(16.5))
+    randuri, controlat = plati.plati(foaie(16.5))
+    assert controlat
     snap = plati.web_snapshot([randuri, randuri], ENTITATI, {})
     assert snap["total"] == "16.50"
     assert snap["byEntity"]["1"]["total"] == "10.50"
@@ -52,4 +53,11 @@ def test_leaga_doar_numele_unice_si_nu_aduna_aceeasi_zi_de_doua_ori():
 def test_accepta_totalul_fara_eticheta_sau_pe_componente(rand):
     sheets = foaie(16.5)
     sheets[1][-1] = rand
-    assert len(plati.plati(sheets)) == 3
+    assert len(plati.plati(sheets)[0]) == 3
+
+
+def test_fara_total_se_accepta_dar_se_marcheaza():
+    sheets = foaie(0)
+    del sheets[1][-1]
+    randuri, controlat = plati.plati(sheets)
+    assert len(randuri) == 3 and not controlat
