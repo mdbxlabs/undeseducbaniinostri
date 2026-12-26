@@ -1,11 +1,11 @@
 [
   {
-    "sursa": "kohesio-ro",
+    "sursa": "senat-legis",
     "nivel": "verde",
     "motive": [
       "30 celule identice cu sursa oficială"
     ],
-    "temei": "CC0 1.0",
-    "schimbare": "kohesio-ro: activ, verificată automat la 2026-12-25"
+    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+    "schimbare": "senat-legis: activ, verificată automat la 2026-12-26"
   }
 ]

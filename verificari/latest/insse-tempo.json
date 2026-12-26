@@ -1,0 +1,287 @@
+{
+  "source_id": "insse-tempo",
+  "licenta": "OGL-ROU-1.0",
+  "url_sursa": "http://statistici.insse.ro:8077/tempo-online/",
+  "samanta": 20261226,
+  "instantaneu_sha256": "dcebd6a3e9cd878d03e8912665bf404386a69080adabc73382f468e6464a7c83",
+  "instantaneu_fetched_at": "2026-12-18T08:42:02+00:00",
+  "probe": [
+    {
+      "eticheta": "$.population.125622.2023",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "11295",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.43652.2024",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "3985",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.53700.2024",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "1421",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.77331.2021",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "7598",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.65841.2022",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "18948",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.71055.2025",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "4444",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.117177.2024",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "5519",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.166707.2021",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "1695",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.147633.2025",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "10470",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.70174.2023",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "5451",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.20411.2024",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "5896",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.43180.2022",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "3011",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.161543.2023",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "2084",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.111444.2023",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "3093",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.131899.2024",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "1890",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.115147.2022",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "3047",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.158243.2025",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "2905",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.83561.2022",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "19190",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.78828.2022",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "1505",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.84148.2025",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "1428",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.36300.2025",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "4750",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.89348.2024",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "1389",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.92961.2023",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "7653",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.66401.2025",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "1895",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.98300.2025",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "3453",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.105623.2021",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "7381",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.35884.2024",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "3720",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.173855.2021",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "2393",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.73665.2025",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "2563",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    },
+    {
+      "eticheta": "$.population.162559.2021",
+      "url": "http://statistici.insse.ro:8077/tempo-online/",
+      "pe_site": "1235",
+      "oficial": null,
+      "stare": "indisponibil",
+      "fetch_sha256": null,
+      "detaliu": "lipsește din reproducere"
+    }
+  ],
+  "temei": "OGL-ROU-1.0",
+  "referinta_oficiala": null,
+  "nivel": "gri",
+  "motive": [
+    "30 celule nu au putut fi descărcate",
+    "doar 0 celule identice (minim 10)"
+  ]
+}
