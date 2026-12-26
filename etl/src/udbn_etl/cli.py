@@ -528,12 +528,15 @@ def _cmd_plati_pnrr(args: argparse.Namespace) -> int:
     urls = plati.resurse(content)
     fisiere: list[list] = []
     respinse: list[dict] = []
+    fara_total = 0
     for url in urls:
         r, data = ledger.fetch(plati.SOURCE_ID, url, suffix=Path(url).suffix.lower())
         try:
             if data is None:
                 raise ValueError(r.error)
-            fisiere.append(plati.plati(plati.foi(data)))
+            randuri, controlat = plati.plati(plati.foi(data))
+            fisiere.append(randuri)
+            fara_total += not controlat
         except Exception as exc:  # fișier defect: se notează, nu se presupune zero
             respinse.append({"url": url, "motiv": str(exc)[:120]})
             print(f"RESPINS {url.rsplit('/', 1)[-1]}: {str(exc)[:120]}", file=sys.stderr)
@@ -549,13 +552,15 @@ def _cmd_plati_pnrr(args: argparse.Namespace) -> int:
             "fetchedAt": receipt.fetched_at,
             "files": len(fisiere),
             "rejected": len(respinse),
+            "noTotal": fara_total,
         },
     )
     out = Path(args.web)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
     print(
-        f"{len(fisiere)} fișiere, {len(respinse)} respinse; {snap['from']} - {snap['to']}; "
+        f"{len(fisiere)} fișiere ({fara_total} fără total), {len(respinse)} respinse; "
+        f"{snap['from']} - {snap['to']}; "
         f"total {snap['total']} lei; {len(snap['byEntity'])} localități; "
         f"nelegate {snap['unmatched']['count']} plăți ({snap['unmatched']['amount']} lei)"
     )
