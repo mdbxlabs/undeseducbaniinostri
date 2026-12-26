@@ -464,6 +464,36 @@ def _cmd_paine(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_trai(args: argparse.Namespace) -> int:
+    from .eurostat import trai
+
+    ledger = Ledger(Path(args.data_dir))
+    raw: dict[str, bytes] = {}
+    receipts = {}
+    for name, url in trai.URLS.items():
+        receipt, content = ledger.fetch(trai.SOURCE_ID, url, suffix=".json")
+        if content is None:
+            print(f"EROARE {name}: {receipt.error}", file=sys.stderr)
+            return 2
+        raw[name], receipts[name] = content, receipt
+    fetched = receipts["indice"].fetched_at
+    digest = hashlib.sha256("".join(r.sha256 for r in receipts.values()).encode()).hexdigest()
+    try:
+        snap = trai.web_snapshot(
+            raw,
+            {"url": receipts["indice"].url, "sha256": digest, "fetchedAt": fetched},
+            before=int(fetched[:4]),
+        )
+    except ValueError as exc:
+        print(f"EROARE: {exc}", file=sys.stderr)
+        return 2
+    out = Path(args.web)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(f"{out} ({out.stat().st_size // 1024} KB)")
+    return 0
+
+
 def _cmd_indicatori(args: argparse.Namespace) -> int:
     from .eurostat import indicatori
 
@@ -1157,6 +1187,10 @@ _REPRODUCIBILE["eurostat-paine"] = (
     "paine.json",
     lambda o, s: ["paine", "--web", str(o)],
 )
+_REPRODUCIBILE["eurostat-trai"] = (
+    "trai.json",
+    lambda o, s: ["trai", "--web", str(o)],
+)
 _REGISTRY = Path(__file__).resolve().parents[3] / "packages" / "registry" / "sources.json"
 
 
@@ -1713,6 +1747,10 @@ def main(argv: list[str] | None = None) -> int:
     pn = sub.add_parser("paine", help="Eurostat: grâu, făină, pâine")
     pn.add_argument("--web", required=True)
     pn.set_defaults(func=_cmd_paine)
+
+    tr = sub.add_parser("trai", help="Eurostat: costul traiului")
+    tr.add_argument("--web", required=True)
+    tr.set_defaults(func=_cmd_trai)
 
     hr = sub.add_parser("harta-regiuni", help="regiunile NUTS 2 din contururile județelor")
     hr.add_argument("--judete", required=True)

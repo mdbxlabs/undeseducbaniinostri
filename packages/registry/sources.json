@@ -669,6 +669,31 @@
       "verifiedBy": "automat"
     },
     {
+      "id": "eurostat-trai",
+      "domain": "buget",
+      "phase": 0,
+      "status": "in-lucru",
+      "institution": "Eurostat",
+      "name": {
+        "ro": "Eurostat: costul traiului",
+        "en": "Eurostat: cost of living"
+      },
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "measures": {
+        "ro": "Prețurile lunare ale bunurilor de primă necesitate, nivelul prețurilor față de UE, comerțul exterior cu aceste bunuri și energia gospodăriei.",
+        "en": "Monthly prices of necessities, price levels vs EU, trade and household energy."
+      },
+      "notMeasured": {
+        "ro": "Nu arată prețuri pe magazin sau localitate și nici adaosurile firmelor.",
+        "en": "No shop or local prices, no margins."
+      },
+      "access": "api",
+      "format": ["json"],
+      "license": "reutilizare autorizată cu menționarea sursei (Eurostat)",
+      "frequency": "lunar",
+      "verifiedAt": null
+    },
+    {
       "id": "ue-coeziune",
       "domain": "fonduri",
       "phase": 0,
