@@ -88,6 +88,13 @@ function LocalityPage() {
   const popFirst = popByYear[0]
   const popLast = popByYear.at(-1)
   const pct = new Intl.NumberFormat(locale, { style: 'percent', maximumFractionDigits: 1 })
+  const leiText = (v: string) => m.cmp_lei({ value: formatDecimal(v, 0, locale) })
+  const day = (iso: string) =>
+    new Date(`${iso}T12:00:00Z`).toLocaleDateString('ro-RO', {
+      day: 'numeric',
+      month: 'long',
+      year: 'numeric',
+    })
   const perCap = (v: string) => m.loc_lei({ value: formatDecimal(v, 0, locale) })
   const spendingPc = data.trend.find((t) => t.year === data.year)?.spendingPerCapita ?? null
 
@@ -441,6 +448,50 @@ function LocalityPage() {
           ) : null
         ) : null}
       </div>
+
+      {data.pnrr ? (
+        <section aria-labelledby="pnrr" className="mt-16">
+          <h2 id="pnrr" className="text-xl font-bold">
+            {m.loc_pnrr_title()}
+          </h2>
+          <p className="mt-2 text-lg">
+            {m.loc_pnrr_summary({
+              total: leiText(data.pnrr.total),
+              count: nf.format(data.pnrr.count),
+              from: day(data.pnrr.from),
+              to: day(data.pnrr.to),
+            })}
+          </p>
+          <p className="mt-1 max-w-prose text-sm text-ink-soft">
+            {m.loc_pnrr_note({
+              files: nf.format(data.pnrr.files),
+              noTotal: nf.format(data.pnrr.noTotal),
+              rejected: nf.format(data.pnrr.rejected),
+            })}{' '}
+            <a href={data.pnrr.url}>{m.exec_source_file()}</a>
+          </p>
+          <Table className="mt-4 max-w-2xl">
+            <TableHeader>
+              <TableRow className="border-b-2 border-ink text-sm">
+                <TableHead>{m.loc_pnrr_col_date()}</TableHead>
+                <TableHead>{m.loc_pnrr_col_component()}</TableHead>
+                <TableHead align="right">{m.loc_pnrr_col_amount()}</TableHead>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
+              {data.pnrr.recent.map((p) => (
+                <TableRow key={p.key} className="border-b border-rule">
+                  <TableHead scope="row" className="font-normal">
+                    {day(p.date)}
+                  </TableHead>
+                  <TableCell>{p.component}</TableCell>
+                  <TableCell align="right">{leiText(p.amount)}</TableCell>
+                </TableRow>
+              ))}
+            </TableBody>
+          </Table>
+        </section>
+      ) : null}
 
       {data.projects ? (
         <section aria-labelledby="proiecte-ue" className="mt-16">

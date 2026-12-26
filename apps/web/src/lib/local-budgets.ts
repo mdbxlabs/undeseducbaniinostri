@@ -7,6 +7,7 @@ import { subordinates } from './entities'
 import { euProjects } from './eu-projects'
 import { compareDecimal, divRound, median, perCapita, percent, toBani } from './money'
 import { nearestByPopulation, type Summary, summarize } from './peers'
+import { pnrrPayments } from './pnrr-payments'
 import { isSourceActive } from './preview'
 import { buyerActivity } from './procurement'
 import { fold } from './text'
@@ -273,6 +274,7 @@ export async function loadLocality(data: z.infer<typeof detailInput>) {
     const elections = e.siruta ? await localityResults(e.siruta) : []
     // Cheia din instantaneu: SIRUTA; Bucureștiul nu are SIRUTA în bugete.
     const projects = e.kind === 'judet' ? null : await euProjects(e.siruta ?? e.id)
+    const pnrr = await pnrrPayments(e.id)
     const institutions = e.cui ? await subordinates(e.cui) : null
     const countyCouncil =
       e.kind === 'judet'
@@ -282,6 +284,7 @@ export async function loadLocality(data: z.infer<typeof detailInput>) {
       elections,
       institutions,
       projects,
+      pnrr,
       countyCouncil,
       procurement,
       entity: e,
