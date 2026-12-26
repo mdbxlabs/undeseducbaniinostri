@@ -1,11 +1,56 @@
 [
   {
-    "sursa": "senat-legis",
+    "sursa": "anap-sicap",
     "nivel": "verde",
     "motive": [
       "30 celule identice cu sursa oficială"
     ],
     "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "senat-legis: activ, verificată automat la 2026-12-26"
+    "schimbare": null
+  },
+  {
+    "sursa": "cdep-componenta",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+    "schimbare": null
+  },
+  {
+    "sursa": "cdep-voturi",
+    "nivel": "verde",
+    "motive": [
+      "468 celule identice cu sursa oficială"
+    ],
+    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+    "schimbare": null
+  },
+  {
+    "sursa": "cnir-proiecte",
+    "nivel": "verde",
+    "motive": [
+      "22 celule identice cu sursa oficială"
+    ],
+    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+    "schimbare": null
+  },
+  {
+    "sursa": "osm-autostrazi",
+    "nivel": "verde",
+    "motive": [
+      "15 celule identice cu sursa oficială"
+    ],
+    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+    "schimbare": null
+  },
+  {
+    "sursa": "mdlpa-plati-pnrr",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "CC BY 4.0",
+    "schimbare": null
   }
 ]
