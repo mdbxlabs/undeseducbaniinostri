@@ -38,6 +38,7 @@ export const NAV: readonly NavSection[] = [
       { href: '/autostrazi', label: m.mw_title, note: m.mw_nav_note, question: m.q_autostrazi },
       { href: '/drumuri', label: m.roads_title, note: m.roads_nav_note, question: m.q_drumuri },
       { href: '/localitati', label: m.nav_local, note: m.navn_local, question: m.q_localitati },
+      { href: '/compara', label: m.cmp_title, note: m.cmp_nav_note, question: m.q_compara },
     ],
   },
   {

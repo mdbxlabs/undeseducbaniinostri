@@ -1,6 +1,7 @@
 import { useSuspenseQuery } from '@tanstack/react-query'
 import { createFileRoute, useNavigate } from '@tanstack/react-router'
 import { z } from 'zod'
+import { Flow, type FlowItem } from '../components/charts/flow'
 import { SplitBars, type SplitRow } from '../components/charts/split-bars'
 import { TrendLine } from '../components/charts/trend-line'
 import { Collapsible } from '../components/ui/collapsible'
@@ -22,6 +23,7 @@ import {
   samePeriodYearBefore,
 } from '../lib/bgc'
 import { formatDecimal, formatPercent, shiftDecimal } from '../lib/decimal'
+import { toBani } from '../lib/money'
 import { PREVIEW } from '../lib/preview'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
@@ -40,6 +42,40 @@ export const Route = createFileRoute('/executie')({
   head: () => ({ meta: [{ title: `${m.exec_title()} | ${m.site_name()}` }] }),
   component: ExecutionPage,
 })
+
+/** Milioane lei cu șase zecimale → lei întregi, exact. */
+function toLei(mil: string) {
+  const [int = '0', frac = ''] = mil.split('.')
+  return BigInt(int + frac.padEnd(6, '0').slice(0, 6))
+}
+
+/** Categoriile mari, restul adunat, iar deficitul apare ca sursă de finanțare. */
+function flows(period: Period, bn: (mil: string) => string) {
+  const amount = (key: string) => line(period, key)?.amount ?? null
+  const side = (items: [string, () => string][], totalKey: string) => {
+    const total = toLei(amount(totalKey) ?? '0')
+    const rows = items
+      .map(([key, label]) => ({ label: label(), lei: toLei(amount(key) ?? '0') }))
+      .filter((r) => r.lei > 0n)
+      .sort((a, b) => (b.lei > a.lei ? 1 : -1))
+      .slice(0, 6)
+    const rest = total - rows.reduce((s, r) => s + r.lei, 0n)
+    if (rest > 0n) rows.push({ label: m.flow_rest(), lei: rest })
+    return rows
+  }
+  const sources = side(REVENUE, 'venituri.venituri_totale')
+  const uses = side(SPENDING, 'cheltuieli.cheltuieli_totale')
+  const sum = (l: { lei: bigint }[]) => l.reduce((s, r) => s + r.lei, 0n)
+  const gap = sum(uses) - sum(sources)
+  if (gap > 0n) sources.push({ label: m.flow_deficit(), lei: gap })
+  if (gap < 0n) uses.push({ label: m.flow_surplus(), lei: -gap })
+  const item = (r: { label: string; lei: bigint }): FlowItem => {
+    const exact = shiftDecimal(String(r.lei), 6)
+    // Explicația din paranteză rămâne în listele de mai jos; în flux nu încape.
+    return { label: r.label.replace(/ \(.*\)$/, ''), amount: exact, value: bn(exact) }
+  }
+  return { sources: sources.map(item), uses: uses.map(item) }
+}
 
 const fold = (t: string) =>
   t
@@ -163,6 +199,14 @@ function ExecutionPage() {
       </div>
 
       <BalanceChart data={data} />
+
+      <section aria-labelledby="flux" className="mt-14">
+        <h2 id="flux" className="text-xl font-bold">
+          {m.flow_title()}
+        </h2>
+        <p className="mt-1 max-w-prose text-sm text-ink-soft">{m.flow_note()}</p>
+        <Flow title={m.flow_title()} {...flows(period, bn)} />
+      </section>
 
       <Breakdown
         id="cheltuieli"

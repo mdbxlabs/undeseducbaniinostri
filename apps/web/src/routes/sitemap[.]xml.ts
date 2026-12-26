@@ -24,6 +24,7 @@ const STATIC = [
   '/fonduri',
   '/recente',
   '/localitati',
+  '/compara',
   '/control',
   '/achizitii',
   '/contracte',

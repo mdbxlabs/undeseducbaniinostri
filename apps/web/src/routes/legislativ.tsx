@@ -118,6 +118,14 @@ function LegislativePage() {
             ongoing: nf.format(s.ongoing),
           })}
         </p>
+        <p>
+          {m.leg_summary_success({
+            government: nf.format(s.government),
+            govLaws: nf.format(s.lawsFromGovernment),
+            parliament: nf.format(s.parliament),
+            parLaws: nf.format(s.lawsFromParliament),
+          })}
+        </p>
         <p className="text-ink-soft">{m.leg_summary_urgent({ urgent: nf.format(s.urgent) })}</p>
         {s.medianDaysToLaw !== null ? (
           <p className="text-ink-soft">
