@@ -138,6 +138,273 @@ INDICATORS: tuple[Indicator, ...] = (
         (("unit", "NR"),),
         "la 1.000 de locuitori",
     ),
+    Indicator(
+        "privare",
+        "saracie",
+        "ilc_mdsd11",
+        (
+            ("unit", "PC"),
+            ("age", "TOTAL"),
+            ("sex", "T"),
+        ),
+        "%",
+    ),
+    Indicator(
+        "saracie_copii",
+        "saracie",
+        "ilc_peps01n",
+        (
+            ("unit", "PC"),
+            ("age", "Y_LT18"),
+            ("sex", "T"),
+        ),
+        "%",
+    ),
+    Indicator(
+        "saracie_varstnici",
+        "saracie",
+        "ilc_peps01n",
+        (
+            ("unit", "PC"),
+            ("age", "Y_GE65"),
+            ("sex", "T"),
+        ),
+        "%",
+    ),
+    Indicator(
+        "saracie_in_munca",
+        "saracie",
+        "ilc_iw01",
+        (
+            ("unit", "PC"),
+            ("age", "Y_GE18"),
+            ("sex", "T"),
+            ("wstatus", "EMP"),
+        ),
+        "%",
+    ),
+    Indicator(
+        "s80s20",
+        "saracie",
+        "ilc_di11",
+        (
+            ("age", "TOTAL"),
+            ("sex", "T"),
+            ("unit", "RAT"),
+        ),
+        "ori",
+    ),
+    Indicator("gini", "saracie", "ilc_di12", (("age", "TOTAL"),), "puncte"),
+    Indicator(
+        "incalzire",
+        "saracie",
+        "ilc_mdes01",
+        (
+            ("hhcomp", "TOTAL"),
+            ("rskpovth", "TOTAL"),
+            ("unit", "PC"),
+        ),
+        "%",
+    ),
+    Indicator(
+        "povara_locuinta",
+        "saracie",
+        "ilc_lvho07a",
+        (
+            ("unit", "PC"),
+            ("rskpovth", "TOTAL"),
+            ("age", "TOTAL"),
+            ("sex", "T"),
+        ),
+        "%",
+    ),
+    Indicator(
+        "speranta",
+        "sanatate",
+        "demo_mlexpec",
+        (
+            ("sex", "T"),
+            ("age", "Y_LT1"),
+            ("unit", "YR"),
+        ),
+        "ani",
+    ),
+    Indicator(
+        "mort_infantila",
+        "sanatate",
+        "demo_minfind",
+        (("indic_de", "INFMORRT"),),
+        "la 1.000 de nașteri",
+    ),
+    Indicator(
+        "medici",
+        "sanatate",
+        "hlth_rs_prs2",
+        (
+            ("med_spec", "PHYS"),
+            ("wstatus", "PRACT"),
+            ("unit", "P_HTHAB"),
+        ),
+        "la 100.000 de locuitori",
+    ),
+    Indicator(
+        "paturi",
+        "sanatate",
+        "hlth_rs_bds1",
+        (
+            ("unit", "P_HTHAB"),
+            ("facility", "HBEDT"),
+            ("hlthcare", "TOTAL"),
+        ),
+        "la 100.000 de locuitori",
+    ),
+    Indicator(
+        "nevoi_medicale",
+        "sanatate",
+        "hlth_silc_08",
+        (
+            ("unit", "PC"),
+            ("quant_inc", "TOTAL"),
+            ("age", "Y_GE16"),
+            ("sex", "T"),
+            ("reason", "TXP_TFAR_WLIST"),
+        ),
+        "%",
+    ),
+    Indicator(
+        "din_buzunar",
+        "sanatate",
+        "hlth_sha11_hf",
+        (
+            ("unit", "PC_CHE"),
+            ("icha11_hf", "HF3"),
+        ),
+        "%",
+    ),
+    Indicator(
+        "studii_superioare",
+        "educatie",
+        "edat_lfse_03",
+        (
+            ("unit", "PC"),
+            ("sex", "T"),
+            ("age", "Y25-34"),
+            ("isced11", "ED5-8"),
+        ),
+        "%",
+    ),
+    Indicator(
+        "neet",
+        "educatie",
+        "edat_lfse_20",
+        (
+            ("unit", "PC"),
+            ("sex", "T"),
+            ("age", "Y15-29"),
+            ("wstatus", "NEMP"),
+            ("training", "NO_FE_NO_NFE"),
+        ),
+        "%",
+    ),
+    Indicator(
+        "educatie_pib",
+        "educatie",
+        "gov_10a_exp",
+        (
+            ("unit", "PC_GDP"),
+            ("sector", "S13"),
+            ("na_item", "TE"),
+            ("cofog99", "GF09"),
+        ),
+        "% din PIB",
+    ),
+    Indicator("dependenta_varstnici", "pensii", "demo_pjanind", (("indic_de", "OLDDEP1"),), "%"),
+    Indicator(
+        "speranta_65",
+        "pensii",
+        "demo_mlexpec",
+        (
+            ("sex", "T"),
+            ("age", "Y65"),
+            ("unit", "YR"),
+        ),
+        "ani",
+    ),
+    Indicator(
+        "somaj",
+        "economie",
+        "une_rt_a",
+        (
+            ("unit", "PC_ACT"),
+            ("age", "Y15-74"),
+            ("sex", "T"),
+        ),
+        "%",
+    ),
+    Indicator(
+        "somaj_tineri",
+        "economie",
+        "une_rt_a",
+        (
+            ("unit", "PC_ACT"),
+            ("age", "Y15-24"),
+            ("sex", "T"),
+        ),
+        "%",
+    ),
+    Indicator(
+        "ocupare",
+        "economie",
+        "lfsi_emp_a",
+        (
+            ("unit", "PC_POP"),
+            ("age", "Y20-64"),
+            ("sex", "T"),
+            ("indic_em", "EMP_LFS"),
+        ),
+        "%",
+    ),
+    Indicator(
+        "pret_nivel",
+        "economie",
+        "prc_ppp_ind",
+        (
+            ("na_item", "PLI_EU27_2020"),
+            ("ppp_cat", "A01"),
+        ),
+        "(UE = 100)",
+    ),
+    Indicator(
+        "pret_alimente",
+        "economie",
+        "prc_ppp_ind",
+        (
+            ("na_item", "PLI_EU27_2020"),
+            ("ppp_cat", "A0101"),
+        ),
+        "(UE = 100)",
+    ),
+    Indicator(
+        "dependenta_energie",
+        "economie",
+        "nrg_ind_id",
+        (
+            ("siec", "TOTAL"),
+            ("unit", "PC"),
+        ),
+        "%",
+    ),
+    # Structura consumului gospodăriilor: toate cele 12 grupe, ca părțile să dea întregul.
+    *(
+        Indicator(
+            f"cos_{code.lower()}",
+            "saracie",
+            "nama_10_co3_p3",
+            (("unit", "PC_TOT"), ("coicop", code)),
+            "%",
+        )
+        for code in (f"CP{n:02d}" for n in range(1, 13))
+    ),
 )
 
 BY_ID = {i.id: i for i in INDICATORS}

@@ -272,7 +272,7 @@ export const DATASETS: Dataset[] = [
     sourceId: 'eurostat-indicatori',
     columns: {
       indicator:
-        'arope | risc_saracie | sanatate_cheltuieli | parasire_scoala | pensii_batranete | pil_locuitor | inflatie | autostrazi_km | decese_rutiere | autoturisme',
+        'arope | risc_saracie | sanatate_cheltuieli | parasire_scoala | pensii_batranete | pil_locuitor | inflatie | autostrazi_km | decese_rutiere | autoturisme | privare | saracie_copii | saracie_varstnici | saracie_in_munca | s80s20 | gini | incalzire | povara_locuinta | speranta | mort_infantila | medici | paturi | nevoi_medicale | din_buzunar | studii_superioare | neet | educatie_pib | dependenta_varstnici | speranta_65 | somaj | somaj_tineri | ocupare | pret_nivel | pret_alimente | dependenta_energie | cos_cp01 … cos_cp12',
       theme: 'saracie | sanatate | educatie | pensii | economie',
       dataset: 'setul Eurostat',
       unit: '% sau % din PIB',
