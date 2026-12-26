@@ -16,6 +16,7 @@ import { getLocale } from '../paraglide/runtime.js'
 import { TrendLine } from './charts/trend-line'
 import { CountryPicker, shownCountries, useCompareCountries } from './country-picker'
 import { PageToc } from './page-toc'
+import { Basket } from './spending-basket'
 import { Collapsible } from './ui/collapsible'
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from './ui/table'
 
@@ -32,6 +33,31 @@ const title: Record<string, () => string> = {
   autostrazi_km: m.soc_autostrazi_km_title,
   decese_rutiere: m.soc_decese_rutiere_title,
   autoturisme: m.soc_autoturisme_title,
+  privare: m.soc_privare_title,
+  saracie_copii: m.soc_saracie_copii_title,
+  saracie_varstnici: m.soc_saracie_varstnici_title,
+  saracie_in_munca: m.soc_saracie_in_munca_title,
+  s80s20: m.soc_s80s20_title,
+  gini: m.soc_gini_title,
+  incalzire: m.soc_incalzire_title,
+  povara_locuinta: m.soc_povara_locuinta_title,
+  speranta: m.soc_speranta_title,
+  mort_infantila: m.soc_mort_infantila_title,
+  medici: m.soc_medici_title,
+  paturi: m.soc_paturi_title,
+  nevoi_medicale: m.soc_nevoi_medicale_title,
+  din_buzunar: m.soc_din_buzunar_title,
+  studii_superioare: m.soc_studii_superioare_title,
+  neet: m.soc_neet_title,
+  educatie_pib: m.soc_educatie_pib_title,
+  dependenta_varstnici: m.soc_dependenta_varstnici_title,
+  speranta_65: m.soc_speranta_65_title,
+  somaj: m.soc_somaj_title,
+  somaj_tineri: m.soc_somaj_tineri_title,
+  ocupare: m.soc_ocupare_title,
+  pret_nivel: m.soc_pret_nivel_title,
+  pret_alimente: m.soc_pret_alimente_title,
+  dependenta_energie: m.soc_dependenta_energie_title,
 }
 const note: Record<string, () => string> = {
   arope: m.soc_arope_note,
@@ -44,6 +70,31 @@ const note: Record<string, () => string> = {
   autostrazi_km: m.soc_autostrazi_km_note,
   decese_rutiere: m.soc_decese_rutiere_note,
   autoturisme: m.soc_autoturisme_note,
+  privare: m.soc_privare_note,
+  saracie_copii: m.soc_saracie_copii_note,
+  saracie_varstnici: m.soc_saracie_varstnici_note,
+  saracie_in_munca: m.soc_saracie_in_munca_note,
+  s80s20: m.soc_s80s20_note,
+  gini: m.soc_gini_note,
+  incalzire: m.soc_incalzire_note,
+  povara_locuinta: m.soc_povara_locuinta_note,
+  speranta: m.soc_speranta_note,
+  mort_infantila: m.soc_mort_infantila_note,
+  medici: m.soc_medici_note,
+  paturi: m.soc_paturi_note,
+  nevoi_medicale: m.soc_nevoi_medicale_note,
+  din_buzunar: m.soc_din_buzunar_note,
+  studii_superioare: m.soc_studii_superioare_note,
+  neet: m.soc_neet_note,
+  educatie_pib: m.soc_educatie_pib_note,
+  dependenta_varstnici: m.soc_dependenta_varstnici_note,
+  speranta_65: m.soc_speranta_65_note,
+  somaj: m.soc_somaj_note,
+  somaj_tineri: m.soc_somaj_tineri_note,
+  ocupare: m.soc_ocupare_note,
+  pret_nivel: m.soc_pret_nivel_note,
+  pret_alimente: m.soc_pret_alimente_note,
+  dependenta_energie: m.soc_dependenta_energie_note,
 }
 export const themeTitle: Record<Theme, () => string> = {
   saracie: m.soc_theme_saracie_title,
@@ -125,7 +176,9 @@ export function ThemePage({ theme, children }: { theme: Theme; children?: ReactN
   const heading = themeTitle[theme]()
   const lede = themeLede[theme]()
   if (!data.verified && !PREVIEW) return <Unverified heading={heading} lede={lede} />
-  const list = data.indicators.filter((i) => i.theme === theme)
+  const all = data.indicators.filter((i) => i.theme === theme)
+  const basket = all.filter((i) => i.id.startsWith('cos_'))
+  const list = all.filter((i) => !i.id.startsWith('cos_'))
   const available = availableMembers(list.flatMap((i) => Object.keys(i.series)))
   const compare = compareSeries(shownCountries(selected, available))
   return (
@@ -147,6 +200,7 @@ export function ThemePage({ theme, children }: { theme: Theme; children?: ReactN
           compare={compare}
         />
       ))}
+      {basket.length ? <Basket items={basket} /> : null}
       {children}
       {theme === 'sanatate' || theme === 'educatie' || theme === 'pensii' ? (
         <p className="mt-12">
@@ -157,7 +211,7 @@ export function ThemePage({ theme, children }: { theme: Theme; children?: ReactN
         <div>
           <h2 className="text-lg font-bold">{m.exec_source_title()}</h2>
           <p className="mt-2 text-ink-soft">
-            {m.soc_source({ datasets: [...new Set(list.map((i) => i.dataset))].join(', ') })}
+            {m.soc_source({ datasets: [...new Set(all.map((i) => i.dataset))].join(', ') })}
           </p>
         </div>
         <div>
@@ -171,12 +225,28 @@ export function ThemePage({ theme, children }: { theme: Theme; children?: ReactN
 
 /** Procentele se scriu cu „%”; indicii în PPS, ca număr întreg cu unitatea lor. */
 /** Zecimale afișate pentru indicatorii care nu sunt procente. */
-const DIGITS: Record<string, number> = { decese_rutiere: 1 }
+const DIGITS: Record<string, number> = {
+  decese_rutiere: 1,
+  mort_infantila: 1,
+  speranta: 1,
+  speranta_65: 1,
+  s80s20: 1,
+  gini: 1,
+}
 
 export function valueFormatter(ind: Indicator, locale: 'ro' | 'en'): (v: string) => string {
   if (ind.unit.includes('%')) return (v) => formatPercent(v, locale, 1)
   const digits = DIGITS[ind.id] ?? 0
   return (v) => `${formatDecimal(v, digits, locale)} ${ind.unit}`
+}
+
+/** Pas „rotund” de axă, ca să rămână cam cinci linii oricare ar fi unitatea. */
+export function axisStep(max: number): number {
+  if (!(max > 0)) return 1
+  const raw = max / 5
+  const power = 10 ** Math.floor(Math.log10(raw))
+  const head = raw / power
+  return (head <= 1 ? 1 : head <= 2 ? 2 : head <= 5 ? 5 : 10) * power
 }
 
 export function headline(ind: Indicator, pct: (v: string) => string) {
@@ -218,7 +288,7 @@ function IndicatorSection({
           ariaLabel={title[ind.id]?.() ?? ind.id}
           format={pct}
           xTicks={years.filter((y) => y % 5 === 0)}
-          yStep={maxVal > 1000 ? 10000 : maxVal > 20 ? 10 : 2}
+          yStep={axisStep(maxVal)}
           includeZero
           series={[
             {
