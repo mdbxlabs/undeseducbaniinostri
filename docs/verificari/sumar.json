@@ -27,15 +27,6 @@
     "schimbare": "eurostat-indicatori: activ, verificată automat la 2026-12-21"
   },
   {
-    "sursa": "eurostat-recente",
-    "nivel": "verde",
-    "motive": [
-      "12 celule identice cu sursa oficială"
-    ],
-    "temei": "CC BY 4.0 (Eurostat)",
-    "schimbare": "eurostat-recente: activ, verificată automat la 2026-12-21"
-  },
-  {
     "sursa": "mf-executie-bgc",
     "nivel": "verde",
     "motive": [
@@ -197,5 +188,14 @@
     ],
     "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
     "schimbare": "eurostat-paine: activ, verificată automat la 2026-12-26"
+  },
+  {
+    "sursa": "eurostat-recente",
+    "nivel": "verde",
+    "motive": [
+      "12 celule identice cu sursa oficială"
+    ],
+    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
+    "schimbare": "eurostat-recente: activ, verificată automat la 2026-12-26"
   }
 ]
