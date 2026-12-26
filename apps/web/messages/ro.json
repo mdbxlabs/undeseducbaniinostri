@@ -1404,5 +1404,19 @@
   "ct_limit_prices": "Sunt medii naționale: nu arată prețul dintr-un magazin sau dintr-o localitate și nici adaosul cuiva.",
   "ct_limit_rent": "Chiria privește doar locuințele închiriate; cei mai mulți români locuiesc în casa proprie.",
   "ct_limit_trade": "Importul nu înseamnă că un produs nu se face în țară, iar statisticile nu urmăresc drumul unui lot anume.",
-  "ct_source": "Sursa: Eurostat (prc_hicp_minr, prc_ppp_ind_1, DS-045409, nrg_ind_id, nrg_pc_204, nrg_pc_202). Prelucrare: variația față de 2021 din indicele lunar, tone din sute de kilograme."
+  "ct_source": "Sursa: Eurostat (prc_hicp_minr, prc_ppp_ind_1, DS-045409, nrg_ind_id, nrg_pc_204, nrg_pc_202). Prelucrare: variația față de 2021 din indicele lunar, tone din sute de kilograme.",
+  "soc_masina_transport_title": "Cât din drumuri se fac cu mașina",
+  "soc_masina_transport_note": "Parte din călătoriile de pasageri pe uscat (pasageri-kilometri) făcute cu autoturismul.",
+  "soc_autobuz_transport_title": "Cât se merge cu autobuzul",
+  "soc_autobuz_transport_note": "Autobuze și autocare, parte din transportul de pasageri pe uscat.",
+  "soc_tren_transport_title": "Cât se merge cu trenul",
+  "soc_tren_transport_note": "Parte din transportul de pasageri pe uscat.",
+  "soc_fara_masina_title": "Nu își permit o mașină",
+  "soc_fara_masina_note": "Procent din populație în gospodării care ar vrea un autoturism, dar nu și-l permit.",
+  "soc_masini_vechi_title": "Mașini mai vechi de 20 de ani",
+  "soc_masini_vechi_note": "Parte din toate autoturismele înmatriculate.",
+  "soc_masini_electrice_title": "Mașini electrice",
+  "soc_masini_electrice_note": "Parte din autoturismele înmatriculate care merg doar pe baterie.",
+  "cdep_county_title": "Deputații județului tău",
+  "cdep_county_note": "Circumscripția electorală în care a fost ales fiecare deputat. Minoritățile naționale nu au circumscripție județeană și apar în lista pe grupuri."
 }

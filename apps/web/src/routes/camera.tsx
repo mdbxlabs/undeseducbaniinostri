@@ -1,5 +1,6 @@
 import { useSuspenseQuery } from '@tanstack/react-query'
 import { ClientOnly, createFileRoute } from '@tanstack/react-router'
+import { DeputiesByCounty } from '../components/deputies-by-county'
 import { DeputiesExplorer } from '../components/deputies-explorer'
 import { PreviewBanner, Shell, Unverified } from '../components/theme-page'
 import {
@@ -85,6 +86,8 @@ function ChamberPage() {
           </Table>
         </div>
       </section>
+
+      <DeputiesByCounty groups={data.groups} />
 
       <section aria-labelledby="x-t" className="mt-14">
         <h2 id="x-t" className="text-xl font-bold">

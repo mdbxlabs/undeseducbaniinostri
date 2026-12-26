@@ -509,8 +509,18 @@ def _cmd_indicatori(args: argparse.Namespace) -> int:
             failed += 1
             continue
         meta = {"url": receipt.url, "sha256": receipt.sha256, "fetchedAt": receipt.fetched_at}
+        total = None
+        if ind.total:
+            extra, total = ledger.fetch(
+                indicatori.SOURCE_ID, indicatori.build_url(ind, ind.total), suffix=".json"
+            )
+            if total is None:
+                print(f"EROARE {ind.id}: {extra.error}", file=sys.stderr)
+                failed += 1
+                continue
+            meta["sha256"] = hashlib.sha256((meta["sha256"] + extra.sha256).encode()).hexdigest()
         try:
-            entries.append(indicatori.entry(ind, content, meta))
+            entries.append(indicatori.entry(ind, content, meta, total))
         except ValueError as exc:
             print(f"EROARE {ind.id}: {exc}", file=sys.stderr)
             failed += 1

@@ -68,3 +68,9 @@ def test_every_indicator_has_unique_id_and_known_theme():
         "economie",
         "mobilitate",
     }
+
+
+def test_share_needs_both_numbers():
+    part = {"RO": {"2023": ["1", None], "2024": ["2", None]}}
+    total = {"RO": {"2023": ["4", None]}}
+    assert indicatori.share(part, total) == {"RO": {"2023": ["25.0", None]}}
