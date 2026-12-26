@@ -1,0 +1,286 @@
+{
+  "source_id": "eurostat-trai",
+  "licenta": "reutilizare autorizată cu menționarea sursei (Eurostat)",
+  "url_sursa": "https://ec.europa.eu/eurostat/databrowser/",
+  "samanta": 20261226,
+  "instantaneu_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+  "instantaneu_fetched_at": "2026-12-26T20:55:16.250557+00:00",
+  "probe": [
+    {
+      "eticheta": "$.items[id=curent].price.ro.since2021",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "123.9",
+      "oficial": "123.9",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=carne].trade.export.eur",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "699470676",
+      "oficial": "699470676",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=paine].level.year",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "2025",
+      "oficial": "2025",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=legume].trade.export.tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "112131",
+      "oficial": "112131",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=zahar].price.ro.annual",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "1.2",
+      "oficial": "1.2",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=oua].price.ue.since2021",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "52.2",
+      "oficial": "52.2",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=carburanti].trade.import.eur",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "2125779756",
+      "oficial": "2125779756",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=fructe].trade.import.tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "990295",
+      "oficial": "990295",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=carne].price.ro.since2021",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "48.1",
+      "oficial": "48.1",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=medicamente].trade.export.tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "37213",
+      "oficial": "37213",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=apa].price.ue.annual",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "4.7",
+      "oficial": "4.7",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=paine].trade.import.tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "216876",
+      "oficial": "216876",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=oua].trade.export.tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "57487",
+      "oficial": "57487",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=paine].price.ue.annual",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "0.9",
+      "oficial": "0.9",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.energy.dependency.petrol",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "72.9",
+      "oficial": "72.9",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=paine].price.ro.annual",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "4.4",
+      "oficial": "4.4",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=fructe].trade.year",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "2025",
+      "oficial": "2025",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=ulei].trade.year",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "2025",
+      "oficial": "2025",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=lemne].price.ro.since2021",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "37.9",
+      "oficial": "37.9",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=legume].price.ro.since2021",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "45.9",
+      "oficial": "45.9",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=carburanti].price.ro.annual",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "25.1",
+      "oficial": "25.1",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=oua].price.ro.annual",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "9.3",
+      "oficial": "9.3",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=apa].price.ro.annual",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "17.0",
+      "oficial": "17.0",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=legume].price.ro.annual",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "1.2",
+      "oficial": "1.2",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=carburanti].trade.year",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "2025",
+      "oficial": "2025",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=zahar].level.value",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "96.4",
+      "oficial": "96.4",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=ulei].trade.import.eur",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "81555562",
+      "oficial": "81555562",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=oua].trade.year",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "2025",
+      "oficial": "2025",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=lapte].price.ue.annual",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "-2.3",
+      "oficial": "-2.3",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.items[id=legume].level.year",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "2025",
+      "oficial": "2025",
+      "stare": "identic",
+      "fetch_sha256": "bac5da16acd4fc0a2a2164d12fee79576313a9c3f61a9b5e2044edbe754da7f3",
+      "detaliu": null
+    }
+  ],
+  "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
+  "referinta_oficiala": null,
+  "nivel": "verde",
+  "motive": [
+    "30 celule identice cu sursa oficială"
+  ]
+}
