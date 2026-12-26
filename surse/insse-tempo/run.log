@@ -1,1 +1,31 @@
-3181 localități; ani: [2021, 2022, 2023, 2024, 2025, 2026]
+Traceback (most recent call last):
+  File "/home/runner/work/undeseducbaniinostri/undeseducbaniinostri/etl/src/udbn_etl/ins/tempo.py", line 70, in query_csv
+    result = json.loads(first)
+  File "/usr/lib/python3.14/json/__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.14/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/undeseducbaniinostri/undeseducbaniinostri/etl/.venv/bin/udbn-etl", line 10, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/runner/work/undeseducbaniinostri/undeseducbaniinostri/etl/src/udbn_etl/cli.py", line 1683, in main
+    return int(args.func(args))
+               ~~~~~~~~~^^^^^^
+  File "/home/runner/work/undeseducbaniinostri/undeseducbaniinostri/etl/src/udbn_etl/cli.py", line 918, in _cmd_populatie_tempo
+    data, notes = tempo.population_by_locality(get_json, post, years)
+                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/undeseducbaniinostri/undeseducbaniinostri/etl/src/udbn_etl/ins/tempo.py", line 144, in population_by_locality
+    rows = parse_csv(query_csv(post, m, selected))
+                     ~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/undeseducbaniinostri/undeseducbaniinostri/etl/src/udbn_etl/ins/tempo.py", line 72, in query_csv
+    raise TempoError(f"răspuns neașteptat la selecție: {first[:200]!r}") from exc
+udbn_etl.ins.tempo.TempoError: răspuns neașteptat la selecție: b''
