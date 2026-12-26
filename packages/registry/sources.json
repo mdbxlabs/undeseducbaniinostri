@@ -204,7 +204,7 @@
       "format": ["csv", "xlsx"],
       "license": "nicio licență afișată; Legea 179/2022 art. 11 alin. (1)",
       "frequency": "trimestrial",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-26",
       "verifiedBy": "automat"
     },
     {
@@ -459,7 +459,7 @@
       "format": ["html"],
       "license": "de verificat",
       "frequency": "săptămânal",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-26",
       "verifiedBy": "automat"
     },
     {
@@ -511,7 +511,7 @@
       "format": ["html"],
       "license": "de verificat",
       "frequency": "săptămânal",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-26",
       "verifiedBy": "automat"
     },
     {
@@ -569,7 +569,7 @@
       "id": "mdlpa-plati-pnrr",
       "domain": "fonduri",
       "phase": 3,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Ministerul Dezvoltării, Lucrărilor Publice și Administrației",
       "name": {
         "ro": "Plăți PNRR către localități",
@@ -588,7 +588,8 @@
       "format": ["xlsx"],
       "license": "CC BY 4.0",
       "frequency": "săptămânal",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-26",
+      "verifiedBy": "automat"
     },
     {
       "id": "gisco-nuts3",
@@ -716,7 +717,7 @@
       "format": ["osm.pbf"],
       "license": "ODbL 1.0, © contribuitorii OpenStreetMap",
       "frequency": "săptămânal",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-26",
       "verifiedBy": "automat"
     },
     {
@@ -742,7 +743,7 @@
       "format": ["json", "html"],
       "license": "de verificat",
       "frequency": "săptămânal",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-26",
       "verifiedBy": "automat"
     }
   ]
