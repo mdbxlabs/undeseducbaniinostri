@@ -3,8 +3,8 @@
   "licenta": "reutilizare autorizată cu menționarea sursei (Eurostat)",
   "url_sursa": "https://ec.europa.eu/eurostat/databrowser/",
   "samanta": 20261226,
-  "instantaneu_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
-  "instantaneu_fetched_at": "2026-12-26T09:58:37.761253+00:00",
+  "instantaneu_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
+  "instantaneu_fetched_at": "2026-12-26T19:50:56.885868+00:00",
   "probe": [
     {
       "eticheta": "$.comert.faina.import.2024.eur",
@@ -12,16 +12,16 @@
       "pe_site": "54973479",
       "oficial": "54973479",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
-      "eticheta": "$.productieMiiTone.2023",
+      "eticheta": "$.productieMiiTone.2021",
       "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "9602.34",
-      "oficial": "9602.34",
+      "pe_site": "10404.08",
+      "oficial": "10404.08",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -30,7 +30,7 @@
       "pe_site": "38562936",
       "oficial": "38562936",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -39,7 +39,7 @@
       "pe_site": "212689762",
       "oficial": "212689762",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -48,7 +48,7 @@
       "pe_site": "220044144",
       "oficial": "220044144",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -57,7 +57,7 @@
       "pe_site": "119.89",
       "oficial": "119.89",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -66,7 +66,7 @@
       "pe_site": "88481",
       "oficial": "88481",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -75,7 +75,7 @@
       "pe_site": "12710",
       "oficial": "12710",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -84,7 +84,7 @@
       "pe_site": "1132179539",
       "oficial": "1132179539",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -93,7 +93,7 @@
       "pe_site": "123658",
       "oficial": "123658",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -102,16 +102,16 @@
       "pe_site": "171913955",
       "oficial": "171913955",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
-      "eticheta": "$.preturi.magazin.2022",
+      "eticheta": "$.preturi.magazin.2020",
       "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "149.32",
-      "oficial": "149.32",
+      "pe_site": "63.0",
+      "oficial": "63.0",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -120,16 +120,16 @@
       "pe_site": "8145",
       "oficial": "8145",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
-      "eticheta": "$.preturi.magazin.2021",
+      "eticheta": "$.preturi.magazin.2019",
       "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "122.45",
-      "oficial": "122.45",
+      "pe_site": "60.39",
+      "oficial": "60.39",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -138,7 +138,7 @@
       "pe_site": "368203951",
       "oficial": "368203951",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -147,7 +147,7 @@
       "pe_site": "98160",
       "oficial": "98160",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -156,7 +156,7 @@
       "pe_site": "127356",
       "oficial": "127356",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -165,7 +165,7 @@
       "pe_site": "14721893",
       "oficial": "14721893",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -174,7 +174,7 @@
       "pe_site": "123895",
       "oficial": "123895",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -183,7 +183,7 @@
       "pe_site": "126.1",
       "oficial": "126.1",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -192,7 +192,7 @@
       "pe_site": "33251577",
       "oficial": "33251577",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -201,7 +201,7 @@
       "pe_site": "10122.91",
       "oficial": "10122.91",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -210,7 +210,7 @@
       "pe_site": "90.2",
       "oficial": "90.2",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -219,7 +219,7 @@
       "pe_site": "147558",
       "oficial": "147558",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -228,7 +228,7 @@
       "pe_site": "36475434",
       "oficial": "36475434",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -237,7 +237,7 @@
       "pe_site": "562771835",
       "oficial": "562771835",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -246,7 +246,7 @@
       "pe_site": "85.3",
       "oficial": "85.3",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -255,7 +255,7 @@
       "pe_site": "1143245711",
       "oficial": "1143245711",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -264,7 +264,7 @@
       "pe_site": "114.3",
       "oficial": "114.3",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
@@ -273,7 +273,7 @@
       "pe_site": "138.76",
       "oficial": "138.76",
       "stare": "identic",
-      "fetch_sha256": "376a3822b1e350c021dee85abe424a6988ccdf2ef24f1c4fc6fc8d1a79d59910",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     }
   ],
