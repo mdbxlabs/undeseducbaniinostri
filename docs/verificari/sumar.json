@@ -170,5 +170,15 @@
     ],
     "temei": "CC0 1.0",
     "schimbare": "kohesio-ro: activ, verificată automat la 2026-12-25"
+  },
+  {
+    "sursa": "insse-tempo",
+    "nivel": "gri",
+    "motive": [
+      "30 celule nu au putut fi descărcate",
+      "doar 0 celule identice (minim 10)"
+    ],
+    "temei": "OGL-ROU-1.0",
+    "schimbare": null
   }
 ]
