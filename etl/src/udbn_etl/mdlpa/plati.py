@@ -1,8 +1,9 @@
 """Plățile PNRR ale Ministerului Dezvoltării către primării și consilii județene (data.gov.ro).
 
 Fiecare fișier zilnic are o foaie cu data plății, cu rândurile Nr. crt., Beneficiar, Suma,
-Explicații, Componenta, Data și un rând „TOTAL:”. Fișierul se acceptă numai dacă suma
-rândurilor este egală cu totalul scris în el. Fișierele conțin și foi vechi (2014), ignorate.
+Explicații, Componenta, Data și totaluri (general sau pe componente, uneori fără etichetă).
+Fișierul se acceptă numai dacă suma rândurilor este egală cu totalul scris în el.
+Fișierele conțin și foi vechi (2014), ignorate.
 
 Beneficiarul e scris doar cu numele („CL Poian”), fără județ: plata se leagă de o localitate
 numai când numele e unic în toată țara. Restul se numără separat, nu se ghicește.
@@ -115,12 +116,19 @@ def plati(sheets: list[list[list]]) -> list[Plata]:
         col = {str(c).strip(): i for i, c in enumerate(rows[antet])}
         out: list[Plata] = []
         total: Decimal | None = None
+        pe_componente: list[Decimal] = []
         for r in rows[antet + 1 :]:
-            if any(str(c).strip().upper() == "TOTAL:" for c in r):
-                total = _bani(r[col["Suma"]])
-                continue
             nr = str(r[0]).strip().removesuffix(".0")
             if not nr.isdigit():
+                # Rând de total: „TOTAL:”, „Total C10:” sau doar suma, fără etichetă.
+                valoare = _bani(r[col["Suma"]])
+                if valoare is None:
+                    continue
+                eticheta = " ".join(str(c) for c in r).upper()
+                if re.search(r"TOTAL\s+C\s*\d", eticheta):
+                    pe_componente.append(valoare)
+                else:
+                    total = valoare
                 continue
             suma, zi = _bani(r[col["Suma"]]), _data(r[col["Data"]])
             if suma is None or zi is None:
@@ -131,7 +139,9 @@ def plati(sheets: list[list[list]]) -> list[Plata]:
                 )
             )
         if total is None:
-            raise ValueError("lipsește rândul TOTAL")
+            if not pe_componente:
+                raise ValueError("lipsește rândul TOTAL")
+            total = sum(pe_componente, Decimal(0))
         suma_randuri = sum((p.suma for p in out), Decimal(0))
         if abs(suma_randuri - total) > Decimal("0.05"):
             raise ValueError(f"suma rândurilor {suma_randuri} ≠ total {total}")
