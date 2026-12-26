@@ -559,7 +559,8 @@ def _cmd_plati_pnrr(args: argparse.Namespace) -> int:
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
     print(
-        f"{len(fisiere)} fișiere ({fara_total} fără total), {len(respinse)} respinse; {snap['from']} - {snap['to']}; "
+        f"{len(fisiere)} fișiere ({fara_total} fără total), {len(respinse)} respinse; "
+        f"{snap['from']} - {snap['to']}; "
         f"total {snap['total']} lei; {len(snap['byEntity'])} localități; "
         f"nelegate {snap['unmatched']['count']} plăți ({snap['unmatched']['amount']} lei)"
     )
