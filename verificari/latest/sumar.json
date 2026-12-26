@@ -1,11 +1,11 @@
 [
   {
-    "sursa": "eurostat-indicatori",
+    "sursa": "eurostat-paine",
     "nivel": "verde",
     "motive": [
-      "12 celule identice cu sursa oficială"
+      "30 celule identice cu sursa oficială"
     ],
     "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
-    "schimbare": "eurostat-indicatori: activ, verificată automat la 2026-12-26"
+    "schimbare": "eurostat-paine: activ, verificată automat la 2026-12-26"
   }
 ]
