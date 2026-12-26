@@ -643,6 +643,31 @@
       "verifiedBy": "automat"
     },
     {
+      "id": "eurostat-paine",
+      "domain": "buget",
+      "phase": 0,
+      "status": "in-lucru",
+      "institution": "Eurostat",
+      "name": {
+        "ro": "Eurostat: grâu, făină, pâine",
+        "en": "Eurostat: wheat, flour, bread"
+      },
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "measures": {
+        "ro": "Producția de grâu, comerțul exterior cu grâu, făină și produse de panificație, indicii de preț pe trei trepte.",
+        "en": "Wheat output, trade in wheat, flour and bakery goods, price indices at three stages."
+      },
+      "notMeasured": {
+        "ro": "Nu arată contracte, stocuri sau adaosurile firmelor.",
+        "en": "No contracts, stocks or company margins."
+      },
+      "access": "api",
+      "format": ["json"],
+      "license": "reutilizare autorizată cu menționarea sursei (Eurostat)",
+      "frequency": "lunar",
+      "verifiedAt": null
+    },
+    {
       "id": "ue-coeziune",
       "domain": "fonduri",
       "phase": 0,
