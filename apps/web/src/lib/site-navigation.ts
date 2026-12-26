@@ -55,6 +55,7 @@ export const NAV: readonly NavSection[] = [
         note: m.soc_theme_economie_lede,
         question: m.q_economie,
       },
+      { href: '/paine', label: m.pn_title, note: m.pn_nav_note, question: m.q_paine },
       {
         href: '/mobilitate',
         label: m.soc_theme_mobilitate_title,

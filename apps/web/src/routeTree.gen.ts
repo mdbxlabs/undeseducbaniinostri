@@ -36,6 +36,7 @@ import { Route as LegislativRouteImport } from './routes/legislativ'
 import { Route as McpRouteImport } from './routes/mcp'
 import { Route as MetodologieRouteImport } from './routes/metodologie'
 import { Route as MobilitateRouteImport } from './routes/mobilitate'
+import { Route as PaineRouteImport } from './routes/paine'
 import { Route as PartideRouteImport } from './routes/partide'
 import { Route as PensiiRouteImport } from './routes/pensii'
 import { Route as PoliticaRouteImport } from './routes/politica'
@@ -198,6 +199,11 @@ const MobilitateRoute = MobilitateRouteImport.update({
   path: '/mobilitate',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PaineRoute = PaineRouteImport.update({
+  id: '/paine',
+  path: '/paine',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PartideRoute = PartideRouteImport.update({
   id: '/partide',
   path: '/partide',
@@ -357,6 +363,7 @@ export interface FileRoutesByFullPath {
   '/mcp': typeof McpRoute
   '/metodologie': typeof MetodologieRoute
   '/mobilitate': typeof MobilitateRoute
+  '/paine': typeof PaineRoute
   '/partide': typeof PartideRoute
   '/pensii': typeof PensiiRoute
   '/politica': typeof PoliticaRoute
@@ -412,6 +419,7 @@ export interface FileRoutesByTo {
   '/mcp': typeof McpRoute
   '/metodologie': typeof MetodologieRoute
   '/mobilitate': typeof MobilitateRoute
+  '/paine': typeof PaineRoute
   '/partide': typeof PartideRoute
   '/pensii': typeof PensiiRoute
   '/politica': typeof PoliticaRoute
@@ -468,6 +476,7 @@ export interface FileRoutesById {
   '/mcp': typeof McpRoute
   '/metodologie': typeof MetodologieRoute
   '/mobilitate': typeof MobilitateRoute
+  '/paine': typeof PaineRoute
   '/partide': typeof PartideRoute
   '/pensii': typeof PensiiRoute
   '/politica': typeof PoliticaRoute
@@ -525,6 +534,7 @@ export interface FileRouteTypes {
     | '/mcp'
     | '/metodologie'
     | '/mobilitate'
+    | '/paine'
     | '/partide'
     | '/pensii'
     | '/politica'
@@ -580,6 +590,7 @@ export interface FileRouteTypes {
     | '/mcp'
     | '/metodologie'
     | '/mobilitate'
+    | '/paine'
     | '/partide'
     | '/pensii'
     | '/politica'
@@ -635,6 +646,7 @@ export interface FileRouteTypes {
     | '/mcp'
     | '/metodologie'
     | '/mobilitate'
+    | '/paine'
     | '/partide'
     | '/pensii'
     | '/politica'
@@ -691,6 +703,7 @@ export interface RootRouteChildren {
   McpRoute: typeof McpRoute
   MetodologieRoute: typeof MetodologieRoute
   MobilitateRoute: typeof MobilitateRoute
+  PaineRoute: typeof PaineRoute
   PartideRoute: typeof PartideRoute
   PensiiRoute: typeof PensiiRoute
   PoliticaRoute: typeof PoliticaRoute
@@ -910,6 +923,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MobilitateRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/paine': {
+      id: '/paine'
+      path: '/paine'
+      fullPath: '/paine'
+      preLoaderRoute: typeof PaineRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/partide': {
       id: '/partide'
       path: '/partide'
@@ -1123,6 +1143,7 @@ const rootRouteChildren: RootRouteChildren = {
   McpRoute: McpRoute,
   MetodologieRoute: MetodologieRoute,
   MobilitateRoute: MobilitateRoute,
+  PaineRoute: PaineRoute,
   PartideRoute: PartideRoute,
   PensiiRoute: PensiiRoute,
   PoliticaRoute: PoliticaRoute,

@@ -190,3 +190,15 @@
     break-inside: avoid;
   }
 }
+
+/* Liniuțele care „curg” între treptele unui flux; oprite când se cere mișcare redusă. */
+@keyframes curge {
+  to {
+    stroke-dashoffset: -16;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .curge {
+    animation: curge 0.9s linear infinite;
+  }
+}
