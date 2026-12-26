@@ -188,5 +188,14 @@
     ],
     "temei": "CC BY 4.0",
     "schimbare": "mdlpa-plati-pnrr: activ, verificată automat la 2026-12-26"
+  },
+  {
+    "sursa": "eurostat-paine",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
+    "schimbare": "eurostat-paine: activ, verificată automat la 2026-12-26"
   }
 ]

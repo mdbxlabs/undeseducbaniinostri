@@ -646,7 +646,7 @@
       "id": "eurostat-paine",
       "domain": "buget",
       "phase": 0,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Eurostat",
       "name": {
         "ro": "Eurostat: grâu, făină, pâine",
@@ -665,7 +665,8 @@
       "format": ["json"],
       "license": "reutilizare autorizată cu menționarea sursei (Eurostat)",
       "frequency": "lunar",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-26",
+      "verifiedBy": "automat"
     },
     {
       "id": "ue-coeziune",
