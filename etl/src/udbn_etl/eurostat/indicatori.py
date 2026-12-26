@@ -59,6 +59,8 @@ class Indicator:
     dataset: str
     filters: tuple[tuple[str, str], ...]
     unit: str  # '%' sau '% din PIB': doar eticheta; valoarea rămâne cea din Eurostat
+    # Numitorul, din același set: când există, valoarea publicată este ponderea în procente.
+    total: tuple[tuple[str, str], ...] = ()
 
 
 INDICATORS: tuple[Indicator, ...] = (
@@ -405,14 +407,85 @@ INDICATORS: tuple[Indicator, ...] = (
         )
         for code in (f"CP{n:02d}" for n in range(1, 14))
     ),
+    Indicator(
+        "masina_transport",
+        "mobilitate",
+        "tran_hv_psmod",
+        (
+            ("unit", "PC"),
+            ("vehicle", "CAR"),
+        ),
+        "%",
+    ),
+    Indicator(
+        "autobuz_transport",
+        "mobilitate",
+        "tran_hv_psmod",
+        (
+            ("unit", "PC"),
+            ("vehicle", "BUS_TOT"),
+        ),
+        "%",
+    ),
+    Indicator(
+        "tren_transport",
+        "mobilitate",
+        "tran_hv_psmod",
+        (
+            ("unit", "PC"),
+            ("vehicle", "TRN"),
+        ),
+        "%",
+    ),
+    Indicator(
+        "fara_masina",
+        "mobilitate",
+        "ilc_mddu05",
+        (
+            ("hhcomp", "TOTAL"),
+            ("rskpovth", "TOTAL"),
+            ("unit", "PC"),
+        ),
+        "%",
+    ),
+    Indicator(
+        "masini_vechi",
+        "mobilitate",
+        "road_eqs_carage",
+        (
+            ("unit", "NR"),
+            ("age", "Y_GT20"),
+        ),
+        "%",
+        total=(
+            ("unit", "NR"),
+            ("age", "TOTAL"),
+        ),
+    ),
+    Indicator(
+        "masini_electrice",
+        "mobilitate",
+        "road_eqs_carpda",
+        (
+            ("unit", "NR"),
+            ("mot_nrg", "ELC"),
+            ("leg_form", "TOTAL"),
+        ),
+        "%",
+        total=(
+            ("unit", "NR"),
+            ("mot_nrg", "TOTAL"),
+            ("leg_form", "TOTAL"),
+        ),
+    ),
 )
 
 BY_ID = {i.id: i for i in INDICATORS}
 
 
-def build_url(ind: Indicator) -> str:
+def build_url(ind: Indicator, filters: tuple[tuple[str, str], ...] | None = None) -> str:
     params: list[tuple[str, str]] = [("format", "JSON"), ("lang", "EN"), ("sinceTimePeriod", SINCE)]
-    params += list(ind.filters)
+    params += list(ind.filters if filters is None else filters)
     params += [("geo", g) for g in GEOS]
     return f"{API_BASE}/{ind.dataset}?{urlencode(params)}"
 
@@ -444,8 +517,32 @@ def series_of(ind: Indicator, content: bytes | dict[str, Any]) -> dict[str, dict
     return out
 
 
-def entry(ind: Indicator, content: bytes | dict[str, Any], meta: dict) -> dict:
+def share(part: dict, total: dict) -> dict[str, dict[str, list]]:
+    """Ponderea în procente, numai unde există și partea, și întregul."""
+    out: dict[str, dict[str, list]] = {}
+    for geo, years in part.items():
+        for year, (value, flag) in years.items():
+            whole = total.get(geo, {}).get(year, [None])[0]
+            if value is None or whole is None or Decimal(whole) == 0:
+                continue
+            pct = (Decimal(value) * 100 / Decimal(whole)).quantize(Decimal("0.1"))
+            out.setdefault(geo, {})[year] = [_text(pct), flag]
+    if "RO" not in out:
+        raise JsonStatError("pondere fără valori pentru România")
+    return out
+
+
+def entry(
+    ind: Indicator,
+    content: bytes | dict[str, Any],
+    meta: dict,
+    total: bytes | dict[str, Any] | None = None,
+) -> dict:
     series = series_of(ind, content)
+    if ind.total:
+        if total is None:
+            raise JsonStatError(f"{ind.id}: lipsește numitorul")
+        series = share(series, series_of(ind, total))
     years = sorted({int(y) for s in series.values() for y in s})
     return {
         "id": ind.id,
