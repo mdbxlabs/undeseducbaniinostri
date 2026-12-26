@@ -3,6 +3,14 @@ import { createFileRoute, Link, useNavigate } from '@tanstack/react-router'
 import { useEffect, useState } from 'react'
 import { TextField } from '../components/ui/input'
 import { SelectField } from '../components/ui/select'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '../components/ui/table'
 import { LEG_PAGE, legislativeInput, legislativeQuery, OUTCOMES } from '../lib/legislative'
 import { PREVIEW } from '../lib/preview'
 import { m } from '../paraglide/messages.js'
@@ -138,6 +146,35 @@ function LegislativePage() {
           </p>
         ) : null}
       </div>
+
+      {data.byParty.length > 0 ? (
+        <section aria-labelledby="partide" className="mt-10 max-w-2xl">
+          <h2 id="partide" className="text-xl font-bold">
+            {m.leg_party_title()}
+          </h2>
+          <p className="mt-1 text-sm text-ink-soft">{m.leg_party_note()}</p>
+          <Table className="mt-3">
+            <TableHeader>
+              <TableRow className="border-b-2 border-ink text-sm">
+                <TableHead>{m.cdep_col_group()}</TableHead>
+                <TableHead align="right">{m.leg_party_col_proposed()}</TableHead>
+                <TableHead align="right">{m.leg_party_col_laws()}</TableHead>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
+              {data.byParty.map((p) => (
+                <TableRow key={p.name} className="border-b border-rule">
+                  <TableHead scope="row" className="font-normal">
+                    {p.name}
+                  </TableHead>
+                  <TableCell align="right">{nf.format(p.proposed)}</TableCell>
+                  <TableCell align="right">{nf.format(p.laws)}</TableCell>
+                </TableRow>
+              ))}
+            </TableBody>
+          </Table>
+        </section>
+      ) : null}
 
       <search className="mt-10 grid gap-4 sm:grid-cols-[auto_auto_auto_1fr]">
         <Select
