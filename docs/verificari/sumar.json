@@ -99,16 +99,6 @@
     "schimbare": "mdlpa-bugete-locale-uat: activ, verificată automat la 2026-12-21"
   },
   {
-    "sursa": "senat-legis",
-    "nivel": "gri",
-    "motive": [
-      "30 celule nu au putut fi descărcate",
-      "doar 0 celule identice (minim 10)"
-    ],
-    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": null
-  },
-  {
     "sursa": "rezultatevot",
     "nivel": "verde",
     "motive": [
@@ -180,5 +170,14 @@
     ],
     "temei": "OGL-ROU-1.0",
     "schimbare": null
+  },
+  {
+    "sursa": "senat-legis",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+    "schimbare": "senat-legis: activ, verificată automat la 2026-12-26"
   }
 ]
