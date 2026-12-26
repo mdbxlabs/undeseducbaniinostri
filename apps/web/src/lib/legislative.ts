@@ -148,6 +148,21 @@ export const getLegislative = createServerFn({ method: 'GET' })
       ongoing: count((b) => outcome(b) === 'in_curs'),
     }
 
+    // O propunere semnată de mai multe partide se numără la fiecare dintre ele.
+    const parties = new Map<string, { proposed: number; laws: number }>()
+    for (const b of inYear) {
+      if (b.initiator !== 'parlamentari') continue
+      for (const name of new Set(partiesOf(b.initiators))) {
+        const p = parties.get(name) ?? { proposed: 0, laws: 0 }
+        p.proposed += 1
+        if (b.law) p.laws += 1
+        parties.set(name, p)
+      }
+    }
+    const byParty = [...parties]
+      .map(([name, p]) => ({ name, ...p }))
+      .sort((a, b) => b.proposed - a.proposed || a.name.localeCompare(b.name, 'ro'))
+
     const tokens = fold(data.q ?? '')
       .split(' ')
       .filter(Boolean)
@@ -165,6 +180,7 @@ export const getLegislative = createServerFn({ method: 'GET' })
       year,
       years: l.years,
       summary,
+      byParty,
       total: rows.length,
       page,
       rows: rows.slice((page - 1) * LEG_PAGE, page * LEG_PAGE).map((b) => ({
