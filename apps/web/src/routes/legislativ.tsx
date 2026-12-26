@@ -167,8 +167,34 @@ function LegislativePage() {
                   <TableHead scope="row" className="font-normal">
                     {p.name}
                   </TableHead>
-                  <TableCell align="right">{nf.format(p.proposed)}</TableCell>
-                  <TableCell align="right">{nf.format(p.laws)}</TableCell>
+                  <TableCell align="right">
+                    <Link
+                      to="/legislativ"
+                      hash="rezultate"
+                      search={{
+                        an: data.year,
+                        partid: p.name,
+                        initiator: 'parlamentari',
+                        rezultat: undefined,
+                      }}
+                    >
+                      {nf.format(p.proposed)}
+                    </Link>
+                  </TableCell>
+                  <TableCell align="right">
+                    <Link
+                      to="/legislativ"
+                      hash="rezultate"
+                      search={{
+                        an: data.year,
+                        partid: p.name,
+                        initiator: 'parlamentari',
+                        rezultat: 'lege',
+                      }}
+                    >
+                      {nf.format(p.laws)}
+                    </Link>
+                  </TableCell>
                 </TableRow>
               ))}
             </TableBody>
@@ -221,7 +247,7 @@ function LegislativePage() {
         </p>
       ) : null}
 
-      <p className="mt-6 text-sm text-ink-soft" aria-live="polite">
+      <p id="rezultate" className="mt-6 text-sm text-ink-soft" aria-live="polite">
         {m.proc_results({ count: nf.format(data.total) })}
       </p>
 
@@ -275,6 +301,14 @@ function LegislativePage() {
                     >
                       {b.stage}
                     </span>
+                    {b.law ? (
+                      <span className="ml-3 font-bold">
+                        {m.leg_law_number({
+                          number: String(b.law.number),
+                          date: fmtDate(b.law.date),
+                        })}
+                      </span>
+                    ) : null}
                     {b.urgent ? <span className="ml-3 text-ink-soft">{m.leg_urgent()}</span> : null}
                   </p>
                   {b.votes.length ? (
