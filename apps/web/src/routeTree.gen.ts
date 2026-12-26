@@ -21,6 +21,7 @@ import { Route as ComparaRouteImport } from './routes/compara'
 import { Route as ConfidentialitateRouteImport } from './routes/confidentialitate'
 import { Route as ContracteRouteImport } from './routes/contracte'
 import { Route as ControlRouteImport } from './routes/control'
+import { Route as CostulTraiuluiRouteImport } from './routes/costul-traiului'
 import { Route as CumCitestiRouteImport } from './routes/cum-citesti'
 import { Route as DateRouteImport } from './routes/date'
 import { Route as DatorieRouteImport } from './routes/datorie'
@@ -122,6 +123,11 @@ const ContracteRoute = ContracteRouteImport.update({
 const ControlRoute = ControlRouteImport.update({
   id: '/control',
   path: '/control',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CostulTraiuluiRoute = CostulTraiuluiRouteImport.update({
+  id: '/costul-traiului',
+  path: '/costul-traiului',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CumCitestiRoute = CumCitestiRouteImport.update({
@@ -348,6 +354,7 @@ export interface FileRoutesByFullPath {
   '/confidentialitate': typeof ConfidentialitateRoute
   '/contracte': typeof ContracteRoute
   '/control': typeof ControlRoute
+  '/costul-traiului': typeof CostulTraiuluiRoute
   '/cum-citesti': typeof CumCitestiRoute
   '/date': typeof DateRoute
   '/datorie': typeof DatorieRoute
@@ -404,6 +411,7 @@ export interface FileRoutesByTo {
   '/confidentialitate': typeof ConfidentialitateRoute
   '/contracte': typeof ContracteRoute
   '/control': typeof ControlRoute
+  '/costul-traiului': typeof CostulTraiuluiRoute
   '/cum-citesti': typeof CumCitestiRoute
   '/date': typeof DateRoute
   '/datorie': typeof DatorieRoute
@@ -461,6 +469,7 @@ export interface FileRoutesById {
   '/confidentialitate': typeof ConfidentialitateRoute
   '/contracte': typeof ContracteRoute
   '/control': typeof ControlRoute
+  '/costul-traiului': typeof CostulTraiuluiRoute
   '/cum-citesti': typeof CumCitestiRoute
   '/date': typeof DateRoute
   '/datorie': typeof DatorieRoute
@@ -519,6 +528,7 @@ export interface FileRouteTypes {
     | '/confidentialitate'
     | '/contracte'
     | '/control'
+    | '/costul-traiului'
     | '/cum-citesti'
     | '/date'
     | '/datorie'
@@ -575,6 +585,7 @@ export interface FileRouteTypes {
     | '/confidentialitate'
     | '/contracte'
     | '/control'
+    | '/costul-traiului'
     | '/cum-citesti'
     | '/date'
     | '/datorie'
@@ -631,6 +642,7 @@ export interface FileRouteTypes {
     | '/confidentialitate'
     | '/contracte'
     | '/control'
+    | '/costul-traiului'
     | '/cum-citesti'
     | '/date'
     | '/datorie'
@@ -688,6 +700,7 @@ export interface RootRouteChildren {
   ConfidentialitateRoute: typeof ConfidentialitateRoute
   ContracteRoute: typeof ContracteRoute
   ControlRoute: typeof ControlRoute
+  CostulTraiuluiRoute: typeof CostulTraiuluiRoute
   CumCitestiRoute: typeof CumCitestiRoute
   DateRoute: typeof DateRoute
   DatorieRoute: typeof DatorieRoute
@@ -816,6 +829,13 @@ declare module '@tanstack/react-router' {
       path: '/control'
       fullPath: '/control'
       preLoaderRoute: typeof ControlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/costul-traiului': {
+      id: '/costul-traiului'
+      path: '/costul-traiului'
+      fullPath: '/costul-traiului'
+      preLoaderRoute: typeof CostulTraiuluiRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cum-citesti': {
@@ -1128,6 +1148,7 @@ const rootRouteChildren: RootRouteChildren = {
   ConfidentialitateRoute: ConfidentialitateRoute,
   ContracteRoute: ContracteRoute,
   ControlRoute: ControlRoute,
+  CostulTraiuluiRoute: CostulTraiuluiRoute,
   CumCitestiRoute: CumCitestiRoute,
   DateRoute: DateRoute,
   DatorieRoute: DatorieRoute,
