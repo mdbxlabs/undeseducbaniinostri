@@ -46,4 +46,10 @@ cos_cp10: ani 2000-2025, țări 28
 cos_cp11: ani 2000-2025, țări 28
 cos_cp12: ani 2000-2025, țări 28
 cos_cp13: ani 2000-2025, țări 28
-../apps/web/src/data/indicatori.json (653 KB); 0 indicatori eșuați
+masina_transport: ani 2000-2024, țări 28
+autobuz_transport: ani 2000-2024, țări 28
+tren_transport: ani 2000-2024, țări 28
+fara_masina: ani 2003-2025, țări 28
+masini_vechi: ani 2013-2025, țări 22
+masini_electrice: ani 2013-2025, țări 28
+../apps/web/src/data/indicatori.json (723 KB); 0 indicatori eșuați
