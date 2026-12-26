@@ -41,7 +41,7 @@ URLS = {
     ),
     "pret_ferma": _stats("apri_pi_outa", geo="RO", am_item="AM011000", p_adj="NI", unit="I20"),
     "pret_industrie": _stats("sts_inpp_a", geo="RO", nace_r2="C10", unit="I21"),
-    "pret_magazin": _stats("prc_hicp_aind", geo="RO", coicop="CP01113", unit="INX_A_AVG"),
+    "pret_magazin": _stats("prc_hicp_ainr", geo="RO", coicop18="CP01113", unit="INX_A_AVG"),
 }
 
 

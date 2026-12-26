@@ -16,6 +16,7 @@ const NAMES: Record<string, () => string> = {
   cos_cp10: m.soc_cos_cp10,
   cos_cp11: m.soc_cos_cp11,
   cos_cp12: m.soc_cos_cp12,
+  cos_cp13: m.soc_cos_cp13,
 }
 
 /** „Din 100 de lei”: ponderile consumului gospodăriilor, România față de media UE. */
