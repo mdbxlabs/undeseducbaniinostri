@@ -96,6 +96,7 @@
   "cofog_TOTAL": "Total",
   "home_spending_title": "Cheltuielile publice în {year}",
   "home_spending_more": "Toate domeniile bugetului",
+  "loc_pop_change": "Populația după domiciliu: {from} în {fromYear}, {to} în {toYear} ({change}). Sursa: INS TEMPO.",
   "loc_eu_title": "Proiecte cu bani europeni (2014-2020)",
   "loc_eu_summary": "Proiecte de coeziune declarate aici: {count}. Contribuția UE: {value}.",
   "loc_eu_note": "Sursa: Kohesio, Comisia Europeană. Localitatea este cea a coordonatelor declarate, care pentru unele proiecte indică sediul beneficiarului, nu locul lucrării. Proiectele din mai multe localități nu sunt incluse. Mai jos, cele mai mari cinci.",
