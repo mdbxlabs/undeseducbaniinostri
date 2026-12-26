@@ -17,6 +17,7 @@ dependencies = [
   "duckdb>=1.4",
   "boto3>=1.40",
   "osmium>=4.4",
+  "xlrd>=2.0.2",
 ]
 
 [project.scripts]

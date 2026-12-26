@@ -1503,6 +1503,55 @@
       "notes": "Proiecte de coeziune 2014-2020, pe beneficiar și localizare."
     },
     {
+      "id": "mdlpa-plati-pnrr",
+      "sourceId": "mdlpa-plati-pnrr",
+      "publisher": "MDLPA pe data.gov.ro",
+      "status": "conditional",
+      "certainty": "A",
+      "termsUrl": "https://data.gov.ro/dataset/plati-planul-national-de-redresare-si-rezilienta-pnrr-2026-prezent",
+      "robotsUrl": null,
+      "licenseId": "CC-BY-4.0",
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://data.gov.ro/dataset/plati-planul-national-de-redresare-si-rezilienta-pnrr-2026-prezent",
+          "quote": null,
+          "consultedAt": "2026-12-26",
+          "note": "metadatele setului indică licența CC-BY 4.0"
+        }
+      ],
+      "reviewedAt": "2026-12-26",
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "allowed",
+        "commercialUse": "allowed",
+        "archive": "allowed"
+      },
+      "conditions": [
+        "Se atribuie ministerul și data.gov.ro.",
+        "Se publică numai beneficiarii instituții publice."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: Comisia Europeană, Kohesio.",
+      "personalData": {
+        "present": "yes",
+        "basis": "lista operațiunilor, publicată potrivit regulamentului UE",
+        "sensitive": "no"
+      },
+      "access": {
+        "mode": "bulk",
+        "pollIntervalSeconds": 86400,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Plăți PNRR pe localitate."
+    },
+    {
       "id": "ani-declaratii",
       "sourceId": "ani-declaratii",
       "publisher": "Agenția Națională de Integritate (ANI)",
