@@ -186,7 +186,7 @@ const files = import.meta.glob(
   { import: 'default' },
 )
 
-async function loadOfficial(): Promise<MotorwayView['official']> {
+export async function loadOfficialKm(): Promise<MotorwayView['official']> {
   const { default: raw } = (await import('../data/indicatori.json')) as unknown as {
     default: {
       indicators: {
@@ -277,7 +277,7 @@ export function loadMotorways(): Promise<MotorwayView | null> {
         status: l.status,
         d: path({ type: 'LineString', coordinates: l.coords }) ?? '',
       })),
-      official: await loadOfficial(),
+      official: await loadOfficialKm(),
       cnir: await loadCnir(),
       contracts: await loadContracts(),
     }
