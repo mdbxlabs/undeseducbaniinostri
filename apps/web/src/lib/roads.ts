@@ -235,11 +235,11 @@ export function byYear(awards: readonly Award[]): YearSum[] {
 
 /** Cei mai mari câștigători după valoarea atribuită (fără acorduri-cadru și valori lipsă). */
 export function topWinners(awards: readonly Award[], n: number) {
-  const m = new Map<string, { name: string; total: bigint; count: number }>()
+  const m = new Map<string, { id: string; name: string; total: bigint; count: number }>()
   for (const a of awards) {
     if (a.framework || a.valueEur === null || !a.winner) continue
     const key = a.winnerId ?? a.winner.toUpperCase()
-    const e = m.get(key) ?? { name: a.winner, total: 0n, count: 0 }
+    const e = m.get(key) ?? { id: key, name: a.winner, total: 0n, count: 0 }
     e.total += euros(a.valueEur)
     e.count++
     m.set(key, e)

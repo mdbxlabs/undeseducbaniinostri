@@ -192,7 +192,7 @@ function RoadsPage() {
               </TableHeader>
               <TableBody>
                 {shown.map((a) => (
-                  <AwardRow key={`${a.notice}-${a.lot}-${a.winnerId}`} a={a} eur={eur} />
+                  <AwardRow key={`${a.notice}-${a.lot}-${a.winnerId}-${a.title}`} a={a} eur={eur} />
                 ))}
               </TableBody>
             </Table>
@@ -217,7 +217,7 @@ function RoadsPage() {
             </TableHeader>
             <TableBody>
               {winners.map((w) => (
-                <TableRow key={w.name} className="border-b border-rule">
+                <TableRow key={w.id} className="border-b border-rule">
                   <TableHead scope="row" className="font-normal">
                     {winnerLabel(w.name)}
                   </TableHead>

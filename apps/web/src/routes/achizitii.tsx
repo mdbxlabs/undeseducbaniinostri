@@ -306,70 +306,72 @@ function ProcurementPage() {
           ))}
         </ol>
       ) : (
-        <Table
-          className={`mt-3 w-full border-collapse text-left ${isFetching ? 'opacity-60' : ''}`}
-        >
-          <TableHeader>
-            <TableRow className="border-b-2 border-ink text-sm">
-              <TableHead>
-                {data.view === 'cumparatori' ? m.proc_col_buyer() : m.proc_col_winner()}
-              </TableHead>
-              <TableHead className="max-sm:hidden">{m.proc_col_cui()}</TableHead>
-              <TableHead align="right">{m.proc_col_notices()}</TableHead>
-              {data.view === 'cumparatori' ? (
-                <TableHead align="right">{m.proc_col_value()}</TableHead>
-              ) : null}
-            </TableRow>
-          </TableHeader>
-          <TableBody>
-            {data.parties.map((p) => (
-              <TableRow key={p.key} className="border-b border-rule align-baseline">
-                <TableHead scope="row" className="font-normal">
-                  <Link
-                    to="/achizitii"
-                    search={{
-                      an: data.year,
-                      ...(data.view === 'cumparatori'
-                        ? { cumparator: p.key }
-                        : { castigator: p.key }),
-                    }}
-                    className="font-bold"
-                  >
-                    {who(p)}
-                  </Link>
+        <div className="relative overflow-x-auto">
+          <Table
+            className={`mt-3 w-full border-collapse text-left ${isFetching ? 'opacity-60' : ''}`}
+          >
+            <TableHeader>
+              <TableRow className="border-b-2 border-ink text-sm">
+                <TableHead>
+                  {data.view === 'cumparatori' ? m.proc_col_buyer() : m.proc_col_winner()}
                 </TableHead>
-                <TableCell className="tabular-nums max-sm:hidden">
-                  {p.cui && data.view === 'castigatori' ? (
-                    <Link to="/firme/$cui" params={{ cui: p.cui }}>
-                      {p.cui}
-                    </Link>
-                  ) : p.cui ? (
-                    <Link to="/institutii/$cui" params={{ cui: p.cui }}>
-                      {p.cui}
-                    </Link>
-                  ) : (
-                    ''
-                  )}
-                </TableCell>
-                <TableCell className="tabular-nums" align="right">
-                  {nf.format(p.count)}
-                  {p.frameworks ? (
-                    <span className="block whitespace-nowrap text-sm text-ink-soft">
-                      {m.proc_frameworks_count({ count: nf.format(p.frameworks) })}
-                    </span>
-                  ) : null}
-                </TableCell>
+                <TableHead className="max-sm:hidden">{m.proc_col_cui()}</TableHead>
+                <TableHead align="right">{m.proc_col_notices()}</TableHead>
                 {data.view === 'cumparatori' ? (
-                  <TableCell className="tabular-nums" align="right">
-                    {sums(p.value) ?? (
-                      <span className="text-ink-soft">{m.proc_value_missing()}</span>
-                    )}
-                  </TableCell>
+                  <TableHead align="right">{m.proc_col_value()}</TableHead>
                 ) : null}
               </TableRow>
-            ))}
-          </TableBody>
-        </Table>
+            </TableHeader>
+            <TableBody>
+              {data.parties.map((p) => (
+                <TableRow key={p.key} className="border-b border-rule align-baseline">
+                  <TableHead scope="row" className="font-normal">
+                    <Link
+                      to="/achizitii"
+                      search={{
+                        an: data.year,
+                        ...(data.view === 'cumparatori'
+                          ? { cumparator: p.key }
+                          : { castigator: p.key }),
+                      }}
+                      className="font-bold"
+                    >
+                      {who(p)}
+                    </Link>
+                  </TableHead>
+                  <TableCell className="tabular-nums max-sm:hidden">
+                    {p.cui && data.view === 'castigatori' ? (
+                      <Link to="/firme/$cui" params={{ cui: p.cui }}>
+                        {p.cui}
+                      </Link>
+                    ) : p.cui ? (
+                      <Link to="/institutii/$cui" params={{ cui: p.cui }}>
+                        {p.cui}
+                      </Link>
+                    ) : (
+                      ''
+                    )}
+                  </TableCell>
+                  <TableCell className="tabular-nums" align="right">
+                    {nf.format(p.count)}
+                    {p.frameworks ? (
+                      <span className="block whitespace-nowrap text-sm text-ink-soft">
+                        {m.proc_frameworks_count({ count: nf.format(p.frameworks) })}
+                      </span>
+                    ) : null}
+                  </TableCell>
+                  {data.view === 'cumparatori' ? (
+                    <TableCell className="tabular-nums" align="right">
+                      {sums(p.value) ?? (
+                        <span className="text-ink-soft">{m.proc_value_missing()}</span>
+                      )}
+                    </TableCell>
+                  ) : null}
+                </TableRow>
+              ))}
+            </TableBody>
+          </Table>
+        </div>
       )}
 
       {pages > 1 ? (

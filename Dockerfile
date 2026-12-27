@@ -37,4 +37,6 @@ USER node
 EXPOSE 3000
 HEALTHCHECK --interval=30s --timeout=5s --retries=3 \
   CMD node -e "fetch('http://127.0.0.1:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
-CMD ["node", ".output/server/index.mjs"]
+# Serverul păstrează în memorie instantaneele citite. Fără plafon, V8 adună gunoiul târziu și
+# procesul trece de 800 MB după câteva zeci de pagini; cu heap de 512 MB rămâne sub 700 MB.
+CMD ["node", "--max-old-space-size=512", ".output/server/index.mjs"]
