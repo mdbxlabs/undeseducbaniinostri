@@ -35,6 +35,7 @@ on:
       - ETL Senat fișe legislative
       - ETL TED anunțuri de atribuire
       - ETL contracte SICAP
+      - ETL achiziții directe SEAP
       - ETL componența Camerei Deputaților
       - ETL voturile Camerei Deputaților
       - Aprobă date

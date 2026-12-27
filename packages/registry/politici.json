@@ -928,6 +928,76 @@
       "notes": "Adapterul citește API-ul CKAN al data.gov.ro. Licența fiecărei resurse trebuie confirmată (D)."
     },
     {
+      "id": "anap-achizitii-directe",
+      "sourceId": "anap-achizitii-directe",
+      "publisher": "Agenția pentru Digitalizarea României (ADR) / ANAP, prin data.gov.ro",
+      "status": "conditional",
+      "certainty": "C",
+      "termsUrl": "https://data.gov.ro/",
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": "Legea 179/2022, art. 3",
+      "evidence": [
+        {
+          "url": "https://data.europa.eu/data/datasets/e8d22de4-f8ce-4b42-8561-98d2481ddef9?locale=ro",
+          "quote": "Informații publice din SEAP referitoare la achizițiile procesate în anul 2026",
+          "consultedAt": "2026-12-20",
+          "note": "textul legii nu a putut fi citit direct pe portalul legislativ la 21.12.2026 (eroare 502); art. 11 alin. (1) este citat de portalul data.gov.ro; neverificat în textul oficial"
+        },
+        {
+          "url": "https://www.e-licitatie.ro/pub/staticpages/TermsAndConditions",
+          "quote": "Este interzisă accesarea platformei prin mijloace automate",
+          "consultedAt": "2026-12-20",
+          "note": "Interdicția vizează platforma, nu exportul oficial; vezi resursa sicap-portal."
+        },
+        {
+          "url": "https://data.gov.ro/robots.txt",
+          "quote": "Disallow: /api/",
+          "consultedAt": "2026-12-20",
+          "note": "Sonda din 20.12.2026: robots.txt interzice /api/ pentru toți roboții și cere Crawl-Delay: 10. Adapterul citește doar metadate CKAN (package_show) și respectă 10 secunde între cereri; robots nu este licență. Riscul rămâne de clarificat cu ADR."
+        },
+        {
+          "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+          "quote": null,
+          "consultedAt": "2026-12-21",
+          "note": "pagina setului nu afișează nicio licență; licența CC BY 4.0 nu este susținută de pagină; verificat la 21.12.2026. Portalul recomandă CC BY 4.0 (https://data.gov.ro/pages/licence)"
+        }
+      ],
+      "reviewedAt": null,
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "conditional",
+        "commercialUse": "conditional",
+        "archive": "allowed"
+      },
+      "conditions": [
+        "Se folosesc doar exporturile oficiale publicate pe data.gov.ro; niciodată platforma e-licitatie.ro.",
+        "Licența și descărcarea fiecărei resurse se verifică (license_id, license_url, resource id).",
+        "Contractorii persoane fizice (PFA) nu se afișează ca persoane; doar firme.",
+        "Nu se însumează valori estimate, angajate și plătite."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: ADR / data.gov.ro, achiziții publice (SEAP). Prelucrat de «Unde se duc banii noștri?».",
+      "personalData": {
+        "present": "unknown",
+        "basis": null,
+        "sensitive": "no"
+      },
+      "access": {
+        "mode": "api",
+        "pollIntervalSeconds": 86400,
+        "minRequestIntervalSeconds": 10,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Adapterul citește API-ul CKAN al data.gov.ro. Licența fiecărei resurse trebuie confirmată (D)."
+    },
+    {
       "id": "sicap-portal",
       "sourceId": "anap-sicap",
       "publisher": "e-licitatie.ro (SEAP/SICAP, portalul)",

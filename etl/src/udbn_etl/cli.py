@@ -830,6 +830,60 @@ def _cmd_sicap(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_achizitii_directe(args: argparse.Namespace) -> int:
+    from .sicap import directe as sd
+    from .sicap.contracte import API
+
+    ledger = Ledger(Path(args.data_dir))
+    # La început de an catalogul anului nou poate lipsi: atunci se ia anul precedent.
+    for an in [args.year] if args.year else [date.today().year, date.today().year - 1]:
+        receipt, content = ledger.fetch(sd.SOURCE_ID, API.format(an=an), suffix=".json")
+        resurse = sd.resurse_directe(json.loads(content)["result"]) if content else []
+        if resurse:
+            break
+        print(f"{an}: fără fișiere ({receipt.error or 'catalog fără achiziții directe'})")
+    else:
+        return 2
+    agregat = sd.Agregat(str(an))
+    fisiere: list[dict] = []
+    lipsa: list[dict] = []
+    for trim, url in resurse:
+        r, fisier = ledger.fetch(sd.SOURCE_ID, url, suffix=".xlsx", timeout=900)
+        if fisier is None:
+            print(f"EROARE {an}-T{trim}: {r.error}", file=sys.stderr)
+            lipsa.append({"an": an, "trimestru": trim, "url": url, "motiv": str(r.error)})
+            continue
+        try:
+            n = sd.citeste(fisier, agregat)
+        except sd.SicapFormatError as exc:
+            print(f"EROARE {an}-T{trim}: {exc}", file=sys.stderr)
+            lipsa.append({"an": an, "trimestru": trim, "url": url, "motiv": str(exc)[:200]})
+            continue
+        fisiere.append(
+            {
+                "an": an,
+                "trimestru": trim,
+                "url": url,
+                "sha256": r.sha256,
+                "fetchedAt": r.fetched_at,
+                "rows": n,
+            }
+        )
+        print(f"{an}-T{trim}: {n} rânduri", file=sys.stderr)
+    if not fisiere:
+        return 2
+    acum = datetime.now(UTC).isoformat(timespec="seconds")
+    snap = sd.instantaneu(agregat, fisiere, acum, lipsa)
+    out = Path(args.web)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(
+        f"{snap['count']} achiziții directe în {an}, {snap['total']} lei "
+        f"({snap['implausibleCount']} valori improbabile); {out} ({out.stat().st_size // 1024} KB)"
+    )
+    return 1 if lipsa else 0
+
+
 def _cmd_cdep(args: argparse.Namespace) -> int:
     from .cdep import componenta as cc
 
@@ -1278,6 +1332,10 @@ _REPRODUCIBILE: dict[str, tuple[str, Callable[[Path, dict], list[str]]]] = {
             str(o),
         ],
     ),
+    "anap-achizitii-directe": (
+        "achizitii-directe.json",
+        lambda o, s: ["achizitii-directe", "--year", s["year"], "--web", str(o)],
+    ),
     "senat-legis": (
         "senat-legi.json",
         lambda o, s: [
@@ -1432,7 +1490,12 @@ def _cmd_verifica(args: argparse.Namespace) -> int:
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     # Celulele Eurostat întâi, reproducerile ușoare apoi, cele lungi la final.
-    lungi = ("mdlpa-bugete-locale-uat", "senat-legis", "anap-sicap")
+    lungi = (
+        "mdlpa-bugete-locale-uat",
+        "senat-legis",
+        "anap-sicap",
+        "anap-achizitii-directe",
+    )
     surse = args.sursa or [
         *sorted(_VERIFICABILE),
         *sorted(x for x in _REPRODUCIBILE if x not in lungi),
@@ -1878,6 +1941,11 @@ def main(argv: list[str] | None = None) -> int:
     sic.add_argument("--since", default="2025-01-01", help="doar contractele de la această dată")
     sic.add_argument("--web", required=True)
     sic.set_defaults(func=_cmd_sicap)
+
+    ad = sub.add_parser("achizitii-directe", help="SEAP: achizițiile directe (data.gov.ro, ADR)")
+    ad.add_argument("--year", type=int, default=0, help="implicit anul curent sau precedent")
+    ad.add_argument("--web", default="../apps/web/src/data/achizitii-directe.json")
+    ad.set_defaults(func=_cmd_achizitii_directe)
 
     cd = sub.add_parser("cdep", help="Camera Deputaților: grupuri parlamentare și deputați")
     cd.add_argument("--web", required=True, help="instantaneul pentru site")
