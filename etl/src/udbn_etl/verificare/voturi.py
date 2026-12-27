@@ -48,7 +48,8 @@ def verifica(
         base = f"$.votes[id={vot['id']}]"
         celule: list[tuple[str, object, object]] = [
             (f"{base}.{k}", vot[k], None if oficial is None else oficial[k])
-            for k in ("present", *cv.OPTIUNI)
+            for k in ("present", *cv.OPTIUNI, "cast")
+            if k in vot
         ]
         for g, nr in vot["groups"].items():
             for k in cv.OPTIUNI:

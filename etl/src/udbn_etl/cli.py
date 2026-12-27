@@ -945,7 +945,8 @@ def _cmd_cdep_voturi(args: argparse.Namespace) -> int:
     inceput = None
     if web.exists():
         prev = json.loads(web.read_text("utf-8"))
-        if prev.get("since") == args.since and prev.get("lastId"):
+        complet = all("cast" in v for v in prev.get("votes", []))
+        if prev.get("since") == args.since and prev.get("lastId") and complet:
             voturi = prev["votes"]
             deputati = {d["id"]: d for d in prev["deputies"]}
             sarite = [i for i in prev["skippedIds"] if i <= prev["lastId"]]
