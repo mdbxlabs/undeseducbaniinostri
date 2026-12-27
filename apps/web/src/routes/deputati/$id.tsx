@@ -1,13 +1,20 @@
 import { useSuspenseQuery } from '@tanstack/react-query'
 import { createFileRoute, Link } from '@tanstack/react-router'
+import { DeputyVotes } from '../../components/deputy-votes'
 import { ShareButton } from '../../components/share-button'
 import { share } from '../../lib/cdep-voturi'
-import { type DeputyView, deputyQuery } from '../../lib/deputies'
+import { type DeputyView, deputyQuery, deputyVotesQuery } from '../../lib/deputies'
 import { PREVIEW } from '../../lib/preview'
 import { m } from '../../paraglide/messages.js'
 
 export const Route = createFileRoute('/deputati/$id')({
-  loader: ({ context, params }) => context.queryClient.ensureQueryData(deputyQuery(params.id)),
+  loader: async ({ context, params }) => {
+    const [deputy] = await Promise.all([
+      context.queryClient.ensureQueryData(deputyQuery(params.id)),
+      context.queryClient.ensureQueryData(deputyVotesQuery(params.id, '')),
+    ])
+    return deputy
+  },
   head: ({ loaderData }) => ({
     meta: [
       { title: `${loaderData?.name ?? m.dep_title_generic()} | ${m.site_name()}` },
@@ -65,6 +72,7 @@ function DeputyPage() {
     <Frame title={data.name}>
       <Mandate d={data} />
       <Votes d={data} />
+      <DeputyVotes id={id} />
       <Limits d={data} />
     </Frame>
   )
