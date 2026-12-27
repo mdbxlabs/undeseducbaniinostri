@@ -1752,56 +1752,6 @@
       "notes": "Date agregate pe instituții și localități."
     },
     {
-      "id": "aep-subventii",
-      "sourceId": "aep-subventii",
-      "publisher": "Autoritatea Electorală Permanentă",
-      "status": "conditional",
-      "certainty": "C",
-      "termsUrl": null,
-      "robotsUrl": null,
-      "licenseId": null,
-      "licenseUrl": null,
-      "statutoryBasis": "Legea 179/2022, art. 3",
-      "evidence": [
-        {
-          "url": "https://www.roaep.ro/prezentare/",
-          "quote": null,
-          "consultedAt": "2026-12-27",
-          "note": "comunicatele lunare publice ale AEP; site-ul nu publică robots.txt și nu afișează condiții care să interzică preluarea"
-        }
-      ],
-      "reviewedAt": "2026-12-27",
-      "reviewDueAt": "2027-03-20",
-      "policy": {
-        "acquire": "allowed",
-        "automatedAccess": "conditional",
-        "classify": "allowed",
-        "display": "allowed",
-        "redistribute": "conditional",
-        "commercialUse": "conditional",
-        "archive": "allowed"
-      },
-      "conditions": [
-        "Legea 179/2022 se aplică pe fiecare resursă (art. 1, art. 3): domeniu, excepții, drepturi ale terților, date personale.",
-        "Se citează instituția și data actualizării.",
-        "Redistribuirea brută se limitează la fapte și date agregate, fără date personale."
-      ],
-      "allowedFields": [],
-      "attribution": "Sursa: Autoritatea Electorală Permanentă. Prelucrat de «Unde se duc banii noștri?».",
-      "personalData": {
-        "present": "no",
-        "basis": null,
-        "sensitive": "no"
-      },
-      "access": {
-        "mode": "scrape",
-        "pollIntervalSeconds": 86400,
-        "maxConcurrency": 1
-      },
-      "retentionDays": null,
-      "notes": "Comunicate oficiale lunare; se preiau doar partidul, suma și data, cu trimitere la comunicat."
-    },
-    {
       "id": "ani-declaratii",
       "sourceId": "ani-declaratii",
       "publisher": "Agenția Națională de Integritate (ANI)",

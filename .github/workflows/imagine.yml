@@ -25,7 +25,6 @@ on:
       - ETL Eurostat lanțul pâinii
       - ETL Eurostat costul traiului
       - ETL Eurostat resursele
-      - ETL subvențiile partidelor
       - ETL posturi ocupate în instituțiile publice
       - ETL hartă UAT-uri (GISCO LAU)
       - ETL Eurostat indicatori sociali
