@@ -60,7 +60,7 @@ def test_agregare_dedup_improbabil_si_persoane():
         xlsx(
             [
                 ANTET,
-                rand("DA1", "100"),
+                rand("DA1", "100.00000000000000001"),
                 rand("DA1", "100"),
                 rand("DA2", "50.50", "Ion Sintetic PFA", "333333"),
                 rand("DA3", "9000000"),

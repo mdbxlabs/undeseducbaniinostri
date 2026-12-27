@@ -206,6 +206,8 @@ class Agregat:
         if v is None:
             self.fara_valoare += 1
             return
+        # Celulele numerice poartă zecimale binare fără sens („100.00000000001”): bani întregi.
+        v = v.quantize(Decimal("0.01"))
         cc = cui(r["cui_castigator"])
         castigator = text(r["castigator"])
         persoana = bool(PERSOANA_RE.search(norm(castigator)))

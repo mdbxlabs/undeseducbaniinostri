@@ -25,6 +25,7 @@ describe('încărcătoarele paginilor acceptă instantaneele', () => {
     ['trai', async () => (await import('./living')).loadLiving()],
     ['cofog', async () => (await import('./cofog')).loadCofog()],
     ['sicap', async () => (await import('./sicap')).loadSicap()],
+    ['achizitii-directe', async () => (await import('./direct')).loadDirect()],
     ['cdep', async () => (await import('./cdep')).loadCdep()],
     ['cdep-voturi', async () => (await import('./cdep-voturi')).loadVoturi()],
   ]

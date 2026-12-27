@@ -34,6 +34,7 @@ const STATIC = [
   '/control',
   '/achizitii',
   '/contracte',
+  '/achizitii-directe',
   '/camera',
   '/voturi',
   '/legislativ',

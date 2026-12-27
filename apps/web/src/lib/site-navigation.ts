@@ -127,6 +127,12 @@ export const NAV: readonly NavSection[] = [
         question: m.q_achizitii,
       },
       {
+        href: '/achizitii-directe',
+        label: m.da_title,
+        note: m.da_nav_note,
+        question: m.q_directe,
+      },
+      {
         href: '/contracte',
         label: m.nav_sicap,
         note: m.navn_sicap,
