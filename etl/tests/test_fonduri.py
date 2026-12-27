@@ -60,3 +60,10 @@ def test_url_groups_by_country_and_fund_on_latest_period_only():
 def test_snapshot_marks_currency_and_source():
     s = fonduri.web_snapshot([row()], {"url": "x", "sha256": "y", "fetchedAt": "z"})
     assert s["currency"] == "EUR" and s["sourceId"] == "ue-coeziune"
+
+
+def test_2021_an_si_sume():
+    an, r = fonduri.rows_2021(
+        [{"ms": "RO", "fund": "ERDF", "year": "2026", "planned": "100.5", "paid": "0"}]
+    )
+    assert (an, r[0]["planned"], r[0]["paid"]) == ("2026", "100.5", "0")

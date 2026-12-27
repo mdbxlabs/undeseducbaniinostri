@@ -10,7 +10,15 @@ import {
   TableRow,
 } from '../components/ui/table'
 import { formatDecimal, formatPercent } from '../lib/decimal'
-import { euTotal, FUND_ORDER, fundsQuery, rowOf, shareOfTotal } from '../lib/funds'
+import {
+  type CURRENT_ORDER,
+  currentRo,
+  euTotal,
+  FUND_ORDER,
+  fundsQuery,
+  rowOf,
+  shareOfTotal,
+} from '../lib/funds'
 import { PREVIEW } from '../lib/preview'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
@@ -30,6 +38,18 @@ const fundName: Record<(typeof FUND_ORDER)[number], () => string> = {
   EMFF: m.funds_EMFF,
 }
 
+const currentName: Record<(typeof CURRENT_ORDER)[number], () => string> = {
+  ERDF: m.funds_ERDF,
+  CF: m.funds_CF,
+  'ESF+': m.funds_ESFP,
+  JTF: m.funds_JTF,
+  EAFRD: m.funds_EAFRD,
+  EMFAF: m.funds_EMFAF,
+  AMIF: m.funds_AMIF,
+  BMVI: m.funds_BMVI,
+  ISF: m.funds_ISF,
+}
+
 function FundsPage() {
   const { data } = useSuspenseQuery(fundsQuery)
   const locale = getLocale()
@@ -42,9 +62,49 @@ function FundsPage() {
     const row = rowOf(data, 'RO', f)
     return row ? [{ fund: f, row }] : []
   })
+  const current = currentRo(data)
   return (
     <Shell heading={heading} lede={lede}>
       <PreviewBanner verified={data.verified} fetchedAt={data.fetchedAt} />
+      {data.current && current.length ? (
+        <section aria-labelledby="f-now" className="mt-12">
+          <h2 id="f-now" className="text-xl font-bold">
+            {m.funds_now_title()}
+          </h2>
+          <p className="mt-1 max-w-prose text-sm text-ink-soft">
+            {m.funds_now_note({ year: data.current.year })}
+          </p>
+          <div className="mt-4 overflow-x-auto">
+            <Table className="min-w-[36rem]">
+              <TableHeader>
+                <TableRow className="border-b-2 border-ink">
+                  <TableHead>{m.funds_col_fund()}</TableHead>
+                  <TableHead align="right">{m.funds_col_eu()}</TableHead>
+                  <TableHead align="right">{m.funds_col_paid()}</TableHead>
+                  <TableHead align="right">{m.funds_col_rate()}</TableHead>
+                </TableRow>
+              </TableHeader>
+              <TableBody>
+                {current.map((r) => {
+                  const rate = shareOfTotal(r.paid, r.planned)
+                  return (
+                    <TableRow key={r.fund} className="border-b border-rule">
+                      <TableHead scope="row" className="font-normal">
+                        {currentName[r.fund]()}
+                      </TableHead>
+                      <TableCell align="right">{eur(r.planned)}</TableCell>
+                      <TableCell align="right">{eur(r.paid)}</TableCell>
+                      <TableCell align="right">
+                        {rate === null ? m.budget_missing() : formatPercent(rate, locale, 1)}
+                      </TableCell>
+                    </TableRow>
+                  )
+                })}
+              </TableBody>
+            </Table>
+          </div>
+        </section>
+      ) : null}
       {ro.length === 0 ? (
         <p className="mt-10 text-ink-soft">{m.soc_chart_missing()}</p>
       ) : (

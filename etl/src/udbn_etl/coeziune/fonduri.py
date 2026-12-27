@@ -31,8 +31,49 @@ WHERE = "latest_period='Y'"
 MEASURES = ("eu_amount", "total_amount", "total_eligible_expenditure")
 
 
+# 2021-2027: plăți UE pe program (serie pe ani). „year” e anul raportării, cumulativ; ultima
+# raportare are `is_latest_period = 'Y'`. Alocarea și plata sunt ambele din bugetul UE.
+DATASET_2021 = "pbbz-hmfu"
+
+
 class CoeziuneError(ValueError):
     pass
+
+
+def build_url_2021() -> str:
+    select = (
+        "ms,fund,max(year) as year,sum(actual_plan_eu_amt_latest_adop) as planned,"
+        "sum(total_net_payments) as paid"
+    )
+    return (
+        f"https://cohesiondata.ec.europa.eu/resource/{DATASET_2021}.json"
+        f"?$select={quote(select, safe=',()')}"
+        f"&$where={quote("is_latest_period='Y'")}"
+        "&$group=ms,fund&$order=ms,fund&$limit=2000"
+    )
+
+
+def rows_2021(content: bytes | list[dict[str, Any]]) -> tuple[str, list[dict[str, Any]]]:
+    """(anul raportării, [{ms, fund, planned, paid}])."""
+    raw = content if isinstance(content, list) else json.loads(content)
+    if not isinstance(raw, list) or not raw:
+        raise CoeziuneError("răspuns gol sau neașteptat")
+    out, ani = [], []
+    for r in raw:
+        if r.get("ms") is None or r.get("fund") is None:
+            raise CoeziuneError(f"rând fără țară sau fond: {r!r}")
+        ani.append(str(r.get("year") or ""))
+        out.append(
+            {
+                "ms": r["ms"],
+                "fund": r["fund"],
+                "planned": _dec(r.get("planned")),
+                "paid": _dec(r.get("paid")),
+            }
+        )
+    if not any(r["ms"] == "RO" for r in out):
+        raise CoeziuneError("răspuns fără valori pentru România")
+    return max(ani), out
 
 
 def build_url() -> str:
