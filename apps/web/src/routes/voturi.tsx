@@ -1,6 +1,7 @@
 import { useSuspenseQuery } from '@tanstack/react-query'
 import { createFileRoute, Link } from '@tanstack/react-router'
 import { useMemo, useState } from 'react'
+import { BarList } from '../components/bar-list'
 import { PreviewBanner, Shell, Unverified } from '../components/theme-page'
 import { TextField } from '../components/ui/input'
 import {
@@ -33,6 +34,9 @@ const fmtDate = (iso: string) =>
     month: 'short',
     year: 'numeric',
   })
+
+const fmtMonth = (iso: string) =>
+  new Date(`${iso}-15T12:00:00Z`).toLocaleDateString('ro-RO', { month: 'long', year: 'numeric' })
 
 const LABEL = {
   da: () => m.voturi_col_for(),
@@ -70,6 +74,41 @@ function VotesPage() {
           joint: nf.format(data.joint),
         })}
       </p>
+
+      <section aria-labelledby="v-unitate" className="mt-14">
+        <h2 id="v-unitate" className="text-xl font-bold">
+          {m.voturi_unity_title()}
+        </h2>
+        <p className="mt-1 max-w-prose text-sm text-ink-soft">{m.voturi_unity_note()}</p>
+        <BarList
+          max={1}
+          rows={data.cohesion.map((g) => ({
+            id: g.name,
+            label: g.name,
+            value: pct(g.majority, g.cast),
+            size: g.majority / g.cast,
+            note: m.voturi_unity_votes({ count: nf.format(g.votes) }),
+          }))}
+        />
+      </section>
+
+      <section aria-labelledby="v-luni" className="mt-14">
+        <h2 id="v-luni" className="text-xl font-bold">
+          {m.voturi_months_title()}
+        </h2>
+        <p className="mt-1 max-w-prose text-sm text-ink-soft">{m.voturi_months_note()}</p>
+        <BarList
+          rows={data.months
+            .slice(-12)
+            .reverse()
+            .map((x) => ({
+              id: x.month,
+              label: fmtMonth(x.month),
+              value: nf.format(x.count),
+              size: x.count,
+            }))}
+        />
+      </section>
 
       <section aria-labelledby="v-grupuri" className="mt-14">
         <h2 id="v-grupuri" className="text-xl font-bold">

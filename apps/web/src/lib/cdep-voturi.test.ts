@@ -1,5 +1,13 @@
 import { describe, expect, it } from 'vitest'
-import { fold, groupTotals, loadVoturi, orderGroupTotals, share } from './cdep-voturi'
+import {
+  cohesion,
+  fold,
+  groupTotals,
+  loadVoturi,
+  orderGroupTotals,
+  share,
+  votesByMonth,
+} from './cdep-voturi'
 
 // Date sintetice, construite aici: nu provin din nicio sursă.
 const c = (da: number, nu: number, ab: number, nevot: number) => ({ da, nu, ab, nevot })
@@ -56,5 +64,36 @@ describe('loadVoturi (instantaneul publicat)', () => {
     expect(listed).toBeGreaterThan(0)
     expect(v.recent.length).toBeLessThanOrEqual(25)
     expect(v.recent.every((r) => !('groups' in r))).toBe(true)
+  })
+})
+
+describe('unitatea la vot și voturile pe lună', () => {
+  const c = (da: number, nu: number) => ({ da, nu, ab: 0, nevot: 5 })
+  const v = (at: string, joint: boolean, g: ReturnType<typeof c>) => ({
+    id: at,
+    at,
+    subject: '',
+    present: 0,
+    joint,
+    deputiesPresent: 0,
+    da: 0,
+    nu: 0,
+    ab: 0,
+    nevot: 0,
+    groups: { A: g },
+  })
+
+  it('numără majoritatea din voturile exprimate și lasă afară ședințele comune', () => {
+    const [a] = cohesion([v('2030-01-01', false, c(9, 1)), v('2030-02-01', true, c(1, 9))])
+    expect(a).toEqual({ name: 'A', majority: 9, cast: 10, votes: 1 })
+  })
+
+  it('grupează pe lună', () => {
+    expect(
+      votesByMonth([{ at: '2030-02-01' }, { at: '2030-01-05' }, { at: '2030-02-09' }]),
+    ).toEqual([
+      { month: '2030-01', count: 1 },
+      { month: '2030-02', count: 2 },
+    ])
   })
 })
