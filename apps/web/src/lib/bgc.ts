@@ -26,7 +26,7 @@ const snapshotSchema = z.object({
 export type Period = z.infer<typeof snapshotSchema>['periods'][number]
 export type BgcData = { periods: Period[]; verified: boolean }
 
-export const getBgc = createServerFn({ method: 'GET' }).handler(async (): Promise<BgcData> => {
+export async function loadBgc(): Promise<BgcData> {
   const raw = (await import('../data/bgc.json')).default
   const snap = snapshotSchema.parse(raw)
   const source = sources.find((s) => s.id === 'mf-executie-bgc')
@@ -34,7 +34,9 @@ export const getBgc = createServerFn({ method: 'GET' }).handler(async (): Promis
     periods: [...snap.periods].sort((a, b) => a.end.localeCompare(b.end)),
     verified: source?.status === 'activ' && source.verifiedAt !== null,
   }
-})
+}
+
+export const getBgc = createServerFn({ method: 'GET' }).handler(() => loadBgc())
 
 export const bgcQuery = queryOptions({ queryKey: ['bgc'], queryFn: () => getBgc() })
 
@@ -54,4 +56,31 @@ export function balance(period: Period) {
 export function samePeriodYearBefore(periods: Period[], period: Period): Period | null {
   const target = `${Number(period.end.slice(0, 4)) - 1}${period.end.slice(4, 7)}`
   return periods.find((p) => p.end.slice(0, 7) === target) ?? null
+}
+
+/**
+ * Ultima perioadă publicată (cumulat de la începutul anului): totalul cheltuielilor, variația
+ * față de aceeași perioadă a anului trecut și cele mai mari `n` rânduri dintre cele cerute.
+ * Fără total publicat nu se afișează nimic; un rând fără sumă nu devine zero.
+ */
+export function latestSpending(periods: Period[], keys: readonly string[], n: number) {
+  const period = periods.at(-1)
+  const total = period ? line(period, 'cheltuieli.cheltuieli_totale')?.amount : null
+  if (!period || !total) return null
+  const before = samePeriodYearBefore(periods, period)
+  const prior = before ? line(before, 'cheltuieli.cheltuieli_totale')?.amount : null
+  return {
+    end: period.end,
+    total,
+    change: prior ? (Number(total) / Number(prior) - 1) * 100 : null,
+    top: keys
+      .flatMap((key) => {
+        const amount = line(period, key)?.amount
+        return amount
+          ? [{ key, amount, share: ((Number(amount) / Number(total)) * 100).toFixed(1) }]
+          : []
+      })
+      .sort((a, b) => Number(b.amount) - Number(a.amount))
+      .slice(0, n),
+  }
 }

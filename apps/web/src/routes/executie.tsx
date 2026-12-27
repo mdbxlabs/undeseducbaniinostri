@@ -25,6 +25,7 @@ import {
 import { formatDecimal, formatPercent, shiftDecimal } from '../lib/decimal'
 import { toBani } from '../lib/money'
 import { PREVIEW } from '../lib/preview'
+import { SPENDING } from '../lib/spending-lines'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
 
@@ -84,24 +85,7 @@ const fold = (t: string) =>
     .toLowerCase()
     .trim()
 
-/** Rânduri afișate: cheie (sau prefix de cheie) din raportul MF → etichetă. */
-const SPENDING: [string, () => string][] = [
-  ['cheltuieli.asistenta_sociala', m.line_asistenta],
-  ['cheltuieli.cheltuieli_de_personal', m.line_personal],
-  ['cheltuieli.bunuri_si_servicii', m.line_bunuri],
-  ['cheltuieli.dobanzi', m.line_dobanzi],
-  ['cheltuieli.proiecte_cu_finantare_din_fonduri_externe_nerambursabile', m.line_proiecte_ue],
-  ['cheltuieli.proiecte_cu_finantare_din_sumele_reprezentand_asistenta', m.line_pnrr_granturi],
-  [
-    'cheltuieli.proiecte_cu_finantare_din_sumele_aferente_componentei_de_imprumut',
-    m.line_pnrr_imprumut,
-  ],
-  ['cheltuieli.cheltuieli_de_capital', m.line_capital],
-  ['cheltuieli.alte_transferuri', m.line_alte_transferuri],
-  ['cheltuieli.subventii', m.line_subventii],
-  ['cheltuieli.alte_cheltuieli', m.line_alte_cheltuieli],
-]
-
+/** Rânduri de venituri afișate; cele de cheltuieli sunt în `spending-lines`. */
 const REVENUE: [string, () => string][] = [
   ['venituri.contributii_de_asigurari', m.line_contributii],
   ['venituri.tva', m.line_tva],

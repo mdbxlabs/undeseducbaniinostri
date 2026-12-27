@@ -9,6 +9,7 @@ import { highlightsQuery } from '../lib/highlights'
 import { homeMinisQuery } from '../lib/home'
 import { PREVIEW } from '../lib/preview'
 import { isOverview, NAV } from '../lib/site-navigation'
+import { SPENDING } from '../lib/spending-lines'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
 
@@ -85,7 +86,8 @@ function HomePage() {
   const spending = mini.spending && (mini.spending.verified || PREVIEW) ? mini.spending : null
   // Milioane de lei → miliarde: mută doar virgula.
   const bnFromMil = (v: string) => formatDecimal(shiftDecimal(v, 3), 1, locale)
-  const maxShare = Math.max(1, ...(spending?.top.map((d) => Number(d.share ?? 0)) ?? []))
+  const maxShare = Math.max(1, ...(spending?.top.map((d) => Number(d.share)) ?? []))
+  const spendingLabel = Object.fromEntries(SPENDING)
 
   const sections = NAV.filter((s) => s.id !== 'ban' && s.id !== 'surse')
   const quick = [
@@ -164,31 +166,39 @@ function HomePage() {
           {spending ? (
             <section aria-labelledby="cheltuieli" className="w-full self-end md:w-[26rem]">
               <h2 id="cheltuieli" className="font-bold">
-                {m.home_spending_title({ year: String(spending.year) })}
+                {m.home_spending_title({ year: spending.end.slice(0, 4) })}
               </h2>
               <p className="font-display text-6xl font-extrabold tabular-nums [font-stretch:78%]">
                 {m.hl_bn({ value: bnFromMil(spending.total) })}
               </p>
+              <p className="mt-1 text-sm text-ink-soft">
+                {m.home_spending_period({ month: monthEnd(spending.end) })}
+                {spending.change !== null
+                  ? ` ${m.home_spending_change({
+                      pct: `${spending.change > 0 ? '+' : ''}${formatDecimal(spending.change.toFixed(1), 1, locale)} %`,
+                    })}`
+                  : ''}
+              </p>
               <ul className="mt-4 grid list-none gap-3 p-0">
                 {spending.top.map((d) => (
-                  <li key={d.code}>
+                  <li key={d.key}>
                     <p className="flex justify-between gap-4 text-sm">
-                      <span>{m[`cofog_${d.code}`]()}</span>
+                      <span>{spendingLabel[d.key]?.()}</span>
                       <span className="whitespace-nowrap font-bold tabular-nums">
-                        {d.amount ? m.hl_bn({ value: bnFromMil(d.amount) }) : '–'}
-                        {d.share ? ` · ${formatPercent(d.share, locale, 1)}` : ''}
+                        {m.hl_bn({ value: bnFromMil(d.amount) })} ·{' '}
+                        {formatPercent(d.share, locale, 1)}
                       </span>
                     </p>
                     <span className="mt-1 block h-2 bg-ink/10" aria-hidden="true">
                       <span
                         className="block h-full rounded-r bg-stamp"
-                        style={{ width: `${(Number(d.share ?? 0) / maxShare) * 100}%` }}
+                        style={{ width: `${(Number(d.share) / maxShare) * 100}%` }}
                       />
                     </span>
                   </li>
                 ))}
               </ul>
-              <Link to="/buget" className="mt-4 inline-block font-bold">
+              <Link to="/executie" className="mt-4 inline-block font-bold">
                 {m.home_spending_more()}
               </Link>
             </section>
