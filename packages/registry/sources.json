@@ -197,8 +197,8 @@
         "en": "Contracts awarded through SEAP, including below EU thresholds: authority, winner, type, procedure, date and awarded value, as three separate measures (contracts, call-off contracts, framework agreements)."
       },
       "notMeasured": {
-        "ro": "Valoarea atribuită nu este valoarea plătită; un acord-cadru arată plafonul, nu cheltuiala; macheta nu precizează dacă valoarea include TVA. Achizițiile directe nu sunt incluse încă.",
-        "en": "Awarded value is not the amount paid; a framework agreement shows its ceiling, not spending; the template does not state whether VAT is included. Direct purchases are not included yet."
+        "ro": "Valoarea atribuită nu este valoarea plătită; un acord-cadru arată plafonul, nu cheltuiala; macheta nu precizează dacă valoarea include TVA.",
+        "en": "Awarded value is not the amount paid; a framework agreement shows its ceiling, not spending; the template does not state whether VAT is included."
       },
       "access": "bulk",
       "format": ["csv", "xlsx"],
@@ -206,6 +206,31 @@
       "frequency": "trimestrial",
       "verifiedAt": "2026-12-27",
       "verifiedBy": "automat"
+    },
+    {
+      "id": "anap-achizitii-directe",
+      "domain": "achizitii",
+      "phase": 1,
+      "status": "in-lucru",
+      "institution": "Autoritatea pentru Digitalizarea României (operatorul SEAP)",
+      "name": {
+        "ro": "Achiziții directe (SEAP)",
+        "en": "Direct purchases (SEAP)"
+      },
+      "url": "https://data.gov.ro/dataset/achizitii-publice-2026",
+      "measures": {
+        "ro": "Achizițiile directe din SEAP, fără procedură de licitație: autoritatea, furnizorul, categoria, data și valoarea declarată, în agregate.",
+        "en": "SEAP direct purchases, without a tender: authority, supplier, category, date and declared value, aggregated."
+      },
+      "notMeasured": {
+        "ro": "Valoarea declarată nu este valoarea plătită; cumpărăturile din afara SEAP nu apar; persoanele fizice autorizate intră doar în totaluri.",
+        "en": "Declared value is not the amount paid; purchases outside SEAP are missing; sole traders appear only in totals."
+      },
+      "access": "bulk",
+      "format": ["xlsx", "ods"],
+      "license": "nicio licență afișată; Legea 179/2022 art. 11 alin. (1)",
+      "frequency": "trimestrial",
+      "verifiedAt": null
     },
     {
       "id": "ted-ro",

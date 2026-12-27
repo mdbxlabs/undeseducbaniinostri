@@ -1,0 +1,69 @@
+name: ETL achiziții directe SEAP
+
+# Achizițiile directe din SEAP (data.gov.ro, Autoritatea pentru Digitalizarea României).
+# Fișiere trimestriale mari, citite în flux, pe runner-ul `ro`.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "11 5 9 * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  directe:
+    runs-on: [self-hosted, ro]
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: etl
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --locked
+      - name: Descarcă și verifică
+        run: |
+          set -o pipefail
+          mkdir -p data
+          uv run udbn-etl achizitii-directe 2>&1 | tee data/run.log | tee -a "$GITHUB_STEP_SUMMARY"
+      # Fișierele originale nu se copiază pe ramura date: chitanța păstrează adresa și SHA-256.
+      - name: Publică chitanțele pe ramura date
+        if: always()
+        working-directory: .
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          find etl/data -type f -name '*.xlsx' -delete
+          bash .github/scripts/publish-date.sh etl/data "surse/anap-achizitii-directe" "Achiziții directe ${{ github.run_id }}"
+      - name: Păstrează instantaneul pentru publicare
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: directe
+          path: apps/web/src/data/achizitii-directe.json
+          retention-days: 3
+
+  # Publicarea (clasificare, PR, problemă) rulează pe un runner GitHub: serverul din România doar
+  # descarcă de la surse și nu are nevoie de unelte sau drepturi de scriere în plus.
+  publica:
+    needs: directe
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: directe
+          path: apps/web/src/data
+      - name: Publică instantaneul (clasificare de risc)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        uses: ./.github/actions/publica-instantaneu
+        with:
+          file: apps/web/src/data/achizitii-directe.json
+          title: "achiziții directe SEAP"
