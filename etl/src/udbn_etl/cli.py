@@ -524,6 +524,37 @@ def _cmd_resurse(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_completari(args: argparse.Namespace) -> int:
+    from .eurostat import completari
+
+    ledger = Ledger(Path(args.data_dir))
+    source_id, serii = completari.SETURI[args.set]
+    raw: dict[str, bytes] = {}
+    chitante = []
+    for serie in serii:
+        receipt, content = ledger.fetch(source_id, serie.url, suffix=".json")
+        if content is None:
+            print(f"EROARE {serie.cheie}: {receipt.error}", file=sys.stderr)
+            return 2
+        raw[serie.cheie] = content
+        chitante.append(receipt)
+    meta = {
+        "url": chitante[0].url,
+        "sha256": hashlib.sha256("".join(r.sha256 for r in chitante).encode()).hexdigest(),
+        "fetchedAt": chitante[-1].fetched_at,
+    }
+    try:
+        snap = completari.web_snapshot(args.set, raw, meta)
+    except ValueError as exc:
+        print(f"EROARE: {exc}", file=sys.stderr)
+        return 2
+    out = Path(args.web)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(f"{out} ({out.stat().st_size // 1024} KB)")
+    return 0
+
+
 def _cmd_indicatori(args: argparse.Namespace) -> int:
     from .eurostat import indicatori
 
@@ -1354,6 +1385,14 @@ _REPRODUCIBILE: dict[str, tuple[str, Callable[[Path, dict], list[str]]]] = {
         "achizitii-directe.json",
         lambda o, s: ["achizitii-directe", "--year", s["year"], "--web", str(o)],
     ),
+    "eurostat-datorii-contingente": (
+        "datorii-firme.json",
+        lambda o, s: ["completari", "datorii-firme", "--web", str(o)],
+    ),
+    "eurostat-elevi": (
+        "elevi.json",
+        lambda o, s: ["completari", "elevi", "--web", str(o)],
+    ),
     "senat-legis": (
         "senat-legi.json",
         lambda o, s: [
@@ -1964,6 +2003,11 @@ def main(argv: list[str] | None = None) -> int:
     ad.add_argument("--year", type=int, default=0, help="implicit anul curent sau precedent")
     ad.add_argument("--web", default="../apps/web/src/data/achizitii-directe.json")
     ad.set_defaults(func=_cmd_achizitii_directe)
+
+    co = sub.add_parser("completari", help="Eurostat: firme de stat și cheltuiala pe elev")
+    co.add_argument("set", choices=["datorii-firme", "elevi"])
+    co.add_argument("--web", required=True)
+    co.set_defaults(func=_cmd_completari)
 
     cd = sub.add_parser("cdep", help="Camera Deputaților: grupuri parlamentare și deputați")
     cd.add_argument("--web", required=True, help="instantaneul pentru site")
