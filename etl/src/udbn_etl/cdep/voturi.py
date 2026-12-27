@@ -4,8 +4,8 @@ Pagina nominală a unui vot (`evot2015.nominal?idv=N`) listează deputații prez
 votul lor (DA, NU, AB sau „-”), și are în antet totalurile oficiale. Citim ambele și le comparăm:
 un vot a cărui listă nominală nu dă totalurile din antet este respins și notat, nu publicat.
 
-Nu stocăm votul fiecărui deputat la fiecare vot (ar fi aproape un milion de celule): păstrăm
-rezumatul fiecărui vot, pe grupuri, și totalurile cumulate ale fiecărui deputat. Absența de la un
+Păstrăm rezumatul fiecărui vot, pe grupuri, totalurile cumulate ale fiecărui deputat și, compact,
+votul fiecăruia (`cast`, un caracter pe deputat). Absența de la un
 vot nu se deduce: un deputat care lipsește din listă nu este „absent”, doar nu figurează ca prezent.
 """
 
@@ -141,8 +141,22 @@ def citeste_vot(html: str, idv: int) -> dict | None:
         "joint": comun,
         "deputiesPresent": len(deputati),
         "groups": dict(sorted(grupuri.items())),
+        "cast": voturile_deputatilor(deputati),
         "_deputies": deputati,
     }
+
+
+LITERA = {"da": "d", "nu": "n", "ab": "a", "nevot": "-"}
+
+
+def voturile_deputatilor(lista: list[tuple[str, str, str, str]]) -> str:
+    """Un caracter pe deputat, pe poziția id-ului său (id - 1); „.” = nu figurează în listă."""
+    if not lista:
+        return ""
+    out = ["."] * max(int(idm) for idm, *_ in lista)
+    for idm, _nume, _grup, opt in lista:
+        out[int(idm) - 1] = LITERA[opt]
+    return "".join(out)
 
 
 def adauga_in_totaluri(deputati: dict[str, dict], vot: dict) -> None:
