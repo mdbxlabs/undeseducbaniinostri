@@ -23,6 +23,12 @@ const election = z.object({
   nationalAll: z.record(z.string(), z.number().int()),
   counties: z.record(z.string(), counts.extend({ code: z.number().int() })),
   uats: z.record(z.string(), counts),
+  diaspora: z
+    .object({
+      total: counts,
+      countries: z.record(z.string(), counts.extend({ name: z.string() })),
+    })
+    .optional(),
 })
 const snapshotSchema = z.object({
   sourceId: z.literal('rezultatevot'),
@@ -52,6 +58,31 @@ export const electionsInput = z.object({
 })
 export type ElectionsInput = z.infer<typeof electionsInput>
 
+function leaderOf(r: Counts, parties: string[]): string | null {
+  const best = r.votes.reduce((bi, v, i, arr) => (v > (arr[bi] ?? 0) ? i : bi), 0)
+  return parties[best] ?? null
+}
+
+/** Diaspora: totalul pe formațiuni și primele țări după numărul de votanți. */
+function diasporaView(d: NonNullable<Election['diaspora']>, parties: string[], pi: number) {
+  return {
+    present: d.total.present,
+    parties: parties
+      .map((name, i) => ({ name, share: partyShare(d.total, i), votes: d.total.votes[i] ?? 0 }))
+      .sort((a, b) => b.votes - a.votes),
+    countries: Object.entries(d.countries)
+      .sort(([, a], [, b]) => b.present - a.present)
+      .slice(0, 20)
+      .map(([code, c]) => ({
+        code,
+        name: c.name,
+        present: c.present,
+        leader: leaderOf(c, parties),
+        share: partyShare(c, pi),
+      })),
+  }
+}
+
 export const getElections = createServerFn({ method: 'GET' })
   .validator(electionsInput)
   .handler(async ({ data }) => {
@@ -69,8 +100,7 @@ export const getElections = createServerFn({ method: 'GET' })
     // Formațiunea pe primul loc în fiecare județ (dintre cele păstrate pe UAT).
     const leaders = Object.fromEntries(
       Object.entries(e.counties).map(([c, r]) => {
-        const best = r.votes.reduce((bi, v, i, arr) => (v > (arr[bi] ?? 0) ? i : bi), 0)
-        return [c, e.parties[best] ?? null]
+        return [c, leaderOf(r, e.parties)]
       }),
     )
     const bySiruta: Record<string, string | null> = {}
@@ -91,6 +121,7 @@ export const getElections = createServerFn({ method: 'GET' })
       national,
       byCounty,
       leaders,
+      diaspora: e.diaspora ? diasporaView(e.diaspora, e.parties, pi) : null,
       bySiruta,
       fetchedAt: snap.fetchedAt,
       verified: isSourceActive('rezultatevot'),

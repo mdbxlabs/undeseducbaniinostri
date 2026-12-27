@@ -27,6 +27,10 @@ def fake_api():
             "localities": [{"id": 1017, "name": "Oraș"}, {"id": 1026, "name": "Sat"}]
         },
         "/7/result/national/10/1017": res("Oraș", {"A": 5, "B": 4, "C": 3}),
+        "/7/result/diaspora": res("Diaspora", {"A": 7, "B": 3}),
+        "/nomenclatures/countries": [{"id": "IT", "name": "Italia"}, {"id": "AF", "name": "Afg"}],
+        "/7/result/diaspora/IT": res("Italia", {"A": 7, "B": 3}),
+        "/7/result/diaspora/AF": res("Afg", {}, null=0),
     }
     return pages.__getitem__
 
@@ -39,6 +43,9 @@ def test_collect_keeps_parties_over_one_percent_and_exact_other():
     u = data["uats"]["1017"]
     assert u["votes"] == [5, 4] and u["other"] == 3 and u["valid"] == 12
     assert any("Xyz" in s for s in signals)
+    assert list(data["diaspora"]["countries"]) == ["IT"]
+    assert data["diaspora"]["total"]["votes"] == [7, 3]
+    assert not any("diaspora" in s for s in signals)
 
 
 def test_check_flags_inconsistent_totals():

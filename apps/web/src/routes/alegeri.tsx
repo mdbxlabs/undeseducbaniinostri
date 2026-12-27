@@ -193,6 +193,50 @@ function ElectionsPage() {
         </Table>
       </section>
 
+      {data.diaspora ? (
+        <section aria-labelledby="diaspora" className="mt-14">
+          <h2 id="diaspora" className="text-xl font-bold">
+            {m.el_diaspora_title()}
+          </h2>
+          <p className="mt-1 max-w-prose text-sm text-ink-soft">
+            {m.el_diaspora_note({ present: nf.format(data.diaspora.present) })}
+          </p>
+          <ul className="mt-4 flex max-w-3xl list-none flex-wrap gap-x-6 gap-y-1 p-0">
+            {data.diaspora.parties
+              .filter((p) => Number(p.share ?? 0) >= 1)
+              .map((p) => (
+                <li key={p.name} className={p.name === data.party ? 'font-bold' : ''}>
+                  {p.name} <span className="tabular-nums">{pct(p.share)}</span>
+                </li>
+              ))}
+          </ul>
+          <div className="mt-6 overflow-x-auto">
+            <Table className="max-w-3xl">
+              <TableHeader>
+                <TableRow className="border-b-2 border-ink text-sm">
+                  <TableHead>{m.el_country()}</TableHead>
+                  <TableHead align="right">{m.el_voters()}</TableHead>
+                  <TableHead>{m.el_leader()}</TableHead>
+                  <TableHead align="right">{data.party}</TableHead>
+                </TableRow>
+              </TableHeader>
+              <TableBody>
+                {data.diaspora.countries.map((c) => (
+                  <TableRow key={c.code} className="border-b border-rule">
+                    <TableHead scope="row" className="font-normal">
+                      {c.name}
+                    </TableHead>
+                    <TableCell align="right">{nf.format(c.present)}</TableCell>
+                    <TableCell>{c.leader ?? '–'}</TableCell>
+                    <TableCell align="right">{pct(c.share)}</TableCell>
+                  </TableRow>
+                ))}
+              </TableBody>
+            </Table>
+          </div>
+        </section>
+      ) : null}
+
       <aside className="mt-16 grid gap-8 border-t-2 border-ink pt-6 md:grid-cols-2">
         <div>
           <h2 className="text-lg font-bold">{m.exec_source_title()}</h2>

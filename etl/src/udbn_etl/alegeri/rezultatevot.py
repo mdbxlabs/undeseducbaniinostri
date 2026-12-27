@@ -7,7 +7,8 @@ deci se leagă direct de bugetele locale.
 Ce păstrăm: alegători înscriși, prezenți, voturi valabile și nule, voturile fiecărei
 formațiuni la nivel național și pe județ; pe UAT, doar formațiunile care au trecut de
 1 % la nivel național, plus „altele” = voturi valabile minus suma celor păstrate (exact).
-Rezultatul „național” al API-ului acoperă secțiile din țară; diaspora nu e inclusă.
+Rezultatul „național” al API-ului acoperă secțiile din țară. Diaspora se citește separat (total și
+pe țări cu voturi) și nu se adună în cifrele din țară.
 """
 
 from __future__ import annotations
@@ -69,6 +70,23 @@ def compact(r: dict, keep: list[str]) -> dict:
     }
 
 
+def diaspora(get: Get, election_id: int, keep: list[str], signals: list[str]) -> dict:
+    """Voturile din străinătate: total și pe fiecare țară în care s-a votat."""
+    total = _counts(get(f"/{election_id}/result/diaspora"))  # type: ignore[arg-type]
+    check(total, "diaspora", signals)
+    countries: dict[str, dict] = {}
+    for c in get("/nomenclatures/countries"):  # type: ignore[union-attr]
+        r = _counts(get(f"/{election_id}/result/diaspora/{c['id']}"))  # type: ignore[arg-type]
+        if r["present"] == 0 and r["valid"] == 0:
+            continue
+        check(r, f"diaspora/{c['name']}", signals)
+        countries[str(c["id"])] = {"name": str(c["name"]), **compact(r, keep)}
+    suma = sum(x["valid"] for x in countries.values())
+    if suma != total["valid"]:
+        signals.append(f"diaspora: suma pe țări {suma} ≠ total {total['valid']}")
+    return {"total": compact(total, keep), "countries": countries}
+
+
 def collect(
     get: Get,
     election_id: int,
@@ -118,4 +136,5 @@ def collect(
         "nationalAll": national["votes"],
         "counties": counties,
         "uats": uats,
+        "diaspora": diaspora(get, election_id, keep, signals),
     }, signals
