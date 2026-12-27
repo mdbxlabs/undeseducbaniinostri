@@ -177,9 +177,7 @@ test('navigare: pe telefon meniul grupează paginile pe secțiuni', async ({ pag
   await page.getByText('Meniu', { exact: true }).click()
   const nav = page.getByRole('navigation', { name: 'Navigare principală' }).last()
   await expect(nav.getByRole('link', { name: 'Bani publici' })).toBeVisible()
-  await expect(
-    nav.getByRole('link', { name: 'Fonduri europene (coeziune 2014-2020)' }),
-  ).toBeVisible()
+  await expect(nav.getByRole('link', { name: 'Fonduri europene', exact: true })).toBeVisible()
 })
 
 test('căutare: găsește și pagini ale site-ului, iar „/” mută focusul în căsuță', async ({
