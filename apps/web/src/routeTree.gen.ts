@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AchizitiiRouteImport } from './routes/achizitii'
+import { Route as AchizitiiDirecteRouteImport } from './routes/achizitii-directe'
 import { Route as AlegeriRouteImport } from './routes/alegeri'
 import { Route as AsistentRouteImport } from './routes/asistent'
 import { Route as AutostraziRouteImport } from './routes/autostrazi'
@@ -76,6 +77,11 @@ const IndexRoute = IndexRouteImport.update({
 const AchizitiiRoute = AchizitiiRouteImport.update({
   id: '/achizitii',
   path: '/achizitii',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AchizitiiDirecteRoute = AchizitiiDirecteRouteImport.update({
+  id: '/achizitii-directe',
+  path: '/achizitii-directe',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AlegeriRoute = AlegeriRouteImport.update({
@@ -362,6 +368,7 @@ const ApiDateNumeRoute = ApiDateNumeRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/achizitii': typeof AchizitiiRoute
+  '/achizitii-directe': typeof AchizitiiDirecteRoute
   '/alegeri': typeof AlegeriRoute
   '/asistent': typeof AsistentRoute
   '/autostrazi': typeof AutostraziRoute
@@ -422,6 +429,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/achizitii': typeof AchizitiiRoute
+  '/achizitii-directe': typeof AchizitiiDirecteRoute
   '/alegeri': typeof AlegeriRoute
   '/asistent': typeof AsistentRoute
   '/autostrazi': typeof AutostraziRoute
@@ -483,6 +491,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/achizitii': typeof AchizitiiRoute
+  '/achizitii-directe': typeof AchizitiiDirecteRoute
   '/alegeri': typeof AlegeriRoute
   '/asistent': typeof AsistentRoute
   '/autostrazi': typeof AutostraziRoute
@@ -545,6 +554,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/achizitii'
+    | '/achizitii-directe'
     | '/alegeri'
     | '/asistent'
     | '/autostrazi'
@@ -605,6 +615,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/achizitii'
+    | '/achizitii-directe'
     | '/alegeri'
     | '/asistent'
     | '/autostrazi'
@@ -665,6 +676,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/achizitii'
+    | '/achizitii-directe'
     | '/alegeri'
     | '/asistent'
     | '/autostrazi'
@@ -726,6 +738,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AchizitiiRoute: typeof AchizitiiRoute
+  AchizitiiDirecteRoute: typeof AchizitiiDirecteRoute
   AlegeriRoute: typeof AlegeriRoute
   AsistentRoute: typeof AsistentRoute
   AutostraziRoute: typeof AutostraziRoute
@@ -798,6 +811,13 @@ declare module '@tanstack/react-router' {
       path: '/achizitii'
       fullPath: '/achizitii'
       preLoaderRoute: typeof AchizitiiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/achizitii-directe': {
+      id: '/achizitii-directe'
+      path: '/achizitii-directe'
+      fullPath: '/achizitii-directe'
+      preLoaderRoute: typeof AchizitiiDirecteRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/alegeri': {
@@ -1198,6 +1218,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AchizitiiRoute: AchizitiiRoute,
+  AchizitiiDirecteRoute: AchizitiiDirecteRoute,
   AlegeriRoute: AlegeriRoute,
   AsistentRoute: AsistentRoute,
   AutostraziRoute: AutostraziRoute,
