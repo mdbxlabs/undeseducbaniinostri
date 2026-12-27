@@ -15,6 +15,7 @@ import {
   TableHeader,
   TableRow,
 } from '../../components/ui/table'
+import { AUDIT_REPORTS_PAGE, AUDIT_REPORTS_YEAR, auditReportUrl } from '../../lib/audit-reports'
 import { formatDecimal, formatPercent, shiftDecimal } from '../../lib/decimal'
 import { localityQuery, peersQuery } from '../../lib/local-budgets'
 import { economicLabel, functionLabel, kindGenitive, kindLabel } from '../../lib/locality-labels'
@@ -525,6 +526,23 @@ function LocalityPage() {
           </Table>
         </section>
       ) : null}
+
+      <section aria-labelledby="audit" className="mt-16 max-w-prose">
+        <h2 id="audit" className="text-xl font-bold">
+          {m.loc_audit_title()}
+        </h2>
+        <p className="mt-2 text-ink-soft">
+          {m.loc_audit_body({ county: e.county, year: String(AUDIT_REPORTS_YEAR) })}
+        </p>
+        <p className="mt-3 flex flex-wrap gap-x-6 gap-y-2 font-bold">
+          <a href={auditReportUrl(e.county)} rel="noreferrer">
+            {m.loc_audit_report()}
+          </a>
+          <a href={AUDIT_REPORTS_PAGE} rel="noreferrer">
+            {m.loc_audit_all()}
+          </a>
+        </p>
+      </section>
 
       <section aria-labelledby="mai-departe" className="mt-16">
         <h2 id="mai-departe" className="text-xl font-bold">
