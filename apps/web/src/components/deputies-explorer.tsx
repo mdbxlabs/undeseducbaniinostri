@@ -45,12 +45,12 @@ export function DeputiesExplorer({
             spellCheck={false}
           />
         </label>
-        <label className="grid gap-1 text-sm">
+        <label className="grid max-w-full min-w-0 gap-1 text-sm">
           <span className="font-bold">{m.cdep_filter_group()}</span>
           <select
             value={groupId}
             onChange={(e) => setGroupId(e.target.value)}
-            className="border-2 border-ink bg-paper px-3 py-2 text-base"
+            className="w-full min-w-0 border-2 border-ink bg-paper px-3 py-2 text-base"
           >
             <option value="">{m.cdep_filter_all()}</option>
             {groups.map((g) => (
