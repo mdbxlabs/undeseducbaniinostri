@@ -775,7 +775,7 @@
       "id": "eurostat-datorii-contingente",
       "domain": "buget",
       "phase": 0,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Eurostat",
       "name": {
         "ro": "Garanții de stat și datorii ale firmelor de stat (Eurostat)",
@@ -794,7 +794,8 @@
       "format": ["json"],
       "license": "reutilizare autorizată cu menționarea sursei (Eurostat)",
       "frequency": "anual",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-27",
+      "verifiedBy": "automat"
     },
     {
       "id": "eurostat-elevi",

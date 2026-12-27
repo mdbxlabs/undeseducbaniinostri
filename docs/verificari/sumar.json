@@ -242,5 +242,14 @@
     ],
     "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
     "schimbare": "ue-justitie: activ, verificată automat la 2026-12-27"
+  },
+  {
+    "sursa": "eurostat-datorii-contingente",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
+    "schimbare": "eurostat-datorii-contingente: activ, verificată automat la 2026-12-27"
   }
 ]

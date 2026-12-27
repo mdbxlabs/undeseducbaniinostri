@@ -1,0 +1,286 @@
+{
+  "source_id": "eurostat-datorii-contingente",
+  "licenta": "reutilizare autorizată cu menționarea sursei (Eurostat)",
+  "url_sursa": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+  "samanta": 20261227,
+  "instantaneu_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+  "instantaneu_fetched_at": "2026-12-27T13:21:57.763399+00:00",
+  "probe": [
+    {
+      "eticheta": "$.series.datorii_lei.SK.2020",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "5346.8",
+      "oficial": "5346.8",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.datorii_lei.IT.2016",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "871689.95",
+      "oficial": "871689.95",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.pierdere_pib.IE.2017",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "0.65",
+      "oficial": "0.65",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.garantii_lei.RO.2019",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "21192.9",
+      "oficial": "21192.9",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.datorii_lei.SI.2020",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "12232.09",
+      "oficial": "12232.09",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.datorii_pib.NL.2023",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "73.09",
+      "oficial": "73.09",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.garantii_lei.DE.2019",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "455035.51",
+      "oficial": "455035.51",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.garantii_pib.DE.2018",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "12.79",
+      "oficial": "12.79",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.datorii_pib.SK.2022",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "4.89",
+      "oficial": "4.89",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.datorii_lei.NL.2017",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "753920.68",
+      "oficial": "753920.68",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.datorii_pib.RO.2019",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "5.88",
+      "oficial": "5.88",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.garantii_lei.FR.2020",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "421639.84",
+      "oficial": "421639.84",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.garantii_pib.CY.2016",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "8.93",
+      "oficial": "8.93",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.datorii_pib.PL.2024",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "43.47",
+      "oficial": "43.47",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.pierdere_pib.PL.2021",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "1.92",
+      "oficial": "1.92",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.pierdere_pib.DE.2016",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "1.25",
+      "oficial": "1.25",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.garantii_pib.AT.2018",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "15.85",
+      "oficial": "15.85",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.datorii_lei.SE.2016",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "1927602.0",
+      "oficial": "1927602.0",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.garantii_lei.BE.2020",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "43496.0",
+      "oficial": "43496.0",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.datorii_pib.IT.2020",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "65.0",
+      "oficial": "65.0",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.garantii_pib.DE.2022",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "15.07",
+      "oficial": "15.07",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.garantii_lei.LT.2019",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "410.9",
+      "oficial": "410.9",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.garantii_pib.HU.2023",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "13.03",
+      "oficial": "13.03",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.garantii_pib.IT.2016",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "2.39",
+      "oficial": "2.39",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.datorii_pib.ES.2020",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "22.59",
+      "oficial": "22.59",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.datorii_lei.IE.2019",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "142294.17",
+      "oficial": "142294.17",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.garantii_pib.NL.2021",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "36.24",
+      "oficial": "36.24",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.garantii_pib.SI.2019",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "6.43",
+      "oficial": "6.43",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.datorii_lei.NL.2023",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "780351.26",
+      "oficial": "780351.26",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.garantii_pib.NL.2017",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "pe_site": "41.54",
+      "oficial": "41.54",
+      "stare": "identic",
+      "fetch_sha256": "f7d4e0d676a0a6a9854b0a9b5789f9a6a863fdc6d882f29797cf1a61c7c84f7a",
+      "detaliu": null
+    }
+  ],
+  "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
+  "referinta_oficiala": null,
+  "nivel": "verde",
+  "motive": [
+    "30 celule identice cu sursa oficială"
+  ]
+}
