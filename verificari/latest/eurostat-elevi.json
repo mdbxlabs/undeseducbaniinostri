@@ -1,0 +1,286 @@
+{
+  "source_id": "eurostat-elevi",
+  "licenta": "reutilizare autorizată cu menționarea sursei (Eurostat)",
+  "url_sursa": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+  "samanta": 20261227,
+  "instantaneu_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+  "instantaneu_fetched_at": "2026-12-27T13:22:00.340218+00:00",
+  "probe": [
+    {
+      "eticheta": "$.series.gimnaziu.SE.2018",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "9380.6",
+      "oficial": "9380.6",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.gimnaziu.IE.2018",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "6773.1",
+      "oficial": "6773.1",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.primar.LT.2019",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "4751.6",
+      "oficial": "4751.6",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.gimnaziu.RO.2023",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "6123.2",
+      "oficial": "6123.2",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.liceu.IT.2015",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "6143.9",
+      "oficial": "6143.9",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.liceu.SK.2016",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "4467.8",
+      "oficial": "4467.8",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.primar.SI.2017",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "5740.6",
+      "oficial": "5740.6",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.liceu.NO.2019",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "14005.8",
+      "oficial": "14005.8",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.gimnaziu.MT.2016",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "8676.4",
+      "oficial": "8676.4",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.liceu.LU.2022",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "18441.8",
+      "oficial": "18441.8",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.primar.CY.2018",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "7990.6",
+      "oficial": "7990.6",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.primar.PT.2023",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "7071.8",
+      "oficial": "7071.8",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.liceu.LT.2016",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "3937.7",
+      "oficial": "3937.7",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.superior.PT.2019",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "5642.0",
+      "oficial": "5642.0",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.primar.NL.2022",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "9307.1",
+      "oficial": "9307.1",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.gimnaziu.PT.2018",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "7302.8",
+      "oficial": "7302.8",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.liceu.PT.2019",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "7036.6",
+      "oficial": "7036.6",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.liceu.EU28.2018",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "8159.4",
+      "oficial": "8159.4",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.primar.SI.2021",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "7391.4",
+      "oficial": "7391.4",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.primar.ES.2017",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "4852.6",
+      "oficial": "4852.6",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.superior.DE.2017",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "13161.8",
+      "oficial": "13161.8",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.superior.DK.2022",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "21231.1",
+      "oficial": "21231.1",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.liceu.CZ.2017",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "5923.3",
+      "oficial": "5923.3",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.gimnaziu.HU.2020",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "4023.1",
+      "oficial": "4023.1",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.superior.FR.2022",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "9738.7",
+      "oficial": "9738.7",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.superior.LT.2019",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "5679.6",
+      "oficial": "5679.6",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.gimnaziu.MT.2022",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "10240.1",
+      "oficial": "10240.1",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.superior.FR.2018",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "10068.7",
+      "oficial": "10068.7",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.primar.HU.2019",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "4937.3",
+      "oficial": "4937.3",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.series.superior.MT.2023",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "pe_site": "9122.4",
+      "oficial": "9122.4",
+      "stare": "identic",
+      "fetch_sha256": "906aef5a859a9cc999b632ecdc45875c2f542904458c2397f675c3d7eae9b394",
+      "detaliu": null
+    }
+  ],
+  "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
+  "referinta_oficiala": null,
+  "nivel": "verde",
+  "motive": [
+    "30 celule identice cu sursa oficială"
+  ]
+}
