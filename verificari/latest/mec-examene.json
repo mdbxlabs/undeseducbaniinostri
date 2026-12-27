@@ -1,0 +1,286 @@
+{
+  "source_id": "mec-examene",
+  "licenta": "CC-BY 4.0",
+  "url_sursa": "https://data.gov.ro/organization/ministerul-educatiei",
+  "samanta": 20261227,
+  "instantaneu_sha256": null,
+  "instantaneu_fetched_at": "2026-12-27T11:20:50.036054+00:00",
+  "probe": [
+    {
+      "eticheta": "$.en.2026.counties.Prahova.atLeast5",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "4311",
+      "oficial": "4311",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.en.2026.counties.Sibiu.atLeast5",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "2388",
+      "oficial": "2388",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.en.2026.counties.Covasna.average",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "6.25",
+      "oficial": "6.25",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bac.2025.counties.Prahova.present",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "4374",
+      "oficial": "4374",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bac.2025.counties.Dolj.present",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "3002",
+      "oficial": "3002",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.en.2025.counties.Tulcea.candidates",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "1508",
+      "oficial": "1508",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.en.2025.counties.Arges.candidates",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "4833",
+      "oficial": "4833",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bac.2025.counties.Olt.present",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "1766",
+      "oficial": "1766",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.en.2026.counties.Valcea.atLeast5",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "1873",
+      "oficial": "1873",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.en.2026.counties.Sibiu.candidates",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "3034",
+      "oficial": "3034",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bac.2026.counties.Caras Severin.passed",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "903",
+      "oficial": "903",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.en.2026.counties.Mures.candidates",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "3696",
+      "oficial": "3696",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bac.2026.counties.Maramures.present",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "3018",
+      "oficial": "3018",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.en.2025.counties.Buzau.atLeast5",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "2539",
+      "oficial": "2539",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bac.2026.counties.Giurgiu.passed",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "615",
+      "oficial": "615",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bac.2025.counties.Iasi.passed",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "3664",
+      "oficial": "3664",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.en.2026.counties.Braila.candidates",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "1720",
+      "oficial": "1720",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bac.2026.counties.Covasna.passed",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "912",
+      "oficial": "912",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.en.2026.counties.Botosani.candidates",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "2984",
+      "oficial": "2984",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bac.2026.counties.Sibiu.passed",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "1958",
+      "oficial": "1958",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.en.2025.counties.Brasov.atLeast5",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "3818",
+      "oficial": "3818",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bac.2026.counties.Cluj.passed",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "3755",
+      "oficial": "3755",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.en.2026.counties.Alba.atLeast5",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "1911",
+      "oficial": "1911",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.en.2025.counties.Salaj.atLeast5",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "1302",
+      "oficial": "1302",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.en.2025.counties.Bistrita Nasaud.candidates",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "2512",
+      "oficial": "2512",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.en.2026.counties.Satu Mare.candidates",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "2366",
+      "oficial": "2366",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.en.2026.counties.Maramures.average",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "6.50",
+      "oficial": "6.50",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bac.2025.counties.Mures.present",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "2693",
+      "oficial": "2693",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.bac.2026.counties.Harghita.present",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "2321",
+      "oficial": "2321",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.en.2026.counties.Brasov.atLeast5",
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "pe_site": "3571",
+      "oficial": "3571",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    }
+  ],
+  "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+  "referinta_oficiala": null,
+  "nivel": "verde",
+  "motive": [
+    "30 celule identice cu sursa oficială"
+  ]
+}
