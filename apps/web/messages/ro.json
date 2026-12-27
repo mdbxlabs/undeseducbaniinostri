@@ -1482,5 +1482,9 @@
   "pb_central_short": "Central",
   "pb_local_short": "Local",
   "pb_source": "Ministerul Finanțelor, „Număr salariați bugetari”. Sunt numărate posturi ocupate, nu persoane și nu salarii.",
-  "pb_source_link": "Pagina Ministerului Finanțelor"
+  "pb_source_link": "Pagina Ministerului Finanțelor",
+  "loc_audit_title": "Ce a constatat Curtea de Conturi",
+  "loc_audit_body": "Raportul Curții de Conturi despre finanțele locale din județul {county} pe anul {year}: venituri, cheltuieli, datorii, arierate și abaterile găsite la control. Este un document PDF, pe întreg județul.",
+  "loc_audit_report": "Raportul județului (PDF)",
+  "loc_audit_all": "Toate rapoartele"
 }
