@@ -10,27 +10,36 @@ import {
   TableRow,
 } from '../components/ui/table'
 import { collectFetches, dayForm, type Freshness, freshnessOf, GRACE_DAYS } from '../lib/freshness'
+import { snapshot } from '../lib/snapshot'
 import { domainLabel, getSources, statusLabel } from '../lib/sources'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
 
+const FETCHES = [
+  'achizitii-ted',
+  'alegeri',
+  'bgc',
+  'bugete-locale',
+  'cofog',
+  'datorie',
+  'entitati',
+  'fonduri',
+  'indicatori',
+  'recente',
+  'senat-legi',
+].map((name) => snapshot(`${name}.json`, (raw) => collectFetches([raw])))
+
 const getFreshness = createServerFn({ method: 'GET' }).handler(async () => {
-  const [sources, ...snaps] = await Promise.all([
-    getSources(),
-    import('../data/achizitii-ted.json'),
-    import('../data/alegeri.json'),
-    import('../data/bgc.json'),
-    import('../data/bugete-locale.json'),
-    import('../data/cofog.json'),
-    import('../data/datorie.json'),
-    import('../data/entitati.json'),
-    import('../data/fonduri.json'),
-    import('../data/indicatori.json'),
-    import('../data/recente.json'),
-    import('../data/senat-legi.json'),
-  ])
+  const [sources, ...maps] = await Promise.all([getSources(), ...FETCHES.map((read) => read())])
   const now = new Date()
-  const rows = freshnessOf(sources, collectFetches(snaps.map((s) => s.default)), now)
+  const latest = new Map<string, string>()
+  for (const map of maps) {
+    for (const [id, at] of map) {
+      const prev = latest.get(id)
+      if (!prev || Date.parse(at) > Date.parse(prev)) latest.set(id, at)
+    }
+  }
+  const rows = freshnessOf(sources, latest, now)
   return { now: now.toISOString(), rows }
 })
 

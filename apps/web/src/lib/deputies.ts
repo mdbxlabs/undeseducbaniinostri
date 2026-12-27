@@ -4,6 +4,7 @@ import { z } from 'zod'
 import { loadCdep } from './cdep'
 import { OPTIONS, type Option, officialVoteUrl } from './cdep-voturi'
 import { isSourceActive } from './preview'
+import { snapshot } from './snapshot'
 import { fold } from './text'
 
 /**
@@ -53,48 +54,54 @@ type Loaded = {
   cdepFetchedAt: string
 }
 
-let cache: Promise<Loaded> | undefined
-function load(): Promise<Loaded> {
-  cache ??= Promise.all([loadCdep(), import('../data/cdep-voturi.json')]).then(
-    ([cdep, { default: raw }]) => {
-      const people: Person[] = []
-      for (const g of cdep.groups) {
-        for (const d of g.deputies) {
-          people.push({
-            id: d.id,
-            name: d.name,
-            groupId: g.id,
-            groupName: g.name,
-            circumscription: d.circumscription,
-            since: d.since,
-            until: null,
-            inOffice: true,
-          })
-        }
-      }
-      const groupName = new Map(cdep.groups.map((g) => [g.id, g.name]))
-      for (const d of cdep.ended) {
-        people.push({
-          id: d.id,
-          name: d.name,
-          groupId: d.groupId,
-          groupName: groupName.get(d.groupId) ?? '',
-          circumscription: d.circumscription,
-          since: null,
-          until: d.until,
-          inOffice: false,
-        })
-      }
-      return {
-        people,
-        text: people.map((p) => fold(`${p.name} ${p.circumscription?.name ?? ''}`)),
-        votes: votesSchema.parse(raw),
-        legislature: cdep.legislature,
-        cdepFetchedAt: cdep.fetchedAt,
-      }
-    },
-  )
-  return cache
+const readVotes = snapshot('cdep-voturi.json', (raw) => votesSchema.parse(raw))
+
+function build(cdep: Awaited<ReturnType<typeof loadCdep>>, votes: z.infer<typeof votesSchema>) {
+  const people: Person[] = []
+  for (const g of cdep.groups) {
+    for (const d of g.deputies) {
+      people.push({
+        id: d.id,
+        name: d.name,
+        groupId: g.id,
+        groupName: g.name,
+        circumscription: d.circumscription,
+        since: d.since,
+        until: null,
+        inOffice: true,
+      })
+    }
+  }
+  const groupName = new Map(cdep.groups.map((g) => [g.id, g.name]))
+  for (const d of cdep.ended) {
+    people.push({
+      id: d.id,
+      name: d.name,
+      groupId: d.groupId,
+      groupName: groupName.get(d.groupId) ?? '',
+      circumscription: d.circumscription,
+      since: null,
+      until: d.until,
+      inOffice: false,
+    })
+  }
+  return {
+    people,
+    text: people.map((p) => fold(`${p.name} ${p.circumscription?.name ?? ''}`)),
+    votes,
+    legislature: cdep.legislature,
+    cdepFetchedAt: cdep.fetchedAt,
+  }
+}
+
+// Recalculat numai când unul dintre cele două instantanee s-a schimbat.
+let cache: { cdep: unknown; votes: unknown; value: Loaded } | undefined
+async function load(): Promise<Loaded> {
+  const [cdep, votes] = await Promise.all([loadCdep(), readVotes()])
+  if (cache?.cdep !== cdep || cache.votes !== votes) {
+    cache = { cdep, votes, value: build(cdep, votes) }
+  }
+  return cache.value
 }
 
 /** Deputații (în funcție sau nu) al căror nume sau circumscripție conține textul căutat. */

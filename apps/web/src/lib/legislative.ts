@@ -3,6 +3,7 @@ import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 import { partiesOf } from './party-label'
 import { isSourceActive } from './preview'
+import { snapshot } from './snapshot'
 import { fold } from './text'
 
 /** Fișele inițiativelor legislative de la Senat, așa cum le arată senat.ro. */
@@ -69,19 +70,15 @@ export function medianDays(values: number[]): number | null {
 }
 
 type Loaded = { bills: Bill[]; years: string[]; text: string[]; fetchedAt: string }
-let cache: Promise<Loaded> | undefined
-function load(): Promise<Loaded> {
-  cache ??= import('../data/senat-legi.json').then(({ default: raw }) => {
-    const snap = snapshotSchema.parse(raw)
-    return {
-      bills: snap.bills,
-      years: [...new Set(snap.bills.map((b) => b.id.split('/')[1] as string))].sort(),
-      text: snap.bills.map((b) => fold(`${b.id} ${b.title} ${b.initiators} ${b.cdep ?? ''}`)),
-      fetchedAt: snap.fetchedAt,
-    }
-  })
-  return cache
-}
+const load = snapshot('senat-legi.json', (raw): Loaded => {
+  const snap = snapshotSchema.parse(raw)
+  return {
+    bills: snap.bills,
+    years: [...new Set(snap.bills.map((b) => b.id.split('/')[1] as string))].sort(),
+    text: snap.bills.map((b) => fold(`${b.id} ${b.title} ${b.initiators} ${b.cdep ?? ''}`)),
+    fetchedAt: snap.fetchedAt,
+  }
+})
 
 /** Toate fișele (pe server), pentru alte pagini care le agregă. */
 export async function getLegislativeBills() {

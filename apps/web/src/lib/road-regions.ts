@@ -1,6 +1,7 @@
 import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
+import { optionalSnapshot } from './snapshot'
 
 const snapshotSchema = z.object({
   sourceId: z.literal('eurostat-indicatori'),
@@ -25,12 +26,9 @@ const snapshotSchema = z.object({
 })
 export type RoadRegions = z.infer<typeof snapshotSchema>
 
-const files = import.meta.glob('../data/drumuri-regiuni.json', { import: 'default' })
-
-export async function loadRoadRegions(): Promise<RoadRegions | null> {
-  const load = files['../data/drumuri-regiuni.json']
-  return load ? snapshotSchema.parse(await load()) : null
-}
+export const loadRoadRegions = optionalSnapshot('drumuri-regiuni.json', (raw) =>
+  snapshotSchema.parse(raw),
+)
 
 export const getRoadRegions = createServerFn({ method: 'GET' }).handler(() => loadRoadRegions())
 export const roadRegionsQuery = queryOptions({

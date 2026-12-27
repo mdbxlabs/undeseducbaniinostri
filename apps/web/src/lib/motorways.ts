@@ -5,6 +5,7 @@ import type { FeatureCollection, Geometry } from 'geojson'
 import { z } from 'zod'
 import { compareDecimal, toBani } from './money'
 import { isSourceActive } from './preview'
+import { optionalSnapshot, snapshot } from './snapshot'
 
 /**
  * Autostrăzile și drumurile expres, din extrasul OpenStreetMap (ETL-ul `autostrazi`).
@@ -181,20 +182,14 @@ export function contractsByRef(snap: TedSnap, top = 5): Record<string, RefContra
 }
 
 // Instantaneul ajunge pe main abia după publicare: până atunci pagina spune că lipsește.
-const files = import.meta.glob(
-  ['../data/autostrazi.json', '../data/cnir-proiecte.json', '../data/drumuri-ted.json'],
-  { import: 'default' },
-)
+type Indicators = {
+  indicators: {
+    id: string
+    series: Record<string, Record<string, [string | null, string | null]>>
+  }[]
+}
 
-export async function loadOfficialKm(): Promise<MotorwayView['official']> {
-  const { default: raw } = (await import('../data/indicatori.json')) as unknown as {
-    default: {
-      indicators: {
-        id: string
-        series: Record<string, Record<string, [string | null, string | null]>>
-      }[]
-    }
-  }
+const readOfficialKm = snapshot('indicatori.json', (raw: Indicators): MotorwayView['official'] => {
   const ind = raw.indicators.find((i) => i.id === 'autostrazi_km')
   const ro = ind?.series.RO
   if (!ro) return null
@@ -203,12 +198,12 @@ export async function loadOfficialKm(): Promise<MotorwayView['official']> {
     .map(([year, [v]]) => ({ year, km: v as string }))
     .sort((a, b) => a.year.localeCompare(b.year))
   return { verified: isSourceActive('eurostat-indicatori'), series }
-}
+})
 
-async function loadCnir(): Promise<MotorwayView['cnir']> {
-  const load = files['../data/cnir-proiecte.json']
-  if (!load) return null
-  const snap = (await load()) as {
+export const loadOfficialKm = () => readOfficialKm()
+
+const loadCnir = optionalSnapshot('cnir-proiecte.json', (raw): MotorwayView['cnir'] => {
+  const snap = raw as {
     fetchedAt: string
     projects: (CnirProject & { ref: string | null })[]
   }
@@ -233,13 +228,12 @@ async function loadCnir(): Promise<MotorwayView['cnir']> {
     })
   }
   return { verified: isSourceActive('cnir-proiecte'), fetchedAt: snap.fetchedAt, byRef }
-}
+})
 
-async function loadContracts(): Promise<MotorwayView['contracts']> {
-  const load = files['../data/drumuri-ted.json']
-  if (!load) return null
-  return { verified: isSourceActive('ted-csv'), byRef: contractsByRef((await load()) as TedSnap) }
-}
+const loadContracts = optionalSnapshot('drumuri-ted.json', (raw): MotorwayView['contracts'] => ({
+  verified: isSourceActive('ted-csv'),
+  byRef: contractsByRef(raw as TedSnap),
+}))
 
 /** Adună două lungimi zecimale cu o zecimală, fără float. */
 export function addKm(a: string, b: string): string {
@@ -251,38 +245,40 @@ export function addKm(a: string, b: string): string {
   return `${t / 10n}.${t % 10n}`
 }
 
-let cache: Promise<MotorwayView | null> | undefined
-export function loadMotorways(): Promise<MotorwayView | null> {
-  cache ??= (async () => {
-    const load = files['../data/autostrazi.json']
-    if (!load) return null
-    const snap = snapshotSchema.parse(await load())
-    const { default: judete } = (await import('../data/judete.geo.json')) as unknown as {
-      default: FeatureCollection<Geometry>
-    }
-    const projection = geoMercator().fitSize([MAP_W, MAP_H], judete)
-    const path = geoPath(projection).digits(1)
-    return {
-      verified: isSourceActive('osm-autostrazi'),
-      osmTimestamp: snap.osmTimestamp,
-      fetchedAt: snap.fetchedAt ?? null,
-      attribution: snap.attribution,
-      url: snap.url,
-      roads: snap.roads,
-      totals: snap.totals,
-      unnamedKm: snap.unnamedKm,
-      counties: judete.features.map((f) => path(f) ?? ''),
-      lines: snap.lines.map((l) => ({
-        ref: l.ref,
-        status: l.status,
-        d: path({ type: 'LineString', coordinates: l.coords }) ?? '',
-      })),
-      official: await loadOfficialKm(),
-      cnir: await loadCnir(),
-      contracts: await loadContracts(),
-    }
-  })()
-  return cache
+const loadMap = optionalSnapshot('autostrazi.json', async (raw) => {
+  const snap = snapshotSchema.parse(raw)
+  const { default: judete } = (await import('../data/judete.geo.json')) as unknown as {
+    default: FeatureCollection<Geometry>
+  }
+  const projection = geoMercator().fitSize([MAP_W, MAP_H], judete)
+  const path = geoPath(projection).digits(1)
+  return {
+    verified: isSourceActive('osm-autostrazi'),
+    osmTimestamp: snap.osmTimestamp,
+    fetchedAt: snap.fetchedAt ?? null,
+    attribution: snap.attribution,
+    url: snap.url,
+    roads: snap.roads,
+    totals: snap.totals,
+    unnamedKm: snap.unnamedKm,
+    counties: judete.features.map((f) => path(f) ?? ''),
+    lines: snap.lines.map((l) => ({
+      ref: l.ref,
+      status: l.status,
+      d: path({ type: 'LineString', coordinates: l.coords }) ?? '',
+    })),
+  }
+})
+
+export async function loadMotorways(): Promise<MotorwayView | null> {
+  const map = await loadMap()
+  if (!map) return null
+  const [official, cnir, contracts] = await Promise.all([
+    loadOfficialKm(),
+    loadCnir(),
+    loadContracts(),
+  ])
+  return { ...map, official, cnir, contracts }
 }
 
 export const getMotorways = createServerFn({ method: 'GET' }).handler(() => loadMotorways())

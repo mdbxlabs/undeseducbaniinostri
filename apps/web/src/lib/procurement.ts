@@ -3,6 +3,7 @@ import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 import { compareDecimal, toBani } from './money'
 import { isSourceActive } from './preview'
+import { snapshot } from './snapshot'
 import { fold } from './text'
 
 /**
@@ -77,20 +78,16 @@ type Loaded = {
   winnerText: string[]
 }
 
-let cache: Promise<Loaded> | undefined
-function load(): Promise<Loaded> {
-  cache ??= import('../data/achizitii-ted.json').then(({ default: raw }) => {
-    const snap = snapshotSchema.parse(raw)
-    const text = ([cui, name]: RawParty) => fold(`${name ?? ''} ${cui ?? ''}`)
-    return {
-      snap,
-      years: [...new Set(snap.notices.map((n) => n[1].slice(0, 4)))].sort(),
-      buyerText: snap.buyers.map(text),
-      winnerText: snap.winners.map(text),
-    }
-  })
-  return cache
-}
+const load = snapshot('achizitii-ted.json', (raw) => {
+  const snap = snapshotSchema.parse(raw)
+  const text = ([cui, name]: RawParty) => fold(`${name ?? ''} ${cui ?? ''}`)
+  return {
+    snap,
+    years: [...new Set(snap.notices.map((n) => n[1].slice(0, 4)))].sort(),
+    buyerText: snap.buyers.map(text),
+    winnerText: snap.winners.map(text),
+  }
+})
 
 function fromBani(b: bigint): string {
   const neg = b < 0n

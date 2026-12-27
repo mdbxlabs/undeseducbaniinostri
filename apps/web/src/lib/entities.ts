@@ -5,6 +5,7 @@ import { z } from 'zod'
 import { localityByCui } from './local-budgets'
 import { isSourceActive } from './preview'
 import { buyerActivity, buyerWinners, latestYearCountsByCui } from './procurement'
+import { snapshot } from './snapshot'
 import { fold } from './text'
 
 const snapshotSchema = z.object({
@@ -52,36 +53,28 @@ type Loaded = {
   counties: string[]
 }
 
-let cache: Promise<Loaded> | undefined
-
-/** Încărcat o singură dată pe server; lista completă nu ajunge în browser. */
-function load(): Promise<Loaded> {
-  cache ??= import('../data/entitati.json').then(({ default: raw }) => {
-    const snap = snapshotSchema.parse(raw)
-    const entities = snap.rows.map(([cui, name, county, uat, parentCui, parentName]) => ({
-      cui,
-      name,
-      county,
-      uat,
-      parentCui,
-      parentName,
-    }))
-    return {
-      meta: {
-        updated: snap.updated,
-        url: snap.url,
-        sha256: snap.sha256,
-        fetchedAt: snap.fetchedAt,
-      },
-      entities,
-      haystack: entities.map((e) => fold(`${e.name} ${e.uat ?? ''} ${e.cui}`)),
-      counties: [...new Set(entities.map((e) => e.county))].sort((a, b) =>
-        a.localeCompare(b, 'ro'),
-      ),
-    }
-  })
-  return cache
-}
+const load = snapshot('entitati.json', (raw): Loaded => {
+  const snap = snapshotSchema.parse(raw)
+  const entities = snap.rows.map(([cui, name, county, uat, parentCui, parentName]) => ({
+    cui,
+    name,
+    county,
+    uat,
+    parentCui,
+    parentName,
+  }))
+  return {
+    meta: {
+      updated: snap.updated,
+      url: snap.url,
+      sha256: snap.sha256,
+      fetchedAt: snap.fetchedAt,
+    },
+    entities,
+    haystack: entities.map((e) => fold(`${e.name} ${e.uat ?? ''} ${e.cui}`)),
+    counties: [...new Set(entities.map((e) => e.county))].sort((a, b) => a.localeCompare(b, 'ro')),
+  }
+})
 
 export const PAGE_SIZE = 50
 

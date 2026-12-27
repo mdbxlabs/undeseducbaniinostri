@@ -1,5 +1,29 @@
 import { sources } from '@udbn/registry'
 import { isRedistributable, isSourceActive } from '../preview'
+import { snapshot } from '../snapshot'
+
+const readCofog = snapshot('cofog.json', (raw: typeof import('../../data/cofog.json')) => raw)
+const readBgc = snapshot('bgc.json', (raw: typeof import('../../data/bgc.json')) => raw)
+const readBugeteLocale = snapshot(
+  'bugete-locale.json',
+  (raw: typeof import('../../data/bugete-locale.json')) => raw,
+)
+const readEntitati = snapshot(
+  'entitati.json',
+  (raw: typeof import('../../data/entitati.json')) => raw,
+)
+const readAchizitiiTed = snapshot(
+  'achizitii-ted.json',
+  (raw: typeof import('../../data/achizitii-ted.json')) => raw,
+)
+const readSenatLegi = snapshot(
+  'senat-legi.json',
+  (raw: typeof import('../../data/senat-legi.json')) => raw,
+)
+const readIndicatori = snapshot(
+  'indicatori.json',
+  (raw: typeof import('../../data/indicatori.json')) => raw,
+)
 
 /** Un set de date expus prin MCP: rânduri plate, coloane descrise, sursă verificabilă. */
 export type Dataset = {
@@ -67,7 +91,7 @@ export const DATASETS: Dataset[] = [
       value: 'valoare zecimală ca text; null = lipsă, nu zero',
     },
     rows: async () => {
-      const { default: d } = await import('../../data/cofog.json')
+      const d = await readCofog()
       return d.rows.map(([geo, year, cofog, unit, value]) => ({
         geo: geo as string,
         year: year as number,
@@ -90,7 +114,7 @@ export const DATASETS: Dataset[] = [
       pct_gdp: '% din PIB, text zecimal',
     },
     rows: async () => {
-      const { default: d } = await import('../../data/bgc.json')
+      const d = await readBgc()
       return d.periods.flatMap((p) =>
         p.lines.map(([key, label, amount, pib]) => ({
           period_end: p.end,
@@ -119,7 +143,7 @@ export const DATASETS: Dataset[] = [
       lei: 'valoare în lei, text zecimal; null = lipsă',
     },
     rows: async () => {
-      const { default: d } = await import('../../data/bugete-locale.json')
+      const d = await readBugeteLocale()
       const byId = new Map(d.entities.map((e) => [e.id, e]))
       const out: Record<string, string | number | null>[] = []
       for (const [year, rows] of Object.entries(d.years)) {
@@ -159,7 +183,7 @@ export const DATASETS: Dataset[] = [
       parent_name: 'ordonatorul principal',
     },
     rows: async () => {
-      const { default: d } = await import('../../data/entitati.json')
+      const d = await readEntitati()
       return d.rows.map(([cui, name, county, uat, parent_cui, parent_name]) => ({
         cui: cui ?? null,
         name: name ?? null,
@@ -188,7 +212,7 @@ export const DATASETS: Dataset[] = [
       framework_currency: 'moneda plafonului',
     },
     rows: async () => {
-      const { default: d } = await import('../../data/achizitii-ted.json')
+      const d = await readAchizitiiTed()
       const fmt = (table: (string | null)[][], idx: number[]) =>
         idx
           .map((i) => {
@@ -244,7 +268,7 @@ export const DATASETS: Dataset[] = [
       votes: 'voturile finale consemnate, „cameră dată: pentru/contra/abțineri”',
     },
     rows: async () => {
-      const { default: d } = await import('../../data/senat-legi.json')
+      const d = await readSenatLegi()
       return d.bills.map((b) => ({
         id: b.id,
         cdep: b.cdep,
@@ -282,7 +306,7 @@ export const DATASETS: Dataset[] = [
       flag: 'marcajul Eurostat (de ex. p = provizoriu) sau null',
     },
     rows: async () => {
-      const { default: d } = await import('../../data/indicatori.json')
+      const d = await readIndicatori()
       return d.indicators.flatMap((i) =>
         Object.entries(i.series).flatMap(([geo, byYear]) =>
           Object.entries(byYear as Record<string, [string | null, string | null]>).map(

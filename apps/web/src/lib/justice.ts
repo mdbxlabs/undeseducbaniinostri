@@ -2,6 +2,7 @@ import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 import { isSourceActive } from './preview'
+import { snapshot } from './snapshot'
 
 const series = z.record(z.string(), z.record(z.string(), z.string().regex(/^\d+\.\d+$/)))
 const snapshotSchema = z.object({
@@ -20,8 +21,10 @@ const snapshotSchema = z.object({
 export type Justice = z.infer<typeof snapshotSchema>
 export type JusticeKey = keyof Justice['indicators']
 
+const read = snapshot('justitie.json', (raw) => snapshotSchema.parse(raw))
+
 export async function loadJustice() {
-  const data = snapshotSchema.parse((await import('../data/justitie.json')).default)
+  const data = await read()
   return { data, verified: isSourceActive('ue-justitie') }
 }
 

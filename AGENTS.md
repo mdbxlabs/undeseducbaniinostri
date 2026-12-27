@@ -43,6 +43,8 @@ Proiect: site civic despre banii publici și legile României. Citește
 ## Stil
 
 - Biome (2 spații, ghilimele simple, fără `;`), TypeScript strict.
+- Instantaneele din `apps/web/src/data` se citesc doar prin `apps/web/src/lib/snapshot.ts`, nu prin `import`:
+  serverul le reîmprospătează din `main` la fiecare oră, fără publicare.
 - Tabele: doar componentele din `apps/web/src/components/ui/table.tsx`; sortare și filtre cu TanStack Table.
 - Previzualizarea și verificarea surselor: `PREVIEW` și `isSourceActive` din `apps/web/src/lib/preview.ts`, fără copii locale.
 - Identitate vizuală: hârtie de registru, cerneală `ink`; tricolorul (`ro-blue`, `ro-yellow`,

@@ -2,6 +2,7 @@ import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
 import { sources } from '@udbn/registry'
 import { z } from 'zod'
+import { snapshot } from './snapshot'
 
 export const DIVISIONS = [
   'GF01',
@@ -59,8 +60,7 @@ export type CofogData = {
   index: Index
 }
 
-export async function loadCofog(): Promise<CofogData> {
-  const raw = (await import('../data/cofog.json')).default
+export const loadCofog = snapshot('cofog.json', (raw): CofogData => {
   const snap = snapshotSchema.parse(raw)
   const index: Index = {}
   const years = new Set<number>()
@@ -85,7 +85,7 @@ export async function loadCofog(): Promise<CofogData> {
     years: [...years].sort((a, b) => a - b),
     index,
   }
-}
+})
 
 export const getCofog = createServerFn({ method: 'GET' }).handler(() => loadCofog())
 

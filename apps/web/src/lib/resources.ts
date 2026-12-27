@@ -2,6 +2,7 @@ import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 import { isSourceActive } from './preview'
+import { snapshot } from './snapshot'
 
 const decimal = z.string().regex(/^-?\d+(\.\d+)?$/)
 const row = z.record(z.string(), decimal)
@@ -16,8 +17,10 @@ const snapshotSchema = z.object({
 })
 export type Resources = z.infer<typeof snapshotSchema>
 
+const read = snapshot('resurse.json', (raw) => snapshotSchema.parse(raw))
+
 export async function loadResources() {
-  const data = snapshotSchema.parse((await import('../data/resurse.json')).default)
+  const data = await read()
   return { data, verified: isSourceActive('eurostat-resurse') }
 }
 

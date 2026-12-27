@@ -2,6 +2,7 @@ import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 import { isSourceActive } from './preview'
+import { snapshot } from './snapshot'
 
 /** Rezultatele alegerilor (Rezultate Vot, din datele oficiale AEP), național, județ, UAT. */
 const counts = z.object({
@@ -31,11 +32,7 @@ const snapshotSchema = z.object({
 type Election = z.infer<typeof election>
 type Counts = z.infer<typeof counts>
 
-let cache: Promise<z.infer<typeof snapshotSchema>> | undefined
-function load() {
-  cache ??= import('../data/alegeri.json').then(({ default: raw }) => snapshotSchema.parse(raw))
-  return cache
-}
+const load = snapshot('alegeri.json', (raw) => snapshotSchema.parse(raw))
 
 /** Procent cu o zecimală, din numere întregi (fără float în rezultat). */
 export function share(part: number, whole: number): string | null {

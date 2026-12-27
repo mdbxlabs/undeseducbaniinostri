@@ -23,7 +23,6 @@ import {
   samePeriodYearBefore,
 } from '../lib/bgc'
 import { formatDecimal, formatPercent, shiftDecimal } from '../lib/decimal'
-import { toBani } from '../lib/money'
 import { PREVIEW } from '../lib/preview'
 import { SPENDING } from '../lib/spending-lines'
 import { m } from '../paraglide/messages.js'

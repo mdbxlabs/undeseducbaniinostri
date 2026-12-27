@@ -3,6 +3,7 @@ import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 import { toBani } from './money'
 import { isSourceActive } from './preview'
+import { snapshot } from './snapshot'
 
 /**
  * Contractele atribuite prin SEAP (setul ADR de pe data.gov.ro), agregate de ETL-ul `sicap`.
@@ -99,9 +100,11 @@ export function windowTotal(snap: SicapSnapshot, masura: Masura): Total {
 
 const TOP = 25
 
+const read = snapshot('sicap.json', (raw) => snapshotSchema.parse(raw))
+
 /** Ce trimite serverul paginii: totalurile și primele rânduri, nu tot instantaneul (600 KB). */
 export async function loadSicap() {
-  const snap = snapshotSchema.parse((await import('../data/sicap.json')).default)
+  const snap = await read()
   const quarters = Object.keys(snap.quarters).sort()
   return {
     verified: isSourceActive('anap-sicap'),

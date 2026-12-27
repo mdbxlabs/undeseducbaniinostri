@@ -2,6 +2,7 @@ import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
 import { sources } from '@udbn/registry'
 import { z } from 'zod'
+import { snapshot } from './snapshot'
 
 const decimal = z.string().regex(/^-?\d+(\.\d+)?$/)
 
@@ -26,15 +27,14 @@ const snapshotSchema = z.object({
 export type Period = z.infer<typeof snapshotSchema>['periods'][number]
 export type BgcData = { periods: Period[]; verified: boolean }
 
-export async function loadBgc(): Promise<BgcData> {
-  const raw = (await import('../data/bgc.json')).default
+export const loadBgc = snapshot('bgc.json', (raw): BgcData => {
   const snap = snapshotSchema.parse(raw)
   const source = sources.find((s) => s.id === 'mf-executie-bgc')
   return {
     periods: [...snap.periods].sort((a, b) => a.end.localeCompare(b.end)),
     verified: source?.status === 'activ' && source.verifiedAt !== null,
   }
-}
+})
 
 export const getBgc = createServerFn({ method: 'GET' }).handler(() => loadBgc())
 

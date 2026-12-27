@@ -2,6 +2,7 @@ import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 import { isSourceActive } from './preview'
+import { snapshot } from './snapshot'
 
 const decimal = z.string().regex(/^-?\d+(\.\d+)?$/)
 const change = z.object({ annual: decimal.nullable(), since2021: decimal.nullable() })
@@ -35,8 +36,10 @@ const snapshotSchema = z.object({
 export type Living = z.infer<typeof snapshotSchema>
 export type LivingItem = z.infer<typeof item>
 
+const read = snapshot('trai.json', (raw) => snapshotSchema.parse(raw))
+
 export async function loadLiving() {
-  const data = snapshotSchema.parse((await import('../data/trai.json')).default)
+  const data = await read()
   return { data, verified: isSourceActive('eurostat-trai') }
 }
 

@@ -2,16 +2,12 @@ import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
 import type { FeatureCollection, Geometry } from 'geojson'
 import { z } from 'zod'
+import { snapshot } from './snapshot'
 
 export type UatProps = { siruta: string; name: string; county: string }
 type Geo = FeatureCollection<Geometry, UatProps> & { attribution: string }
 
-let cache: Promise<Geo> | undefined
-/** Toate contururile stau pe server; browserul primește doar județul cerut. */
-function load(): Promise<Geo> {
-  cache ??= import('../data/comune.geo.json').then(({ default: raw }) => raw as unknown as Geo)
-  return cache
-}
+const load = snapshot('comune.geo.json', (raw) => raw as Geo)
 
 export const getUatShapes = createServerFn({ method: 'GET' })
   .validator(z.object({ judet: z.string().max(40) }))

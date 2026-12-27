@@ -2,6 +2,7 @@ import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 import { isSourceActive } from './preview'
+import { snapshot } from './snapshot'
 
 const count = z.number().int().nonnegative()
 const groups = <T extends z.ZodType>(item: T) =>
@@ -21,8 +22,10 @@ const snapshotSchema = z.object({
 })
 export type Exams = z.infer<typeof snapshotSchema>
 
+const read = snapshot('examene.json', (raw) => snapshotSchema.parse(raw))
+
 export async function loadExams() {
-  const data = snapshotSchema.parse((await import('../data/examene.json')).default)
+  const data = await read()
   return { data, verified: isSourceActive('mec-examene') }
 }
 
