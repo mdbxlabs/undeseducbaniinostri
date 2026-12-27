@@ -1,0 +1,1 @@
+"""Surse ale Comisiei Europene."""

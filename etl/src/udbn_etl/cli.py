@@ -712,6 +712,65 @@ def _cmd_posturi(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_examene(args: argparse.Namespace) -> int:
+    from .mec import examene
+
+    ledger = Ledger(Path(args.data_dir))
+    results: dict[tuple[str, str], dict] = {}
+    urls: list[str] = []
+    fetched_at = ""
+    for exam, year, dataset in examene.SETS:
+        receipt, catalog = ledger.fetch(
+            examene.SOURCE_ID, examene.CATALOG.format(dataset), suffix=".json"
+        )
+        try:
+            if catalog is None:
+                raise ValueError(receipt.error)
+            url = examene.resource_url(catalog)
+            receipt, content = ledger.fetch(examene.SOURCE_ID, url, suffix=".xlsx")
+            if content is None:
+                raise ValueError(receipt.error)
+            parse = examene.bac if exam == "bac" else examene.evaluare
+            results[exam, year] = parse(examene.rows(content))
+        except ValueError as exc:
+            print(f"EROARE: {exam} {year}: {str(exc)[:160]}", file=sys.stderr)
+            return 2
+        fetched_at = receipt.fetched_at
+        urls.append(f"https://data.gov.ro/dataset/{dataset}")
+    snap = examene.web_snapshot(results, {"fetchedAt": fetched_at, "urls": urls})
+    out = Path(args.web)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    for (exam, year), data in sorted(results.items()):
+        print(f"{exam} {year}: {data['total']}")
+    return 0
+
+
+def _cmd_justitie(args: argparse.Namespace) -> int:
+    from .ue import justitie
+
+    ledger = Ledger(Path(args.data_dir))
+    receipt, page = ledger.fetch(justitie.SOURCE_ID, justitie.PAGE, suffix=".html")
+    try:
+        if page is None:
+            raise ValueError(receipt.error)
+        url = justitie.archive_url(page)
+        receipt, archive = ledger.fetch(justitie.SOURCE_ID, url, suffix=".zip")
+        if archive is None:
+            raise ValueError(receipt.error)
+        book = justitie.sheets(justitie.workbook(archive))
+        snap = justitie.web_snapshot(book, {"fetchedAt": receipt.fetched_at, "file": url})
+    except ValueError as exc:
+        print(f"EROARE: {str(exc)[:200]}", file=sys.stderr)
+        return 2
+    out = Path(args.web)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    for key, values in snap["indicators"].items():
+        print(f"{key}: {len(values)} țări; RO {values['RO']}")
+    return 0
+
+
 def _cmd_sicap(args: argparse.Namespace) -> int:
     from .sicap import contracte as sc
 
@@ -1284,6 +1343,14 @@ _REPRODUCIBILE["mf-posturi"] = (
     "posturi.json",
     lambda o, s: ["posturi", "--web", str(o)],
 )
+_REPRODUCIBILE["mec-examene"] = (
+    "examene.json",
+    lambda o, s: ["examene", "--web", str(o)],
+)
+_REPRODUCIBILE["ue-justitie"] = (
+    "justitie.json",
+    lambda o, s: ["justitie", "--web", str(o)],
+)
 _REGISTRY = Path(__file__).resolve().parents[3] / "packages" / "registry" / "sources.json"
 
 
@@ -1852,6 +1919,14 @@ def main(argv: list[str] | None = None) -> int:
     po = sub.add_parser("posturi", help="posturi ocupate în instituțiile publice (MF)")
     po.add_argument("--web", required=True)
     po.set_defaults(func=_cmd_posturi)
+
+    ex = sub.add_parser("examene", help="bacalaureat și evaluare națională, pe județe")
+    ex.add_argument("--web", required=True)
+    ex.set_defaults(func=_cmd_examene)
+
+    ju = sub.add_parser("justitie", help="tabloul de bord UE privind justiția")
+    ju.add_argument("--web", required=True)
+    ju.set_defaults(func=_cmd_justitie)
 
     hr = sub.add_parser("harta-regiuni", help="regiunile NUTS 2 din contururile județelor")
     hr.add_argument("--judete", required=True)
