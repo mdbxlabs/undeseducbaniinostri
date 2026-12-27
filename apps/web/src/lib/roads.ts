@@ -140,7 +140,7 @@ export type RoadsView = {
     withOffers: number
     framework: number
   }[]
-  winners: { name: string; total: string; count: number }[]
+  winners: { id: string; name: string; total: string; count: number }[]
   top: Record<RoadKind, Award[]>
 }
 
