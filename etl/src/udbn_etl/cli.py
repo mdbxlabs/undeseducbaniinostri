@@ -712,6 +712,45 @@ def _cmd_posturi(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_subventii(args: argparse.Namespace) -> int:
+    from .aep import subventii
+
+    ledger = Ledger(Path(args.data_dir))
+    urls: dict[str, str] = {}
+    fetched_at = ""
+    for number in range(1, 7):
+        receipt, page = ledger.fetch(
+            subventii.SOURCE_ID, subventii.search_url(number), suffix=".html"
+        )
+        if page is None:
+            print(f"EROARE: {receipt.error}", file=sys.stderr)
+            return 2
+        fetched_at = receipt.fetched_at
+        found = subventii.releases(page)
+        if not found:
+            break
+        urls.update(found)
+    if not urls:
+        print("EROARE: căutarea nu mai întoarce comunicate", file=sys.stderr)
+        return 2
+    months = {}
+    for month, url in urls.items():
+        r, data = ledger.fetch(subventii.SOURCE_ID, url, suffix=".html")
+        try:
+            if data is None:
+                raise ValueError(r.error)
+            months[month] = (url, subventii.parse(data))
+        except ValueError as exc:  # o lună necitită ar falsifica totalul: se oprește
+            print(f"EROARE: {month}: {str(exc)[:160]}", file=sys.stderr)
+            return 2
+    snap = subventii.web_snapshot(months, {"fetchedAt": fetched_at})
+    out = Path(args.web)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print(f"{len(months)} luni, total {snap['total']} lei, {len(snap['parties'])} partide")
+    return 0
+
+
 def _cmd_sicap(args: argparse.Namespace) -> int:
     from .sicap import contracte as sc
 
@@ -1284,6 +1323,10 @@ _REPRODUCIBILE["mf-posturi"] = (
     "posturi.json",
     lambda o, s: ["posturi", "--web", str(o)],
 )
+_REPRODUCIBILE["aep-subventii"] = (
+    "subventii.json",
+    lambda o, s: ["subventii", "--web", str(o)],
+)
 _REGISTRY = Path(__file__).resolve().parents[3] / "packages" / "registry" / "sources.json"
 
 
@@ -1852,6 +1895,10 @@ def main(argv: list[str] | None = None) -> int:
     po = sub.add_parser("posturi", help="posturi ocupate în instituțiile publice (MF)")
     po.add_argument("--web", required=True)
     po.set_defaults(func=_cmd_posturi)
+
+    sv = sub.add_parser("subventii", help="subvențiile virate partidelor (AEP)")
+    sv.add_argument("--web", required=True)
+    sv.set_defaults(func=_cmd_subventii)
 
     hr = sub.add_parser("harta-regiuni", help="regiunile NUTS 2 din contururile județelor")
     hr.add_argument("--judete", required=True)
