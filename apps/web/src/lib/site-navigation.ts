@@ -71,6 +71,7 @@ export const NAV: readonly NavSection[] = [
         note: m.soc_theme_saracie_lede,
         question: m.q_saracie,
       },
+      { href: '/justitie', label: m.ju_title, note: m.ju_nav_note, question: m.q_justitie },
       {
         href: '/sanatate',
         label: m.soc_theme_sanatate_title,

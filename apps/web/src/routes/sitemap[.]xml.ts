@@ -22,6 +22,7 @@ const STATIC = [
   '/costul-traiului',
   '/posturi',
   '/resurse',
+  '/justitie',
   '/mobilitate',
   '/autostrazi',
   '/drumuri',

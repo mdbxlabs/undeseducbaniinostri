@@ -33,6 +33,7 @@ import { Route as ExecutieRouteImport } from './routes/executie'
 import { Route as FonduriRouteImport } from './routes/fonduri'
 import { Route as GlosarRouteImport } from './routes/glosar'
 import { Route as HartaRouteImport } from './routes/harta'
+import { Route as JustitieRouteImport } from './routes/justitie'
 import { Route as LegislativRouteImport } from './routes/legislativ'
 import { Route as McpRouteImport } from './routes/mcp'
 import { Route as MetodologieRouteImport } from './routes/metodologie'
@@ -185,6 +186,11 @@ const GlosarRoute = GlosarRouteImport.update({
 const HartaRoute = HartaRouteImport.update({
   id: '/harta',
   path: '/harta',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JustitieRoute = JustitieRouteImport.update({
+  id: '/justitie',
+  path: '/justitie',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LegislativRoute = LegislativRouteImport.update({
@@ -378,6 +384,7 @@ export interface FileRoutesByFullPath {
   '/fonduri': typeof FonduriRoute
   '/glosar': typeof GlosarRoute
   '/harta': typeof HartaRoute
+  '/justitie': typeof JustitieRoute
   '/legislativ': typeof LegislativRoute
   '/mcp': typeof McpRoute
   '/metodologie': typeof MetodologieRoute
@@ -437,6 +444,7 @@ export interface FileRoutesByTo {
   '/fonduri': typeof FonduriRoute
   '/glosar': typeof GlosarRoute
   '/harta': typeof HartaRoute
+  '/justitie': typeof JustitieRoute
   '/legislativ': typeof LegislativRoute
   '/mcp': typeof McpRoute
   '/metodologie': typeof MetodologieRoute
@@ -497,6 +505,7 @@ export interface FileRoutesById {
   '/fonduri': typeof FonduriRoute
   '/glosar': typeof GlosarRoute
   '/harta': typeof HartaRoute
+  '/justitie': typeof JustitieRoute
   '/legislativ': typeof LegislativRoute
   '/mcp': typeof McpRoute
   '/metodologie': typeof MetodologieRoute
@@ -558,6 +567,7 @@ export interface FileRouteTypes {
     | '/fonduri'
     | '/glosar'
     | '/harta'
+    | '/justitie'
     | '/legislativ'
     | '/mcp'
     | '/metodologie'
@@ -617,6 +627,7 @@ export interface FileRouteTypes {
     | '/fonduri'
     | '/glosar'
     | '/harta'
+    | '/justitie'
     | '/legislativ'
     | '/mcp'
     | '/metodologie'
@@ -676,6 +687,7 @@ export interface FileRouteTypes {
     | '/fonduri'
     | '/glosar'
     | '/harta'
+    | '/justitie'
     | '/legislativ'
     | '/mcp'
     | '/metodologie'
@@ -736,6 +748,7 @@ export interface RootRouteChildren {
   FonduriRoute: typeof FonduriRoute
   GlosarRoute: typeof GlosarRoute
   HartaRoute: typeof HartaRoute
+  JustitieRoute: typeof JustitieRoute
   LegislativRoute: typeof LegislativRoute
   McpRoute: typeof McpRoute
   MetodologieRoute: typeof MetodologieRoute
@@ -939,6 +952,13 @@ declare module '@tanstack/react-router' {
       path: '/harta'
       fullPath: '/harta'
       preLoaderRoute: typeof HartaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/justitie': {
+      id: '/justitie'
+      path: '/justitie'
+      fullPath: '/justitie'
+      preLoaderRoute: typeof JustitieRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/legislativ': {
@@ -1200,6 +1220,7 @@ const rootRouteChildren: RootRouteChildren = {
   FonduriRoute: FonduriRoute,
   GlosarRoute: GlosarRoute,
   HartaRoute: HartaRoute,
+  JustitieRoute: JustitieRoute,
   LegislativRoute: LegislativRoute,
   McpRoute: McpRoute,
   MetodologieRoute: MetodologieRoute,
