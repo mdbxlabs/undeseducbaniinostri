@@ -1,0 +1,286 @@
+{
+  "source_id": "eurostat-resurse",
+  "licenta": "reutilizare autorizată cu menționarea sursei (Eurostat)",
+  "url_sursa": "https://ec.europa.eu/eurostat/databrowser/",
+  "samanta": 20261227,
+  "instantaneu_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+  "instantaneu_fetched_at": "2026-12-27T09:05:48.672956+00:00",
+  "probe": [
+    {
+      "eticheta": "$.comert.lemn_brut.2016.import_tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "1483699.3",
+      "oficial": "1483699.3",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.cherestea.2020.import_tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "242767.1",
+      "oficial": "242767.1",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.mix.2019.gaz",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "8954.101",
+      "oficial": "8954.101",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.energie.gaz.2018.productie",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "10277.681",
+      "oficial": "10277.681",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.lemn_brut.2016.export_tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "72324.3",
+      "oficial": "72324.3",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.mobila.2018.import_eur",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "416976671",
+      "oficial": "416976671",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.mobila.2025.import_tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "326787.7",
+      "oficial": "326787.7",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.energie.titei.2016.export",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "14.0",
+      "oficial": "14.0",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.mobila.2022.export_eur",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "867460717",
+      "oficial": "867460717",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.cherestea.2024.export_eur",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "512731492",
+      "oficial": "512731492",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.mix.2024.petrol",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "573.315",
+      "oficial": "573.315",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.mobila.2020.export_eur",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "582872182",
+      "oficial": "582872182",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.mix.2024.carbune",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "7959.655",
+      "oficial": "7959.655",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.energie.curent.2019.productie",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "59622.805",
+      "oficial": "59622.805",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.energie.gaz.2024.export",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "2289.309",
+      "oficial": "2289.309",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.mobila.2019.export_eur",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "639682940",
+      "oficial": "639682940",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.mix.2021.soare",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "1703.35",
+      "oficial": "1703.35",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.mix.2016.total",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "65103.043",
+      "oficial": "65103.043",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.energie.gaz.2021.productie",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "8937.894",
+      "oficial": "8937.894",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.lemn_brut.2015.export_tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "148352.4",
+      "oficial": "148352.4",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.mobila.2023.export_tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "258065.2",
+      "oficial": "258065.2",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.mix.2024.soare",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "3422.688",
+      "oficial": "3422.688",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.mobila.2015.export_tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "268552.7",
+      "oficial": "268552.7",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.energie.titei.2016.import",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "7468.0",
+      "oficial": "7468.0",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.energie.curent.2023.productie",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "57982.667",
+      "oficial": "57982.667",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.energie.titei.2023.export",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "11.696",
+      "oficial": "11.696",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.energie.titei.2024.export",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "6.422",
+      "oficial": "6.422",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.lemn_brut.2022.import_eur",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "169461589",
+      "oficial": "169461589",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.cherestea.2020.export_tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "1062030.6",
+      "oficial": "1062030.6",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.lemn.2019.foc",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "5641.34",
+      "oficial": "5641.34",
+      "stare": "identic",
+      "fetch_sha256": "93b65674839c505857c41fe43a1cbf2a09bedaf290af324673e1161361fe2927",
+      "detaliu": null
+    }
+  ],
+  "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
+  "referinta_oficiala": null,
+  "nivel": "verde",
+  "motive": [
+    "30 celule identice cu sursa oficială"
+  ]
+}
