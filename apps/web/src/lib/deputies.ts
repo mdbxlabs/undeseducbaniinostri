@@ -25,7 +25,16 @@ const counts = z.object({
 const votesSchema = z.object({
   sourceId: z.literal('cdep-voturi'),
   fetchedAt: z.iso.datetime({ offset: true }),
-  votes: z.array(z.object({ id: z.string(), at: z.string(), subject: z.string() })).min(1),
+  votes: z
+    .array(
+      z.object({
+        id: z.string(),
+        at: z.string(),
+        subject: z.string(),
+        cast: z.string().optional(),
+      }),
+    )
+    .min(1),
   deputies: z
     .array(
       counts.extend({ id: z.string(), name: z.string(), group: z.string(), listed: z.number() }),
@@ -181,3 +190,37 @@ export const getDeputy = createServerFn({ method: 'GET' })
 
 export const deputyQuery = (id: string) =>
   queryOptions({ queryKey: ['deputat', id], queryFn: () => getDeputy({ data: { id } }) })
+
+export const VOTES_SHOWN = 30
+const LETTER: Record<string, Option> = { d: 'da', n: 'nu', a: 'ab', '-': 'nevot' }
+
+/** Voturile la care deputatul apare pe listă, cele mai noi întâi, filtrate după subiect. */
+export function votesOf(
+  votes: readonly { id: string; at: string; subject: string; cast?: string | undefined }[],
+  id: string,
+  q: string,
+) {
+  const i = Number(id) - 1
+  const tokens = fold(q).split(' ').filter(Boolean)
+  const found = [...votes]
+    .sort((a, b) => Number(b.id) - Number(a.id))
+    .flatMap((v) => {
+      const option = LETTER[v.cast?.[i] ?? '']
+      if (!option) return []
+      const text = fold(v.subject)
+      if (!tokens.every((t) => text.includes(t))) return []
+      return [{ id: v.id, at: v.at, subject: v.subject, option, url: officialVoteUrl(v.id) }]
+    })
+  return { total: found.length, rows: found.slice(0, VOTES_SHOWN) }
+}
+
+export const getDeputyVotes = createServerFn({ method: 'GET' })
+  .validator(z.object({ id: z.string().regex(/^\d{1,6}$/), q: z.string().max(80) }))
+  .handler(async ({ data }) => votesOf((await readVotes()).votes, data.id, data.q))
+
+export const deputyVotesQuery = (id: string, q: string) =>
+  queryOptions({
+    queryKey: ['deputat-voturi', id, q],
+    queryFn: () => getDeputyVotes({ data: { id, q } }),
+    placeholderData: (prev) => prev,
+  })
