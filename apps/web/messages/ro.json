@@ -507,7 +507,7 @@
   "debt_col_interest": "Dobânzi plătite",
   "debt_eu": "UE",
   "debt_source": "Eurostat, tabelul gov_10dd_edpt1 (notificarea privind deficitul excesiv), administrația publică (S13).",
-  "debt_limits": "Datoria e un stoc la 31 decembrie; deficitul și dobânzile sunt fluxuri pe un an. Nu le adunăm. Nu sunt incluse datoriile companiilor de stat și garanțiile date de stat. Cifrele sunt revizuite la fiecare notificare (aprilie și octombrie).",
+  "debt_limits": "Datoria e un stoc la 31 decembrie; deficitul și dobânzile sunt fluxuri pe un an. Nu le adunăm. Datoriile firmelor de stat și garanțiile sunt arătate separat și nu se adună cu datoria. Cifrele sunt revizuite la fiecare notificare (aprilie și octombrie).",
   "search_label": "Caută o localitate, o instituție, o firmă, un deputat sau o lege",
   "search_placeholder": "Alba Iulia, un spital, o firmă, un deputat, o lege…",
   "search_localities": "Localități",
@@ -1547,5 +1547,18 @@
   "da_col_value": "Valoare",
   "da_person": "persoană fizică autorizată",
   "da_source": "Autoritatea pentru Digitalizarea României, operatorul SEAP, prin data.gov.ro: fișierele trimestriale „Achiziții directe”.",
-  "da_limits": "Valoarea declarată nu este suma plătită. Cumpărăturile făcute în afara SEAP nu apar. {implausible} rânduri cu valori peste {threshold} sunt aproape sigur erori de introducere și nu intră în totaluri. Persoanele fizice autorizate intră în totaluri, dar nu în liste."
+  "da_limits": "Valoarea declarată nu este suma plătită. Cumpărăturile făcute în afara SEAP nu apar. {implausible} rânduri cu valori peste {threshold} sunt aproape sigur erori de introducere și nu intră în totaluri. Persoanele fizice autorizate intră în totaluri, dar nu în liste.",
+  "sf_title": "Firme de stat și garanții: în afara datoriei publice",
+  "sf_note": "Datorii care pot ajunge la stat, dar nu sunt în datoria publică: ale entităților controlate de stat din afara administrației și garanțiile date de stat. Nu se adună cu datoria și nici între ele. Sursa: Eurostat, seturile gov_cl_liab și gov_cl_guar.",
+  "sf_liabilities": "Datoriile totale ale firmelor controlate de stat (inclusiv băncile de stat)",
+  "sf_guarantees": "Garanții acordate de stat",
+  "sf_loss": "din datorii: ale firmelor nefinanciare care au pierderi",
+  "sf_of_gdp": "din PIB, {year}",
+  "ex_cost_title": "Cât cheltuie statul pe un elev",
+  "ex_cost_note": "Cheltuiala publică anuală pe elev sau student, în standarde de putere de cumpărare (o unitate care ține cont de prețurile din fiecare țară), din Eurostat (educ_uoe_fine09). Nu sunt lei.",
+  "ex_eu_average": "Media UE",
+  "ex_primary": "Școala primară",
+  "ex_secondary": "Gimnaziu",
+  "ex_high": "Liceu",
+  "ex_university": "Universitate"
 }

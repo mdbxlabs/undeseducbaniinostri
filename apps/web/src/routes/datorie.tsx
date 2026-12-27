@@ -3,6 +3,7 @@ import { createFileRoute } from '@tanstack/react-router'
 import { AreaTrend } from '../components/charts/area-trend'
 import { TrendLine } from '../components/charts/trend-line'
 import { CountryPicker, shownCountries, useCompareCountries } from '../components/country-picker'
+import { StateFirms } from '../components/state-firms'
 import {
   Table,
   TableBody,
@@ -14,12 +15,17 @@ import {
 import { availableMembers, compareSeries } from '../lib/countries'
 import { debtQuery, value } from '../lib/debt'
 import { formatDecimal, formatPercent, shiftDecimal } from '../lib/decimal'
+import { stateFirmsQuery } from '../lib/extras'
 import { PREVIEW } from '../lib/preview'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
 
 export const Route = createFileRoute('/datorie')({
-  loader: ({ context }) => context.queryClient.ensureQueryData(debtQuery),
+  loader: ({ context }) =>
+    Promise.all([
+      context.queryClient.ensureQueryData(debtQuery),
+      context.queryClient.ensureQueryData(stateFirmsQuery),
+    ]),
   head: () => ({ meta: [{ title: `${m.debt_title()} | ${m.site_name()}` }] }),
   component: DebtPage,
 })
@@ -169,6 +175,8 @@ function DebtPage() {
           </TableBody>
         </Table>
       </section>
+
+      <StateFirms />
 
       <aside className="mt-16 grid gap-8 border-t-2 border-ink pt-6 md:grid-cols-2">
         <div>
