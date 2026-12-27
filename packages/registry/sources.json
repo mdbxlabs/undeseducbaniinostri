@@ -695,6 +695,31 @@
       "verifiedBy": "automat"
     },
     {
+      "id": "eurostat-resurse",
+      "domain": "buget",
+      "phase": 0,
+      "status": "in-lucru",
+      "institution": "Eurostat",
+      "name": {
+        "ro": "Eurostat: resursele",
+        "en": "Eurostat: resources"
+      },
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "measures": {
+        "ro": "Producția și comerțul cu gaz, țiței și curent, sursele curentului, lemnul recoltat și comerțul cu lemn, mobilă și aur.",
+        "en": "Gas, oil, electricity balances, power mix, wood removals, trade in wood, furniture and gold."
+      },
+      "notMeasured": {
+        "ro": "Nu arată contracte, redevențe, proprietarii exploatărilor sau tăierile ilegale.",
+        "en": "No contracts, royalties, owners or illegal logging."
+      },
+      "access": "api",
+      "format": ["json"],
+      "license": "reutilizare autorizată cu menționarea sursei (Eurostat)",
+      "frequency": "lunar",
+      "verifiedAt": null
+    },
+    {
       "id": "ue-coeziune",
       "domain": "fonduri",
       "phase": 0,
