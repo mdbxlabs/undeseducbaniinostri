@@ -11,6 +11,7 @@ import {
   TableHeader,
   TableRow,
 } from '../components/ui/table'
+import { longDate } from '../lib/dates'
 import { formatDecimal } from '../lib/decimal'
 import { directQuery } from '../lib/direct'
 import { PREVIEW } from '../lib/preview'
@@ -136,7 +137,7 @@ function Page() {
                 {p.numeAutoritate} → {p.numeCastigator ?? m.da_person()}
               </p>
               <p className="text-sm text-ink-soft">
-                {p.cpv} · {p.data} · {p.numar}
+                {p.cpv} · {longDate(p.data)} · {p.numar}
               </p>
             </li>
           ))}

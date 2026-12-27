@@ -2,6 +2,7 @@ import { useSuspenseQuery } from '@tanstack/react-query'
 import { Link } from '@tanstack/react-router'
 import type { ReactNode } from 'react'
 import { availableMembers, compareSeries } from '../lib/countries'
+import { longDate } from '../lib/dates'
 import { formatDecimal, formatPercent } from '../lib/decimal'
 import {
   type Indicator,
@@ -163,7 +164,7 @@ export function PreviewBanner({ verified, fetchedAt }: { verified: boolean; fetc
       )}
       {fetchedAt ? (
         <p className="mt-3 text-sm text-ink-soft">
-          {m.data_fetched({ date: fetchedAt.slice(0, 10) })}
+          {m.data_fetched({ date: longDate(fetchedAt) })}
         </p>
       ) : null}
     </>
@@ -202,6 +203,7 @@ export function ThemePage({ theme, children }: { theme: Theme; children?: ReactN
           .sort()
           .at(-1)}
       />
+      <p className="mt-2 max-w-prose text-sm text-ink-soft">{m.years_note()}</p>
       <CountryPicker available={available} />
       {list.length === 0 ? <p className="mt-10 text-ink-soft">{m.soc_chart_missing()}</p> : null}
       {list.map((ind) => (

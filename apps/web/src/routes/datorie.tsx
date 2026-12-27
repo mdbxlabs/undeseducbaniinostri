@@ -200,6 +200,7 @@ function Shell({ children }: { children?: React.ReactNode }) {
     <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8">
       <h1 className="text-3xl font-extrabold [font-stretch:80%]">{m.debt_title()}</h1>
       <p className="mt-4 max-w-prose text-lg text-ink-soft">{m.debt_lede()}</p>
+      <p className="mt-2 max-w-prose text-sm text-ink-soft">{m.years_note()}</p>
       {children}
     </div>
   )

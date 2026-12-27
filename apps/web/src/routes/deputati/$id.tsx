@@ -3,6 +3,7 @@ import { createFileRoute, Link } from '@tanstack/react-router'
 import { DeputyVotes } from '../../components/deputy-votes'
 import { ShareButton } from '../../components/share-button'
 import { share } from '../../lib/cdep-voturi'
+import { longDate } from '../../lib/dates'
 import { type DeputyView, deputyQuery, deputyVotesQuery } from '../../lib/deputies'
 import { PREVIEW } from '../../lib/preview'
 import { m } from '../../paraglide/messages.js'
@@ -190,8 +191,8 @@ function Limits({ d }: { d: DeputyView }) {
       </ul>
       <p className="mt-3 text-sm text-ink-soft">
         {m.dep_sources({
-          composition: d.fetchedAt.composition.slice(0, 10),
-          votes: d.fetchedAt.votes.slice(0, 10),
+          composition: longDate(d.fetchedAt.composition),
+          votes: longDate(d.fetchedAt.votes),
         })}
       </p>
     </aside>

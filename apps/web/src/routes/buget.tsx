@@ -116,7 +116,9 @@ function BudgetPage() {
         </p>
       ) : null}
 
-      <div className="mt-10 flex flex-wrap items-end justify-between gap-6">
+      <p className="mt-6 max-w-prose text-sm text-ink-soft">{m.years_note()}</p>
+
+      <div className="mt-4 flex flex-wrap items-end justify-between gap-6">
         {total ? (
           <p className="max-w-[30ch] font-display text-2xl font-bold leading-snug [font-stretch:85%]">
             {m.budget_headline({ year: String(year), share: pct(total) })}{' '}

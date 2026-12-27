@@ -22,6 +22,7 @@ import {
   TableHeader,
   TableRow,
 } from '../components/ui/table'
+import { longDate } from '../lib/dates'
 import { domainLabel, type Source, sourcesQuery, statusLabel } from '../lib/sources'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
@@ -101,8 +102,8 @@ function SourcesPage() {
                 <span className="block text-sm text-ink-soft">
                   {s.verifiedAt
                     ? s.verifiedBy === 'automat'
-                      ? m.verified_on_auto({ date: s.verifiedAt })
-                      : m.verified_on({ date: s.verifiedAt })
+                      ? m.verified_on_auto({ date: longDate(s.verifiedAt) })
+                      : m.verified_on({ date: longDate(s.verifiedAt) })
                     : m.not_verified()}
                 </span>
               </>

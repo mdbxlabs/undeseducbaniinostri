@@ -77,13 +77,6 @@ function flows(period: Period, bn: (mil: string) => string) {
   return { sources: sources.map(item), uses: uses.map(item) }
 }
 
-const fold = (t: string) =>
-  t
-    .normalize('NFKD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase()
-    .trim()
-
 /** Rânduri de venituri afișate; cele de cheltuieli sunt în `spending-lines`. */
 const REVENUE: [string, () => string][] = [
   ['venituri.contributii_de_asigurari', m.line_contributii],
@@ -320,8 +313,6 @@ function Breakdown({
       return {
         code: key,
         label: label(),
-        // Eticheta originală din raportul MF, doar dacă spune altceva decât numele afișat.
-        description: cur && fold(cur.label) !== fold(label()) ? cur.label : '',
         share: cur?.amount ?? null,
         compare: prev?.amount ?? null,
         details,

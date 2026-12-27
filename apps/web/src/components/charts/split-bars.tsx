@@ -3,7 +3,7 @@ import { useId, useState } from 'react'
 export type SplitRow = {
   code: string
   label: string
-  description: string
+  description?: string
   /** % din total, text zecimal; null = lipsă */
   share: string | null
   /** valoare de comparație (UE), % din total */
@@ -51,7 +51,9 @@ export function SplitBars({
           >
             <div>
               <span className="font-bold">{row.label}</span>
-              <span className="block text-sm text-ink-soft">{row.description}</span>
+              {row.description ? (
+                <span className="block text-sm text-ink-soft">{row.description}</span>
+              ) : null}
             </div>
             <div className="flex items-center gap-3">
               <div className="relative h-6 flex-1">
