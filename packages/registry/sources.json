@@ -617,6 +617,31 @@
       "verifiedAt": null
     },
     {
+      "id": "aep-subventii",
+      "domain": "buget",
+      "phase": 0,
+      "status": "in-lucru",
+      "institution": "Autoritatea Electorală Permanentă",
+      "name": {
+        "ro": "AEP: subvențiile partidelor politice",
+        "en": "AEP: state subsidies to political parties"
+      },
+      "url": "https://www.roaep.ro/prezentare/",
+      "measures": {
+        "ro": "Sumele virate lunar de la bugetul de stat fiecărui partid politic, din 2026.",
+        "en": "Monthly state-budget subsidies paid to each party, from 2026."
+      },
+      "notMeasured": {
+        "ro": "Nu arată cum au cheltuit partidele banii, donațiile, cotizațiile sau campaniile electorale.",
+        "en": "No spending, donations, fees or campaigns."
+      },
+      "access": "scrape",
+      "format": ["html"],
+      "license": "nicio licență afișată; Legea 179/2022 art. 11 alin. (1)",
+      "frequency": "lunar",
+      "verifiedAt": null
+    },
+    {
       "id": "gisco-nuts3",
       "domain": "statistici",
       "phase": 1,
