@@ -56,7 +56,7 @@ function ChamberPage() {
           {m.cdep_groups_title()}
         </h2>
         <p className="mt-1 max-w-prose text-sm text-ink-soft">{m.cdep_groups_note()}</p>
-        <div className="mt-4 overflow-x-auto">
+        <div className="mt-4 relative overflow-x-auto">
           <Table className="min-w-[36rem]">
             <TableHeader>
               <TableRow className="border-b-2 border-ink">
@@ -113,7 +113,7 @@ function ChamberPage() {
               <summary className="cursor-pointer py-1 font-bold">
                 {g.name} ({nf.format(g.members)})
               </summary>
-              <div className="mt-2 overflow-x-auto">
+              <div className="mt-2 relative overflow-x-auto">
                 <Table className="min-w-[30rem]">
                   <TableHeader>
                     <TableRow className="border-b border-ink">
@@ -151,7 +151,7 @@ function ChamberPage() {
             {m.cdep_ended_title()}
           </h2>
           <p className="mt-1 max-w-prose text-sm text-ink-soft">{m.cdep_ended_note()}</p>
-          <div className="mt-4 overflow-x-auto">
+          <div className="mt-4 relative overflow-x-auto">
             <Table className="min-w-[36rem]">
               <TableHeader>
                 <TableRow className="border-b-2 border-ink">

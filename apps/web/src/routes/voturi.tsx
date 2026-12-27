@@ -115,7 +115,7 @@ function VotesPage() {
           {m.voturi_groups_title()}
         </h2>
         <p className="mt-1 max-w-prose text-sm text-ink-soft">{m.voturi_groups_note()}</p>
-        <div className="mt-4 overflow-x-auto">
+        <div className="mt-4 relative overflow-x-auto">
           <Table className="min-w-[44rem]">
             <TableHeader>
               <TableRow className="border-b-2 border-ink">
@@ -174,7 +174,7 @@ function VotesPage() {
         {rows.length === 0 ? (
           <p className="mt-6 text-ink-soft">{m.voturi_empty()}</p>
         ) : (
-          <div className="mt-4 overflow-x-auto">
+          <div className="mt-4 relative overflow-x-auto">
             <Table className="min-w-[48rem]">
               <TableHeader>
                 <TableRow className="border-b-2 border-ink">
@@ -216,7 +216,7 @@ function VotesPage() {
           {m.voturi_recent_title()}
         </h2>
         <p className="mt-1 max-w-prose text-sm text-ink-soft">{m.voturi_recent_note()}</p>
-        <div className="mt-4 overflow-x-auto">
+        <div className="mt-4 relative overflow-x-auto">
           <Table className="min-w-[52rem]">
             <TableHeader>
               <TableRow className="border-b-2 border-ink">
