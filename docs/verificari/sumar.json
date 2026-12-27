@@ -163,6 +163,24 @@
     "schimbare": "eurostat-resurse: activ, verificată automat la 2026-12-27"
   },
   {
+    "sursa": "eurostat-datorii-contingente",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
+    "schimbare": "eurostat-datorii-contingente: activ, verificată automat la 2026-12-27"
+  },
+  {
+    "sursa": "eurostat-elevi",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
+    "schimbare": "eurostat-elevi: activ, verificată automat la 2026-12-27"
+  },
+  {
     "sursa": "anap-sicap",
     "nivel": "verde",
     "motive": [
@@ -170,6 +188,15 @@
     ],
     "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
     "schimbare": "anap-sicap: activ, verificată automat la 2026-12-27"
+  },
+  {
+    "sursa": "anap-achizitii-directe",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+    "schimbare": "anap-achizitii-directe: activ, verificată automat la 2026-12-27"
   },
   {
     "sursa": "cdep-componenta",
@@ -236,29 +263,12 @@
   },
   {
     "sursa": "ue-justitie",
-    "nivel": "verde",
+    "nivel": "gri",
     "motive": [
-      "30 celule identice cu sursa oficială"
+      "30 celule nu au putut fi descărcate",
+      "doar 0 celule identice (minim 10)"
     ],
     "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
-    "schimbare": "ue-justitie: activ, verificată automat la 2026-12-27"
-  },
-  {
-    "sursa": "eurostat-datorii-contingente",
-    "nivel": "verde",
-    "motive": [
-      "30 celule identice cu sursa oficială"
-    ],
-    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
-    "schimbare": "eurostat-datorii-contingente: activ, verificată automat la 2026-12-27"
-  },
-  {
-    "sursa": "eurostat-elevi",
-    "nivel": "verde",
-    "motive": [
-      "30 celule identice cu sursa oficială"
-    ],
-    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
-    "schimbare": "eurostat-elevi: activ, verificată automat la 2026-12-27"
+    "schimbare": null
   }
 ]
