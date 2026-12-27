@@ -2,9 +2,10 @@ import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
 import { geoMercator, geoPath } from 'd3-geo'
 import type { FeatureCollection, Geometry } from 'geojson'
-import { cell, DIVISIONS, loadCofog } from './cofog'
+import { latestSpending, loadBgc } from './bgc'
 import { loadDebt, value } from './debt'
 import { byYear, loadRoads } from './roads'
+import { SPENDING } from './spending-lines'
 
 const W = 220
 const H = 150
@@ -29,25 +30,14 @@ export const getHomeMinis = createServerFn({ method: 'GET' }).handler(async () =
   const roads = await loadRoads()
   const roadYears = roads ? byYear(roads.awards) : []
 
-  // Cheltuielile publice pe domenii, din ultimul an cu total publicat.
-  const cofog = await loadCofog()
-  const year = [...cofog.years].reverse().find((y) => cell(cofog, 'RO', y, 'TOTAL', 'MIO_NAC'))
-  const total = year ? cell(cofog, 'RO', year, 'TOTAL', 'MIO_NAC') : null
-  const spending =
-    year && total
-      ? {
-          verified: cofog.verified,
-          year,
-          total,
-          top: DIVISIONS.map((code) => ({
-            code,
-            share: cell(cofog, 'RO', year, code, 'PC_TOT'),
-            amount: cell(cofog, 'RO', year, code, 'MIO_NAC'),
-          }))
-            .sort((a, b) => Number(b.share ?? -1) - Number(a.share ?? -1))
-            .slice(0, 5),
-        }
-      : null
+  // Cheltuielile din anul curent: execuția lunară a Ministerului Finanțelor.
+  const bgc = await loadBgc()
+  const latest = latestSpending(
+    bgc.periods,
+    SPENDING.map(([key]) => key),
+    5,
+  )
+  const spending = latest ? { ...latest, verified: bgc.verified } : null
 
   return {
     spending,
