@@ -1,0 +1,286 @@
+{
+  "source_id": "mf-posturi",
+  "licenta": "nicio licență afișată; Legea 179/2022 art. 11 alin. (1)",
+  "url_sursa": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+  "samanta": 20261227,
+  "instantaneu_sha256": null,
+  "instantaneu_fetched_at": "2026-12-27T09:33:12.687150+00:00",
+  "probe": [
+    {
+      "eticheta": "$.months[month=2026-06].local",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "458361",
+      "oficial": "458361",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.months[month=2026-07].central",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "810774",
+      "oficial": "810774",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.months[month=2026-02].local",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "462669",
+      "oficial": "462669",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.months[month=2026-10].central",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "805877",
+      "oficial": "805877",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.institutions[#23].posts",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "586",
+      "oficial": "586",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.institutions[#17].posts",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "1605",
+      "oficial": "1605",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.months[month=2025-09].central",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "798365",
+      "oficial": "798365",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.institutions[#7].posts",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "5482",
+      "oficial": "5482",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.months[month=2026-09].total",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "1241589",
+      "oficial": "1241589",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.months[month=2026-10].total",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "1259433",
+      "oficial": "1259433",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.institutions[#35].posts",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "131",
+      "oficial": "131",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.months[month=2026-05].total",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "1272111",
+      "oficial": "1272111",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.institutions[#41].posts",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "74",
+      "oficial": "74",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.months[month=2025-01].total",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "1312508",
+      "oficial": "1312508",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.institutions[#39].posts",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "91",
+      "oficial": "91",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.institutions[#20].posts",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "926",
+      "oficial": "926",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.months[month=2025-12].local",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "464464",
+      "oficial": "464464",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.institutions[#37].posts",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "113",
+      "oficial": "113",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.months[month=2025-12].central",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "814331",
+      "oficial": "814331",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.institutions[#45].posts",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "34",
+      "oficial": "34",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.months[month=2025-01].local",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "470244",
+      "oficial": "470244",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.institutions[#36].posts",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "129",
+      "oficial": "129",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.months[month=2025-10].local",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "465889",
+      "oficial": "465889",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.months[month=2025-07].local",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "467544",
+      "oficial": "467544",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.institutions[#9].posts",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "3347",
+      "oficial": "3347",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.institutions[#22].posts",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "727",
+      "oficial": "727",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.institutions[#3].posts",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "22981",
+      "oficial": "22981",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.months[month=2026-07].local",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "455714",
+      "oficial": "455714",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.institutions[#32].posts",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "201",
+      "oficial": "201",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.months[month=2026-06].total",
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "pe_site": "1271488",
+      "oficial": "1271488",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    }
+  ],
+  "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+  "referinta_oficiala": null,
+  "nivel": "verde",
+  "motive": [
+    "30 celule identice cu sursa oficială"
+  ]
+}
