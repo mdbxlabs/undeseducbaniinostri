@@ -1,1 +1,10 @@
-EROARE: HTTPStatusError("Client error '429 Too Many Requests' for url 'https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en'\nFo
+/opt/actions-runner/_work/undeseducbaniinostri/undeseducbaniinostri/etl/.venv/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+/opt/actions-runner/_work/undeseducbaniinostri/undeseducbaniinostri/etl/.venv/lib/python3.12/site-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Conditional Formatting extension is not supported and will be removed
+  warn(msg)
+durata: 27 țări; RO {'2010': '156.01', '2012': '161.50', '2014': '148.25', '2016': '153.86', '2019': '151.73', '2020': '185.54', '2021': '160.40', '2022': '171.39', '2023': '227.62', '2024': '192.21'}
+durata_civil: 27 țări; RO {'2010': '216.62', '2012': '193.31', '2014': '145.60', '2016': '152.90', '2019': '152.47', '2020': '168.41', '2021': '150.21', '2022': '160.26', '2023': '217.95', '2024': '179.82'}
+durata_contencios: 27 țări; RO {'2010': '268.83', '2012': '271.74', '2014': '178.84', '2016': '169.87', '2019': '138.46', '2020': '689.83', '2021': '292.78', '2022': '320.94', '2023': '386.81', '2024': '410.27'}
+solutionare: 27 țări; RO {'2010': '0.91', '2012': '0.96', '2014': '1.11', '2016': '1.01', '2019': '1.00', '2020': '0.97', '2021': '1.02', '2022': '0.96', '2023': '0.87', '2024': '0.99'}
+restante: 27 țări; RO {'2010': '3.19', '2012': '3.65', '2014': '3.31', '2016': '3.21', '2019': '3.03', '2020': '3.29', '2021': '3.14', '2022': '3.43', '2023': '4.57', '2024': '4.71'}
+judecatori: 27 țări; RO {'2010': '19.04', '2012': '20.23', '2013': '22.62', '2014': '20.54', '2015': '23.32', '2016': '23.57', '2017': '23.89', '2018': '24.10', '2019': '24.50', '2020': '23.98', '2021': '24.11', '2022': '22.92', '2023': '21.46', '2024': '23.41'}
