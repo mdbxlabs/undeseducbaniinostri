@@ -56,6 +56,7 @@ export const NAV: readonly NavSection[] = [
         question: m.q_economie,
       },
       { href: '/costul-traiului', label: m.ct_title, note: m.ct_nav_note, question: m.q_costul },
+      { href: '/resurse', label: m.rs_title, note: m.rs_nav_note, question: m.q_resurse },
       { href: '/paine', label: m.pn_title, note: m.pn_nav_note, question: m.q_paine },
       {
         href: '/mobilitate',
