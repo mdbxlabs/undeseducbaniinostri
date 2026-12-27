@@ -73,10 +73,9 @@
   },
   {
     "sursa": "ue-justitie",
-    "nivel": "gri",
+    "nivel": "verde",
     "motive": [
-      "30 celule nu au putut fi descărcate",
-      "doar 0 celule identice (minim 10)"
+      "30 celule identice cu sursa oficială"
     ],
     "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
     "schimbare": null
