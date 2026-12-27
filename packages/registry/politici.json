@@ -1702,6 +1702,56 @@
       "notes": "Plăți PNRR pe localitate."
     },
     {
+      "id": "mf-posturi",
+      "sourceId": "mf-posturi",
+      "publisher": "Ministerul Finanțelor",
+      "status": "conditional",
+      "certainty": "C",
+      "termsUrl": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "robotsUrl": null,
+      "licenseId": null,
+      "licenseUrl": null,
+      "statutoryBasis": "Legea 179/2022, art. 3",
+      "evidence": [
+        {
+          "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+          "quote": null,
+          "consultedAt": "2026-12-27",
+          "note": "pagina publică a ministerului cu fișierele lunare ale posturilor ocupate"
+        }
+      ],
+      "reviewedAt": "2026-12-27",
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "conditional",
+        "commercialUse": "conditional",
+        "archive": "allowed"
+      },
+      "conditions": [
+        "Legea 179/2022 se aplică pe fiecare resursă (art. 1, art. 3): domeniu, excepții, drepturi ale terților, date personale.",
+        "Se citează instituția și data actualizării.",
+        "Redistribuirea brută se limitează la fapte și date agregate, fără date personale."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: Ministerul Finanțelor. Prelucrat de «Unde se duc banii noștri?».",
+      "personalData": {
+        "present": "no",
+        "basis": null,
+        "sensitive": "no"
+      },
+      "access": {
+        "mode": "bulk",
+        "pollIntervalSeconds": 86400,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Date agregate pe instituții și localități."
+    },
+    {
       "id": "ani-declaratii",
       "sourceId": "ani-declaratii",
       "publisher": "Agenția Națională de Integritate (ANI)",

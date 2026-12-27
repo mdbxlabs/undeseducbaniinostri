@@ -592,6 +592,31 @@
       "verifiedBy": "automat"
     },
     {
+      "id": "mf-posturi",
+      "domain": "buget",
+      "phase": 0,
+      "status": "in-lucru",
+      "institution": "Ministerul Finanțelor",
+      "name": {
+        "ro": "Ministerul Finanțelor: posturi ocupate",
+        "en": "Ministry of Finance: filled public posts"
+      },
+      "url": "https://mfinante.gov.ro/ro/domenii/bugetul-de-stat/numar-salariati-bugetari",
+      "measures": {
+        "ro": "Numărul lunar de posturi ocupate în instituțiile publice, central și local, și pe instituțiile finanțate din bugetul de stat.",
+        "en": "Monthly filled public posts, central and local, and by state-budget institution."
+      },
+      "notMeasured": {
+        "ro": "Nu arată salarii, posturi vacante sau repartizarea pe localități.",
+        "en": "No salaries, vacancies or localities."
+      },
+      "access": "bulk",
+      "format": ["xlsx"],
+      "license": "nicio licență afișată; Legea 179/2022 art. 11 alin. (1)",
+      "frequency": "lunar",
+      "verifiedAt": null
+    },
+    {
       "id": "gisco-nuts3",
       "domain": "statistici",
       "phase": 1,

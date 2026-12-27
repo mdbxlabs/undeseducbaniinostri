@@ -667,6 +667,51 @@ def _cmd_plati_pnrr(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_posturi(args: argparse.Namespace) -> int:
+    from .mf import posturi
+
+    ledger = Ledger(Path(args.data_dir))
+    receipt, page = ledger.fetch(posturi.SOURCE_ID, posturi.PAGE, suffix=".html")
+    if page is None:
+        print(f"EROARE: {receipt.error}", file=sys.stderr)
+        return 2
+    try:
+        urls = posturi.links(page)
+    except ValueError as exc:
+        print(f"EROARE: {exc}", file=sys.stderr)
+        return 2
+    months = []
+    rejected = []
+    for url in urls:
+        r, data = ledger.fetch(posturi.SOURCE_ID, url, suffix=".xls")
+        try:
+            if data is None:
+                raise ValueError(r.error)
+            months.append(posturi.parse(posturi.sheet_rows(data)))
+        except Exception as exc:  # fișier defect: se notează, nu se presupune zero
+            rejected.append({"url": url, "motiv": str(exc)[:120]})
+            print(f"RESPINS {url.rsplit('/', 1)[-1]}: {str(exc)[:120]}", file=sys.stderr)
+    if not months or len(rejected) > len(urls) // 5:
+        print(f"EROARE: {len(rejected)} din {len(urls)} fișiere respinse", file=sys.stderr)
+        return 2
+    try:
+        snap = posturi.web_snapshot(
+            months, {"fetchedAt": receipt.fetched_at, "rejected": len(rejected)}
+        )
+    except ValueError as exc:
+        print(f"EROARE: {exc}", file=sys.stderr)
+        return 2
+    out = Path(args.web)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    last = snap["months"][-1]
+    print(
+        f"{len(snap['months'])} luni, {len(rejected)} respinse; {last['month']}: "
+        f"{last['total']} posturi; {len(snap['institutions'])} instituții"
+    )
+    return 0
+
+
 def _cmd_sicap(args: argparse.Namespace) -> int:
     from .sicap import contracte as sc
 
@@ -1235,6 +1280,10 @@ _REPRODUCIBILE["eurostat-resurse"] = (
     "resurse.json",
     lambda o, s: ["resurse", "--web", str(o)],
 )
+_REPRODUCIBILE["mf-posturi"] = (
+    "posturi.json",
+    lambda o, s: ["posturi", "--web", str(o)],
+)
 _REGISTRY = Path(__file__).resolve().parents[3] / "packages" / "registry" / "sources.json"
 
 
@@ -1799,6 +1848,10 @@ def main(argv: list[str] | None = None) -> int:
     rs = sub.add_parser("resurse", help="Eurostat: gaz, țiței, curent, lemn, aur")
     rs.add_argument("--web", required=True)
     rs.set_defaults(func=_cmd_resurse)
+
+    po = sub.add_parser("posturi", help="posturi ocupate în instituțiile publice (MF)")
+    po.add_argument("--web", required=True)
+    po.set_defaults(func=_cmd_posturi)
 
     hr = sub.add_parser("harta-regiuni", help="regiunile NUTS 2 din contururile județelor")
     hr.add_argument("--judete", required=True)
