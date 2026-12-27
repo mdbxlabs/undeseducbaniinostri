@@ -772,6 +772,56 @@
       "verifiedBy": "automat"
     },
     {
+      "id": "eurostat-datorii-contingente",
+      "domain": "buget",
+      "phase": 0,
+      "status": "in-lucru",
+      "institution": "Eurostat",
+      "name": {
+        "ro": "Garanții de stat și datorii ale firmelor de stat (Eurostat)",
+        "en": "State guarantees and public corporation liabilities (Eurostat)"
+      },
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_liab/default/table",
+      "measures": {
+        "ro": "Stocul garanțiilor guvernamentale și datoriile entităților controlate de stat din afara administrației publice.",
+        "en": "Stock of government guarantees and liabilities of government-controlled entities outside general government."
+      },
+      "notMeasured": {
+        "ro": "Nu face parte din datoria publică; datoriile nu arată dacă firma le poate plăti.",
+        "en": "Not part of public debt; liabilities do not show whether they can be repaid."
+      },
+      "access": "api",
+      "format": ["json"],
+      "license": "reutilizare autorizată cu menționarea sursei (Eurostat)",
+      "frequency": "anual",
+      "verifiedAt": null
+    },
+    {
+      "id": "eurostat-elevi",
+      "domain": "statistici",
+      "phase": 0,
+      "status": "in-lucru",
+      "institution": "Eurostat",
+      "name": {
+        "ro": "Cheltuiala publică pe elev și student (Eurostat)",
+        "en": "Public expenditure per pupil and student (Eurostat)"
+      },
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_fine09/default/table",
+      "measures": {
+        "ro": "Cheltuiala publică pe elev sau student, pe niveluri, în standarde de putere de cumpărare.",
+        "en": "Public expenditure per pupil or student by level, in purchasing power standards."
+      },
+      "notMeasured": {
+        "ro": "Nu include cheltuiala familiilor; nu măsoară calitatea.",
+        "en": "Excludes household spending; does not measure quality."
+      },
+      "access": "api",
+      "format": ["json"],
+      "license": "reutilizare autorizată cu menționarea sursei (Eurostat)",
+      "frequency": "anual",
+      "verifiedAt": null
+    },
+    {
       "id": "ue-coeziune",
       "domain": "fonduri",
       "phase": 0,

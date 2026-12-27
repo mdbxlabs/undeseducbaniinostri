@@ -25,6 +25,7 @@ on:
       - ETL Eurostat lanțul pâinii
       - ETL Eurostat costul traiului
       - ETL Eurostat resursele
+      - ETL Eurostat completări
       - ETL examene (bacalaureat, evaluare națională)
       - ETL justiția în UE
       - ETL posturi ocupate în instituțiile publice
