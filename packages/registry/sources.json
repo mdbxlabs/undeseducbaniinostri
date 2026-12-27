@@ -849,6 +849,56 @@
       "frequency": "săptămânal",
       "verifiedAt": "2026-12-27",
       "verifiedBy": "automat"
+    },
+    {
+      "id": "mec-examene",
+      "domain": "statistici",
+      "phase": 0,
+      "status": "in-lucru",
+      "institution": "Ministerul Educației",
+      "name": {
+        "ro": "Ministerul Educației: bacalaureat și evaluare națională",
+        "en": "Ministry of Education: national exam results"
+      },
+      "url": "https://data.gov.ro/organization/ministerul-educatiei",
+      "measures": {
+        "ro": "Candidați prezenți și reușiți la bacalaureat (iunie) și mediile la evaluarea națională, pe județ și pe mediu, 2025 și 2026.",
+        "en": "Exam results by county and residence, 2025-2026."
+      },
+      "notMeasured": {
+        "ro": "Nu cuprinde sesiunea din toamnă și nu arată calitatea unei școli.",
+        "en": "No autumn session; not a school quality measure."
+      },
+      "access": "bulk",
+      "format": ["xlsx"],
+      "license": "CC-BY 4.0",
+      "frequency": "anual",
+      "verifiedAt": null
+    },
+    {
+      "id": "ue-justitie",
+      "domain": "statistici",
+      "phase": 0,
+      "status": "in-lucru",
+      "institution": "Comisia Europeană",
+      "name": {
+        "ro": "Comisia Europeană: tabloul de bord privind justiția",
+        "en": "European Commission: EU Justice Scoreboard"
+      },
+      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
+      "measures": {
+        "ro": "Durata estimată a cauzelor, rata de soluționare, cauzele nesoluționate și numărul judecătorilor, pe țări, din 2010.",
+        "en": "Disposition time, clearance rate, pending cases and judges by country."
+      },
+      "notMeasured": {
+        "ro": "Nu are date pe instanță sau pe județ și nu măsoară corectitudinea hotărârilor.",
+        "en": "No court or county detail."
+      },
+      "access": "bulk",
+      "format": ["xlsx"],
+      "license": "CC-BY 4.0 (Decizia 2011/833/UE)",
+      "frequency": "anual",
+      "verifiedAt": null
     }
   ]
 }

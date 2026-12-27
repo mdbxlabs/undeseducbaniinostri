@@ -1901,6 +1901,101 @@
       },
       "retentionDays": null,
       "notes": "Posibilă integrare după verificarea lanțului de licențiere."
+    },
+    {
+      "id": "mec-examene",
+      "sourceId": "mec-examene",
+      "publisher": "Ministerul Educației pe data.gov.ro",
+      "status": "conditional",
+      "certainty": "A",
+      "termsUrl": "https://data.gov.ro/dataset/rezultate_bacalaureat_2026",
+      "robotsUrl": null,
+      "licenseId": "CC-BY-4.0",
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://data.gov.ro/dataset/rezultate_bacalaureat_2026",
+          "quote": null,
+          "consultedAt": "2026-12-27",
+          "note": "metadatele seturilor indică licența CC-BY 4.0"
+        }
+      ],
+      "reviewedAt": "2026-12-27",
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "allowed",
+        "commercialUse": "allowed",
+        "archive": "allowed"
+      },
+      "conditions": [
+        "Se atribuie ministerul și data.gov.ro.",
+        "Se publică numai totaluri pe țară, mediu și județ."
+      ],
+      "allowedFields": [],
+      "attribution": "Sursa: Ministerul Educației, prin data.gov.ro. Prelucrat de «Unde se duc banii noștri?».",
+      "personalData": {
+        "present": "yes",
+        "basis": "set de date deschise publicat de minister cu coduri anonime",
+        "sensitive": "no"
+      },
+      "access": {
+        "mode": "bulk",
+        "pollIntervalSeconds": 86400,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Fișierele au un rând pe candidat cu cod anonim; se publică numai totaluri, rândurile nu se păstrează."
+    },
+    {
+      "id": "ue-justitie",
+      "sourceId": "ue-justitie",
+      "publisher": "Comisia Europeană",
+      "status": "conditional",
+      "certainty": "A",
+      "termsUrl": "https://commission.europa.eu/legal-notice_en",
+      "robotsUrl": null,
+      "licenseId": "CC-BY-4.0",
+      "licenseUrl": null,
+      "statutoryBasis": null,
+      "evidence": [
+        {
+          "url": "https://commission.europa.eu/legal-notice_en",
+          "quote": null,
+          "consultedAt": "2026-12-27",
+          "note": "conținutul Comisiei se reutilizează sub CC BY 4.0"
+        }
+      ],
+      "reviewedAt": "2026-12-27",
+      "reviewDueAt": "2027-03-20",
+      "policy": {
+        "acquire": "allowed",
+        "automatedAccess": "conditional",
+        "classify": "allowed",
+        "display": "allowed",
+        "redistribute": "allowed",
+        "commercialUse": "allowed",
+        "archive": "allowed"
+      },
+      "conditions": ["Se atribuie Comisia Europeană."],
+      "allowedFields": [],
+      "attribution": "Sursa: Comisia Europeană, EU Justice Scoreboard (date CEPEJ). Prelucrat de «Unde se duc banii noștri?».",
+      "personalData": {
+        "present": "no",
+        "basis": null,
+        "sensitive": "no"
+      },
+      "access": {
+        "mode": "bulk",
+        "pollIntervalSeconds": 86400,
+        "maxConcurrency": 1
+      },
+      "retentionDays": null,
+      "notes": "Date agregate pe țări."
     }
   ]
 }
