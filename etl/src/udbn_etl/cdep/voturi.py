@@ -150,7 +150,7 @@ LITERA = {"da": "d", "nu": "n", "ab": "a", "nevot": "-"}
 
 
 def voturile_deputatilor(lista: list[tuple[str, str, str, str]]) -> str:
-    """Un caracter pe deputat, pe poziția id-ului său (id − 1); „.” = nu figurează în listă."""
+    """Un caracter pe deputat, pe poziția id-ului său (id - 1); „.” = nu figurează în listă."""
     if not lista:
         return ""
     out = ["."] * max(int(idm) for idm, *_ in lista)
