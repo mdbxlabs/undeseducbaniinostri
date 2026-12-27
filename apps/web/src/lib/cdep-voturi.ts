@@ -81,6 +81,39 @@ export function groupTotals(votes: readonly z.infer<typeof vote>[]): GroupTotals
   return orderGroupTotals([...m.values()])
 }
 
+/**
+ * Unitatea la vot: din voturile exprimate (pentru, contra, abținere) de membrii unui grup,
+ * ponderea celor care au urmat opțiunea cea mai aleasă în grup, la fiecare vot al Camerei.
+ * Cei care nu au votat nu intră; neafiliații nu formează un grup.
+ */
+export function cohesion(votes: readonly z.infer<typeof vote>[]) {
+  const m = new Map<string, { majority: number; cast: number; votes: number }>()
+  for (const v of votes) {
+    if (v.joint) continue
+    for (const [name, c] of Object.entries(v.groups)) {
+      const cast = c.da + c.nu + c.ab
+      if (name === 'Neafiliati' || cast === 0) continue
+      const g = m.get(name) ?? { majority: 0, cast: 0, votes: 0 }
+      g.majority += Math.max(c.da, c.nu, c.ab)
+      g.cast += cast
+      g.votes += 1
+      m.set(name, g)
+    }
+  }
+  return [...m.entries()]
+    .map(([name, g]) => ({ name, ...g }))
+    .sort((a, b) => b.majority / b.cast - a.majority / a.cast)
+}
+
+/** Numărul de voturi electronice pe lună („2026-03”), în ordine. */
+export function votesByMonth(votes: readonly { at: string }[]) {
+  const m = new Map<string, number>()
+  for (const v of votes) m.set(v.at.slice(0, 7), (m.get(v.at.slice(0, 7)) ?? 0) + 1)
+  return [...m.entries()]
+    .map(([month, count]) => ({ month, count }))
+    .sort((a, b) => a.month.localeCompare(b.month))
+}
+
 export async function loadVoturi() {
   const snap = snapshotSchema.parse((await import('../data/cdep-voturi.json')).default)
   const votes = [...snap.votes].sort((a, b) => Number(b.id) - Number(a.id))
@@ -95,6 +128,8 @@ export async function loadVoturi() {
     last: dates.at(-1) as string,
     rejected: snap.rejected.length,
     groups: groupTotals(votes),
+    cohesion: cohesion(votes),
+    months: votesByMonth(votes),
     deputies: [...snap.deputies].sort((a, b) => a.name.localeCompare(b.name, 'ro')),
     recent: votes.slice(0, RECENT).map(({ groups: _g, ...v }) => v),
   }

@@ -1418,5 +1418,15 @@
   "soc_masini_electrice_title": "Mașini electrice",
   "soc_masini_electrice_note": "Parte din autoturismele înmatriculate care merg doar pe baterie.",
   "cdep_county_title": "Deputații județului tău",
-  "cdep_county_note": "Circumscripția electorală în care a fost ales fiecare deputat. Minoritățile naționale nu au circumscripție județeană și apar în lista pe grupuri."
+  "cdep_county_note": "Circumscripția electorală în care a fost ales fiecare deputat. Minoritățile naționale nu au circumscripție județeană și apar în lista pe grupuri.",
+  "voturi_unity_title": "Cât de unit votează fiecare grup",
+  "voturi_unity_note": "Din voturile exprimate (pentru, contra, abținere), câte au urmat opțiunea cea mai aleasă în grup. 100 % înseamnă că toți au votat la fel. Nu spune dacă votul a fost bun sau rău.",
+  "voturi_unity_votes": "din {count} voturi ale Camerei",
+  "voturi_months_title": "Câte voturi pe lună",
+  "voturi_months_note": "Ultimele 12 luni cu voturi electronice. În vacanța parlamentară pot fi luni fără voturi.",
+  "party_success_title": "Câte inițiative ajung lege",
+  "party_success_note": "Partidele cu cel puțin {min} inițiative în perioada aleasă. O inițiativă semnată de mai multe partide se numără la fiecare.",
+  "party_success_counts": "{laws} legi din {initiatives} inițiative",
+  "inst_top_parents_title": "Cine are cele mai multe instituții în subordine",
+  "inst_top_counties_title": "Județele cu cele mai multe instituții"
 }

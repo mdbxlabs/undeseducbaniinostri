@@ -1,6 +1,7 @@
 import { useQuery } from '@tanstack/react-query'
 import { createFileRoute, Link, useNavigate } from '@tanstack/react-router'
 import { useEffect, useState } from 'react'
+import { BarList } from '../../components/bar-list'
 import { TextField } from '../../components/ui/input'
 import { SelectField } from '../../components/ui/select'
 import {
@@ -210,6 +211,45 @@ function InstitutionsPage() {
             </Link>
           ) : null}
         </nav>
+      ) : null}
+
+      {data.overview ? (
+        <div className="mt-14 grid gap-10 md:grid-cols-2">
+          <section aria-labelledby="top-ord">
+            <h2 id="top-ord" className="text-xl font-bold">
+              {m.inst_top_parents_title()}
+            </h2>
+            <BarList
+              rows={data.overview.parents.map((p) => ({
+                id: p.cui,
+                label: (
+                  <Link to="/institutii" search={{ ordonator: p.cui }}>
+                    {p.name}
+                  </Link>
+                ),
+                value: nf.format(p.count),
+                size: p.count,
+              }))}
+            />
+          </section>
+          <section aria-labelledby="top-jud">
+            <h2 id="top-jud" className="text-xl font-bold">
+              {m.inst_top_counties_title()}
+            </h2>
+            <BarList
+              rows={data.overview.counties.map((c) => ({
+                id: c.name,
+                label: (
+                  <Link to="/institutii" search={{ judet: c.name }}>
+                    {c.name}
+                  </Link>
+                ),
+                value: nf.format(c.count),
+                size: c.count,
+              }))}
+            />
+          </section>
+        </div>
       ) : null}
 
       <aside className="mt-16 grid gap-8 border-t-2 border-ink pt-6 md:grid-cols-2">

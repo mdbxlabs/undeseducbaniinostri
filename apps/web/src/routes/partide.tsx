@@ -1,5 +1,6 @@
 import { useQuery } from '@tanstack/react-query'
 import { createFileRoute, Link, useNavigate } from '@tanstack/react-router'
+import { BarList } from '../components/bar-list'
 import { SelectField } from '../components/ui/select'
 import {
   Table,
@@ -15,6 +16,8 @@ import { partiesInput, partiesQuery } from '../lib/parties'
 import { PREVIEW } from '../lib/preview'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
+
+const MIN_INITIATIVES = 20
 
 export const Route = createFileRoute('/partide')({
   validateSearch: partiesInput,
@@ -112,6 +115,30 @@ function PartiesPage() {
           ))}
         </TableBody>
       </Table>
+      <section aria-labelledby="succes" className="mt-14">
+        <h2 id="succes" className="text-xl font-bold">
+          {m.party_success_title()}
+        </h2>
+        <p className="mt-1 max-w-prose text-sm text-ink-soft">
+          {m.party_success_note({ min: String(MIN_INITIATIVES) })}
+        </p>
+        <BarList
+          max={1}
+          rows={data.parties
+            .filter((p) => p.initiatives >= MIN_INITIATIVES)
+            .sort((a, b) => b.laws / b.initiatives - a.laws / a.initiatives)
+            .map((p) => ({
+              id: p.name,
+              label: p.name,
+              value: formatPercent(share(p.laws, p.initiatives) ?? '0', locale),
+              size: p.laws / p.initiatives,
+              note: m.party_success_counts({
+                laws: nf.format(p.laws),
+                initiatives: nf.format(p.initiatives),
+              }),
+            }))}
+        />
+      </section>
       <aside className="mt-16 max-w-prose border-t-2 border-ink pt-6">
         <h2 className="text-lg font-bold">{m.proc_limits_title()}</h2>
         <p className="mt-2 text-ink-soft">{m.party_limits()}</p>

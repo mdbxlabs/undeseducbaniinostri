@@ -96,6 +96,25 @@ export const searchInput = z.object({
 })
 export type SearchInput = z.infer<typeof searchInput>
 
+/** Ordonatorii cu cele mai multe instituții în subordine și numărul de instituții pe județ. */
+export function overview(entities: Entity[]) {
+  const parents = new Map<string, { name: string; count: number }>()
+  const counties = new Map<string, number>()
+  for (const e of entities) {
+    counties.set(e.county, (counties.get(e.county) ?? 0) + 1)
+    if (!e.parentCui || e.parentCui === e.cui) continue
+    const p = parents.get(e.parentCui) ?? { name: e.parentName ?? e.parentCui, count: 0 }
+    p.count += 1
+    parents.set(e.parentCui, p)
+  }
+  const top = <T extends { count: number }>(list: T[]) =>
+    list.sort((a, b) => b.count - a.count).slice(0, 10)
+  return {
+    parents: top([...parents.entries()].map(([cui, p]) => ({ cui, ...p }))),
+    counties: top([...counties.entries()].map(([name, count]) => ({ name, count }))),
+  }
+}
+
 export const searchEntities = createServerFn({ method: 'GET' })
   .validator(searchInput)
   .handler(async ({ data }) => {
@@ -129,6 +148,7 @@ export const searchEntities = createServerFn({ method: 'GET' })
         .slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE)
         .map((e) => ({ ...e, tedNotices: ted.counts.get(e.cui) ?? 0 })),
       counties,
+      overview: data.q || data.judet || data.ordonator || page > 1 ? null : overview(entities),
       parent: parent ? { cui: parent.cui, name: parent.name } : null,
       meta,
       verified: source?.status === 'activ' && source.verifiedAt !== null,
