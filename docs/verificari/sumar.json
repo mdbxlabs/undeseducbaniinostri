@@ -118,60 +118,6 @@
     "schimbare": "senat-legis: activ, verificată automat la 2026-12-26"
   },
   {
-    "sursa": "anap-sicap",
-    "nivel": "verde",
-    "motive": [
-      "30 celule identice cu sursa oficială"
-    ],
-    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "anap-sicap: activ, verificată automat la 2026-12-26"
-  },
-  {
-    "sursa": "cdep-componenta",
-    "nivel": "verde",
-    "motive": [
-      "30 celule identice cu sursa oficială"
-    ],
-    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "cdep-componenta: activ, verificată automat la 2026-12-26"
-  },
-  {
-    "sursa": "cdep-voturi",
-    "nivel": "verde",
-    "motive": [
-      "468 celule identice cu sursa oficială"
-    ],
-    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "cdep-voturi: activ, verificată automat la 2026-12-26"
-  },
-  {
-    "sursa": "cnir-proiecte",
-    "nivel": "verde",
-    "motive": [
-      "22 celule identice cu sursa oficială"
-    ],
-    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "cnir-proiecte: activ, verificată automat la 2026-12-26"
-  },
-  {
-    "sursa": "osm-autostrazi",
-    "nivel": "verde",
-    "motive": [
-      "15 celule identice cu sursa oficială"
-    ],
-    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "osm-autostrazi: activ, verificată automat la 2026-12-26"
-  },
-  {
-    "sursa": "mdlpa-plati-pnrr",
-    "nivel": "verde",
-    "motive": [
-      "30 celule identice cu sursa oficială"
-    ],
-    "temei": "CC BY 4.0",
-    "schimbare": "mdlpa-plati-pnrr: activ, verificată automat la 2026-12-26"
-  },
-  {
     "sursa": "eurostat-recente",
     "nivel": "verde",
     "motive": [
@@ -215,5 +161,68 @@
     ],
     "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
     "schimbare": "eurostat-resurse: activ, verificată automat la 2026-12-27"
+  },
+  {
+    "sursa": "anap-sicap",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+    "schimbare": "anap-sicap: activ, verificată automat la 2026-12-27"
+  },
+  {
+    "sursa": "cdep-componenta",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+    "schimbare": "cdep-componenta: activ, verificată automat la 2026-12-27"
+  },
+  {
+    "sursa": "cdep-voturi",
+    "nivel": "verde",
+    "motive": [
+      "500 celule identice cu sursa oficială"
+    ],
+    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+    "schimbare": "cdep-voturi: activ, verificată automat la 2026-12-27"
+  },
+  {
+    "sursa": "cnir-proiecte",
+    "nivel": "verde",
+    "motive": [
+      "20 celule identice cu sursa oficială"
+    ],
+    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+    "schimbare": "cnir-proiecte: activ, verificată automat la 2026-12-27"
+  },
+  {
+    "sursa": "osm-autostrazi",
+    "nivel": "verde",
+    "motive": [
+      "15 celule identice cu sursa oficială"
+    ],
+    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+    "schimbare": "osm-autostrazi: activ, verificată automat la 2026-12-27"
+  },
+  {
+    "sursa": "mdlpa-plati-pnrr",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "CC BY 4.0",
+    "schimbare": "mdlpa-plati-pnrr: activ, verificată automat la 2026-12-27"
+  },
+  {
+    "sursa": "mf-posturi",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+    "schimbare": "mf-posturi: activ, verificată automat la 2026-12-27"
   }
 ]
