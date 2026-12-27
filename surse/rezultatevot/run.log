@@ -1,0 +1,89 @@
+SEMNAL 93: 2 UAT-uri fără rezultate: 179140, 179151
+SEMNAL 94: 2 UAT-uri fără rezultate: 179140, 179151
+Alba: 78 UAT-uri
+Arad: 78 UAT-uri
+Arges: 102 UAT-uri
+Bacau: 93 UAT-uri
+Bihor: 101 UAT-uri
+Bistrita Nasaud: 62 UAT-uri
+Botosani: 78 UAT-uri
+Braila: 44 UAT-uri
+Brasov: 58 UAT-uri
+Bucuresti: 4 UAT-uri
+Buzau: 87 UAT-uri
+Calarasi: 55 UAT-uri
+Caras Severin: 77 UAT-uri
+Cluj: 81 UAT-uri
+Constanta: 70 UAT-uri
+Covasna: 45 UAT-uri
+Dambovita: 89 UAT-uri
+Dolj: 111 UAT-uri
+Galati: 65 UAT-uri
+Giurgiu: 54 UAT-uri
+Gorj: 70 UAT-uri
+Harghita: 67 UAT-uri
+Hunedoara: 69 UAT-uri
+Ialomita: 66 UAT-uri
+Iasi: 98 UAT-uri
+Ilfov: 40 UAT-uri
+Maramures: 76 UAT-uri
+Mehedinti: 66 UAT-uri
+Mures: 102 UAT-uri
+Neamt: 83 UAT-uri
+Olt: 112 UAT-uri
+Prahova: 104 UAT-uri
+Salaj: 61 UAT-uri
+Satu Mare: 65 UAT-uri
+Sibiu: 64 UAT-uri
+Suceava: 114 UAT-uri
+Teleorman: 97 UAT-uri
+Timis: 99 UAT-uri
+Tulcea: 51 UAT-uri
+Valcea: 89 UAT-uri
+Vaslui: 86 UAT-uri
+Vrancea: 73 UAT-uri
+camera-deputatilor-2024: 42 județe, 3184 UAT-uri
+Alba: 78 UAT-uri
+Arad: 78 UAT-uri
+Arges: 102 UAT-uri
+Bacau: 93 UAT-uri
+Bihor: 101 UAT-uri
+Bistrita Nasaud: 62 UAT-uri
+Botosani: 78 UAT-uri
+Braila: 44 UAT-uri
+Brasov: 58 UAT-uri
+Bucuresti: 4 UAT-uri
+Buzau: 87 UAT-uri
+Calarasi: 55 UAT-uri
+Caras Severin: 77 UAT-uri
+Cluj: 81 UAT-uri
+Constanta: 70 UAT-uri
+Covasna: 45 UAT-uri
+Dambovita: 89 UAT-uri
+Dolj: 111 UAT-uri
+Galati: 65 UAT-uri
+Giurgiu: 54 UAT-uri
+Gorj: 70 UAT-uri
+Harghita: 67 UAT-uri
+Hunedoara: 69 UAT-uri
+Ialomita: 66 UAT-uri
+Iasi: 98 UAT-uri
+Ilfov: 40 UAT-uri
+Maramures: 76 UAT-uri
+Mehedinti: 66 UAT-uri
+Mures: 102 UAT-uri
+Neamt: 83 UAT-uri
+Olt: 112 UAT-uri
+Prahova: 104 UAT-uri
+Salaj: 61 UAT-uri
+Satu Mare: 65 UAT-uri
+Sibiu: 64 UAT-uri
+Suceava: 114 UAT-uri
+Teleorman: 97 UAT-uri
+Timis: 99 UAT-uri
+Tulcea: 51 UAT-uri
+Valcea: 89 UAT-uri
+Vaslui: 86 UAT-uri
+Vrancea: 73 UAT-uri
+senat-2024: 42 județe, 3184 UAT-uri
+instantaneu scris în ../apps/web/src/data/alegeri.json (798 KB)
