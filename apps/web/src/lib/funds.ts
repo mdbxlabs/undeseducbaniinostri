@@ -22,6 +22,13 @@ const snapshotSchema = z.object({
   fetchedAt: z.string(),
   currency: z.literal('EUR'),
   rows: z.array(row),
+  current: z
+    .object({
+      url: z.url(),
+      year: z.string(),
+      rows: z.array(z.object({ ms: z.string(), fund: z.string(), planned: amount, paid: amount })),
+    })
+    .optional(),
 })
 export type FundRow = z.infer<typeof row>
 export type FundsData = z.infer<typeof snapshotSchema> & { verified: boolean }
@@ -66,4 +73,25 @@ export function euTotal(
   const rows = d.rows.filter((r) => r.fund === fund)
   if (rows.length === 0 || rows.some((r) => r[key] === null)) return null
   return rows.reduce((acc, r) => acc + whole(r[key] as string), 0n).toString()
+}
+
+export const CURRENT_ORDER = [
+  'ERDF',
+  'CF',
+  'ESF+',
+  'JTF',
+  'EAFRD',
+  'EMFAF',
+  'AMIF',
+  'BMVI',
+  'ISF',
+] as const
+
+/** România în 2021-2027: alocat și plătit din bugetul UE, pe fonduri. */
+export function currentRo(d: FundsData) {
+  const rows = d.current?.rows ?? []
+  return CURRENT_ORDER.flatMap((fund) => {
+    const r = rows.find((x) => x.ms === 'RO' && x.fund === fund)
+    return r ? [{ fund, planned: r.planned, paid: r.paid }] : []
+  })
 }

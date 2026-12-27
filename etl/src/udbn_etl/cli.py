@@ -583,6 +583,23 @@ def _cmd_fonduri(args: argparse.Namespace) -> int:
     except ValueError as exc:
         print(f"EROARE: {exc}", file=sys.stderr)
         return 2
+    r2, content2 = ledger.fetch(fonduri.SOURCE_ID, fonduri.build_url_2021(), suffix=".json")
+    if content2 is None:
+        print(f"EROARE 2021-2027: {r2.error}", file=sys.stderr)
+        return 2
+    try:
+        an, randuri = fonduri.rows_2021(content2)
+    except ValueError as exc:
+        print(f"EROARE 2021-2027: {exc}", file=sys.stderr)
+        return 2
+    snap["current"] = {
+        "dataset": fonduri.DATASET_2021,
+        "url": r2.url,
+        "sha256": r2.sha256,
+        "fetchedAt": r2.fetched_at,
+        "year": an,
+        "rows": randuri,
+    }
     out = Path(args.web)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(snap, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
