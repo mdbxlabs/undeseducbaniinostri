@@ -1,0 +1,4 @@
+bac 2025: {'present': 104766, 'passed': 80099}
+bac 2026: {'present': 126173, 'passed': 97019}
+en 2025: {'candidates': 152235, 'atLeast5': 126617, 'average': '6.96'}
+en 2026: {'candidates': 143251, 'atLeast5': 113316, 'average': '6.69'}
