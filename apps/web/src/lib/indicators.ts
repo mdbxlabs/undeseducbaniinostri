@@ -2,6 +2,7 @@ import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 import { isSourceActive } from './preview'
+import { snapshot } from './snapshot'
 
 export const THEMES = [
   'saracie',
@@ -39,8 +40,10 @@ const snapshotSchema = z.object({
 export type Indicator = z.infer<typeof indicator>
 export type IndicatorData = { indicators: Indicator[]; verified: boolean }
 
+const read = snapshot('indicatori.json', (raw) => snapshotSchema.parse(raw))
+
 export async function loadIndicators(): Promise<IndicatorData> {
-  const snap = snapshotSchema.parse((await import('../data/indicatori.json')).default)
+  const snap = await read()
   return { indicators: snap.indicators, verified: isSourceActive('eurostat-indicatori') }
 }
 

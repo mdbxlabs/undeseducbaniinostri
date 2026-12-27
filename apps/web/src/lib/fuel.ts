@@ -3,6 +3,7 @@ import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 import { roundDecimal, shiftDecimal } from './decimal'
 import { isSourceActive } from './preview'
+import { optionalSnapshot } from './snapshot'
 
 const num = z
   .string()
@@ -28,12 +29,9 @@ export type Week = {
 export type FuelData = { fetchedAt: string; url: string; weeks: Week[]; verified: boolean }
 
 // Instantaneul ajunge pe main abia după aprobare: până atunci secțiunea nu apare.
-const files = import.meta.glob('../data/carburanti.json', { import: 'default' })
 
-export async function loadFuel(): Promise<FuelData | null> {
-  const load = files['../data/carburanti.json']
-  if (!load) return null
-  const snap = snapshotSchema.parse(await load())
+export const loadFuel = optionalSnapshot('carburanti.json', (raw): FuelData => {
+  const snap = snapshotSchema.parse(raw)
   return {
     fetchedAt: snap.fetchedAt,
     url: snap.url,
@@ -47,7 +45,7 @@ export async function loadFuel(): Promise<FuelData | null> {
       euDiesel,
     })),
   }
-}
+})
 
 /**
  * Ce are nevoie pagina: prima săptămână din fiecare lună de la 2008 (graficele) și ultima

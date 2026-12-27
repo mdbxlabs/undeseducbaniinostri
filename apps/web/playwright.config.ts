@@ -20,7 +20,7 @@ export default defineConfig({
       : undefined,
   },
   webServer: {
-    command: `MCP_PREVIEW=1 PORT=${port} node .output/server/index.mjs`,
+    command: `DATA_DIR=src/data MCP_PREVIEW=1 PORT=${port} node .output/server/index.mjs`,
     url: `http://localhost:${port}/api/health`,
     reuseExistingServer: !process.env.CI,
     timeout: 60_000,

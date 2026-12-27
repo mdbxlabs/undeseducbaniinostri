@@ -1,5 +1,6 @@
 import { z } from 'zod'
 import { isSourceActive } from './preview'
+import { snapshot } from './snapshot'
 
 const money = z.string().regex(/^-?\d+(\.\d+)?$/)
 const snapshotSchema = z.object({
@@ -24,11 +25,7 @@ const snapshotSchema = z.object({
   ),
 })
 
-let cache: Promise<z.infer<typeof snapshotSchema>> | undefined
-const load = () => {
-  cache ??= import('../data/plati-pnrr.json').then(({ default: raw }) => snapshotSchema.parse(raw))
-  return cache
-}
+const load = snapshot('plati-pnrr.json', (raw) => snapshotSchema.parse(raw))
 
 /** Plățile PNRR către o primărie sau un consiliu județean; `null` dacă sursa nu e verificată. */
 export async function pnrrPayments(id: string) {

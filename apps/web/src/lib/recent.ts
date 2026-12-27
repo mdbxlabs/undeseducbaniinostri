@@ -2,6 +2,7 @@ import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 import { isSourceActive } from './preview'
+import { snapshot } from './snapshot'
 
 const cell = z.tuple([
   z
@@ -30,8 +31,10 @@ const snapshotSchema = z.object({
 export type RecentSeries = z.infer<typeof serie>
 export type RecentData = { series: RecentSeries[]; verified: boolean }
 
+const read = snapshot('recente.json', (raw) => snapshotSchema.parse(raw))
+
 export async function loadRecent(): Promise<RecentData> {
-  const snap = snapshotSchema.parse((await import('../data/recente.json')).default)
+  const snap = await read()
   return { series: snap.series, verified: isSourceActive('eurostat-recente') }
 }
 

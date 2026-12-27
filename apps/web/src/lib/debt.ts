@@ -2,6 +2,7 @@ import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 import { isSourceActive } from './preview'
+import { snapshot } from './snapshot'
 
 const cell = z.tuple([
   z
@@ -23,8 +24,10 @@ const snapshotSchema = z.object({
 })
 export type DebtData = z.infer<typeof snapshotSchema> & { verified: boolean }
 
+const read = snapshot('datorie.json', (raw) => snapshotSchema.parse(raw))
+
 export async function loadDebt(): Promise<DebtData> {
-  const snap = snapshotSchema.parse((await import('../data/datorie.json')).default)
+  const snap = await read()
   return { ...snap, verified: isSourceActive('eurostat-datorie') }
 }
 

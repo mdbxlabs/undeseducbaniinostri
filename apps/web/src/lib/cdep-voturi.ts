@@ -2,6 +2,7 @@ import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 import { isSourceActive } from './preview'
+import { snapshot } from './snapshot'
 
 /**
  * Voturile electronice ale Camerei Deputaților, citite de ETL-ul `cdep-voturi` din paginile
@@ -114,8 +115,8 @@ export function votesByMonth(votes: readonly { at: string }[]) {
     .sort((a, b) => a.month.localeCompare(b.month))
 }
 
-export async function loadVoturi() {
-  const snap = snapshotSchema.parse((await import('../data/cdep-voturi.json')).default)
+export const loadVoturi = snapshot('cdep-voturi.json', (raw) => {
+  const snap = snapshotSchema.parse(raw)
   const votes = [...snap.votes].sort((a, b) => Number(b.id) - Number(a.id))
   const dates = votes.map((v) => v.at.slice(0, 10)).sort()
   return {
@@ -133,7 +134,7 @@ export async function loadVoturi() {
     deputies: [...snap.deputies].sort((a, b) => a.name.localeCompare(b.name, 'ro')),
     recent: votes.slice(0, RECENT).map(({ groups: _g, ...v }) => v),
   }
-}
+})
 
 export const getVoturi = createServerFn({ method: 'GET' }).handler(() => loadVoturi())
 export const voturiQuery = queryOptions({ queryKey: ['voturi'], queryFn: () => getVoturi() })

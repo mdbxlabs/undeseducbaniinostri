@@ -2,6 +2,7 @@ import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 import { isSourceActive } from './preview'
+import { snapshot } from './snapshot'
 
 const amount = z
   .string()
@@ -27,8 +28,10 @@ export type FundsData = z.infer<typeof snapshotSchema> & { verified: boolean }
 
 export const FUND_ORDER = ['ERDF', 'CF', 'ESF', 'YEI', 'EAFRD', 'EMFF'] as const
 
+const read = snapshot('fonduri.json', (raw) => snapshotSchema.parse(raw))
+
 export async function loadFunds(): Promise<FundsData> {
-  const snap = snapshotSchema.parse((await import('../data/fonduri.json')).default)
+  const snap = await read()
   return { ...snap, verified: isSourceActive('ue-coeziune') }
 }
 

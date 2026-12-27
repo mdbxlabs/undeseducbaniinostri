@@ -10,6 +10,7 @@ import { nearestByPopulation, type Summary, summarize } from './peers'
 import { pnrrPayments } from './pnrr-payments'
 import { isSourceActive } from './preview'
 import { buyerActivity } from './procurement'
+import { snapshot } from './snapshot'
 import { fold } from './text'
 
 const money = z.string().regex(/^-?\d+(\.\d{1,2})?$/)
@@ -89,27 +90,23 @@ const REGION_OF: Record<string, string> = Object.fromEntries(
   judeteGeo.features.map((f) => [f.properties.county, f.properties.nuts.slice(0, 4)]),
 )
 
-let cache: Promise<Loaded> | undefined
-function load(): Promise<Loaded> {
-  cache ??= import('../data/bugete-locale.json').then(({ default: raw }) => {
-    const snap = snapshotSchema.parse(raw)
-    // Populația pe ani (INS TEMPO) apare numai după verificarea sursei.
-    if (!isSourceActive('insse-tempo')) {
-      for (const e of snap.entities) e.populationByYear = undefined
-    }
-    return {
-      snap,
-      byId: new Map(snap.entities.map((e) => [e.id, e])),
-      keyIndex: new Map(snap.keys.map((k, i) => [k, i])),
-      years: Object.keys(snap.years).sort(),
-      counties: [...new Set(snap.entities.map((e) => e.county))].sort((a, b) =>
-        a.localeCompare(b, 'ro'),
-      ),
-      haystack: new Map(snap.entities.map((e) => [e.id, fold(`${e.name} ${e.county}`)])),
-    }
-  })
-  return cache
-}
+const load = snapshot('bugete-locale.json', (raw) => {
+  const snap = snapshotSchema.parse(raw)
+  // Populația pe ani (INS TEMPO) apare numai după verificarea sursei.
+  if (!isSourceActive('insse-tempo')) {
+    for (const e of snap.entities) e.populationByYear = undefined
+  }
+  return {
+    snap,
+    byId: new Map(snap.entities.map((e) => [e.id, e])),
+    keyIndex: new Map(snap.keys.map((k, i) => [k, i])),
+    years: Object.keys(snap.years).sort(),
+    counties: [...new Set(snap.entities.map((e) => e.county))].sort((a, b) =>
+      a.localeCompare(b, 'ro'),
+    ),
+    haystack: new Map(snap.entities.map((e) => [e.id, fold(`${e.name} ${e.county}`)])),
+  }
+})
 
 function value(l: Loaded, year: string, id: string, key: string): string | null {
   const i = l.keyIndex.get(key)

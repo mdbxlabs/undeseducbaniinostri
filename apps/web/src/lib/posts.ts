@@ -2,6 +2,7 @@ import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 import { isSourceActive } from './preview'
+import { snapshot } from './snapshot'
 
 const count = z.number().int().nonnegative()
 const month = z.object({
@@ -19,8 +20,10 @@ const snapshotSchema = z.object({
 })
 export type Posts = z.infer<typeof snapshotSchema>
 
+const read = snapshot('posturi.json', (raw) => snapshotSchema.parse(raw))
+
 export async function loadPosts() {
-  const data = snapshotSchema.parse((await import('../data/posturi.json')).default)
+  const data = await read()
   return { data, verified: isSourceActive('mf-posturi') }
 }
 

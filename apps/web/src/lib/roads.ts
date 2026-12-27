@@ -2,6 +2,7 @@ import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 import { isSourceActive } from './preview'
+import { optionalSnapshot } from './snapshot'
 
 const money = z
   .string()
@@ -65,12 +66,9 @@ export type RoadsData = {
 }
 
 // Instantaneul ajunge pe main abia după aprobare: până atunci pagina spune că lipsește.
-const files = import.meta.glob('../data/drumuri-ted.json', { import: 'default' })
 
-export async function loadRoads(): Promise<RoadsData | null> {
-  const load = files['../data/drumuri-ted.json']
-  if (!load) return null
-  const snap = snapshotSchema.parse(await load())
+export const loadRoads = optionalSnapshot('drumuri-ted.json', (raw): RoadsData => {
+  const snap = snapshotSchema.parse(raw)
   return {
     fetchedAt: snap.fetchedAt,
     years: snap.years,
@@ -95,7 +93,7 @@ export async function loadRoads(): Promise<RoadsData | null> {
       }
     }),
   }
-}
+})
 
 export const TOP = 40
 export type RoadKind = 'toate' | 'autostrada'

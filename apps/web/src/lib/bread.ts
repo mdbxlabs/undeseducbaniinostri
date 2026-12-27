@@ -2,6 +2,7 @@ import { queryOptions } from '@tanstack/react-query'
 import { createServerFn } from '@tanstack/react-start'
 import { z } from 'zod'
 import { isSourceActive } from './preview'
+import { snapshot } from './snapshot'
 
 const series = z.record(z.string(), z.string().regex(/^\d+(\.\d+)?$/))
 const trade = z.record(
@@ -20,8 +21,10 @@ const snapshotSchema = z.object({
 export type Bread = z.infer<typeof snapshotSchema>
 export type Trade = { eur: string; tone: string }
 
+const read = snapshot('paine.json', (raw) => snapshotSchema.parse(raw))
+
 export async function loadBread() {
-  const data = snapshotSchema.parse((await import('../data/paine.json')).default)
+  const data = await read()
   return { data, verified: isSourceActive('eurostat-paine') }
 }
 
