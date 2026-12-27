@@ -70,5 +70,15 @@
     ],
     "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
     "schimbare": null
+  },
+  {
+    "sursa": "ue-justitie",
+    "nivel": "gri",
+    "motive": [
+      "30 celule nu au putut fi descărcate",
+      "doar 0 celule identice (minim 10)"
+    ],
+    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
+    "schimbare": null
   }
 ]

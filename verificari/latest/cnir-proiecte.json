@@ -12,7 +12,7 @@
       "pe_site": "61.638",
       "oficial": "61.638",
       "stare": "identic",
-      "fetch_sha256": "8210c98a994b29c1d2fb5465d175d1493baa54428a0c8157eced9e7df4962913",
+      "fetch_sha256": "80918e5e606b957d86045e380fb6663214e8e389c109ea4c0d6ded1e58a27c8e",
       "detaliu": null
     },
     {
@@ -21,7 +21,7 @@
       "pe_site": "14159206.13",
       "oficial": "14159206.13",
       "stare": "identic",
-      "fetch_sha256": "8210c98a994b29c1d2fb5465d175d1493baa54428a0c8157eced9e7df4962913",
+      "fetch_sha256": "80918e5e606b957d86045e380fb6663214e8e389c109ea4c0d6ded1e58a27c8e",
       "detaliu": null
     },
     {
@@ -30,7 +30,7 @@
       "pe_site": "19.25",
       "oficial": "19.25",
       "stare": "identic",
-      "fetch_sha256": "8bf4abad47f9d8fab8a206f8defb32debd248c05b9ae3b7b3e2560f9f52af816",
+      "fetch_sha256": "5d6c9d1c116239216580ddbb753238774e993136c3a6db6d9186b1cfc378d7bc",
       "detaliu": null
     },
     {
@@ -39,7 +39,7 @@
       "pe_site": "14.4",
       "oficial": "14.4",
       "stare": "identic",
-      "fetch_sha256": "9b73e0741f5b5926adb3f23ae982eebfc09e24dc821aaba24e2a254c5a85cb61",
+      "fetch_sha256": "684524224f4cd6ecc81385c14790a82ad6cdd3c8a84ddcfdde4186f2a223dc2d",
       "detaliu": null
     },
     {
@@ -48,7 +48,7 @@
       "pe_site": "30054958.15",
       "oficial": "30054958.15",
       "stare": "identic",
-      "fetch_sha256": "9b73e0741f5b5926adb3f23ae982eebfc09e24dc821aaba24e2a254c5a85cb61",
+      "fetch_sha256": "684524224f4cd6ecc81385c14790a82ad6cdd3c8a84ddcfdde4186f2a223dc2d",
       "detaliu": null
     },
     {
@@ -57,7 +57,7 @@
       "pe_site": "51",
       "oficial": "51",
       "stare": "identic",
-      "fetch_sha256": "f3bb48921011850432012fc82eb171570b64d405f17486a7359b4e2b2e4a7586",
+      "fetch_sha256": "de2e8ebbc68bb0255725befdfab6ebe61dfaa3b92945f88e3c00b11921da5ab7",
       "detaliu": null
     },
     {
@@ -66,7 +66,7 @@
       "pe_site": "6775686969.89",
       "oficial": "6775686969.89",
       "stare": "identic",
-      "fetch_sha256": "f3bb48921011850432012fc82eb171570b64d405f17486a7359b4e2b2e4a7586",
+      "fetch_sha256": "de2e8ebbc68bb0255725befdfab6ebe61dfaa3b92945f88e3c00b11921da5ab7",
       "detaliu": null
     },
     {
@@ -75,7 +75,7 @@
       "pe_site": "21.525",
       "oficial": "21.525",
       "stare": "identic",
-      "fetch_sha256": "e897f288d3fdd86f1053de9d1d2883476f183f995fd5b12772e18d58042d6b86",
+      "fetch_sha256": "ea9d52a3174dbdeca30c168b819200c53ba664189900dcd2024b14d8095cb6ca",
       "detaliu": null
     },
     {
@@ -84,7 +84,7 @@
       "pe_site": "3",
       "oficial": "3",
       "stare": "identic",
-      "fetch_sha256": "f7efef6a8b472a8243d7e05d57ec8656d0da53e2c7a09fdd3076fe76cf47bb1c",
+      "fetch_sha256": "6c7434104798db6d0bf707f355013842f104909a7b742e5beb8206a800e87ed0",
       "detaliu": null
     },
     {
@@ -93,7 +93,7 @@
       "pe_site": "1181595.10",
       "oficial": "1181595.10",
       "stare": "identic",
-      "fetch_sha256": "f7efef6a8b472a8243d7e05d57ec8656d0da53e2c7a09fdd3076fe76cf47bb1c",
+      "fetch_sha256": "6c7434104798db6d0bf707f355013842f104909a7b742e5beb8206a800e87ed0",
       "detaliu": null
     },
     {
@@ -102,7 +102,7 @@
       "pe_site": "31.5",
       "oficial": "31.5",
       "stare": "identic",
-      "fetch_sha256": "d00cff12798af1c6a793bd2f3ad703c38b4acd771ed7f7da594593014622c45f",
+      "fetch_sha256": "2035243cd2b5d655544f508e836d163c5057ee623f52043630f63d9e7a0dc883",
       "detaliu": null
     },
     {
@@ -111,7 +111,7 @@
       "pe_site": "5975737362.76",
       "oficial": "5975737362.76",
       "stare": "identic",
-      "fetch_sha256": "d00cff12798af1c6a793bd2f3ad703c38b4acd771ed7f7da594593014622c45f",
+      "fetch_sha256": "2035243cd2b5d655544f508e836d163c5057ee623f52043630f63d9e7a0dc883",
       "detaliu": null
     },
     {
@@ -120,7 +120,7 @@
       "pe_site": "174",
       "oficial": "174",
       "stare": "identic",
-      "fetch_sha256": "dfe42414a8d49db9723ad0ebba54a08e545b4af868772fba227b4c8396bac530",
+      "fetch_sha256": "ab748e1420916daca33fc7f9afaa2a96fe475ade4d8cd81fd4145e1591f28689",
       "detaliu": null
     },
     {
@@ -129,7 +129,7 @@
       "pe_site": "81208055.73",
       "oficial": "81208055.73",
       "stare": "identic",
-      "fetch_sha256": "dfe42414a8d49db9723ad0ebba54a08e545b4af868772fba227b4c8396bac530",
+      "fetch_sha256": "ab748e1420916daca33fc7f9afaa2a96fe475ade4d8cd81fd4145e1591f28689",
       "detaliu": null
     },
     {
@@ -138,7 +138,7 @@
       "pe_site": "15.47",
       "oficial": "15.47",
       "stare": "identic",
-      "fetch_sha256": "46e821edc12a1961fc1912be6ee869770ec9edffc45f37de328ecde7ad9dbbab",
+      "fetch_sha256": "e3eaa4ebe0ec567036469f306edbd16e7a336cc9d13fc14bb9799f7402d76dec",
       "detaliu": null
     },
     {
@@ -147,7 +147,7 @@
       "pe_site": "3577156660.49",
       "oficial": "3577156660.49",
       "stare": "identic",
-      "fetch_sha256": "46e821edc12a1961fc1912be6ee869770ec9edffc45f37de328ecde7ad9dbbab",
+      "fetch_sha256": "e3eaa4ebe0ec567036469f306edbd16e7a336cc9d13fc14bb9799f7402d76dec",
       "detaliu": null
     },
     {
@@ -156,7 +156,7 @@
       "pe_site": "32.4",
       "oficial": "32.4",
       "stare": "identic",
-      "fetch_sha256": "0f1c97de8d71ce2add5b4bfbed0830271139cc26fb8ba8d727f0df3456929934",
+      "fetch_sha256": "038ec8ad4d55522f7766b5afb7351ead53c42d6c4dde13432f3ff3eac34b3d85",
       "detaliu": null
     },
     {
@@ -165,7 +165,7 @@
       "pe_site": "4940170423.69",
       "oficial": "4940170423.69",
       "stare": "identic",
-      "fetch_sha256": "0f1c97de8d71ce2add5b4bfbed0830271139cc26fb8ba8d727f0df3456929934",
+      "fetch_sha256": "038ec8ad4d55522f7766b5afb7351ead53c42d6c4dde13432f3ff3eac34b3d85",
       "detaliu": null
     },
     {
@@ -174,7 +174,7 @@
       "pe_site": "84516136.95",
       "oficial": "84516136.95",
       "stare": "identic",
-      "fetch_sha256": "aab922587bfff1f6a3c35855e2ddc62573cbe2fadce307133ab7d47bb26d432a",
+      "fetch_sha256": "e2861aa6d0e186cd6f0e187d50f9fa8946957afbe8b9dc38ca8e0ed2d3780505",
       "detaliu": null
     },
     {
@@ -183,7 +183,7 @@
       "pe_site": "28.6",
       "oficial": "28.6",
       "stare": "identic",
-      "fetch_sha256": "9c0db712c43f64ba9552ba7f58fe809a63ed4cf21e67a4da97c430112c116e7e",
+      "fetch_sha256": "bb5c4424a6777e8eb889da5df0129d3d100b1ec15f665e75abc5a3c2074e4eaf",
       "detaliu": null
     }
   ],
