@@ -41,6 +41,7 @@ import { Route as PaineRouteImport } from './routes/paine'
 import { Route as PartideRouteImport } from './routes/partide'
 import { Route as PensiiRouteImport } from './routes/pensii'
 import { Route as PoliticaRouteImport } from './routes/politica'
+import { Route as PosturiRouteImport } from './routes/posturi'
 import { Route as RecenteRouteImport } from './routes/recente'
 import { Route as ResurseRouteImport } from './routes/resurse'
 import { Route as RobotsDottxtRouteImport } from './routes/robots[.]txt'
@@ -226,6 +227,11 @@ const PoliticaRoute = PoliticaRouteImport.update({
   path: '/politica',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PosturiRoute = PosturiRouteImport.update({
+  id: '/posturi',
+  path: '/posturi',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const RecenteRoute = RecenteRouteImport.update({
   id: '/recente',
   path: '/recente',
@@ -380,6 +386,7 @@ export interface FileRoutesByFullPath {
   '/partide': typeof PartideRoute
   '/pensii': typeof PensiiRoute
   '/politica': typeof PoliticaRoute
+  '/posturi': typeof PosturiRoute
   '/recente': typeof RecenteRoute
   '/resurse': typeof ResurseRoute
   '/robots.txt': typeof RobotsDottxtRoute
@@ -438,6 +445,7 @@ export interface FileRoutesByTo {
   '/partide': typeof PartideRoute
   '/pensii': typeof PensiiRoute
   '/politica': typeof PoliticaRoute
+  '/posturi': typeof PosturiRoute
   '/recente': typeof RecenteRoute
   '/resurse': typeof ResurseRoute
   '/robots.txt': typeof RobotsDottxtRoute
@@ -497,6 +505,7 @@ export interface FileRoutesById {
   '/partide': typeof PartideRoute
   '/pensii': typeof PensiiRoute
   '/politica': typeof PoliticaRoute
+  '/posturi': typeof PosturiRoute
   '/recente': typeof RecenteRoute
   '/resurse': typeof ResurseRoute
   '/robots.txt': typeof RobotsDottxtRoute
@@ -557,6 +566,7 @@ export interface FileRouteTypes {
     | '/partide'
     | '/pensii'
     | '/politica'
+    | '/posturi'
     | '/recente'
     | '/resurse'
     | '/robots.txt'
@@ -615,6 +625,7 @@ export interface FileRouteTypes {
     | '/partide'
     | '/pensii'
     | '/politica'
+    | '/posturi'
     | '/recente'
     | '/resurse'
     | '/robots.txt'
@@ -673,6 +684,7 @@ export interface FileRouteTypes {
     | '/partide'
     | '/pensii'
     | '/politica'
+    | '/posturi'
     | '/recente'
     | '/resurse'
     | '/robots.txt'
@@ -732,6 +744,7 @@ export interface RootRouteChildren {
   PartideRoute: typeof PartideRoute
   PensiiRoute: typeof PensiiRoute
   PoliticaRoute: typeof PoliticaRoute
+  PosturiRoute: typeof PosturiRoute
   RecenteRoute: typeof RecenteRoute
   ResurseRoute: typeof ResurseRoute
   RobotsDottxtRoute: typeof RobotsDottxtRoute
@@ -984,6 +997,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PoliticaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/posturi': {
+      id: '/posturi'
+      path: '/posturi'
+      fullPath: '/posturi'
+      preLoaderRoute: typeof PosturiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/recente': {
       id: '/recente'
       path: '/recente'
@@ -1188,6 +1208,7 @@ const rootRouteChildren: RootRouteChildren = {
   PartideRoute: PartideRoute,
   PensiiRoute: PensiiRoute,
   PoliticaRoute: PoliticaRoute,
+  PosturiRoute: PosturiRoute,
   RecenteRoute: RecenteRoute,
   ResurseRoute: ResurseRoute,
   RobotsDottxtRoute: RobotsDottxtRoute,

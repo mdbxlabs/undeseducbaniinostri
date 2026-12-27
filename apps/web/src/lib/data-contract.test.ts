@@ -18,6 +18,7 @@ describe('încărcătoarele paginilor acceptă instantaneele', () => {
     ['datorie', async () => (await import('./debt')).loadDebt()],
     ['fonduri', async () => (await import('./funds')).loadFunds()],
     ['indicatori', async () => (await import('./indicators')).loadIndicators()],
+    ['posturi', async () => (await import('./posts')).loadPosts()],
     ['resurse', async () => (await import('./resources')).loadResources()],
     ['trai', async () => (await import('./living')).loadLiving()],
     ['cofog', async () => (await import('./cofog')).loadCofog()],
