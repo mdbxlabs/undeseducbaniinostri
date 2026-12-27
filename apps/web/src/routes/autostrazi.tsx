@@ -12,6 +12,7 @@ import {
   TableHeader,
   TableRow,
 } from '../components/ui/table'
+import { longDate } from '../lib/dates'
 import { formatDecimal, shiftDecimal } from '../lib/decimal'
 import {
   addKm,
@@ -281,7 +282,7 @@ function Official({ d }: { d: MotorwayView }) {
           km: int.format(Number(last.km)),
           year: last.year,
           osm: kmText(d.totals.autostrada.exploatare),
-          date: (d.osmTimestamp ?? '').slice(0, 10) || '–',
+          date: longDate(d.osmTimestamp ?? '') || '–',
         })}
       </p>
       <div className="mt-4 overflow-x-auto">
@@ -443,7 +444,7 @@ function Limits({ d }: { d: MotorwayView }) {
         <li>{m.mw_limit_contracts()}</li>
       </ul>
       <p className="mt-3 text-sm text-ink-soft">
-        {m.mw_source_line({ date: (d.osmTimestamp ?? '').slice(0, 10) || '–' })}{' '}
+        {m.mw_source_line({ date: longDate(d.osmTimestamp ?? '') || '–' })}{' '}
         <a href={d.url} rel="noopener">
           {m.mw_source_link()}
         </a>

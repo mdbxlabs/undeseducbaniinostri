@@ -17,33 +17,27 @@ export const getHighlights = createServerFn({ method: 'GET' }).handler(async () 
   ])
   const last = bgc.periods.at(-1)
   const bal = last ? balance(last) : null
-  // Ultimul an încheiat, ca să nu comparăm un an parțial.
-  const procYear = proc.years.filter((y) => y < proc.fetchedAt.slice(0, 4)).at(-1)
-  const procFull = procYear ? await getProcurement({ data: { an: procYear } }) : null
-  const legYear = leg.years.filter((y) => y < leg.fetchedAt.slice(0, 4)).at(-1)
-  const legFull = legYear ? await getLegislative({ data: { an: legYear } }) : null
+  // Anul în curs, cu data până la care sunt date: prima pagină vorbește despre ce e acum.
   return {
     localities: await lowOwnRevenue(),
     deficit:
       last && bal?.amount
         ? { end: last.end, amount: bal.amount, pib: bal.pib, verified: bgc.verified }
         : null,
-    procurement: procFull
-      ? {
-          year: procFull.year,
-          notices: procFull.summary.notices,
-          valueRon: procFull.summary.value.RON ?? null,
-          verified: procFull.verified,
-        }
-      : null,
-    laws: legFull
-      ? {
-          year: legFull.year,
-          laws: legFull.summary.laws,
-          ordinances: legFull.summary.lawsApprovingOrdinances,
-          verified: legFull.verified,
-        }
-      : null,
+    procurement: {
+      year: proc.year,
+      until: proc.fetchedAt,
+      notices: proc.summary.notices,
+      valueRon: proc.summary.value.RON ?? null,
+      verified: proc.verified,
+    },
+    laws: {
+      year: leg.year,
+      until: leg.fetchedAt,
+      laws: leg.summary.laws,
+      ordinances: leg.summary.lawsApprovingOrdinances,
+      verified: leg.verified,
+    },
   }
 })
 

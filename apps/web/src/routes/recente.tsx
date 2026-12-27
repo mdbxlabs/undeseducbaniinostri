@@ -13,15 +13,10 @@ import {
   TableRow,
 } from '../components/ui/table'
 import { availableMembers, compareSeries } from '../lib/countries'
+import { longDate, longPeriod } from '../lib/dates'
 import { formatPercent } from '../lib/decimal'
 import { PREVIEW } from '../lib/preview'
-import {
-  monthsBetween,
-  periodLabel,
-  type RecentSeries,
-  recentQuery,
-  recentValue,
-} from '../lib/recent'
+import { periodLabel, type RecentSeries, recentQuery, recentValue } from '../lib/recent'
 import { m } from '../paraglide/messages.js'
 import { getLocale } from '../paraglide/runtime.js'
 
@@ -89,8 +84,6 @@ function Section({ s, compare }: { s: RecentSeries; compare: ReturnType<typeof c
   const idx = new Map(s.periods.map((p, i) => [p, i]))
   const ro = recentValue(s, 'RO', s.lastPeriod)
   const eu = recentValue(s, 'EU27_2020', s.lastPeriod)
-  // Decalajul se măsoară față de data descărcării, nu față de cea a actualizării Eurostat.
-  const lag = monthsBetween(s.lastPeriod, s.fetchedAt.slice(0, 7))
   const labelAt = (i: number) => periodLabel(s.periods[i] ?? '')
   const step = Math.max(1, Math.ceil(s.periods.length / 6))
   return (
@@ -102,14 +95,14 @@ function Section({ s, compare }: { s: RecentSeries; compare: ReturnType<typeof c
       {ro !== null ? (
         <p className="mt-4 font-display text-xl font-bold [font-stretch:85%]">
           {eu !== null
-            ? m.rec_headline({ period: periodLabel(s.lastPeriod), ro: pct(ro), eu: pct(eu) })
-            : m.rec_headline_no_eu({ period: periodLabel(s.lastPeriod), ro: pct(ro) })}
+            ? m.rec_headline({ period: longPeriod(s.lastPeriod), ro: pct(ro), eu: pct(eu) })
+            : m.rec_headline_no_eu({ period: longPeriod(s.lastPeriod), ro: pct(ro) })}
         </p>
       ) : null}
       <p className="mt-1 text-sm text-ink-soft">
         {m.rec_fresh({
-          updated: (s.updated ?? s.fetchedAt).slice(0, 10),
-          lag: String(lag),
+          updated: longDate(s.updated ?? s.fetchedAt),
+          period: longPeriod(s.lastPeriod),
         })}
       </p>
       <TrendLine

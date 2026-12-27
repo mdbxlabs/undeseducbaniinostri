@@ -4,6 +4,7 @@ import { MiniBars, MiniLine, MiniMap } from '../components/minis'
 import { SiteSearch } from '../components/site-search'
 import { Stamp } from '../components/stamp'
 import { assistantStatusQuery } from '../lib/assistant/status'
+import { longDate } from '../lib/dates'
 import { formatDecimal, formatPercent, shiftDecimal } from '../lib/decimal'
 import { highlightsQuery } from '../lib/highlights'
 import { homeMinisQuery } from '../lib/home'
@@ -68,8 +69,15 @@ function HomePage() {
           key: 'achizitii',
           big: nf.format(hl.procurement.notices),
           text: hl.procurement.valueRon
-            ? m.hl_procurement({ year: hl.procurement.year, value: bn(hl.procurement.valueRon) })
-            : m.hl_procurement_novalue({ year: hl.procurement.year }),
+            ? m.hl_procurement({
+                year: hl.procurement.year,
+                date: longDate(hl.procurement.until),
+                value: bn(hl.procurement.valueRon),
+              })
+            : m.hl_procurement_novalue({
+                year: hl.procurement.year,
+                date: longDate(hl.procurement.until),
+              }),
           to: '/achizitii' as const,
         }
       : null,
@@ -77,7 +85,11 @@ function HomePage() {
       ? {
           key: 'legi',
           big: nf.format(hl.laws.laws),
-          text: m.hl_laws({ year: hl.laws.year, ordinances: nf.format(hl.laws.ordinances) }),
+          text: m.hl_laws({
+            year: hl.laws.year,
+            date: longDate(hl.laws.until),
+            ordinances: nf.format(hl.laws.ordinances),
+          }),
           to: '/legislativ' as const,
         }
       : null,
@@ -214,6 +226,7 @@ function HomePage() {
             <h2 id="cifre" className="text-2xl font-extrabold">
               {m.hl_title()}
             </h2>
+            <p className="mt-2 max-w-prose text-sm text-ink-soft">{m.years_note()}</p>
             <ul className="mt-6 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
               {figures.map((f) => (
                 <li key={f.key} className="border-t-2 border-ink pt-3">

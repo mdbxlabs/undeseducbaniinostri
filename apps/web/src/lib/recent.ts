@@ -51,14 +51,3 @@ export function periodLabel(p: string): string {
   const mth = /^(\d{4})-(\d{2})$/.exec(p)
   return mth ? `${mth[2]}.${mth[1]}` : p
 }
-
-/** Câte luni (sau trimestre) separă ultima perioadă de o perioadă de referință, ca întreg. */
-export function monthsBetween(last: string, ref: string): number {
-  const toMonths = (p: string) => {
-    const q = /^(\d{4})-Q(\d)$/.exec(p)
-    if (q) return Number(q[1]) * 12 + Number(q[2]) * 3
-    const mm = /^(\d{4})-(\d{2})$/.exec(p)
-    return mm ? Number(mm[1]) * 12 + Number(mm[2]) : 0
-  }
-  return toMonths(ref) - toMonths(last)
-}

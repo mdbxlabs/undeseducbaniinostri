@@ -9,6 +9,7 @@ import {
   TableHeader,
   TableRow,
 } from '../components/ui/table'
+import { longDate } from '../lib/dates'
 import { formatDecimal, formatPercent } from '../lib/decimal'
 import {
   type CURRENT_ORDER,
@@ -134,7 +135,9 @@ function FundsPage() {
                       <TableCell align="right">{eur(row.eu_amount)}</TableCell>
                       <TableCell align="right">{eur(row.total_amount)}</TableCell>
                       <TableCell align="right">{eur(row.total_eligible_expenditure)}</TableCell>
-                      <TableCell align="right">{row.referenceDate ?? m.budget_missing()}</TableCell>
+                      <TableCell align="right">
+                        {row.referenceDate ? longDate(row.referenceDate) : m.budget_missing()}
+                      </TableCell>
                     </TableRow>
                   ))}
                 </TableBody>

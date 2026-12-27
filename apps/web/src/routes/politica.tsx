@@ -1,6 +1,7 @@
 import { useSuspenseQuery } from '@tanstack/react-query'
 import { createFileRoute } from '@tanstack/react-router'
 import { Figure, SectionHub } from '../components/section-hub'
+import { longDate } from '../lib/dates'
 import { highlightsQuery } from '../lib/highlights'
 import { hubFiguresQuery } from '../lib/hub-figures'
 import { PREVIEW } from '../lib/preview'
@@ -34,7 +35,10 @@ function PoliticsHub() {
         '/voturi':
           figs.votes && (figs.votes.verified || PREVIEW) ? (
             <Figure
-              text={m.hub_votes_fig({ count: num(figs.votes.count), date: figs.votes.last })}
+              text={m.hub_votes_fig({
+                count: num(figs.votes.count),
+                date: longDate(figs.votes.last),
+              })}
             />
           ) : undefined,
         '/legislativ': laws ? (

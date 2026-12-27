@@ -1,5 +1,6 @@
 import { useQuery } from '@tanstack/react-query'
 import { useState } from 'react'
+import { longDate } from '../lib/dates'
 import { deputyVotesQuery } from '../lib/deputies'
 import { m } from '../paraglide/messages.js'
 
@@ -39,7 +40,7 @@ export function DeputyVotes({ id }: { id: string }) {
             <p className="font-bold">{OPTION_LABEL[v.option]()}</p>
             <p className="break-words">{v.subject}</p>
             <p className="text-sm text-ink-soft">
-              {v.at.slice(0, 10)} ·{' '}
+              {longDate(v.at)} ·{' '}
               <a href={v.url} rel="noreferrer">
                 {m.dep_each_official()}
               </a>
