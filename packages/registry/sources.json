@@ -49,7 +49,7 @@
       "format": ["xlsx"],
       "license": "nicio licență afișată; Legea 179/2022 art. 11 alin. (1)",
       "frequency": "lunar",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -75,7 +75,7 @@
       "format": ["xlsx"],
       "license": "nicio licență afișată; Legea 179/2022 art. 11 alin. (1)",
       "frequency": "lunar",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -126,7 +126,7 @@
       "format": ["xlsx"],
       "license": "nicio licență afișată; Legea 179/2022 art. 11 alin. (1)",
       "frequency": "anual",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -152,7 +152,7 @@
       "format": ["json-stat", "sdmx"],
       "license": "reutilizare autorizată cu menționarea sursei (Eurostat)",
       "frequency": "anual",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -178,7 +178,7 @@
       "format": ["json"],
       "license": "reutilizare autorizată cu menționarea sursei (Eurostat)",
       "frequency": "anual",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -204,7 +204,7 @@
       "format": ["csv", "xlsx"],
       "license": "nicio licență afișată; Legea 179/2022 art. 11 alin. (1)",
       "frequency": "trimestrial",
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -230,7 +230,7 @@
       "format": ["xlsx", "ods"],
       "license": "nicio licență afișată; Legea 179/2022 art. 11 alin. (1)",
       "frequency": "trimestrial",
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -256,7 +256,7 @@
       "format": ["json", "xml"],
       "license": "reutilizare liberă cu atribuire",
       "frequency": "zilnic",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -282,7 +282,7 @@
       "format": ["csv"],
       "license": "reutilizare liberă cu atribuire",
       "frequency": "anual",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -308,7 +308,7 @@
       "format": ["xlsx"],
       "license": "CC BY 4.0 (nota juridică a Comisiei Europene)",
       "frequency": "săptămânal",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -365,7 +365,7 @@
       "id": "insse-tempo",
       "domain": "statistici",
       "phase": 1,
-      "status": "in-lucru",
+      "status": "activ",
       "institution": "Institutul Național de Statistică",
       "name": {
         "ro": "TEMPO-Online",
@@ -384,7 +384,8 @@
       "format": ["json", "csv"],
       "license": "OGL-ROU-1.0",
       "frequency": "anual",
-      "verifiedAt": null
+      "verifiedAt": "2026-12-28",
+      "verifiedBy": "automat"
     },
     {
       "id": "just-portal-legislativ",
@@ -459,7 +460,7 @@
       "format": ["html"],
       "license": "de verificat",
       "frequency": "săptămânal",
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -485,7 +486,7 @@
       "format": ["html"],
       "license": "de verificat",
       "frequency": "săptămânal",
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -511,7 +512,7 @@
       "format": ["json"],
       "license": "de verificat",
       "frequency": "anual",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -537,7 +538,7 @@
       "format": ["html"],
       "license": "de verificat",
       "frequency": "săptămânal",
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -588,7 +589,7 @@
       "format": ["json"],
       "license": "CC0 1.0",
       "frequency": "lunar",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -614,7 +615,7 @@
       "format": ["xlsx"],
       "license": "CC BY 4.0",
       "frequency": "săptămânal",
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -640,7 +641,7 @@
       "format": ["xlsx"],
       "license": "nicio licență afișată; Legea 179/2022 art. 11 alin. (1)",
       "frequency": "lunar",
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -691,7 +692,7 @@
       "format": ["json"],
       "license": "reutilizare autorizată cu menționarea sursei (Eurostat)",
       "frequency": "anual",
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -717,7 +718,7 @@
       "format": ["json"],
       "license": "reutilizare autorizată cu menționarea sursei (Eurostat)",
       "frequency": "lunar",
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -743,7 +744,7 @@
       "format": ["json"],
       "license": "reutilizare autorizată cu menționarea sursei (Eurostat)",
       "frequency": "lunar",
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -769,7 +770,7 @@
       "format": ["json"],
       "license": "reutilizare autorizată cu menționarea sursei (Eurostat)",
       "frequency": "lunar",
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -795,7 +796,7 @@
       "format": ["json"],
       "license": "reutilizare autorizată cu menționarea sursei (Eurostat)",
       "frequency": "anual",
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -821,7 +822,7 @@
       "format": ["json"],
       "license": "reutilizare autorizată cu menționarea sursei (Eurostat)",
       "frequency": "anual",
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -847,7 +848,7 @@
       "format": ["json"],
       "license": "CC0 1.0 (domeniu public, Comisia Europeană)",
       "frequency": "anual",
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -873,7 +874,7 @@
       "format": ["json"],
       "license": "reutilizare autorizată cu menționarea sursei (Eurostat)",
       "frequency": "lunar",
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -899,7 +900,7 @@
       "format": ["osm.pbf"],
       "license": "ODbL 1.0, © contribuitorii OpenStreetMap",
       "frequency": "săptămânal",
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -925,7 +926,7 @@
       "format": ["json", "html"],
       "license": "de verificat",
       "frequency": "săptămânal",
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -951,7 +952,7 @@
       "format": ["xlsx"],
       "license": "CC-BY 4.0",
       "frequency": "anual",
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     },
     {
@@ -977,7 +978,7 @@
       "format": ["xlsx"],
       "license": "CC-BY 4.0 (Decizia 2011/833/UE)",
       "frequency": "anual",
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "verifiedBy": "automat"
     }
   ]

@@ -5,8 +5,8 @@
     "motive": [
       "12 celule identice cu sursa oficială"
     ],
-    "temei": "CC BY 4.0",
-    "schimbare": "eurostat-cofog: activ, verificată automat la 2026-12-21"
+    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
+    "schimbare": "eurostat-cofog: activ, verificată automat la 2026-12-28"
   },
   {
     "sursa": "eurostat-datorie",
@@ -14,135 +14,8 @@
     "motive": [
       "12 celule identice cu sursa oficială"
     ],
-    "temei": "CC BY 4.0 (Eurostat)",
-    "schimbare": "eurostat-datorie: activ, verificată automat la 2026-12-21"
-  },
-  {
-    "sursa": "mf-executie-bgc",
-    "nivel": "verde",
-    "motive": [
-      "30 celule identice cu sursa oficială"
-    ],
-    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "mf-executie-bgc: activ, verificată automat la 2026-12-21"
-  },
-  {
-    "sursa": "mf-lista-entitati-publice",
-    "nivel": "verde",
-    "motive": [
-      "30 celule identice cu sursa oficială"
-    ],
-    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "mf-lista-entitati-publice: activ, verificată automat la 2026-12-21"
-  },
-  {
-    "sursa": "ted-csv",
-    "nivel": "verde",
-    "motive": [
-      "30 celule identice cu sursa oficială"
-    ],
     "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
-    "schimbare": "ted-csv: activ, verificată automat la 2026-12-21"
-  },
-  {
-    "sursa": "ted-ro",
-    "nivel": "verde",
-    "motive": [
-      "27 celule identice cu sursa oficială; 3 actualizate de sursă după instantaneu"
-    ],
-    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
-    "schimbare": "ted-ro: activ, verificată automat la 2026-12-21"
-  },
-  {
-    "sursa": "ue-buletin-petrolier",
-    "nivel": "verde",
-    "motive": [
-      "30 celule identice cu sursa oficială"
-    ],
-    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
-    "schimbare": "ue-buletin-petrolier: activ, verificată automat la 2026-12-21"
-  },
-  {
-    "sursa": "ue-coeziune",
-    "nivel": "verde",
-    "motive": [
-      "30 celule identice cu sursa oficială"
-    ],
-    "temei": "CC0 1.0 (domeniu public, Comisia Europeană)",
-    "schimbare": "ue-coeziune: activ, verificată automat la 2026-12-21"
-  },
-  {
-    "sursa": "mdlpa-bugete-locale-uat",
-    "nivel": "verde",
-    "motive": [
-      "30 celule identice cu sursa oficială"
-    ],
-    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "mdlpa-bugete-locale-uat: activ, verificată automat la 2026-12-21"
-  },
-  {
-    "sursa": "rezultatevot",
-    "nivel": "verde",
-    "motive": [
-      "153 celule identice cu sursa oficială"
-    ],
-    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "rezultatevot: activ, verificată automat la 2026-12-21"
-  },
-  {
-    "sursa": "kohesio-ro",
-    "nivel": "verde",
-    "motive": [
-      "30 celule identice cu sursa oficială"
-    ],
-    "temei": "CC0 1.0",
-    "schimbare": "kohesio-ro: activ, verificată automat la 2026-12-25"
-  },
-  {
-    "sursa": "insse-tempo",
-    "nivel": "gri",
-    "motive": [
-      "30 celule nu au putut fi descărcate",
-      "doar 0 celule identice (minim 10)"
-    ],
-    "temei": "OGL-ROU-1.0",
-    "schimbare": null
-  },
-  {
-    "sursa": "senat-legis",
-    "nivel": "verde",
-    "motive": [
-      "30 celule identice cu sursa oficială"
-    ],
-    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "senat-legis: activ, verificată automat la 2026-12-26"
-  },
-  {
-    "sursa": "eurostat-recente",
-    "nivel": "verde",
-    "motive": [
-      "12 celule identice cu sursa oficială"
-    ],
-    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
-    "schimbare": "eurostat-recente: activ, verificată automat la 2026-12-26"
-  },
-  {
-    "sursa": "eurostat-paine",
-    "nivel": "verde",
-    "motive": [
-      "30 celule identice cu sursa oficială"
-    ],
-    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
-    "schimbare": "eurostat-paine: activ, verificată automat la 2026-12-26"
-  },
-  {
-    "sursa": "eurostat-trai",
-    "nivel": "verde",
-    "motive": [
-      "30 celule identice cu sursa oficială"
-    ],
-    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
-    "schimbare": "eurostat-trai: activ, verificată automat la 2026-12-26"
+    "schimbare": "eurostat-datorie: activ, verificată automat la 2026-12-28"
   },
   {
     "sursa": "eurostat-indicatori",
@@ -151,16 +24,16 @@
       "12 celule identice cu sursa oficială"
     ],
     "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
-    "schimbare": "eurostat-indicatori: activ, verificată automat la 2026-12-26"
+    "schimbare": "eurostat-indicatori: activ, verificată automat la 2026-12-28"
   },
   {
-    "sursa": "eurostat-resurse",
+    "sursa": "eurostat-recente",
     "nivel": "verde",
     "motive": [
-      "30 celule identice cu sursa oficială"
+      "12 celule identice cu sursa oficială"
     ],
     "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
-    "schimbare": "eurostat-resurse: activ, verificată automat la 2026-12-27"
+    "schimbare": "eurostat-recente: activ, verificată automat la 2026-12-28"
   },
   {
     "sursa": "eurostat-datorii-contingente",
@@ -169,7 +42,7 @@
       "30 celule identice cu sursa oficială"
     ],
     "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
-    "schimbare": "eurostat-datorii-contingente: activ, verificată automat la 2026-12-27"
+    "schimbare": "eurostat-datorii-contingente: activ, verificată automat la 2026-12-28"
   },
   {
     "sursa": "eurostat-elevi",
@@ -178,7 +51,133 @@
       "30 celule identice cu sursa oficială"
     ],
     "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
-    "schimbare": "eurostat-elevi: activ, verificată automat la 2026-12-27"
+    "schimbare": "eurostat-elevi: activ, verificată automat la 2026-12-28"
+  },
+  {
+    "sursa": "eurostat-paine",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
+    "schimbare": "eurostat-paine: activ, verificată automat la 2026-12-28"
+  },
+  {
+    "sursa": "eurostat-resurse",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
+    "schimbare": "eurostat-resurse: activ, verificată automat la 2026-12-28"
+  },
+  {
+    "sursa": "eurostat-trai",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
+    "schimbare": "eurostat-trai: activ, verificată automat la 2026-12-28"
+  },
+  {
+    "sursa": "insse-tempo",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "OGL-ROU-1.0",
+    "schimbare": "insse-tempo: activ, verificată automat la 2026-12-28"
+  },
+  {
+    "sursa": "kohesio-ro",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "CC0 1.0",
+    "schimbare": "kohesio-ro: activ, verificată automat la 2026-12-28"
+  },
+  {
+    "sursa": "mf-executie-bgc",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+    "schimbare": "mf-executie-bgc: activ, verificată automat la 2026-12-28"
+  },
+  {
+    "sursa": "mf-lista-entitati-publice",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+    "schimbare": "mf-lista-entitati-publice: activ, verificată automat la 2026-12-28"
+  },
+  {
+    "sursa": "ted-csv",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
+    "schimbare": "ted-csv: activ, verificată automat la 2026-12-28"
+  },
+  {
+    "sursa": "ted-ro",
+    "nivel": "verde",
+    "motive": [
+      "26 celule identice cu sursa oficială; 4 actualizate de sursă după instantaneu"
+    ],
+    "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
+    "schimbare": "ted-ro: activ, verificată automat la 2026-12-28"
+  },
+  {
+    "sursa": "ue-buletin-petrolier",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "CC BY 4.0 (nota juridică a Comisiei Europene)",
+    "schimbare": "ue-buletin-petrolier: activ, verificată automat la 2026-12-28"
+  },
+  {
+    "sursa": "ue-coeziune",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "CC0 1.0 (domeniu public, Comisia Europeană)",
+    "schimbare": "ue-coeziune: activ, verificată automat la 2026-12-28"
+  },
+  {
+    "sursa": "mdlpa-bugete-locale-uat",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+    "schimbare": "mdlpa-bugete-locale-uat: activ, verificată automat la 2026-12-28"
+  },
+  {
+    "sursa": "senat-legis",
+    "nivel": "verde",
+    "motive": [
+      "30 celule identice cu sursa oficială"
+    ],
+    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+    "schimbare": "senat-legis: activ, verificată automat la 2026-12-28"
+  },
+  {
+    "sursa": "rezultatevot",
+    "nivel": "verde",
+    "motive": [
+      "153 celule identice cu sursa oficială"
+    ],
+    "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
+    "schimbare": "rezultatevot: activ, verificată automat la 2026-12-28"
   },
   {
     "sursa": "anap-sicap",
@@ -187,7 +186,7 @@
       "30 celule identice cu sursa oficială"
     ],
     "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "anap-sicap: activ, verificată automat la 2026-12-27"
+    "schimbare": "anap-sicap: activ, verificată automat la 2026-12-28"
   },
   {
     "sursa": "anap-achizitii-directe",
@@ -196,7 +195,7 @@
       "30 celule identice cu sursa oficială"
     ],
     "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "anap-achizitii-directe: activ, verificată automat la 2026-12-27"
+    "schimbare": "anap-achizitii-directe: activ, verificată automat la 2026-12-28"
   },
   {
     "sursa": "cdep-componenta",
@@ -205,25 +204,25 @@
       "30 celule identice cu sursa oficială"
     ],
     "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "cdep-componenta: activ, verificată automat la 2026-12-27"
+    "schimbare": "cdep-componenta: activ, verificată automat la 2026-12-28"
   },
   {
     "sursa": "cdep-voturi",
     "nivel": "verde",
     "motive": [
-      "500 celule identice cu sursa oficială"
+      "472 celule identice cu sursa oficială"
     ],
     "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "cdep-voturi: activ, verificată automat la 2026-12-27"
+    "schimbare": "cdep-voturi: activ, verificată automat la 2026-12-28"
   },
   {
     "sursa": "cnir-proiecte",
     "nivel": "verde",
     "motive": [
-      "20 celule identice cu sursa oficială"
+      "17 celule identice cu sursa oficială"
     ],
     "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "cnir-proiecte: activ, verificată automat la 2026-12-27"
+    "schimbare": "cnir-proiecte: activ, verificată automat la 2026-12-28"
   },
   {
     "sursa": "osm-autostrazi",
@@ -232,7 +231,7 @@
       "15 celule identice cu sursa oficială"
     ],
     "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "osm-autostrazi: activ, verificată automat la 2026-12-27"
+    "schimbare": "osm-autostrazi: activ, verificată automat la 2026-12-28"
   },
   {
     "sursa": "mdlpa-plati-pnrr",
@@ -241,7 +240,7 @@
       "30 celule identice cu sursa oficială"
     ],
     "temei": "CC BY 4.0",
-    "schimbare": "mdlpa-plati-pnrr: activ, verificată automat la 2026-12-27"
+    "schimbare": "mdlpa-plati-pnrr: activ, verificată automat la 2026-12-28"
   },
   {
     "sursa": "mf-posturi",
@@ -250,7 +249,7 @@
       "30 celule identice cu sursa oficială"
     ],
     "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "mf-posturi: activ, verificată automat la 2026-12-27"
+    "schimbare": "mf-posturi: activ, verificată automat la 2026-12-28"
   },
   {
     "sursa": "mec-examene",
@@ -259,16 +258,15 @@
       "30 celule identice cu sursa oficială"
     ],
     "temei": "Legea 179/2022 privind datele deschise și reutilizarea informațiilor din sectorul public (Directiva (UE) 2019/1024); textele oficiale sunt excluse de la dreptul de autor (Legea 8/1996, art. 9)",
-    "schimbare": "mec-examene: activ, verificată automat la 2026-12-27"
+    "schimbare": "mec-examene: activ, verificată automat la 2026-12-28"
   },
   {
     "sursa": "ue-justitie",
-    "nivel": "gri",
+    "nivel": "verde",
     "motive": [
-      "30 celule nu au putut fi descărcate",
-      "doar 0 celule identice (minim 10)"
+      "30 celule identice cu sursa oficială"
     ],
     "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
-    "schimbare": null
+    "schimbare": "ue-justitie: activ, verificată automat la 2026-12-28"
   }
 ]
