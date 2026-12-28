@@ -2,286 +2,285 @@
   "source_id": "ue-justitie",
   "licenta": "CC-BY 4.0 (Decizia 2011/833/UE)",
   "url_sursa": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-  "samanta": 20261227,
+  "samanta": 20261228,
   "instantaneu_sha256": null,
   "instantaneu_fetched_at": "2026-12-27T11:37:15.096871+00:00",
   "probe": [
     {
-      "eticheta": "$.indicators.solutionare.LV.2024",
-      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "0.97",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
-    },
-    {
-      "eticheta": "$.indicators.durata_civil.DE.2022",
-      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "240.90",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
-    },
-    {
-      "eticheta": "$.indicators.durata.LV.2012",
-      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "185.95",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
-    },
-    {
-      "eticheta": "$.indicators.restante.LT.2019",
-      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "1.02",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
-    },
-    {
-      "eticheta": "$.indicators.judecatori.CZ.2024",
-      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "27.95",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
-    },
-    {
-      "eticheta": "$.indicators.durata_civil.CZ.2022",
-      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "134.09",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
-    },
-    {
-      "eticheta": "$.indicators.durata_contencios.BE.2014",
-      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "624.52",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
-    },
-    {
-      "eticheta": "$.indicators.durata_contencios.IT.2014",
-      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "983.63",
-      "oficial": null,
-      "stare": "indisponibil",
-      "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
-    },
-    {
       "eticheta": "$.indicators.judecatori.FR.2016",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
       "pe_site": "10.44",
-      "oficial": null,
-      "stare": "indisponibil",
+      "oficial": "10.44",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.durata_contencios.EL.2016",
+      "eticheta": "$.indicators.judecatori.DK.2019",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "1085.76",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "6.40",
+      "oficial": "6.40",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.durata.SE.2012",
+      "eticheta": "$.indicators.restante.AT.2012",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "148.88",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "6.12",
+      "oficial": "6.12",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.solutionare.ES.2016",
+      "eticheta": "$.indicators.restante.SI.2020",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "1.05",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "4.93",
+      "oficial": "4.93",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.durata_contencios.CY.2022",
+      "eticheta": "$.indicators.durata.RO.2019",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "460.81",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "151.73",
+      "oficial": "151.73",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.solutionare.EE.2020",
+      "eticheta": "$.indicators.solutionare.DK.2014",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "1.01",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "1.00",
+      "oficial": "1.00",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.durata_contencios.PL.2022",
+      "eticheta": "$.indicators.judecatori.PT.2024",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "163.13",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "19.41",
+      "oficial": "19.41",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.judecatori.ES.2022",
+      "eticheta": "$.indicators.judecatori.SE.2020",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "11.68",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "11.56",
+      "oficial": "11.56",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.durata_contencios.BG.2014",
+      "eticheta": "$.indicators.judecatori.PT.2010",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "123.50",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "18.39",
+      "oficial": "18.39",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.restante.SI.2012",
+      "eticheta": "$.indicators.judecatori.HR.2012",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "14.73",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "45.33",
+      "oficial": "45.33",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.restante.DK.2021",
+      "eticheta": "$.indicators.durata_civil.EL.2023",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "2.19",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "770.80",
+      "oficial": "770.80",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.judecatori.EE.2021",
+      "eticheta": "$.indicators.durata_civil.FI.2010",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "17.74",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "258.59",
+      "oficial": "258.59",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.durata_civil.AT.2024",
+      "eticheta": "$.indicators.durata_contencios.EE.2020",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "132.33",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "142.48",
+      "oficial": "142.48",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.durata_contencios.FI.2014",
+      "eticheta": "$.indicators.solutionare.SE.2022",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "280.22",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "1.03",
+      "oficial": "1.03",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.solutionare.ES.2024",
+      "eticheta": "$.indicators.solutionare.IE.2024",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "0.89",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "0.83",
+      "oficial": "0.83",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.durata_civil.PT.2019",
+      "eticheta": "$.indicators.durata_contencios.BE.2019",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "200.42",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "417.91",
+      "oficial": "417.91",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.judecatori.FR.2020",
+      "eticheta": "$.indicators.judecatori.HU.2015",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "11.16",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "28.62",
+      "oficial": "28.62",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.durata_contencios.SK.2024",
+      "eticheta": "$.indicators.durata_civil.SK.2016",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "860.49",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "129.56",
+      "oficial": "129.56",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.judecatori.LU.2017",
+      "eticheta": "$.indicators.durata.FR.2024",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "32.89",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "340.98",
+      "oficial": "340.98",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.judecatori.LV.2016",
+      "eticheta": "$.indicators.solutionare.AT.2019",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "25.55",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "1.00",
+      "oficial": "1.00",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.durata_civil.IT.2024",
+      "eticheta": "$.indicators.durata.EL.2021",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "583.70",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "663.70",
+      "oficial": "663.70",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
     },
     {
-      "eticheta": "$.indicators.durata.LT.2024",
+      "eticheta": "$.indicators.durata_contencios.FR.2020",
       "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
-      "pe_site": "70.33",
-      "oficial": null,
-      "stare": "indisponibil",
+      "pe_site": "332.77",
+      "oficial": "332.77",
+      "stare": "identic",
       "fetch_sha256": null,
-      "detaliu": "lipsește din reproducere"
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.indicators.solutionare.HR.2020",
+      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
+      "pe_site": "1.04",
+      "oficial": "1.04",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.indicators.judecatori.DE.2017",
+      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
+      "pe_site": "24.28",
+      "oficial": "24.28",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.indicators.durata_contencios.CZ.2024",
+      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
+      "pe_site": "202.29",
+      "oficial": "202.29",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.indicators.restante.EE.2020",
+      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
+      "pe_site": "1.61",
+      "oficial": "1.61",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.indicators.durata_civil.DK.2020",
+      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
+      "pe_site": "189.86",
+      "oficial": "189.86",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.indicators.durata.EE.2024",
+      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
+      "pe_site": "31.32",
+      "oficial": "31.32",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.indicators.durata_civil.DK.2016",
+      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
+      "pe_site": "175.88",
+      "oficial": "175.88",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.indicators.restante.MT.2020",
+      "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/eu-justice-scoreboard_en",
+      "pe_site": "2.18",
+      "oficial": "2.18",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
     }
   ],
   "temei": "Decizia 2011/833/UE privind reutilizarea documentelor Comisiei",
   "referinta_oficiala": null,
-  "nivel": "gri",
+  "nivel": "verde",
   "motive": [
-    "30 celule nu au putut fi descărcate",
-    "doar 0 celule identice (minim 10)"
+    "30 celule identice cu sursa oficială"
   ]
 }

@@ -2,165 +2,21 @@
   "source_id": "mdlpa-plati-pnrr",
   "licenta": "CC BY 4.0",
   "url_sursa": "https://data.gov.ro/organization/mdrap",
-  "samanta": 20261227,
+  "samanta": 20261228,
   "instantaneu_sha256": null,
   "instantaneu_fetched_at": "2026-12-26T01:26:25.866467+00:00",
   "probe": [
     {
-      "eticheta": "$.byEntity.129745.recent[key=2026-06-11|C10|488656.47].amount",
+      "eticheta": "$.byEntity.34333.recent[key=2026-11-10|C10|21403.34].amount",
       "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "488656.47",
-      "oficial": "488656.47",
+      "pe_site": "21403.34",
+      "oficial": "21403.34",
       "stare": "identic",
       "fetch_sha256": null,
       "detaliu": null
     },
     {
-      "eticheta": "$.byEntity.11664.recent[key=2024-02-07|C 10|129710.00].amount",
-      "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "129710.00",
-      "oficial": "129710.00",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.byEntity.83525.total",
-      "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "142205.00",
-      "oficial": "142205.00",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.byEntity.24338.recent[key=2026-07-24|C 10|532136.52].amount",
-      "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "532136.52",
-      "oficial": "532136.52",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.byEntity.128588.count",
-      "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "2",
-      "oficial": "2",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.byEntity.151479.recent[key=2026-04-09|C10|292900.65].amount",
-      "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "292900.65",
-      "oficial": "292900.65",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.byEntity.159963.recent[key=2024-10-09|C 10|524552.00].amount",
-      "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "524552.00",
-      "oficial": "524552.00",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.byEntity.34333.recent[key=2026-02-10|C10|71400.00].amount",
-      "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "71400.00",
-      "oficial": "71400.00",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.byEntity.156106.recent[key=2026-11-24|C10|55313.50].amount",
-      "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "55313.50",
-      "oficial": "55313.50",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.byEntity.122864.count",
-      "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "4",
-      "oficial": "4",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.byEntity.152902.total",
-      "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "1751664.73",
-      "oficial": "1751664.73",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.byEntity.CJ-Olt.recent[key=2026-02-18|C5|9500.00].amount",
-      "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "9500.00",
-      "oficial": "9500.00",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.byEntity.16944.count",
-      "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "15",
-      "oficial": "15",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.byEntity.31716.recent[key=2026-07-03|C10|27085.46].amount",
-      "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "27085.46",
-      "oficial": "27085.46",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.byEntity.151790.recent[key=2026-11-18|C15|561533.96].amount",
-      "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "561533.96",
-      "oficial": "561533.96",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.byEntity.9360.count",
-      "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "4",
-      "oficial": "4",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.byEntity.70414.recent[key=2025-06-26|C10|84930.30].amount",
-      "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "84930.30",
-      "oficial": "84930.30",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.byEntity.29001.count",
+      "eticheta": "$.byEntity.27631.count",
       "url": "https://data.gov.ro/organization/mdrap",
       "pe_site": "3",
       "oficial": "3",
@@ -169,52 +25,25 @@
       "detaliu": null
     },
     {
-      "eticheta": "$.byEntity.127144.recent[key=2026-10-14|C10|279279.90].amount",
+      "eticheta": "$.byEntity.63526.count",
       "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "279279.90",
-      "oficial": "279279.90",
+      "pe_site": "52",
+      "oficial": "52",
       "stare": "identic",
       "fetch_sha256": null,
       "detaliu": null
     },
     {
-      "eticheta": "$.byEntity.157451.total",
+      "eticheta": "$.byEntity.9397.total",
       "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "3958809.94",
-      "oficial": "3958809.94",
+      "pe_site": "2786303.73",
+      "oficial": "2786303.73",
       "stare": "identic",
       "fetch_sha256": null,
       "detaliu": null
     },
     {
-      "eticheta": "$.byEntity.146539.recent[key=2026-06-29|C5|253010.61].amount",
-      "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "253010.61",
-      "oficial": "253010.61",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.byEntity.35312.total",
-      "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "296310.00",
-      "oficial": "296310.00",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.byEntity.178545.recent[key=2025-07-29|C10|4000.00].amount",
-      "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "4000.00",
-      "oficial": "4000.00",
-      "stare": "identic",
-      "fetch_sha256": null,
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.byEntity.4703.count",
+      "eticheta": "$.byEntity.121652.count",
       "url": "https://data.gov.ro/organization/mdrap",
       "pe_site": "4",
       "oficial": "4",
@@ -223,55 +52,226 @@
       "detaliu": null
     },
     {
-      "eticheta": "$.byEntity.4927.recent[key=2025-11-21|C 10|300200.00].amount",
+      "eticheta": "$.byEntity.CJ-Caras Severin.total",
       "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "300200.00",
-      "oficial": "300200.00",
+      "pe_site": "18704106.56",
+      "oficial": "18704106.56",
       "stare": "identic",
       "fetch_sha256": null,
       "detaliu": null
     },
     {
-      "eticheta": "$.byEntity.140440.recent[key=2026-07-24|C 10|476472.22].amount",
+      "eticheta": "$.byEntity.56988.recent[key=2026-11-05|C10|143865.13].amount",
       "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "476472.22",
-      "oficial": "476472.22",
+      "pe_site": "143865.13",
+      "oficial": "143865.13",
       "stare": "identic",
       "fetch_sha256": null,
       "detaliu": null
     },
     {
-      "eticheta": "$.byEntity.116224.recent[key=2026-03-09|C10|7661.25].amount",
+      "eticheta": "$.byEntity.60169.count",
       "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "7661.25",
-      "oficial": "7661.25",
+      "pe_site": "17",
+      "oficial": "17",
       "stare": "identic",
       "fetch_sha256": null,
       "detaliu": null
     },
     {
-      "eticheta": "$.byEntity.55776.recent[key=2026-06-11|C10|303281.42].amount",
+      "eticheta": "$.byEntity.55259.recent[key=2026-11-05|C10|494890.00].amount",
       "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "303281.42",
-      "oficial": "303281.42",
+      "pe_site": "494890.00",
+      "oficial": "494890.00",
       "stare": "identic",
       "fetch_sha256": null,
       "detaliu": null
     },
     {
-      "eticheta": "$.byEntity.61620.recent[key=2024-12-13|C 10|83300.00].amount",
+      "eticheta": "$.byEntity.36426.recent[key=2024-09-25|C 10|132808.49].amount",
       "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "83300.00",
-      "oficial": "83300.00",
+      "pe_site": "132808.49",
+      "oficial": "132808.49",
       "stare": "identic",
       "fetch_sha256": null,
       "detaliu": null
     },
     {
-      "eticheta": "$.byEntity.123424.recent[key=2024-07-22|C 10|53550.00].amount",
+      "eticheta": "$.byEntity.132574.recent[key=2024-02-07|C 10|66640.00].amount",
       "url": "https://data.gov.ro/organization/mdrap",
-      "pe_site": "53550.00",
-      "oficial": "53550.00",
+      "pe_site": "66640.00",
+      "oficial": "66640.00",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byEntity.133964.total",
+      "url": "https://data.gov.ro/organization/mdrap",
+      "pe_site": "577170.00",
+      "oficial": "577170.00",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byEntity.155494.total",
+      "url": "https://data.gov.ro/organization/mdrap",
+      "pe_site": "7215754.13",
+      "oficial": "7215754.13",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byEntity.151497.count",
+      "url": "https://data.gov.ro/organization/mdrap",
+      "pe_site": "14",
+      "oficial": "14",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byEntity.3805.recent[key=2026-04-30|C10|75972.11].amount",
+      "url": "https://data.gov.ro/organization/mdrap",
+      "pe_site": "75972.11",
+      "oficial": "75972.11",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byEntity.150221.total",
+      "url": "https://data.gov.ro/organization/mdrap",
+      "pe_site": "1581693.19",
+      "oficial": "1581693.19",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byEntity.109773.count",
+      "url": "https://data.gov.ro/organization/mdrap",
+      "pe_site": "96",
+      "oficial": "96",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byEntity.95872.recent[key=2024-07-12|C 10|538884.99].amount",
+      "url": "https://data.gov.ro/organization/mdrap",
+      "pe_site": "538884.99",
+      "oficial": "538884.99",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byEntity.1071.total",
+      "url": "https://data.gov.ro/organization/mdrap",
+      "pe_site": "3288360.58",
+      "oficial": "3288360.58",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byEntity.158396.recent[key=2026-05-27|C10|17850.00].amount",
+      "url": "https://data.gov.ro/organization/mdrap",
+      "pe_site": "17850.00",
+      "oficial": "17850.00",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byEntity.25629.count",
+      "url": "https://data.gov.ro/organization/mdrap",
+      "pe_site": "7",
+      "oficial": "7",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byEntity.154282.count",
+      "url": "https://data.gov.ro/organization/mdrap",
+      "pe_site": "1",
+      "oficial": "1",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byEntity.72640.recent[key=2026-01-29|C10|78459.51].amount",
+      "url": "https://data.gov.ro/organization/mdrap",
+      "pe_site": "78459.51",
+      "oficial": "78459.51",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byEntity.130534.total",
+      "url": "https://data.gov.ro/organization/mdrap",
+      "pe_site": "36197899.50",
+      "oficial": "36197899.50",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byEntity.107001.recent[key=2026-05-08|C10|403504.04].amount",
+      "url": "https://data.gov.ro/organization/mdrap",
+      "pe_site": "403504.04",
+      "oficial": "403504.04",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byEntity.130366.total",
+      "url": "https://data.gov.ro/organization/mdrap",
+      "pe_site": "418358.48",
+      "oficial": "418358.48",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byEntity.86883.count",
+      "url": "https://data.gov.ro/organization/mdrap",
+      "pe_site": "7",
+      "oficial": "7",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byEntity.149682.count",
+      "url": "https://data.gov.ro/organization/mdrap",
+      "pe_site": "14",
+      "oficial": "14",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byEntity.153473.recent[key=2026-05-08|C10|342284.92].amount",
+      "url": "https://data.gov.ro/organization/mdrap",
+      "pe_site": "342284.92",
+      "oficial": "342284.92",
+      "stare": "identic",
+      "fetch_sha256": null,
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.byEntity.139811.recent[key=2026-06-29|C5|1750448.02].amount",
+      "url": "https://data.gov.ro/organization/mdrap",
+      "pe_site": "1750448.02",
+      "oficial": "1750448.02",
       "stare": "identic",
       "fetch_sha256": null,
       "detaliu": null

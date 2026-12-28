@@ -2,71 +2,62 @@
   "source_id": "cnir-proiecte",
   "licenta": "de verificat",
   "url_sursa": "https://www.cnir.ro/proiecte/",
-  "samanta": 20261227,
+  "samanta": 20261228,
   "instantaneu_sha256": "c372c34c78d30552bccebf8c3dd5fb2481de57824a2e1a88d3e850a2a0acfaaa",
   "instantaneu_fetched_at": "2026-12-22T12:07:52.059210+00:00",
   "probe": [
     {
-      "eticheta": "$.projects[id=4838].lengthKm",
-      "url": "https://www.cnir.ro/proiecte/drum-expres-braila-jijila-tulcea-cataloi/",
-      "pe_site": "61.638",
-      "oficial": "61.638",
+      "eticheta": "$.projects[id=5261].value",
+      "url": "https://www.cnir.ro/proiecte/servicii-si-lucrari-noi-similare-proiectare-si-executie-extindere-platforma-autostrada-km-50700-53700-si-amenajare-spatii-de-servicii-km-51080-stanga-km-53660-dreapta-sectiunea-3c-suplacu-d/",
+      "pe_site": "84516136.95",
+      "oficial": "84516136.95",
       "stare": "identic",
-      "fetch_sha256": "76d11503534f9b711b6377316933d27c47dfaaa4191f1cab3db7ea497df0fe7f",
+      "fetch_sha256": "1d8ba1bfac06b500ae10c5995fbe23fa367f81a08a33a373380aaf8688fcd3fd",
       "detaliu": null
     },
     {
-      "eticheta": "$.projects[id=4838].value",
-      "url": "https://www.cnir.ro/proiecte/drum-expres-braila-jijila-tulcea-cataloi/",
-      "pe_site": "14159206.13",
-      "oficial": "14159206.13",
+      "eticheta": "$.projects[id=5268].lengthKm",
+      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-transilvania-a3-sectiunea-3c-suplacu-de-barcau-bors-subsectiunea-3c2-chiribis-biharia/",
+      "pe_site": "28.55",
+      "oficial": "28.55",
       "stare": "identic",
-      "fetch_sha256": "76d11503534f9b711b6377316933d27c47dfaaa4191f1cab3db7ea497df0fe7f",
+      "fetch_sha256": "aec9de082611c01f9586589e08b5de16970f8f294792b3bc221dc3f7b58fc2be",
       "detaliu": null
     },
     {
-      "eticheta": "$.projects[id=929].lengthKm",
-      "url": "https://www.cnir.ro/proiecte/drum-expres-filiasi-targu-jiu-lot-6/",
-      "pe_site": "19.25",
-      "oficial": "19.25",
+      "eticheta": "$.projects[id=5268].value",
+      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-transilvania-a3-sectiunea-3c-suplacu-de-barcau-bors-subsectiunea-3c2-chiribis-biharia/",
+      "pe_site": "785215709.98",
+      "oficial": "785215709.98",
       "stare": "identic",
-      "fetch_sha256": "611034f8a7bc1956d027a2d746247c244a92dc88f82c14e5461a91c4ed346a74",
+      "fetch_sha256": "aec9de082611c01f9586589e08b5de16970f8f294792b3bc221dc3f7b58fc2be",
       "detaliu": null
     },
     {
-      "eticheta": "$.projects[id=5157].lengthKm",
-      "url": "https://www.cnir.ro/proiecte/supervizare-%d0%b0utostrada-a8-targu-mures-targu-neamt-lot-1d-joseni-ditrau/",
-      "pe_site": "14.4",
-      "oficial": "14.4",
+      "eticheta": "$.projects[id=5268].progress",
+      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-transilvania-a3-sectiunea-3c-suplacu-de-barcau-bors-subsectiunea-3c2-chiribis-biharia/",
+      "pe_site": "85",
+      "oficial": "85",
       "stare": "identic",
-      "fetch_sha256": "e270b520d4e3c86382e8c34e9bc905e49073e1ddad7d4d8cd3e1203636ec881d",
+      "fetch_sha256": "aec9de082611c01f9586589e08b5de16970f8f294792b3bc221dc3f7b58fc2be",
       "detaliu": null
     },
     {
-      "eticheta": "$.projects[id=5157].value",
-      "url": "https://www.cnir.ro/proiecte/supervizare-%d0%b0utostrada-a8-targu-mures-targu-neamt-lot-1d-joseni-ditrau/",
-      "pe_site": "30054958.15",
-      "oficial": "30054958.15",
-      "stare": "identic",
-      "fetch_sha256": "e270b520d4e3c86382e8c34e9bc905e49073e1ddad7d4d8cd3e1203636ec881d",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.projects[id=5328].lengthKm",
-      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-drum-expres-bacau-piatra-neamt/",
+      "eticheta": "$.projects[id=5219].lengthKm",
+      "url": "https://www.cnir.ro/proiecte/supervizare-drum-expres-bacau-piatra-neamt/",
       "pe_site": "51",
       "oficial": "51",
       "stare": "identic",
-      "fetch_sha256": "e481cccf74bdb2c270bc6136fefb1c6c709b14cfceb81db2ff22cedd460cbff9",
+      "fetch_sha256": "09871405996a2d1a12bba1a0e4ac50aa485669fe69c4663fdf4872afd38e554a",
       "detaliu": null
     },
     {
-      "eticheta": "$.projects[id=5328].value",
-      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-drum-expres-bacau-piatra-neamt/",
-      "pe_site": "6775686969.89",
-      "oficial": "6775686969.89",
+      "eticheta": "$.projects[id=7241].value",
+      "url": "https://www.cnir.ro/proiecte/supervizare-nod-rutier-a3-dn1p-spinus-sectiunea-3c-suplacu-de-barcau-bors-subsectiunea-3c2-chiribis-biharia/",
+      "pe_site": "1014278.20",
+      "oficial": "1014278.20",
       "stare": "identic",
-      "fetch_sha256": "e481cccf74bdb2c270bc6136fefb1c6c709b14cfceb81db2ff22cedd460cbff9",
+      "fetch_sha256": "8d90f7b3b419916568e7f57a77459bc40b15ba1bf70b7e7c411483e3bb79992d",
       "detaliu": null
     },
     {
@@ -75,106 +66,7 @@
       "pe_site": "21.525",
       "oficial": "21.525",
       "stare": "identic",
-      "fetch_sha256": "8e7330d2b054dbd263e7ad28a451cd064b430a68849fd1e5e6896d28b1d1c01e",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.projects[id=7232].lengthKm",
-      "url": "https://www.cnir.ro/proiecte/supervizare-extindere-platforma-autostrada-si-amenajare-spatii-de-servicii-subsectiunea-3c2-chiribis-biharia/",
-      "pe_site": "3",
-      "oficial": "3",
-      "stare": "identic",
-      "fetch_sha256": "5e9bef33afb1f09187bd23c1e4e99a2981926f37d0a1880056d552a722d7f8af",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.projects[id=7232].value",
-      "url": "https://www.cnir.ro/proiecte/supervizare-extindere-platforma-autostrada-si-amenajare-spatii-de-servicii-subsectiunea-3c2-chiribis-biharia/",
-      "pe_site": "1181595.10",
-      "oficial": "1181595.10",
-      "stare": "identic",
-      "fetch_sha256": "5e9bef33afb1f09187bd23c1e4e99a2981926f37d0a1880056d552a722d7f8af",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.projects[id=5283].lengthKm",
-      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-a8-targu-mures-targu-neamt-lot-2b-grinties-pipirig/",
-      "pe_site": "31.5",
-      "oficial": "31.5",
-      "stare": "identic",
-      "fetch_sha256": "07d8e5b29a83459780154d03ddf1576e75d1c69807c4696e13a7fb1d7ed455ce",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.projects[id=5283].value",
-      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-a8-targu-mures-targu-neamt-lot-2b-grinties-pipirig/",
-      "pe_site": "5975737362.76",
-      "oficial": "5975737362.76",
-      "stare": "identic",
-      "fetch_sha256": "07d8e5b29a83459780154d03ddf1576e75d1c69807c4696e13a7fb1d7ed455ce",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.projects[id=569].lengthKm",
-      "url": "https://www.cnir.ro/proiecte/autostrada-a13-brasov-bacau/",
-      "pe_site": "174",
-      "oficial": "174",
-      "stare": "identic",
-      "fetch_sha256": "cede9634d109a7b9aa5458d382ab365c61c9031ecefa8ed0bf7b20fb375b1a9c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.projects[id=569].value",
-      "url": "https://www.cnir.ro/proiecte/autostrada-a13-brasov-bacau/",
-      "pe_site": "81208055.73",
-      "oficial": "81208055.73",
-      "stare": "identic",
-      "fetch_sha256": "cede9634d109a7b9aa5458d382ab365c61c9031ecefa8ed0bf7b20fb375b1a9c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.projects[id=5308].lengthKm",
-      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-a8-tronson-4-dn24-iasi-vama-pod-peste-prut-la-ungheni/",
-      "pe_site": "15.47",
-      "oficial": "15.47",
-      "stare": "identic",
-      "fetch_sha256": "8bf84a303fc247e205604b5a85871cbbfacf151c5e25c7f4dbd2944d5b455478",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.projects[id=5308].value",
-      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-a8-tronson-4-dn24-iasi-vama-pod-peste-prut-la-ungheni/",
-      "pe_site": "3577156660.49",
-      "oficial": "3577156660.49",
-      "stare": "identic",
-      "fetch_sha256": "8bf84a303fc247e205604b5a85871cbbfacf151c5e25c7f4dbd2944d5b455478",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.projects[id=5293].lengthKm",
-      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-a8-targu-mures-targu-neamt-lot-1c-sarateni-joseni/",
-      "pe_site": "32.4",
-      "oficial": "32.4",
-      "stare": "identic",
-      "fetch_sha256": "36a342c3e68ef1cc5299d278cdebf9ae9b063f7a9791d2db52687be1fe73251a",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.projects[id=5293].value",
-      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-a8-targu-mures-targu-neamt-lot-1c-sarateni-joseni/",
-      "pe_site": "4940170423.69",
-      "oficial": "4940170423.69",
-      "stare": "identic",
-      "fetch_sha256": "36a342c3e68ef1cc5299d278cdebf9ae9b063f7a9791d2db52687be1fe73251a",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.projects[id=5261].value",
-      "url": "https://www.cnir.ro/proiecte/servicii-si-lucrari-noi-similare-proiectare-si-executie-extindere-platforma-autostrada-km-50700-53700-si-amenajare-spatii-de-servicii-km-51080-stanga-km-53660-dreapta-sectiunea-3c-suplacu-d/",
-      "pe_site": "84516136.95",
-      "oficial": "84516136.95",
-      "stare": "identic",
-      "fetch_sha256": "27766af124c24f96d45aadf59983d1f2c3f0538ad1302edca599c244166093a5",
+      "fetch_sha256": "9472d010a4499c46a8681c31cb6d460bbe1cb005147c4a41a51468f54a79b6e0",
       "detaliu": null
     },
     {
@@ -183,7 +75,88 @@
       "pe_site": "28.6",
       "oficial": "28.6",
       "stare": "identic",
-      "fetch_sha256": "041deaf92fb6f795afd2ab96762248297d2fb4f23c5abb5379cb63e4384dc685",
+      "fetch_sha256": "675a5c2c7af8efff1a95af7652d3c7ee3762fd03347ac6d45cf319adf611c87e",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.projects[id=5233].lengthKm",
+      "url": "https://www.cnir.ro/proiecte/supervizare-drum-expres-focsani-braila/",
+      "pe_site": "73.5",
+      "oficial": "73.5",
+      "stare": "identic",
+      "fetch_sha256": "9fb4220015ec1cc5d463ecaf96ed356a60388a25ca1cc7f1cb9aec72b5ea6069",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.projects[id=912].lengthKm",
+      "url": "https://www.cnir.ro/proiecte/autostrada-a3-ploiesti-brasov/",
+      "pe_site": "112.74",
+      "oficial": "112.74",
+      "stare": "identic",
+      "fetch_sha256": "5c91800999fcd5db6d12464ca1e1fd3ac2ed4bf5917e0bd3a8d7974f5a919315",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.projects[id=912].value",
+      "url": "https://www.cnir.ro/proiecte/autostrada-a3-ploiesti-brasov/",
+      "pe_site": "46554284.02",
+      "oficial": "46554284.02",
+      "stare": "identic",
+      "fetch_sha256": "5c91800999fcd5db6d12464ca1e1fd3ac2ed4bf5917e0bd3a8d7974f5a919315",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.projects[id=5153].lengthKm",
+      "url": "https://www.cnir.ro/proiecte/supervizare-%d0%b0utostrada-a8-targu-mures-targu-neamt-lot-2a-ditrau-grinties/",
+      "pe_site": "38",
+      "oficial": "38",
+      "stare": "identic",
+      "fetch_sha256": "7a2b60e6e1f026cd4ed0438c84f824f956a7a514faef42da7e9fa03a3d8f09a4",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.projects[id=5153].value",
+      "url": "https://www.cnir.ro/proiecte/supervizare-%d0%b0utostrada-a8-targu-mures-targu-neamt-lot-2a-ditrau-grinties/",
+      "pe_site": "49287703.76",
+      "oficial": "49287703.76",
+      "stare": "identic",
+      "fetch_sha256": "7a2b60e6e1f026cd4ed0438c84f824f956a7a514faef42da7e9fa03a3d8f09a4",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.projects[id=401].value",
+      "url": "https://www.cnir.ro/proiecte/bucuresti-giurgiu/",
+      "pe_site": "33006329.86",
+      "oficial": "33006329.86",
+      "stare": "identic",
+      "fetch_sha256": "2d89756818e88a1c4c70efa1ff15ebe06d073076fdb4c2b199fcab599f67eb3f",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.projects[id=5318].lengthKm",
+      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-a8-tronson-1-targu-neamt-motca-targu-frumos/",
+      "pe_site": "27",
+      "oficial": "27",
+      "stare": "identic",
+      "fetch_sha256": "4d75034eab4f28f307bcf38110e1ee7e932bf4b729a7e0bfaed01a823d41e4b1",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.projects[id=5318].value",
+      "url": "https://www.cnir.ro/proiecte/proiectare-si-executie-%d0%b0utostrada-a8-tronson-1-targu-neamt-motca-targu-frumos/",
+      "pe_site": "4871217377.31",
+      "oficial": "4871217377.31",
+      "stare": "identic",
+      "fetch_sha256": "4d75034eab4f28f307bcf38110e1ee7e932bf4b729a7e0bfaed01a823d41e4b1",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.projects[id=929].lengthKm",
+      "url": "https://www.cnir.ro/proiecte/drum-expres-filiasi-targu-jiu-lot-6/",
+      "pe_site": "19.25",
+      "oficial": "19.25",
+      "stare": "identic",
+      "fetch_sha256": "c1966abe42d1107e0ecdf526314dd4c76088e8b65638b6936ea175a5351393f6",
       "detaliu": null
     }
   ],
@@ -191,6 +164,6 @@
   "referinta_oficiala": null,
   "nivel": "verde",
   "motive": [
-    "20 celule identice cu sursa oficială"
+    "17 celule identice cu sursa oficială"
   ]
 }

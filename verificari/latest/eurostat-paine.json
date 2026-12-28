@@ -2,96 +2,15 @@
   "source_id": "eurostat-paine",
   "licenta": "reutilizare autorizată cu menționarea sursei (Eurostat)",
   "url_sursa": "https://ec.europa.eu/eurostat/databrowser/",
-  "samanta": 20261226,
+  "samanta": 20261228,
   "instantaneu_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
   "instantaneu_fetched_at": "2026-12-26T19:50:56.885868+00:00",
   "probe": [
     {
-      "eticheta": "$.comert.faina.import.2024.eur",
+      "eticheta": "$.comert.panificatie.export.2023.tone",
       "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "54973479",
-      "oficial": "54973479",
-      "stare": "identic",
-      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.productieMiiTone.2021",
-      "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "10404.08",
-      "oficial": "10404.08",
-      "stare": "identic",
-      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.comert.faina.import.2018.eur",
-      "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "38562936",
-      "oficial": "38562936",
-      "stare": "identic",
-      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.comert.panificatie.import.2015.eur",
-      "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "212689762",
-      "oficial": "212689762",
-      "stare": "identic",
-      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.comert.grau.import.2020.eur",
-      "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "220044144",
-      "oficial": "220044144",
-      "stare": "identic",
-      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.preturi.ferma.2021",
-      "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "119.89",
-      "oficial": "119.89",
-      "stare": "identic",
-      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.comert.panificatie.export.2022.tone",
-      "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "88481",
-      "oficial": "88481",
-      "stare": "identic",
-      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.comert.faina.export.2024.tone",
-      "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "12710",
-      "oficial": "12710",
-      "stare": "identic",
-      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.comert.grau.export.2019.eur",
-      "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "1132179539",
-      "oficial": "1132179539",
-      "stare": "identic",
-      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.comert.faina.import.2016.tone",
-      "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "123658",
-      "oficial": "123658",
+      "pe_site": "98160",
+      "oficial": "98160",
       "stare": "identic",
       "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
@@ -106,10 +25,127 @@
       "detaliu": null
     },
     {
-      "eticheta": "$.preturi.magazin.2020",
+      "eticheta": "$.preturi.ferma.2020",
       "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "63.0",
-      "oficial": "63.0",
+      "pe_site": "100.0",
+      "oficial": "100.0",
+      "stare": "identic",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.preturi.magazin.2024",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "93.6",
+      "oficial": "93.6",
+      "stare": "identic",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.faina.import.2015.tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "144050",
+      "oficial": "144050",
+      "stare": "identic",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.productieMiiTone.2020",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "6381.69",
+      "oficial": "6381.69",
+      "stare": "identic",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.panificatie.import.2022.tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "213049",
+      "oficial": "213049",
+      "stare": "identic",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.panificatie.import.2024.eur",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "707357430",
+      "oficial": "707357430",
+      "stare": "identic",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.panificatie.import.2021.tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "198281",
+      "oficial": "198281",
+      "stare": "identic",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.panificatie.export.2024.eur",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "373062083",
+      "oficial": "373062083",
+      "stare": "identic",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.faina.import.2021.tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "146667",
+      "oficial": "146667",
+      "stare": "identic",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.faina.import.2022.tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "177194",
+      "oficial": "177194",
+      "stare": "identic",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.grau.export.2024.tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "7460959",
+      "oficial": "7460959",
+      "stare": "identic",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.grau.export.2021.tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "6908363",
+      "oficial": "6908363",
+      "stare": "identic",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.panificatie.export.2025.eur",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "436570613",
+      "oficial": "436570613",
+      "stare": "identic",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.grau.export.2020.tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "4304396",
+      "oficial": "4304396",
       "stare": "identic",
       "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
@@ -124,6 +160,60 @@
       "detaliu": null
     },
     {
+      "eticheta": "$.comert.faina.export.2018.tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "5458",
+      "oficial": "5458",
+      "stare": "identic",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.grau.import.2016.eur",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "330649293",
+      "oficial": "330649293",
+      "stare": "identic",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.panificatie.export.2018.eur",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "146534036",
+      "oficial": "146534036",
+      "stare": "identic",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.grau.export.2023.tone",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "8171921",
+      "oficial": "8171921",
+      "stare": "identic",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.preturi.industrie.2016",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "82.7",
+      "oficial": "82.7",
+      "stare": "identic",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
+      "detaliu": null
+    },
+    {
+      "eticheta": "$.comert.faina.import.2020.eur",
+      "url": "https://ec.europa.eu/eurostat/databrowser/",
+      "pe_site": "46403046",
+      "oficial": "46403046",
+      "stare": "identic",
+      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
+      "detaliu": null
+    },
+    {
       "eticheta": "$.preturi.magazin.2019",
       "url": "https://ec.europa.eu/eurostat/databrowser/",
       "pe_site": "60.39",
@@ -133,145 +223,55 @@
       "detaliu": null
     },
     {
-      "eticheta": "$.comert.panificatie.import.2019.eur",
+      "eticheta": "$.preturi.industrie.2025",
       "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "368203951",
-      "oficial": "368203951",
+      "pe_site": "143.2",
+      "oficial": "143.2",
       "stare": "identic",
       "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
-      "eticheta": "$.comert.panificatie.export.2023.tone",
+      "eticheta": "$.comert.grau.export.2020.eur",
       "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "98160",
-      "oficial": "98160",
+      "pe_site": "844015924",
+      "oficial": "844015924",
       "stare": "identic",
       "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
-      "eticheta": "$.comert.panificatie.import.2016.tone",
+      "eticheta": "$.comert.grau.export.2023.eur",
       "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "127356",
-      "oficial": "127356",
+      "pe_site": "2057725135",
+      "oficial": "2057725135",
       "stare": "identic",
       "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
-      "eticheta": "$.comert.faina.export.2016.eur",
+      "eticheta": "$.comert.faina.import.2025.eur",
       "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "14721893",
-      "oficial": "14721893",
+      "pe_site": "53728431",
+      "oficial": "53728431",
       "stare": "identic",
       "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
-      "eticheta": "$.comert.panificatie.export.2024.tone",
+      "eticheta": "$.comert.grau.import.2024.tone",
       "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "123895",
-      "oficial": "123895",
+      "pe_site": "1080419",
+      "oficial": "1080419",
       "stare": "identic",
       "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
     },
     {
-      "eticheta": "$.preturi.industrie.2022",
+      "eticheta": "$.comert.faina.export.2018.eur",
       "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "126.1",
-      "oficial": "126.1",
-      "stare": "identic",
-      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.comert.faina.import.2017.eur",
-      "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "33251577",
-      "oficial": "33251577",
-      "stare": "identic",
-      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.productieMiiTone.2018",
-      "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "10122.91",
-      "oficial": "10122.91",
-      "stare": "identic",
-      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.preturi.industrie.2019",
-      "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "90.2",
-      "oficial": "90.2",
-      "stare": "identic",
-      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.comert.faina.import.2025.tone",
-      "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "147558",
-      "oficial": "147558",
-      "stare": "identic",
-      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.comert.faina.import.2015.eur",
-      "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "36475434",
-      "oficial": "36475434",
-      "stare": "identic",
-      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.comert.panificatie.import.2022.eur",
-      "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "562771835",
-      "oficial": "562771835",
-      "stare": "identic",
-      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.preturi.industrie.2017",
-      "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "85.3",
-      "oficial": "85.3",
-      "stare": "identic",
-      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.comert.grau.export.2016.eur",
-      "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "1143245711",
-      "oficial": "1143245711",
-      "stare": "identic",
-      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.preturi.ferma.2024",
-      "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "114.3",
-      "oficial": "114.3",
-      "stare": "identic",
-      "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
-      "detaliu": null
-    },
-    {
-      "eticheta": "$.preturi.ferma.2023",
-      "url": "https://ec.europa.eu/eurostat/databrowser/",
-      "pe_site": "138.76",
-      "oficial": "138.76",
+      "pe_site": "1942708",
+      "oficial": "1942708",
       "stare": "identic",
       "fetch_sha256": "b8a54faf7e90e44e94558c2cc24d1b94d952207f7750d9b6305af6f124d0d83c",
       "detaliu": null
