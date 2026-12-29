@@ -2,7 +2,7 @@
  "sourceId": "cnir-proiecte",
  "url": "https://www.cnir.ro/wp-json/wp/v2/proiecte?per_page=100",
  "sha256": "c372c34c78d30552bccebf8c3dd5fb2481de57824a2e1a88d3e850a2a0acfaaa",
- "fetchedAt": "2026-12-22T12:07:52.059210+00:00",
+ "fetchedAt": "2026-12-29T13:06:21.285357+00:00",
  "missingPages": 0,
  "projects": [
   {
@@ -32,7 +32,7 @@
    "estimatedText": null,
    "contractor": "Asocierea SA&PE CONSTRUCT S.R.L (Lider) - TEHNOSTRADE S.R.L., SPEDITION UMB - ARCADA COMPANY SA",
    "term": "42 de luni (6 proiectare și 36 execuție)",
-   "pageSha256": "6adf88e592aadb0dc8f731a85f75850dc8a073c622c8f118c294d9b572c86f8e"
+   "pageSha256": "2b45ec2c95e2f8f3943dbc791562a43d5e9c76f9dc7bf8bcf1d18408d29eb1a7"
   },
   {
    "id": "5337",
@@ -61,7 +61,7 @@
    "estimatedText": null,
    "contractor": null,
    "term": null,
-   "pageSha256": "5dc5bd74503e615ac5539b0d00a7995ce21fda5ee76c4abeb58acec4aa06ef14"
+   "pageSha256": "75eab7f743749b525c4acc4ae324bd1798d8d2bb5ef40ffa7b2f81274cbd13c0"
   },
   {
    "id": "5334",
@@ -90,7 +90,7 @@
    "estimatedText": null,
    "contractor": null,
    "term": null,
-   "pageSha256": "f2ababf97e7dd83f6d81b20ba62413a4121a49a1db0137b2af3b9e5139ef292a"
+   "pageSha256": "b43676f4215e09640155c28c09a07f0e289d4337682da090bfcd3a7d62e5a6a5"
   },
   {
    "id": "5328",
@@ -119,7 +119,7 @@
    "estimatedText": null,
    "contractor": null,
    "term": "48 luni (12 luni proiectare și 36 luni execuție)",
-   "pageSha256": "00e3a58bac0b1af5b1b3cbb9c701b7b0486c615c06e03722f3daf4f43302d446"
+   "pageSha256": "0215b70e6b75dd2ccefd3ab6a873f4f56bbcca0766e96eddd16f48017848d4fb"
   },
   {
    "id": "5318",
@@ -148,7 +148,7 @@
    "estimatedText": null,
    "contractor": "Asocierea SA&PE CONSTRUCT SRL (Lider)-TEHNOSTRADE S.R.L., SPEDITION UMB, Euro-Asfalt",
    "term": "46 luni (10 luni proiectare și 36 luni execuție)",
-   "pageSha256": "ba4c2affca6f722ce5011c34a7d138321a670544ea3a3c698d85510c0ed91fbc"
+   "pageSha256": "c5dd37810222475a45267ae6a1deb67cfdc509fad962a00c7b6d7808b2d78299"
   },
   {
    "id": "5315",
@@ -177,7 +177,7 @@
    "estimatedText": null,
    "contractor": null,
    "term": "46 luni (10 luni proiectare și 36 luni execuție)",
-   "pageSha256": "175def4f57ccbf2cceb888d138328e9159038cb8cafc64072706488fc13666ec"
+   "pageSha256": "702e0b5852aa9ebbd72466a78727a4a9007be06266ce55f57e69ec4b448fe6d7"
   },
   {
    "id": "5312",
@@ -206,7 +206,7 @@
    "estimatedText": null,
    "contractor": "FCC Construccion",
    "term": "46 luni (10 luni proiectare și 36 luni execuție)",
-   "pageSha256": "391f280e0243bde62dbfbd6c498ca975c78076cfdb5bb3c62b98c4c5d2424c93"
+   "pageSha256": "526b1acab3c89410bec6fc10e25ede3c68d3fccf10ae7406968c2d5188ef2c67"
   },
   {
    "id": "5308",
@@ -235,7 +235,7 @@
    "estimatedText": null,
    "contractor": "Asocierea ITINERA S.p.A, SAIPEM S.p.A, ICM SPA",
    "term": "46 luni (10 luni proiectare și 36 luni execuție)",
-   "pageSha256": "91d2f14a8e1ec45dc86fbeb04c43aea5b77c8838a7ce25121683cc070843ada2"
+   "pageSha256": "38b1ec7529b71e50180c47df6736ec94053d7b5cafec52525555521f041c363c"
   },
   {
    "id": "5293",
@@ -264,7 +264,7 @@
    "estimatedText": null,
    "contractor": "Asocierea SA&PE CONSTRUCT S.R.L (Lider) - Euro-Asfalt d.o.o. - TEHNOSTRADE S.R.L. - SPEDITION UMB S.R.L.",
    "term": "54 de luni (14 proiectare și 40 execuție)",
-   "pageSha256": "cbed138995b7aea57dfff18790cc0bad75a9b875ab21ad7ea8dbd1de81a335e3"
+   "pageSha256": "c02786494b97a9c713004a5bc66f24c8e5e786f6c3ca1221e883bd498c297399"
   },
   {
    "id": "5290",
@@ -293,7 +293,7 @@
    "estimatedText": null,
    "contractor": "Asocierea DANLIN XXL (Lider) - GROMA HOLD LTD - Intertranscom Impex S.R.L.",
    "term": "34 de luni (10 proiectare și 24 execuție)",
-   "pageSha256": "4bb280cc6f41f2ae31943f988d8943ec190cebf28bec2e2d6bf9183c9bf86a40"
+   "pageSha256": "b2bd883a62cf3b215957dec4f06a55633c903af4b1d775aacb480feae02c7fe0"
   },
   {
    "id": "5286",
@@ -322,7 +322,7 @@
    "estimatedText": null,
    "contractor": "Asocierea SA&PE CONSTRUCT S.R.L (Lider) - Euro-Asfalt d.o.o. - TEHNOSTRADE S.R.L. SPEDITION UMB S.R.L.",
    "term": "54 de luni (14 proiectare și 40 execuție)",
-   "pageSha256": "873153da41082c8a8dd789207699f0646611bd6032b52a17f957d95e4db8e9cc"
+   "pageSha256": "53bfbb2b5664a362ad10c8eb7664358e4b0b7e457583e02b52c84290d3a3e8c0"
   },
   {
    "id": "5283",
@@ -351,7 +351,7 @@
    "estimatedText": null,
    "contractor": "Asocierea SA&PE CONSTRUCT S.R.L (Lider) - Euro-Asfalt d.o.o. - TEHNOSTRADE S.R.L. - SPEDITION UMB S.R.L.",
    "term": "54 de luni (14 proiectare și 40 execuție)",
-   "pageSha256": "f909bb2d9ea16c0e7c35c94672556963d02a318e55a9392be1dc5e38d24bfc07"
+   "pageSha256": "ff3f1f1390fa4c18c469603508f91cf755556711f4301ae83f286ea55938252c"
   },
   {
    "id": "5268",
@@ -380,7 +380,7 @@
    "estimatedText": null,
    "contractor": "Asocierea S.C. PRECON TRANSILVANIA S.R.L (Lider de asociere) - CITADINA 98 S.A. (Asociat)",
    "term": "24 luni (6 luni proiectare și 18 execuție)",
-   "pageSha256": "0f356e1fdb8514829902f23e14fe69b15d8d8257b5d2c9b6567b9240128071d2"
+   "pageSha256": "87b8675b04545943f5250fc644f6abb22bf9a406f0bab5fddb38ba0474120c2b"
   },
   {
    "id": "5261",
@@ -409,7 +409,7 @@
    "estimatedText": null,
    "contractor": "Asocierea S.C. PRECON TRANSILVANIA S.R.L (Lider de asociere) - CITADINA 98 S.A. (Asociat)",
    "term": "11 luni (5 luni proiectare și 6 luni execuție)",
-   "pageSha256": "362b306f61a87485fb83ac52ed275625eb726bc79606a9357b49ba619906165b"
+   "pageSha256": "df1dad7240ad83f164026fb7c757da2dea7a671c8e99e82cd38288e118ef0b79"
   },
   {
    "id": "5255",
@@ -438,7 +438,7 @@
    "estimatedText": null,
    "contractor": "Asocierea S.C. PRECON TRANSILVANIA S.R.L (Lider de asociere) - CITADINA 98 S.A. (Asociat)",
    "term": "11 luni (5 luni proiectare și 6 luni execuție)",
-   "pageSha256": "654b07ba9b88fec85b6714feea41889d3fd708f890c9c26f06915f6bae9e54d0"
+   "pageSha256": "85bd3e072864c04b4810df3844a8a12564ae2160a02ae7f8251235c5f4049544"
   },
   {
    "id": "5233",
@@ -467,7 +467,7 @@
    "estimatedText": null,
    "contractor": "TPF INGINERIE",
    "term": null,
-   "pageSha256": "863b57a2ccc1e2376ae58a86b76364675832f79ae3decfe6ab80aafbdf534421"
+   "pageSha256": "6c26c24f85f576bc1c020ce3a6c98fdd314de7c94affaa3022cf553612586e48"
   },
   {
    "id": "5219",
@@ -496,7 +496,7 @@
    "estimatedText": null,
    "contractor": null,
    "term": null,
-   "pageSha256": "25dc31c041f5d0703b2630e52ba61c6f2301a8fc74a4b22aa080d6994fb2d578"
+   "pageSha256": "f3baa2ff6937d2323d09b13b3c77fcea54eb817c0a9e7d6004e3be4e174cc05d"
   },
   {
    "id": "5204",
@@ -525,7 +525,7 @@
    "estimatedText": null,
    "contractor": "Asocierea SC Ventra Project Management SRL, UTIBER Közúti Beruházó Kft.",
    "term": null,
-   "pageSha256": "a6768afaaa33b1835a68afad778465784f46f1b4a8f2aa980ed4540005a9a03b"
+   "pageSha256": "b360f137bd67e89053e61a23945327aaf589c755f2e381021d7d853d087af136"
   },
   {
    "id": "7232",
@@ -554,7 +554,7 @@
    "estimatedText": null,
    "contractor": "Asocierea SC Ventra Project Management SRL, UTIBER Közúti Beruházó Kft",
    "term": null,
-   "pageSha256": "e5fa0376b87376e0e0e26c208d8a232a7b1ac8e425da52dca7ced55c9bd83617"
+   "pageSha256": "85f8233df84689ce1bf3da8c243e0ba8171ce69f3bf0fb0eda2a90de1c3f0e1b"
   },
   {
    "id": "7241",
@@ -583,7 +583,7 @@
    "estimatedText": null,
    "contractor": "Asocierea SC Ventra Project Management SRL, UTIBER Közúti Beruházó Kft",
    "term": null,
-   "pageSha256": "837c8473d46686ae8da095a6b7a93a0697f4c5241077e3c781d04031e8a69025"
+   "pageSha256": "7440bca594f981e37eec1bc61af5dd82d7d4b881cfc4bc1e61c41434b4bb4b15"
   },
   {
    "id": "5199",
@@ -612,7 +612,7 @@
    "estimatedText": null,
    "contractor": null,
    "term": null,
-   "pageSha256": "ef5329c0c7b91241bd245ba621fde856b9cc3d1d0bf03c693e11968ec861f74f"
+   "pageSha256": "8317865f622dd97c8d830b01dbaef5cd608323b6a9114e98c64ece9e1adc4d81"
   },
   {
    "id": "5196",
@@ -641,7 +641,7 @@
    "estimatedText": null,
    "contractor": "Tecnic Consulting S.R.L.",
    "term": null,
-   "pageSha256": "ecd217f418d1507f145b88bf4ff5fc80c5512880f8455512ba60eb11afb43bed"
+   "pageSha256": "44f02c7af99fc8026ee4621ed92480c6f655b50dd607b7c62527ff7b7817be9c"
   },
   {
    "id": "5190",
@@ -670,7 +670,7 @@
    "estimatedText": null,
    "contractor": null,
    "term": null,
-   "pageSha256": "98b5c9fa0051bdc3f5f0d597f0d7f813f47062c3de29b16a86d16de51e432d91"
+   "pageSha256": "c281f40323809db7f296c5cbf182c819c599af3df61c954b352a16dd6483a6e2"
   },
   {
    "id": "5187",
@@ -699,7 +699,7 @@
    "estimatedText": null,
    "contractor": null,
    "term": null,
-   "pageSha256": "fe31bc2b3436b6c35fe05ee42489bc4888b29967cf97bf07236cf8504455f1d6"
+   "pageSha256": "170c154fb97915d3c85304488628172456a1301d0ba3319491d923f8cde96070"
   },
   {
    "id": "5174",
@@ -728,7 +728,7 @@
    "estimatedText": null,
    "contractor": "Asocierea ACTIV PROIECTARE INFRASTRUCTURĂ S.R.L. (Lider) - EMAY ULUSLARARASI MÜHENDISLIK VE MÜŞAVIRLIK ANONIM ŞIRKETI",
    "term": null,
-   "pageSha256": "db6a6c97e2f1e33cbcbc37d99fd83b517cbb939e905af4db94c2f8f455560422"
+   "pageSha256": "daf57b2bbd100171098fe94a931a451bf83dc3eb11405da2db8fe5d126ba37ec"
   },
   {
    "id": "5157",
@@ -757,7 +757,7 @@
    "estimatedText": null,
    "contractor": "IRD ENGINEERING",
    "term": null,
-   "pageSha256": "db4ca1f7b2482008a8f2ecb623e09a7c63660cc94bdd767c99842230e3b58d5e"
+   "pageSha256": "0b01b2d1f2422e7484ee89388d004df6628c573758437647649fb99acc5f623a"
   },
   {
    "id": "5153",
@@ -786,7 +786,7 @@
    "estimatedText": null,
    "contractor": "TPF INGINERIE S.R.L",
    "term": null,
-   "pageSha256": "09e2f28a1727538464b6217af88a31b5f1a1831cc387ca379d6b491b47cb1625"
+   "pageSha256": "0928d5a4e3ceed793d84208b7f275acbf77ce2fc4993d5976c0b98b956b54962"
   },
   {
    "id": "4993",
@@ -815,7 +815,7 @@
    "estimatedText": null,
    "contractor": "VENTURO INVESTMENT S.R.L. (Lider) - AE DOZORING SRO",
    "term": null,
-   "pageSha256": "50d1c7417beb3dd79d182da0ea40118e14b6e877cb28cb42edc345b4f0ce73c4"
+   "pageSha256": "9126bdd70f90ed0984fbc1d63588c219f47ef55ec811764c688efce19048a8c9"
   },
   {
    "id": "4838",
@@ -844,7 +844,7 @@
    "estimatedText": null,
    "contractor": "INGENIERIA ESPECIALIZADA OBRA CIVIL E INDUSTRIAL S.A.",
    "term": "24 de luni",
-   "pageSha256": "14f60ae5323d1ba926f2606b88b81a873b058dd28e9cc29ab618f2644fae1f43"
+   "pageSha256": "dbf9da13b57b58e346b3c32bbada8773d4bff7e7e1db1e188499bcef821f4366"
   },
   {
    "id": "2799",
@@ -873,7 +873,7 @@
    "estimatedText": "473.624.512,38 lei fără TVA",
    "contractor": null,
    "term": "30 luni",
-   "pageSha256": "df1edb37ee8c1589ce29bd79a17da23efd4b48ec07572d027dd6f8164ecac8c5"
+   "pageSha256": "91824576674b4342a5d8080970865fd3b2410037407aa616f3c120b7a73f4b6d"
   },
   {
    "id": "929",
@@ -902,7 +902,7 @@
    "estimatedText": null,
    "contractor": null,
    "term": null,
-   "pageSha256": "8792d3725cac85078694361c73c7d80293f3ae3eeb7d7459372195d18adc09fe"
+   "pageSha256": "012d24c4d0187e24fbfca400074a1f8f5af65ed60b05af43f1fad4f3fe8df887"
   },
   {
    "id": "912",
@@ -931,7 +931,7 @@
    "estimatedText": null,
    "contractor": "CONSITRANS S.R.L.",
    "term": "123 luni și 8 zile",
-   "pageSha256": "faa13cc2ea4e60e085c9e6b2eb72327a57595e03c8aece10660a4fed44f1e648"
+   "pageSha256": "5ef5824d1cc4fae0d59dcbb13b5e667636f07fa53e2b80fad0fa0a6e288ff97b"
   },
   {
    "id": "569",
@@ -960,7 +960,7 @@
    "estimatedText": null,
    "contractor": "CONSITRANS S.R.L.",
    "term": "125 de luni",
-   "pageSha256": "ab896ca5c0d86b88f7cf5a41d16f2796923c582ba2e900c6e26ad08c2ff1b136"
+   "pageSha256": "10e031cf93fac31359efb57117f82713902d672a6deb656f837b8f7ca059e9a1"
   },
   {
    "id": "401",
@@ -989,7 +989,7 @@
    "estimatedText": null,
    "contractor": "Asocierea ACTIV PROIECTARE INFRASTRUCTURĂ S.R.L. (Lider), EMAY ULUSLARARASI MÜHENDISLIK VE MÜŞAVIRLIK ANONIM ŞIRKETI",
    "term": "18 luni",
-   "pageSha256": "566fb28d55d54b6e714803ced439c4aa46a7c5e508daadb3400516bf02dbec3f"
+   "pageSha256": "b62e3decbfd8099689474182dc79124fb553068bf3d96defcaed20fb5aabb8be"
   }
  ]
 }
