@@ -119,4 +119,15 @@ og=(f'<rect width="1200" height="630" fill="{PAPER}"/>'
     + f'<path d="{g1} {g2}" fill="{INK}"/><path d="{s1} {s2}" fill="#4a5563"/><path d="{dom}" fill="{RO_BLUE}"/>'
     + f'<g transform="translate(840 150) scale(1.55)">{mark(200)}</g>')
 open(out+'og.svg','w').write(svg(1200,630,og,TITLE))
+# 5) Copertă pentru rețele 1500x500: textul la mijloc, departe de colțul acoperit de avatar
+def centered(t, y, size):
+    _, w = text_path(t, 0, 0, size)
+    return text_path(t, 750 - w / 2, y, size)[0]
+banner=(f'<rect width="1500" height="500" fill="{PAPER}"/>'
+    + ''.join(f'<line x1="0" x2="1500" y1="{y}" y2="{y}" stroke="#c9d3cb" stroke-width="1"/>' for y in range(42,500,42))
+    + f'<rect x="0" y="0" width="500" height="10" fill="{RO_BLUE}"/><rect x="500" y="0" width="500" height="10" fill="{RO_YELLOW}"/><rect x="1000" y="0" width="500" height="10" fill="{RO_RED}"/>'
+    + f'<path d="{centered("Unde se duc banii noștri?", 225, 84)}" fill="{INK}"/>'
+    + f'<path d="{centered("Fiecare cifră, cu sursa oficială.", 305, 40)}" fill="#4a5563"/>'
+    + f'<path d="{centered("undeseducbaniinostri.ro", 380, 34)}" fill="{RO_BLUE}"/>')
+open(out+'coperta.svg','w').write(svg(1500,500,banner,TITLE))
 print('ok', W)
