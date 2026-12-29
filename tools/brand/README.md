@@ -3,6 +3,7 @@
 - `logo.svg` / `logo.png`: semnul și numele, pe hârtie deschisă.
 - `logo-intunecat.svg` / `.png`: aceeași variantă pe fond închis.
 - `semn.svg` / `.png`: doar ștampila (avatar pe rețele, imprimate).
+- `coperta.svg` / `.png`: coperta profilurilor de pe rețele (1500×500).
 - `favicon.svg`: inelul cu „lei”, lizibil la 16–32 px.
 - `og.svg` / `og.png`: imaginea pentru distribuirea pe rețele (1200×630).
 - `icon-app.svg` / `.png`: pictograma aplicației (telefon, 512×512).
